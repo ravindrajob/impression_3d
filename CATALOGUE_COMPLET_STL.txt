@@ -1,0 +1,558 @@
+====================================================================================================
+CATALOGUE PUBLIC : https://github.com/ravindrajob/impression_3d
+Site : https://blog.ravindra-job.fr | Licence : CC BY-SA 4.0 + MIT
+Projets : 29 | Fichiers STL : 249 (binaires manifold) | Cotes mesurées sur fichiers STL
+====================================================================================================
+----------------------------------------------------------------------------------------------------
+PROJET 01 : Rack 1U Domotique Opto-Motion (ESP32-S3 PoE, Radar HLK-LD2450, 8× Opto 24V)
+  DOSSIER GITHUB  : 01_rack_1u_domotique_opto_motion
+  URL GITHUB      : https://github.com/ravindrajob/impression_3d/tree/main/01_rack_1u_domotique_opto_motion
+  CATEGORIE       : Homelab & Domotique 19″
+  FILAMENT/SLICER : PETG ou ASA (chaleur baie réseau 19″) | 0,20 mm (0,16 mm pour visserie/bouchons) | 25 % Gyroïde (3 périmètres) | 0 % support
+  MATERIEL        : ESP32-S3-ETH (PoE), carte 8 optocoupleurs PC817 24V, capteur radar HLK-LD2450, écrous cage M6 rack 19″, visserie M3 (ou kit visserie 3D inclus).
+  ARTICLE BLOG    : https://blog.ravindra-job.fr/iot/projet-rack-1u-homelab-impression-3d/ (Rack 1U Homelab en 3D : le projet)
+  ARTICLE BLOG    : https://blog.ravindra-job.fr/iot/esp32-rj45-poe-monitoring-rack-homelab/ (ESP32 RJ45 PoE : le cerveau du Rack 1U)
+  FICHIERS STL (13) :
+    - 00_PLATEAU_1_CHASSIS_GAUCHE_ET_DROITE_KOBRA_S1.stl | 172.9x235.0x44.0 mm | ~116.0 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/01_rack_1u_domotique_opto_motion/stl/00_PLATEAU_1_CHASSIS_GAUCHE_ET_DROITE_KOBRA_S1.stl
+    - 00_PLATEAU_2_CENTRALE_VISSERIE_ET_GOULOTTES_KOBRA_S1.stl | 213.2x196.5x44.0 mm | ~76.4 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/01_rack_1u_domotique_opto_motion/stl/00_PLATEAU_2_CENTRALE_VISSERIE_ET_GOULOTTES_KOBRA_S1.stl
+    - capots_goulotte_24v_longs_2x.stl | 78.0x33.3x5.1 mm | ~2.8 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/01_rack_1u_domotique_opto_motion/stl/capots_goulotte_24v_longs_2x.stl
+    - clips_goulotte_24v_kit_6x.stl | 66.0x31.3x5.1 mm | ~1.9 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/01_rack_1u_domotique_opto_motion/stl/clips_goulotte_24v_kit_6x.stl
+    - coupon_test_leds_logo.stl | 72.0x24.0x44.0 mm | ~15.1 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/01_rack_1u_domotique_opto_motion/stl/coupon_test_leds_logo.stl
+    - ecrou_m3_pack6.stl | 39.0x22.1x1.8 mm | ~1.0 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/01_rack_1u_domotique_opto_motion/stl/ecrou_m3_pack6.stl
+    - goupilles_clips_pcb_pack8.stl | 54.5x26.5x9.5 mm | ~1.0 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/01_rack_1u_domotique_opto_motion/stl/goupilles_clips_pcb_pack8.stl
+    - kit_complet_visserie_3d.stl | 94.5x75.5x21.0 mm | ~5.8 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/01_rack_1u_domotique_opto_motion/stl/kit_complet_visserie_3d.stl
+    - piece_1_gauche.stl | 172.9x114.0x44.0 mm | ~60.3 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/01_rack_1u_domotique_opto_motion/stl/piece_1_gauche.stl
+    - piece_2_centrale_nextgen.stl | 172.9x114.0x44.0 mm | ~65.9 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/01_rack_1u_domotique_opto_motion/stl/piece_2_centrale_nextgen.stl
+    - piece_3_droite.stl | 161.0x114.0x44.0 mm | ~55.7 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/01_rack_1u_domotique_opto_motion/stl/piece_3_droite.stl
+    - vis_m3_jonction_pack6.stl | 44.5x28.5x13.0 mm | ~1.1 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/01_rack_1u_domotique_opto_motion/stl/vis_m3_jonction_pack6.stl
+    - vis_m6_rack_pack4.stl | 40.5x40.5x21.0 mm | ~4.0 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/01_rack_1u_domotique_opto_motion/stl/vis_m6_rack_pack4.stl
+----------------------------------------------------------------------------------------------------
+PROJET 02 : Ventilation Baie RackMatic 12U (Bi-Noctua 200 mm, Toit 120 mm, Hub Mini560)
+  DOSSIER GITHUB  : 02_ventilation_baie_rackmatic_12u
+  URL GITHUB      : https://github.com/ravindrajob/impression_3d/tree/main/02_ventilation_baie_rackmatic_12u
+  CATEGORIE       : Homelab & Domotique 19″
+  FILAMENT/SLICER : PETG ou ASA | 0,20 mm | 25 % Gyroïde (3 périmètres) | 0 % support
+  MATERIEL        : 2× Noctua NF-A20 200 mm (ou 120 mm pour le toit), convertisseur DC-DC Mini560 5V/12V, visserie M3/M4, écrous cage M6.
+  ARTICLE BLOG    : https://blog.ravindra-job.fr/iot/ventilateur-rack-homelab-impression-3d-openscad/ (Ventilateur 3D sur-mesure pour Rack)
+  ARTICLE BLOG    : https://blog.ravindra-job.fr/iot/baie-maison/ (Baie réseau maison (Homelab))
+  FICHIERS STL (14) :
+    - 00_PLATEAU_ACCESSOIRES_A_TOIT_120MM_ET_HUB_KOBRA_S1.stl | 238.4x219.2x31.4 mm | ~152.4 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/02_ventilation_baie_rackmatic_12u/stl/00_PLATEAU_ACCESSOIRES_A_TOIT_120MM_ET_HUB_KOBRA_S1.stl
+    - 00_PLATEAU_ACCESSOIRES_B_EQUERRE_CLIPS_ET_CAPOT_KOBRA_S1.stl | 244.0x205.2x23.8 mm | ~63.4 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/02_ventilation_baie_rackmatic_12u/stl/00_PLATEAU_ACCESSOIRES_B_EQUERRE_CLIPS_ET_CAPOT_KOBRA_S1.stl
+    - 01_PLATEAU_19P_2x200MM_GAUCHE.stl | 243.8x244.0x44.0 mm | ~191.5 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/02_ventilation_baie_rackmatic_12u/stl/01_PLATEAU_19P_2x200MM_GAUCHE.stl
+    - 02_PLATEAU_19P_2x200MM_DROIT.stl | 241.3x244.0x44.0 mm | ~185.5 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/02_ventilation_baie_rackmatic_12u/stl/02_PLATEAU_19P_2x200MM_DROIT.stl
+    - 03_CADRE_TOIT_120MM_QUICK_MOUNT.stl | 146.4x127.2x31.4 mm | ~77.2 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/02_ventilation_baie_rackmatic_12u/stl/03_CADRE_TOIT_120MM_QUICK_MOUNT.stl
+    - 04_BOITIER_HUB_MINI560_ET_WAGO_19P.stl | 134.0x86.0x26.0 mm | ~52.4 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/02_ventilation_baie_rackmatic_12u/stl/04_BOITIER_HUB_MINI560_ET_WAGO_19P.stl
+    - 05_COUVERCLE_VENTILE_HUB_MINI560.stl | 116.0x86.0x6.4 mm | ~20.1 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/02_ventilation_baie_rackmatic_12u/stl/05_COUVERCLE_VENTILE_HUB_MINI560.stl
+    - 06_CLIP_PASSE_CABLE_19P_TWISTLOCK_PRO.stl | 35.2x32.0x11.4 mm | ~3.4 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/02_ventilation_baie_rackmatic_12u/stl/06_CLIP_PASSE_CABLE_19P_TWISTLOCK_PRO.stl
+    - 07_CROCHET_JHOOK_19P_SNAPFIT_VELCRO.stl | 31.4x41.2x18.0 mm | ~5.6 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/02_ventilation_baie_rackmatic_12u/stl/07_CROCHET_JHOOK_19P_SNAPFIT_VELCRO.stl
+    - 08_EQUERRE_ARRIERE_REGLABLE_19P.stl | 244.0x43.6x23.8 mm | ~32.6 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/02_ventilation_baie_rackmatic_12u/stl/08_EQUERRE_ARRIERE_REGLABLE_19P.stl
+    - 09_SUPPORT_SONDE_DS18B20_RAIL_19P.stl | 18.2x42.5x11.4 mm | ~2.6 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/02_ventilation_baie_rackmatic_12u/stl/09_SUPPORT_SONDE_DS18B20_RAIL_19P.stl
+    - 10_SUPPORT_AIMANTE_CONTACTEUR_PORTE_REED.stl | 53.9x22.0x10.0 mm | ~3.9 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/02_ventilation_baie_rackmatic_12u/stl/10_SUPPORT_AIMANTE_CONTACTEUR_PORTE_REED.stl
+    - 11_BARRETTE_MAGNETIQUE_FILTRE_POUSSIERE.stl | 127.2x19.6x6.0 mm | ~7.4 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/02_ventilation_baie_rackmatic_12u/stl/11_BARRETTE_MAGNETIQUE_FILTRE_POUSSIERE.stl
+    - 12_CAPOT_GOULOTTE_CABLES_PLATEAU_1U.stl | 205.2x26.6x6.4 mm | ~10.4 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/02_ventilation_baie_rackmatic_12u/stl/12_CAPOT_GOULOTTE_CABLES_PLATEAU_1U.stl
+----------------------------------------------------------------------------------------------------
+PROJET 03 : Boîtier PIR-8 Stealth V3 (12V–24V 8A & Adaptateur HC-SR501) Aimanté + Cale 30°
+  DOSSIER GITHUB  : 03_boitier_pir_24v_stealth
+  URL GITHUB      : https://github.com/ravindrajob/impression_3d/tree/main/03_boitier_pir_24v_stealth
+  CATEGORIE       : Homelab & Domotique 19″
+  FILAMENT/SLICER : PETG ou PLA+ noir mat | 0,20 mm (0,16 mm conseillé pour le capot et la bague Fresnel) | 25 % Gyroïde (3 périmètres) | 0 % support (chanfreins 45° & bague auto-centrante)
+  MATERIEL        : Capteur PIR-8 DC 12V–24V 8A (ou module DIY HC-SR501 grâce au berceau adaptateur inclus), 2× aimants néodyme Ø 10×2 mm, 4× vis M3×14 mm tête fraisée (fermeture arrière), 2× vis M4 pour pose murale ou sur cale 30°.
+  ARTICLE BLOG    : https://blog.ravindra-job.fr/iot/pir_diy/ (DiY PIR : détecteur de mouvement domotique & boîtier 3D Stealth)
+  ARTICLE BLOG    : https://blog.ravindra-job.fr/iot/hs-motion-telegram/ (Home Assistant : Alertes Caméra sur Telegram)
+  FICHIERS STL (6) :
+    - 00_PLATEAU_COMPLET_BOITIER_PIR_24V_KOBRA_S1.stl | 208.0x144.6x31.4 mm | ~94.3 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/03_boitier_pir_24v_stealth/stl/00_PLATEAU_COMPLET_BOITIER_PIR_24V_KOBRA_S1.stl
+    - BOITIER_PIR_24V_ADAPTATEUR_HC_SR501.stl | 75.2x30.0x18.9 mm | ~7.6 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/03_boitier_pir_24v_stealth/stl/BOITIER_PIR_24V_ADAPTATEUR_HC_SR501.stl
+    - BOITIER_PIR_24V_BAGUE_FRESNEL.stl | 40.0x40.0x4.6 mm | ~1.3 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/03_boitier_pir_24v_stealth/stl/BOITIER_PIR_24V_BAGUE_FRESNEL.stl
+    - BOITIER_PIR_24V_BASE.stl | 98.0x68.0x11.6 mm | ~15.9 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/03_boitier_pir_24v_stealth/stl/BOITIER_PIR_24V_BASE.stl
+    - BOITIER_PIR_24V_CAPOT.stl | 98.0x68.0x27.0 mm | ~25.2 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/03_boitier_pir_24v_stealth/stl/BOITIER_PIR_24V_CAPOT.stl
+    - BOITIER_PIR_24V_SUPPORT_ORIENTABLE.stl | 86.0x44.0x31.4 mm | ~44.3 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/03_boitier_pir_24v_stealth/stl/BOITIER_PIR_24V_SUPPORT_ORIENTABLE.stl
+----------------------------------------------------------------------------------------------------
+PROJET 04 : Serre Tipi Parkside / Lidl — Irrigation Gravitaire 3 Voies ICTA 20
+  DOSSIER GITHUB  : 04_serre_tipi_parkside_irrigation
+  URL GITHUB      : https://github.com/ravindrajob/impression_3d/tree/main/04_serre_tipi_parkside_irrigation
+  CATEGORIE       : Jardin, Serre & Autonomie
+  FILAMENT/SLICER : PETG ou ASA (obligatoire pour tenue UV & chaleur en serre) | 0,20 mm | 30 % Gyroïde (4 périmètres étanches) | 0 % support
+  MATERIEL        : Gaine électrique ICTA Ø 20 mm, tuyau micro-irrigation 4/7 mm, cuve eau de pluie gravitaire.
+  ARTICLE BLOG    : https://blog.ravindra-job.fr/iot/projet-serre-connectee-autonome-homelab/ (Serre Tipi Parkside : arrosage gravitaire 3 voies en 3D (ICTA 20))
+  ARTICLE BLOG    : https://blog.ravindra-job.fr/iot/souverainete-botanique-serre-antigel-karipoule-eau-pluie-zigbee/ (Et si on connectait notre serre ? (Serre antigel & eau de pluie))
+  FICHIERS STL (8) :
+    - 00_ECHANTILLON_TEST_ICTA20_V4_1.stl | 32.8x32.8x26.4 mm | ~5.2 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/04_serre_tipi_parkside_irrigation/stl/00_ECHANTILLON_TEST_ICTA20_V4_1.stl
+    - 00_PLATEAU_COMPLET_ICTA20_V4_1_KOBRA_S1.stl | 207.9x192.1x66.0 mm | ~150.4 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/04_serre_tipi_parkside_irrigation/stl/00_PLATEAU_COMPLET_ICTA20_V4_1_KOBRA_S1.stl
+    - 01_SELLE_LONGUE_ANTI_ROTATION_LIDL_2_RILSAN_V4_1.stl | 43.3x71.2x52.0 mm | ~30.1 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/04_serre_tipi_parkside_irrigation/stl/01_SELLE_LONGUE_ANTI_ROTATION_LIDL_2_RILSAN_V4_1.stl
+    - 02_ETRIER_U_DEPORTE_ARRIERE_ICTA20_V4_1.stl | 119.0x130.4x38.0 mm | ~29.9 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/04_serre_tipi_parkside_irrigation/stl/02_ETRIER_U_DEPORTE_ARRIERE_ICTA20_V4_1.stl
+    - 03_SPLITTER_FERME_3_VOIES_ICTA20_V4_1.stl | 101.4x36.0x66.0 mm | ~58.2 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/04_serre_tipi_parkside_irrigation/stl/03_SPLITTER_FERME_3_VOIES_ICTA20_V4_1.stl
+    - 04_COUDE_ENTREE_ZIP_360_ICTA20_V4_1.stl | 32.4x37.9x38.0 mm | ~9.6 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/04_serre_tipi_parkside_irrigation/stl/04_COUDE_ENTREE_ZIP_360_ICTA20_V4_1.stl
+    - 05_MOLETTE_ETOILE_SERRAGE_MAIN_M12_V4_1.stl | 32.4x28.9x31.2 mm | ~7.5 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/04_serre_tipi_parkside_irrigation/stl/05_MOLETTE_ETOILE_SERRAGE_MAIN_M12_V4_1.stl
+    - 06_CLIP_TUTEUR_BRISE_JET_ICTA20_V4_1.stl | 65.1x31.2x18.0 mm | ~6.3 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/04_serre_tipi_parkside_irrigation/stl/06_CLIP_TUTEUR_BRISE_JET_ICTA20_V4_1.stl
+----------------------------------------------------------------------------------------------------
+PROJET 05 : Opération Omega V3 PRO — Simulateur Spatial Escape Game Enfants (3 Éditions)
+  DOSSIER GITHUB  : 05_operation_omega_escape_game_enfants
+  URL GITHUB      : https://github.com/ravindrajob/impression_3d/tree/main/05_operation_omega_escape_game_enfants
+  CATEGORIE       : DIY Électronique & Escape Game
+  FILAMENT/SLICER : PLA+ ou PETG (accents bicolores Orange/Cyan/Noir) | 0,20 mm | 20 % Gyroïde | 0 % support
+  MATERIEL        : Wemos D1 Mini (ESP8266), écran OLED 0,96″ ou 1,3″ I2C, interrupteurs à bascule, buzzer passif, batterie/powerbank USB.
+  ARTICLE BLOG    : https://blog.ravindra-job.fr/iot/operation-omega-simulateur-spatial-larp-enfants-filtre-rouge-3d-audio/ (Escape Game électronique maison (Opération Omega))
+  FICHIERS STL (18) :
+    - 00_ADAPTATEURS_HYBRIDES_OLED_SWITCH.stl | 125.8x88.4x8.0 mm | ~7.3 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/05_operation_omega_escape_game_enfants/stl/00_ADAPTATEURS_HYBRIDES_OLED_SWITCH.stl
+    - A1_VALISETTE_COQUE_BASSE.stl | 217.2x186.4x51.2 mm | ~224.5 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/05_operation_omega_escape_game_enfants/stl/A1_VALISETTE_COQUE_BASSE.stl
+    - A2_VALISETTE_COUVERCLE_TACTIQUE.stl | 217.2x177.4x29.2 mm | ~140.4 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/05_operation_omega_escape_game_enfants/stl/A2_VALISETTE_COUVERCLE_TACTIQUE.stl
+    - A3_VALISETTE_PLATINE_CONSOLE_MODULAIRE.stl | 194.0x136.0x23.0 mm | ~119.0 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/05_operation_omega_escape_game_enfants/stl/A3_VALISETTE_PLATINE_CONSOLE_MODULAIRE.stl
+    - A5_VALISETTE_ACCENTS_ORANGE_LOQUETS_CELLULES.stl | 83.0x61.4x46.2 mm | ~21.3 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/05_operation_omega_escape_game_enfants/stl/A5_VALISETTE_ACCENTS_ORANGE_LOQUETS_CELLULES.stl
+    - B0_PLATEAU_1_NOYAU_CORPS_ET_POD.stl | 203.0x110.7x158.0 mm | ~352.5 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/05_operation_omega_escape_game_enfants/stl/B0_PLATEAU_1_NOYAU_CORPS_ET_POD.stl
+    - B0_PLATEAU_2_NOYAU_BERCEAU_BOUCHON_TRAINEAU.stl | 239.0x236.7x44.0 mm | ~293.9 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/05_operation_omega_escape_game_enfants/stl/B0_PLATEAU_2_NOYAU_BERCEAU_BOUCHON_TRAINEAU.stl
+    - B1_NOYAU_CORPS_REACTEUR_OCTOGONAL.stl | 106.7x110.7x158.0 mm | ~309.2 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/05_operation_omega_escape_game_enfants/stl/B1_NOYAU_CORPS_REACTEUR_OCTOGONAL.stl
+    - B2_NOYAU_POD_COMMANDE_INCLINE.stl | 68.0x96.0x35.5 mm | ~43.4 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/05_operation_omega_escape_game_enfants/stl/B2_NOYAU_POD_COMMANDE_INCLINE.stl
+    - B3_NOYAU_BERCEAU_SOCLE_SCIFI.stl | 178.0x120.2x44.0 mm | ~195.2 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/05_operation_omega_escape_game_enfants/stl/B3_NOYAU_BERCEAU_SOCLE_SCIFI.stl
+    - B4_NOYAU_BOUCHON_BAIONNETTE_ARRIERE.stl | 103.5x103.5x24.0 mm | ~67.3 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/05_operation_omega_escape_game_enfants/stl/B4_NOYAU_BOUCHON_BAIONNETTE_ARRIERE.stl
+    - B5_NOYAU_TRAINEAU_ELECTRONIQUE.stl | 62.0x133.2x26.0 mm | ~31.3 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/05_operation_omega_escape_game_enfants/stl/B5_NOYAU_TRAINEAU_ELECTRONIQUE.stl
+    - B6_NOYAU_ANNEAUX_PLASMA_CYAN_X2.stl | 205.0x95.3x7.0 mm | ~11.3 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/05_operation_omega_escape_game_enfants/stl/B6_NOYAU_ANNEAUX_PLASMA_CYAN_X2.stl
+    - C1_CHRONOPACK_CORPS_3_CYLINDRES_ORANGE.stl | 132.4x55.0x172.0 mm | ~191.8 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/05_operation_omega_escape_game_enfants/stl/C1_CHRONOPACK_CORPS_3_CYLINDRES_ORANGE.stl
+    - C2_CHRONOPACK_CONSOLE_MINUTEUR_NOIR.stl | 138.0x120.0x39.5 mm | ~112.4 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/05_operation_omega_escape_game_enfants/stl/C2_CHRONOPACK_CONSOLE_MINUTEUR_NOIR.stl
+    - C3_CHRONOPACK_CAPOT_ARRIERE_SNAP.stl | 130.0x45.0x17.0 mm | ~28.3 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/05_operation_omega_escape_game_enfants/stl/C3_CHRONOPACK_CAPOT_ARRIERE_SNAP.stl
+    - C4_CHRONOPACK_TRAINEAU_BATTERIE.stl | 106.0x148.0x23.0 mm | ~45.8 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/05_operation_omega_escape_game_enfants/stl/C4_CHRONOPACK_TRAINEAU_BATTERIE.stl
+    - C5_CHRONOPACK_SANGLES_TACTIQUES_NOIRES_X2.stl | 150.0x109.3x18.0 mm | ~16.3 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/05_operation_omega_escape_game_enfants/stl/C5_CHRONOPACK_SANGLES_TACTIQUES_NOIRES_X2.stl
+----------------------------------------------------------------------------------------------------
+PROJET 08 : Oyas d'Arrosage Terre Cuite — 4 Déclinaisons Goutte (S / M / L / Bivalve)
+  DOSSIER GITHUB  : 08_oyas_poterie_arrosage
+  URL GITHUB      : https://github.com/ravindrajob/impression_3d/tree/main/08_oyas_poterie_arrosage
+  CATEGORIE       : Poterie & Céramique 3D
+  FILAMENT/SLICER : PLA ou PETG | 0,20 mm | 20 % Gyroïde | 0 % support
+  MATERIEL        : Terre faïence ou grès chamotté basse température (cuisson ~980–1020 °C pour préserver la porosité d'arrosage).
+  ARTICLE BLOG    : https://blog.ravindra-job.fr/iot/poterie-oyas-impression-3d-arrosage/ (Faire un Oyas grâce à l'impression 3D)
+  FICHIERS STL (7) :
+    - 01S_KIT_MANDRINS_OYA_GOUTTE_S_180ML.stl | 183.2x140.8x96.2 mm | ~149.8 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/08_oyas_poterie_arrosage/stl/01S_KIT_MANDRINS_OYA_GOUTTE_S_180ML.stl
+    - 02M_BOUCHON_3D_PETG_TPU_UNIVERSEL.stl | 49.0x49.0x39.5 mm | ~18.9 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/08_oyas_poterie_arrosage/stl/02M_BOUCHON_3D_PETG_TPU_UNIVERSEL.stl
+    - 02M_KIT_MANDRINS_OYA_GOUTTE_M_400ML.stl | 174.0x169.0x118.8 mm | ~225.7 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/08_oyas_poterie_arrosage/stl/02M_KIT_MANDRINS_OYA_GOUTTE_M_400ML.stl
+    - 02M_OUTILS_FINITION_ET_PRESSE_BOUCHON_M.stl | 169.0x171.0x32.0 mm | ~97.5 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/08_oyas_poterie_arrosage/stl/02M_OUTILS_FINITION_ET_PRESSE_BOUCHON_M.stl
+    - 03L_KIT_MANDRINS_OYA_GOUTTE_L_1000ML.stl | 225.6x107.6x161.8 mm | ~283.2 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/08_oyas_poterie_arrosage/stl/03L_KIT_MANDRINS_OYA_GOUTTE_L_1000ML.stl
+    - 03L_SOCLE_COL_ET_BOUCHON_OYA_L.stl | 183.7x131.4x50.0 mm | ~221.3 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/08_oyas_poterie_arrosage/stl/03L_SOCLE_COL_ET_BOUCHON_OYA_L.stl
+    - 04B_MOULE_BIVALVE_OYA_GOUTTE_M_2_COQUES.stl | 228.0x188.0x54.5 mm | ~907.4 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/08_oyas_poterie_arrosage/stl/04B_MOULE_BIVALVE_OYA_GOUTTE_M_2_COQUES.stl
+----------------------------------------------------------------------------------------------------
+PROJET 09 : Station Météo Solaire Dual-Edition (ESP32-C3 + 18650 + Abri Stevenson)
+  DOSSIER GITHUB  : 09_station_meteo_solaire_serre_tipi
+  URL GITHUB      : https://github.com/ravindrajob/impression_3d/tree/main/09_station_meteo_solaire_serre_tipi
+  CATEGORIE       : Jardin, Serre & Autonomie
+  FILAMENT/SLICER : ASA ou PETG blanc (impératif anti-UV et réflexion thermique sur l'abri Stevenson) | 0,20 mm | 25 % Gyroïde (4 périmètres) | 0 % support
+  MATERIEL        : ESP32-C3 SuperMini, cellule Li-Ion 18650 + chargeur solaire TP4056/CN3791, panneau solaire 5V–6V, capteur BME280/SHT40, sonde sol capacitive.
+  ARTICLE BLOG    : https://blog.ravindra-job.fr/iot/projet-serre-connectee-autonome-homelab/ (Serre Tipi Parkside : arrosage gravitaire & télémétrie 3D)
+  ARTICLE BLOG    : https://blog.ravindra-job.fr/iot/souverainete-botanique-serre-antigel-karipoule-eau-pluie-zigbee/ (Et si on connectait notre serre ?)
+  ARTICLE BLOG    : https://blog.ravindra-job.fr/iot/panel-solar-2-mqtt/ (Télémétrie Solaire MPPT : ESP8266 & MQTT)
+  FICHIERS STL (10) :
+    - 00A_PLATEAU_VERSION_SERRE_LIDL_DEPORTE_KOBRA_S1.stl | 244.0x239.5x62.0 mm | ~221.1 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/09_station_meteo_solaire_serre_tipi/stl/00A_PLATEAU_VERSION_SERRE_LIDL_DEPORTE_KOBRA_S1.stl
+    - 00B_PLATEAU_VERSION_POTAGER_MONOBLOC_KOBRA_S1.stl | 232.0x199.5x80.0 mm | ~316.2 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/09_station_meteo_solaire_serre_tipi/stl/00B_PLATEAU_VERSION_POTAGER_MONOBLOC_KOBRA_S1.stl
+    - 01_BOITIER_ELECTRONIQUE_SOLAIRE_TIPI.stl | 104.0x89.5x42.0 mm | ~69.3 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/09_station_meteo_solaire_serre_tipi/stl/01_BOITIER_ELECTRONIQUE_SOLAIRE_TIPI.stl
+    - 02A_CAPOT_SERRE_LIDL_INTERIEUR_BH1750.stl | 111.6x93.3x16.0 mm | ~39.5 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/09_station_meteo_solaire_serre_tipi/stl/02A_CAPOT_SERRE_LIDL_INTERIEUR_BH1750.stl
+    - 02B_TOIT_SOLAIRE_30DEG_POTAGER_MONOBLOC.stl | 120.0x92.0x80.0 mm | ~194.8 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/09_station_meteo_solaire_serre_tipi/stl/02B_TOIT_SOLAIRE_30DEG_POTAGER_MONOBLOC.stl
+    - 03_ABRI_STEVENSON_5_LAMELLES_MONOBLOC.stl | 59.1x60.2x62.0 mm | ~29.1 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/09_station_meteo_solaire_serre_tipi/stl/03_ABRI_STEVENSON_5_LAMELLES_MONOBLOC.stl
+    - 04_FOND_STEVENSON_ET_BERCEAU_SHT40.stl | 50.0x50.0x31.0 mm | ~6.1 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/09_station_meteo_solaire_serre_tipi/stl/04_FOND_STEVENSON_ET_BERCEAU_SHT40.stl
+    - 05_SUPPORT_REED_ET_AIMANT_ZIP_TIPI.stl | 59.0x14.0x10.0 mm | ~3.0 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/09_station_meteo_solaire_serre_tipi/stl/05_SUPPORT_REED_ET_AIMANT_ZIP_TIPI.stl
+    - 06_CAPUCHON_ETANCHE_SONDE_SOL_V2.stl | 31.4x16.0x32.0 mm | ~5.6 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/09_station_meteo_solaire_serre_tipi/stl/06_CAPUCHON_ETANCHE_SONDE_SOL_V2.stl
+    - 07A_SUPPORT_PANNEAU_SOLAIRE_EXTERIEUR_DEPORTE.stl | 236.0x133.5x15.0 mm | ~57.0 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/09_station_meteo_solaire_serre_tipi/stl/07A_SUPPORT_PANNEAU_SOLAIRE_EXTERIEUR_DEPORTE.stl
+----------------------------------------------------------------------------------------------------
+PROJET 10 : Outils de Poterie — Mandrins Anti-Succion, Emporte-Pièces & Guide Biseau Théière
+  DOSSIER GITHUB  : 10_outils_poterie_mandrins_emporte_pieces
+  URL GITHUB      : https://github.com/ravindrajob/impression_3d/tree/main/10_outils_poterie_mandrins_emporte_pieces
+  CATEGORIE       : Poterie & Céramique 3D
+  FILAMENT/SLICER : PLA ou PETG | 0,20 mm | 25 % Gyroïde | 0 % support
+  MATERIEL        : Fil à couper l'argile, estèque bois/métal, éponge.
+  ARTICLE BLOG    : https://blog.ravindra-job.fr/iot/poterie-oyas-impression-3d-arrosage/ (Faire un Oyas grâce à l'impression 3D)
+ARTICLE BLOG : https://blog.ravindra-job.fr/iot/tampon-potier-3d-openscad-prompt-ia/ (Outils de poterie 3D paramétriques (OpenSCAD))
+  FICHIERS STL (9) :
+    - 00_PLATEAU_COMPLET_8_OUTILS_OYAS_THEIERE_KOBRA_S1.stl | 242.8x220.0x150.0 mm | ~126.4 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/10_outils_poterie_mandrins_emporte_pieces/stl/00_PLATEAU_COMPLET_8_OUTILS_OYAS_THEIERE_KOBRA_S1.stl
+    - OUTIL_01_CYLINDRE_150x65.stl | 65.0x65.0x150.0 mm | ~42.7 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/10_outils_poterie_mandrins_emporte_pieces/stl/OUTIL_01_CYLINDRE_150x65.stl
+    - OUTIL_02_CYLINDRE_60x18.stl | 18.0x18.0x60.0 mm | ~3.6 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/10_outils_poterie_mandrins_emporte_pieces/stl/OUTIL_02_CYLINDRE_60x18.stl
+    - OUTIL_03_CONE_OYA_100x70.stl | 70.0x70.0x100.0 mm | ~17.4 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/10_outils_poterie_mandrins_emporte_pieces/stl/OUTIL_03_CONE_OYA_100x70.stl
+    - OUTIL_04_DEMI_SPHERE_OYA_70.stl | 70.0x70.0x34.9 mm | ~10.4 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/10_outils_poterie_mandrins_emporte_pieces/stl/OUTIL_04_DEMI_SPHERE_OYA_70.stl
+    - OUTIL_05_EMPORTE_PIECE_HEXAGONAL_COTE_40MM.stl | 82.4x94.8x22.0 mm | ~12.9 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/10_outils_poterie_mandrins_emporte_pieces/stl/OUTIL_05_EMPORTE_PIECE_HEXAGONAL_COTE_40MM.stl
+    - OUTIL_06_EMPORTE_PIECE_HEXAGONAL_BOUTON_28MM.stl | 37.8x43.4x18.0 mm | ~3.8 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/10_outils_poterie_mandrins_emporte_pieces/stl/OUTIL_06_EMPORTE_PIECE_HEXAGONAL_BOUTON_28MM.stl
+    - OUTIL_07_EMPORTE_PIECE_PENTAGONAL_THEIERE_COTE_45MM.stl | 83.8x87.9x22.0 mm | ~12.2 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/10_outils_poterie_mandrins_emporte_pieces/stl/OUTIL_07_EMPORTE_PIECE_PENTAGONAL_THEIERE_COTE_45MM.stl
+    - OUTIL_08_GUIDE_BISEAU_THEIERE_31_7_ET_30_DEG.stl | 35.9x70.0x20.0 mm | ~23.5 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/10_outils_poterie_mandrins_emporte_pieces/stl/OUTIL_08_GUIDE_BISEAU_THEIERE_31_7_ET_30_DEG.stl
+----------------------------------------------------------------------------------------------------
+PROJET 11 : Moules Modulaires Démontables de Poterie (Noyau Étoilé + 8 Pétales)
+  DOSSIER GITHUB  : 11_moules_modulaires_demontables_poterie
+  URL GITHUB      : https://github.com/ravindrajob/impression_3d/tree/main/11_moules_modulaires_demontables_poterie
+  CATEGORIE       : Poterie & Céramique 3D
+  FILAMENT/SLICER : PLA ou PETG (surfaces lisses, couture aléatoire ou alignée en creux) | 0,20 mm (0,16 mm recommandé) | 20 % Gyroïde (3 périmètres) | 0 % support
+  MATERIEL        : Aucun matériel requis — assemblage 100 % imprimé en 3D par emboîtement mécanique précis.
+  ARTICLE BLOG    : [A_CREER] A_CREER (📝 Article dédié à rédiger (Moules démontables noyau étoilé & 8 pétales))
+ARTICLE BLOG : https://blog.ravindra-job.fr/iot/tampon-potier-3d-openscad-prompt-ia/ (Outils de poterie 3D paramétriques (OpenSCAD) (guide parent poterie))
+  FICHIERS STL (8) :
+    - 00_COUPON_TEST_GLISSIERE_EN_T_10MIN.stl | 99.6x63.3x12.0 mm | ~16.1 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/11_moules_modulaires_demontables_poterie/stl/00_COUPON_TEST_GLISSIERE_EN_T_10MIN.stl
+    - 01A_CLES_ORBE_M_X4.stl | 154.0x154.0x82.0 mm | ~68.7 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/11_moules_modulaires_demontables_poterie/stl/01A_CLES_ORBE_M_X4.stl
+    - 01A_NOYAU_ETOILE_UNIVERSEL_M.stl | 51.2x51.2x82.0 mm | ~68.5 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/11_moules_modulaires_demontables_poterie/stl/01A_NOYAU_ETOILE_UNIVERSEL_M.stl
+    - 01A_PLATEAU_COMPLET_TASSE_ORBE_M_9_PIECES_KOBRA_S1.stl | 178.0x178.0x82.0 mm | ~312.7 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/11_moules_modulaires_demontables_poterie/stl/01A_PLATEAU_COMPLET_TASSE_ORBE_M_9_PIECES_KOBRA_S1.stl
+    - 01A_QUARTIERS_ORBE_M_X4.stl | 135.4x135.4x82.0 mm | ~175.5 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/11_moules_modulaires_demontables_poterie/stl/01A_QUARTIERS_ORBE_M_X4.stl
+    - 02B_PLATEAU_COMPLET_EXPRESSO_ORBE_P_9_PIECES_KOBRA_S1.stl | 143.0x143.0x64.0 mm | ~159.7 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/11_moules_modulaires_demontables_poterie/stl/02B_PLATEAU_COMPLET_EXPRESSO_ORBE_P_9_PIECES_KOBRA_S1.stl
+    - 03C_PLATEAU_PETALES_ALMOFADA_M_8_PIECES_KOBRA_S1.stl | 175.0x175.0x82.0 mm | ~275.2 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/11_moules_modulaires_demontables_poterie/stl/03C_PLATEAU_PETALES_ALMOFADA_M_8_PIECES_KOBRA_S1.stl
+    - 04D_PLATEAU_COMPLET_MUG_TORSADE_RODOPIO_G_9_PIECES_KOBRA_S1.stl | 193.0x193.0x98.0 mm | ~442.0 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/11_moules_modulaires_demontables_poterie/stl/04D_PLATEAU_COMPLET_MUG_TORSADE_RODOPIO_G_9_PIECES_KOBRA_S1.stl
+----------------------------------------------------------------------------------------------------
+PROJET 12 : Mandrin Auto-Centrant 3 Mors (Spirale d'Archimède) + Tournette 360° de Potier
+  DOSSIER GITHUB  : 12_mandrin_autocentrant_spirale_poterie
+  URL GITHUB      : https://github.com/ravindrajob/impression_3d/tree/main/12_mandrin_autocentrant_spirale_poterie
+  CATEGORIE       : Poterie & Céramique 3D
+  FILAMENT/SLICER : PETG ou PLA+ rigide | 0,20 mm (0,16 mm pour les dents de la spirale d'Archimède) | 30 % Gyroïde (4 périmètres) | 0 % support
+  MATERIEL        : Billes acier ou roulement 608 selon version de tournette, patins silicone/mousse antidérapants en option sur les mors.
+  ARTICLE BLOG    : [A_CREER] A_CREER (📝 Article dédié à rédiger (Mandrin auto-centrant 3 mors style Giffin Grip 3D))
+ARTICLE BLOG : https://blog.ravindra-job.fr/iot/tampon-potier-3d-openscad-prompt-ia/ (Outils de poterie 3D paramétriques (OpenSCAD) (guide parent poterie))
+  FICHIERS STL (7) :
+    - 00_COUPON_TEST_SPIRALE_ET_QUEUE_DARONDE_10MIN.stl | 84.0x79.2x16.9 mm | ~18.2 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/12_mandrin_autocentrant_spirale_poterie/stl/00_COUPON_TEST_SPIRALE_ET_QUEUE_DARONDE_10MIN.stl
+    - 01_COURONNE_SPIRALE_ARCHIMEDE_216MM.stl | 215.8x215.8x21.6 mm | ~218.2 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/12_mandrin_autocentrant_spirale_poterie/stl/01_COURONNE_SPIRALE_ARCHIMEDE_216MM.stl
+    - 02_PLATEAU_SUPERIEUR_3_RAILS_360DEG.stl | 215.7x216.0x12.0 mm | ~266.7 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/12_mandrin_autocentrant_spirale_poterie/stl/02_PLATEAU_SUPERIEUR_3_RAILS_360DEG.stl
+    - 03_PLATEAU_MORS_ECROU_ET_DOIGTS_BAS_KOBRA_S1.stl | 175.0x82.5x33.8 mm | ~38.4 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/12_mandrin_autocentrant_spirale_poterie/stl/03_PLATEAU_MORS_ECROU_ET_DOIGTS_BAS_KOBRA_S1.stl
+    - 04_DOIGTS_HAUTS_TASSES_VENTRUES_X3.stl | 128.0x19.0x65.8 mm | ~33.6 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/12_mandrin_autocentrant_spirale_poterie/stl/04_DOIGTS_HAUTS_TASSES_VENTRUES_X3.stl
+    - 05_BASE_TOURNETTE_360_SANS_ROULEMENT.stl | 212.0x168.0x33.0 mm | ~171.4 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/12_mandrin_autocentrant_spirale_poterie/stl/05_BASE_TOURNETTE_360_SANS_ROULEMENT.stl
+    - 06_GUIDE_DECORS_ET_TOURNASSAGE_REPOSE_MAIN.stl | 132.2x18.0x8.4 mm | ~9.1 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/12_mandrin_autocentrant_spirale_poterie/stl/06_GUIDE_DECORS_ET_TOURNASSAGE_REPOSE_MAIN.stl
+----------------------------------------------------------------------------------------------------
+PROJET 13 : Collection Ultime : 56 Cartes EDC Portefeuille Format CB (ISO ID-1) + Étui 6 Cartes + 14 Plateaux
+  DOSSIER GITHUB  : 13_cartes_edc_portefeuille_collection
+  URL GITHUB      : https://github.com/ravindrajob/impression_3d/tree/main/13_cartes_edc_portefeuille_collection
+  CATEGORIE       : EDC & Cartes Portefeuille
+  FILAMENT/SLICER : PETG ou ASA (indispensable pour tenue chaleur poche/voiture ; PETG obligatoire pour charnières souples living-hinge) | 0,20 mm (0,16 mm pour gravures/dents fines) | 100 % (cartes fines) / 25 % (étui rigide 6 cartes) | 0 % support
+  MATERIEL        : Compatible embouts hexagonaux 1/4″ (6,35 mm) et 4 mm (Wera/iFixit), tiges ferrocerium Ø 4 mm, lentilles Fresnel format CB, tag NFC NTAG215 Ø 25 mm, Apple AirTag Ø 31,9 mm, mini-fioles niveau Ø 6×15 mm, aimants néodyme Ø 6×2 mm, fusibles auto ATO/Mini.
+  ARTICLE BLOG    : https://blog.ravindra-job.fr/edc/cartes-outils-survie-portefeuille-peche-crochetage-stl/ (Cartes Outils & Survie au Format Portefeuille (Hub))
+  ARTICLE BLOG    : https://blog.ravindra-job.fr/edc/cartes-edc-3d-01-survie-peche-bivouac/ (Cartes EDC 3D #01 : Pêche, Survie, Feu & Bivouac)
+  ARTICLE BLOG    : https://blog.ravindra-job.fr/edc/cartes-edc-3d-02-secours-hygiene-peigne-quotidien/ (Cartes EDC 3D #02 : Peigne, Secours, Hygiène & Quotidien)
+  ARTICLE BLOG    : https://blog.ravindra-job.fr/edc/cartes-edc-3d-03-outillage-tournevis-cruci-torx-velo/ (Cartes EDC 3D #03 : Tournevis Cruci/Torx, Vélo & Atelier)
+  ARTICLE BLOG    : https://blog.ravindra-job.fr/edc/cartes-edc-3d-04-tech-homelab-radio-electronique-crochetage/ (Cartes EDC 3D #04 : Homelab RJ45, Radio LoRa, Élec & Étui)
+  ARTICLE BLOG    : [A_CREER] A_CREER (📝 Articles #05 & #06 à rédiger : les 24 nouvelles cartes P9–P14 (NFC, AirTag, Mesure, Hôtel, ICE, Voiture, Zigbee))
+  FICHIERS STL (71) :
+    - 01_CARTE_BOBINE_PECHE_KEVLAR_PLOMBS.stl | 85.6x54.0x2.8 mm | ~10.5 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/01_CARTE_BOBINE_PECHE_KEVLAR_PLOMBS.stl
+    - 02_CARTE_BOBINE_PARACORDE_ET_RUBAN_TOILE.stl | 85.6x54.0x3.2 mm | ~13.5 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/02_CARTE_BOBINE_PARACORDE_ET_RUBAN_TOILE.stl
+    - 03_CARTE_SIFFLET_URGENCE_PLAT_110DB.stl | 85.6x54.0x3.6 mm | ~17.2 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/03_CARTE_SIFFLET_URGENCE_PLAT_110DB.stl
+    - 04_CARTE_BOUSSOLE_SOLAIRE_IGN_REGLE.stl | 85.6x54.0x2.4 mm | ~12.4 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/04_CARTE_BOUSSOLE_SOLAIRE_IGN_REGLE.stl
+    - 05_CARTE_MEDICALE_TIRE_TIQUE_ET_PINCE.stl | 85.6x54.0x2.2 mm | ~8.4 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/05_CARTE_MEDICALE_TIRE_TIQUE_ET_PINCE.stl
+    - 06_CARTE_COUTURE_4_FILS_ET_BOUTONS.stl | 85.6x54.0x2.6 mm | ~10.6 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/06_CARTE_COUTURE_4_FILS_ET_BOUTONS.stl
+    - 07_CARTE_PILULIER_4_CASES_COULISSANT.stl | 85.6x93.9x3.8 mm | ~18.1 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/07_CARTE_PILULIER_4_CASES_COULISSANT.stl
+    - 08_CARTE_COFFRE_SD_MICROSD_SIM_PIN.stl | 85.6x54.0x3.2 mm | ~12.9 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/08_CARTE_COFFRE_SD_MICROSD_SIM_PIN.stl
+    - 09_CARTE_ENROULEUR_USB_ET_SUPPORT_TEL.stl | 85.6x54.0x3.0 mm | ~11.6 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/09_CARTE_ENROULEUR_USB_ET_SUPPORT_TEL.stl
+    - 10_CARTE_PORTE_EMBOUTS_4MM_TOURNEVIS.stl | 85.6x54.0x4.6 mm | ~12.9 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/10_CARTE_PORTE_EMBOUTS_4MM_TOURNEVIS.stl
+    - 11_CARTE_JAUGE_VIS_M2_M10_ECROUS_REGLE.stl | 85.6x54.0x2.6 mm | ~12.3 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/11_CARTE_JAUGE_VIS_M2_M10_ECROUS_REGLE.stl
+    - 12_CARTE_JAUGE_RAYONS_CONGES_CAO.stl | 85.6x54.0x2.4 mm | ~11.5 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/12_CARTE_JAUGE_RAYONS_CONGES_CAO.stl
+    - 13_CARTE_EQUERRE_45_90_PEIGNE_5MM.stl | 85.6x54.0x2.8 mm | ~11.2 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/13_CARTE_EQUERRE_45_90_PEIGNE_5MM.stl
+    - 14_CARTE_JETON_CADDIE_DECAPSULEUR_PINCE.stl | 85.6x54.0x2.4 mm | ~10.3 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/14_CARTE_JETON_CADDIE_DECAPSULEUR_PINCE.stl
+    - 15_CARTE_VOYAGE_3_CACHES_WEBCAM_PEIGNE.stl | 85.6x54.0x2.4 mm | ~10.7 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/15_CARTE_VOYAGE_3_CACHES_WEBCAM_PEIGNE.stl
+    - 16_CARTE_FEU_FERRO_4MM_ET_PORTE_LAME.stl | 85.6x90.9x3.6 mm | ~16.4 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/16_CARTE_FEU_FERRO_4MM_ET_PORTE_LAME.stl
+    - 17_ETUI_RIGIDE_6_CARTES_EDC_POCHE.stl | 72.7x22.4x89.9 mm | ~23.6 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/17_ETUI_RIGIDE_6_CARTES_EDC_POCHE.stl
+    - 18_CARTE_PECHE_FLOTTEURS_DEGORGEOIR_PLIOIRS.stl | 85.6x54.0x3.2 mm | ~12.3 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/18_CARTE_PECHE_FLOTTEURS_DEGORGEOIR_PLIOIRS.stl
+    - 19_CARTE_PECHE_COFFRE_HAMECONS_NOEUDS_REGLE.stl | 85.6x54.0x3.4 mm | ~13.4 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/19_CARTE_PECHE_COFFRE_HAMECONS_NOEUDS_REGLE.stl
+    - 20_CARTE_BIVOUAC_4_TENDEURS_TARP_ET_EPISSOIRS.stl | 85.6x54.0x3.0 mm | ~11.1 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/20_CARTE_BIVOUAC_4_TENDEURS_TARP_ET_EPISSOIRS.stl
+    - 21_CARTE_FEU_CADRE_LOUPE_FRESNEL_ET_AMADOU.stl | 85.6x54.0x3.0 mm | ~6.4 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/21_CARTE_FEU_CADRE_LOUPE_FRESNEL_ET_AMADOU.stl
+    - 22_CARTE_PEIGNE_CHEVEUX_BARBE_ET_MIROIR.stl | 85.6x54.0x3.0 mm | ~12.3 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/22_CARTE_PEIGNE_CHEVEUX_BARBE_ET_MIROIR.stl
+    - 23_CARTE_HYGIENE_POUSSOIR_GRATTOIR_CURE_DENTS.stl | 84.2x54.0x3.2 mm | ~12.8 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/23_CARTE_HYGIENE_POUSSOIR_GRATTOIR_CURE_DENTS.stl
+    - 24_CARTE_REPARATION_LUNETTES_MICRO_VIS_EMBOUTS.stl | 85.6x54.0x4.6 mm | ~13.4 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/24_CARTE_REPARATION_LUNETTES_MICRO_VIS_EMBOUTS.stl
+    - 25_CARTE_SIGNALISATION_SIFFLET_BITONAL_IGN_MIROIR.stl | 85.6x54.0x4.4 mm | ~13.3 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/25_CARTE_SIGNALISATION_SIFFLET_BITONAL_IGN_MIROIR.stl
+    - 26_CARTE_TOURNEVIS_1_4_CRUCI_TORX_FORT_COUPLE.stl | 85.6x54.0x7.4 mm | ~20.2 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/26_CARTE_TOURNEVIS_1_4_CRUCI_TORX_FORT_COUPLE.stl
+    - 27_CARTE_TOURNEVIS_PRECISION_8_EMBOUTS_TORX_4MM.stl | 85.6x54.0x5.2 mm | ~13.7 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/27_CARTE_TOURNEVIS_PRECISION_8_EMBOUTS_TORX_4MM.stl
+    - 28_CARTE_VELO_DEMONTE_PNEU_ALLEN_ET_PRESTA.stl | 85.6x53.5x3.8 mm | ~17.6 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/28_CARTE_VELO_DEMONTE_PNEU_ALLEN_ET_PRESTA.stl
+    - 29_CARTE_DEPANNAGE_RILSANS_SCOTCH_JAUGE_AWG.stl | 85.6x54.0x3.0 mm | ~12.2 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/29_CARTE_DEPANNAGE_RILSANS_SCOTCH_JAUGE_AWG.stl
+    - 30_CARTE_HOMELAB_PEIGNE_RJ45_ET_DEBLOQUE_CLIP.stl | 85.6x54.0x2.8 mm | ~13.1 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/30_CARTE_HOMELAB_PEIGNE_RJ45_ET_DEBLOQUE_CLIP.stl
+    - 31_CARTE_RADIO_ANTENNE_433_868_CLE_SMA_MORSE.stl | 85.6x54.0x3.2 mm | ~14.3 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/31_CARTE_RADIO_ANTENNE_433_868_CLE_SMA_MORSE.stl
+    - 32_CARTE_ELECTRONIQUE_PLIEUSE_RESISTANCES_SMD.stl | 85.6x54.0x2.8 mm | ~12.8 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/32_CARTE_ELECTRONIQUE_PLIEUSE_RESISTANCES_SMD.stl
+    - 33_CARTE_ETUI_CROCHETAGE_PICKS_ACIER_TENSEURS.stl | 85.6x54.0x3.2 mm | ~11.3 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/33_CARTE_ETUI_CROCHETAGE_PICKS_ACIER_TENSEURS.stl
+    - 34_CARTE_NFC_QR_WIFI_VCARD_NTAG215.stl | 85.6x54.0x2.4 mm | ~11.9 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/34_CARTE_NFC_QR_WIFI_VCARD_NTAG215.stl
+    - 35_CARTE_BOUCHONS_ANTI_POUSSIERE_USBC_USBA_RJ45.stl | 85.6x54.0x3.2 mm | ~9.2 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/35_CARTE_BOUCHONS_ANTI_POUSSIERE_USBC_USBA_RJ45.stl
+    - 36_CARTE_PORTE_YUBIKEY_ET_CLE_USB_VENTOY.stl | 85.6x54.0x4.0 mm | ~15.2 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/36_CARTE_PORTE_YUBIKEY_ET_CLE_USB_VENTOY.stl
+    - 37_CARTE_SUPPORT_AIRTAG_SMARTTAG_FORMAT_CB.stl | 85.6x54.0x4.2 mm | ~18.4 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/37_CARTE_SUPPORT_AIRTAG_SMARTTAG_FORMAT_CB.stl
+    - 38_CARTE_REGLE_PLIANTE_15CM_CHARNIERE_SOUPLE.stl | 85.6x52.0x2.4 mm | ~10.6 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/38_CARTE_REGLE_PLIANTE_15CM_CHARNIERE_SOUPLE.stl
+    - 39_CARTE_PIED_A_COULISSE_MINI_60MM_2_PIECES.stl | 84.0x50.0x2.8 mm | ~6.9 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/39_CARTE_PIED_A_COULISSE_MINI_60MM_2_PIECES.stl
+    - 40_CARTE_SPUDGERS_2X_LEVIERS_ELECTRONIQUE_ZIGBEE.stl | 85.6x54.0x2.6 mm | ~7.4 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/40_CARTE_SPUDGERS_2X_LEVIERS_ELECTRONIQUE_ZIGBEE.stl
+    - 41_CARTE_GUIDE_DENUDAGE_WAGO_221_ET_JAUGE_FILS.stl | 85.6x54.0x2.8 mm | ~14.1 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/41_CARTE_GUIDE_DENUDAGE_WAGO_221_ET_JAUGE_FILS.stl
+    - 42_CARTE_SUPPORT_SMARTPHONE_PLIABLE_LIVING_HINGE.stl | 85.6x54.0x2.6 mm | ~12.2 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/42_CARTE_SUPPORT_SMARTPHONE_PLIABLE_LIVING_HINGE.stl
+    - 43_CARTE_2X_MINI_PINCES_FERME_SACHET_RESSORT.stl | 85.6x54.0x3.0 mm | ~10.2 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/43_CARTE_2X_MINI_PINCES_FERME_SACHET_RESSORT.stl
+    - 44_CARTE_BLOQUE_PORTE_CALE_SECURITE_HOTEL_2P.stl | 82.0x52.0x3.2 mm | ~7.2 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/44_CARTE_BLOQUE_PORTE_CALE_SECURITE_HOTEL_2P.stl
+    - 45_CARTE_OUVRE_CANETTE_ET_COUVERCLE_ANTI_GUEPES.stl | 85.6x54.0x2.8 mm | ~14.1 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/45_CARTE_OUVRE_CANETTE_ET_COUVERCLE_ANTI_GUEPES.stl
+    - 46_CARTE_NIVEAU_A_BULLE_MINI_FIOLE_6X15MM.stl | 85.6x54.0x6.6 mm | ~20.5 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/46_CARTE_NIVEAU_A_BULLE_MINI_FIOLE_6X15MM.stl
+    - 47_CARTE_ORGANISEUR_BILLETS_ET_COMPARTIMENT_SECRET.stl | 85.6x54.0x4.0 mm | ~17.0 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/47_CARTE_ORGANISEUR_BILLETS_ET_COMPARTIMENT_SECRET.stl
+    - 48_CARTE_FICHE_ICE_MEDICALE_URGENCES_15_18_112.stl | 85.6x54.0x2.2 mm | ~8.9 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/48_CARTE_FICHE_ICE_MEDICALE_URGENCES_15_18_112.stl
+    - 49_CARTE_PROTECTION_RFID_SANDWICH_PAUSE_LAYER.stl | 85.6x54.0x1.8 mm | ~7.5 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/49_CARTE_PROTECTION_RFID_SANDWICH_PAUSE_LAYER.stl
+    - 50_CARTE_CLES_TECHNIQUES_SECOURS_TRIANGLE_CARRE.stl | 85.6x54.0x3.6 mm | ~18.4 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/50_CARTE_CLES_TECHNIQUES_SECOURS_TRIANGLE_CARRE.stl
+    - 51_CARTE_JAUGE_PROFONDEUR_PNEUS_1_6_3_4MM.stl | 85.6x54.0x2.6 mm | ~12.2 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/51_CARTE_JAUGE_PROFONDEUR_PNEUS_1_6_3_4MM.stl
+    - 52_CARTE_PORTE_CLE_MECANIQUE_SECOURS_VOITURE.stl | 85.6x54.0x3.2 mm | ~12.5 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/52_CARTE_PORTE_CLE_MECANIQUE_SECOURS_VOITURE.stl
+    - 53_CARTE_PORTE_FUSIBLES_AUTO_MINI_ATO_ET_PINCE.stl | 85.6x54.0x4.2 mm | ~19.0 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/53_CARTE_PORTE_FUSIBLES_AUTO_MINI_ATO_ET_PINCE.stl
+    - 54_CARTE_JAUGE_PILES_BOUTON_ZIGBEE_CR2032_EXTRACT.stl | 85.6x54.0x3.2 mm | ~12.8 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/54_CARTE_JAUGE_PILES_BOUTON_ZIGBEE_CR2032_EXTRACT.stl
+    - 55_CARTE_PEIGNE_RESET_ROUTEUR_CAPTEURS_TROMBONE.stl | 85.1x54.0x2.6 mm | ~10.9 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/55_CARTE_PEIGNE_RESET_ROUTEUR_CAPTEURS_TROMBONE.stl
+    - 56_CARTE_GABARIT_PERCAGE_CHEVILLES_5_6_8_10MM.stl | 85.6x54.0x3.2 mm | ~16.2 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/56_CARTE_GABARIT_PERCAGE_CHEVILLES_5_6_8_10MM.stl
+    - 57_CARTE_SUPPORT_AIMANTE_LAMPE_EDC_ROVYVON_A8.stl | 85.6x54.0x4.2 mm | ~20.2 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/57_CARTE_SUPPORT_AIMANTE_LAMPE_EDC_ROVYVON_A8.stl
+    - P10_PLATEAU_4_CARTES_MESURE_WAGO_SPUDGER_KOBRA_S1.stl | 178.6x114.0x2.8 mm | ~39.0 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/P10_PLATEAU_4_CARTES_MESURE_WAGO_SPUDGER_KOBRA_S1.stl
+    - P11_PLATEAU_4_CARTES_VOYAGE_HOTEL_PRATIQUE_KOBRA_S1.stl | 178.6x115.0x3.2 mm | ~43.7 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/P11_PLATEAU_4_CARTES_VOYAGE_HOTEL_PRATIQUE_KOBRA_S1.stl
+    - P12_PLATEAU_4_CARTES_SECOURS_ICE_NIVEAU_RFID_KOBRA_S1.stl | 178.6x115.0x6.6 mm | ~41.5 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/P12_PLATEAU_4_CARTES_SECOURS_ICE_NIVEAU_RFID_KOBRA_S1.stl
+    - P13_PLATEAU_4_CARTES_VOITURE_CLES_FUSIBLES_KOBRA_S1.stl | 178.6x115.0x4.2 mm | ~62.1 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/P13_PLATEAU_4_CARTES_VOITURE_CLES_FUSIBLES_KOBRA_S1.stl
+    - P14_PLATEAU_4_CARTES_ZIGBEE_PERCAGE_LAMPE_KOBRA_S1.stl | 178.6x115.0x4.2 mm | ~60.1 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/P14_PLATEAU_4_CARTES_ZIGBEE_PERCAGE_LAMPE_KOBRA_S1.stl
+    - P1_PLATEAU_4_CARTES_SURVIE_PECHE_KOBRA_S1.stl | 181.6x122.0x3.6 mm | ~53.8 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/P1_PLATEAU_4_CARTES_SURVIE_PECHE_KOBRA_S1.stl
+    - P2_PLATEAU_4_CARTES_SECOURS_TECH_KOBRA_S1.stl | 181.6x161.9x3.8 mm | ~50.1 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/P2_PLATEAU_4_CARTES_SECOURS_TECH_KOBRA_S1.stl
+    - P3_PLATEAU_4_CARTES_TECH_ATELIER_KOBRA_S1.stl | 181.6x122.0x4.6 mm | ~35.1 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/P3_PLATEAU_4_CARTES_TECH_ATELIER_KOBRA_S1.stl
+    - P4_PLATEAU_4_CARTES_ATELIER_QUOTIDIEN_KOBRA_S1.stl | 181.6x158.9x3.6 mm | ~48.8 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/P4_PLATEAU_4_CARTES_ATELIER_QUOTIDIEN_KOBRA_S1.stl
+    - P5_PLATEAU_4_CARTES_PECHE_BIVOUAC_FEU_KOBRA_S1.stl | 179.6x116.0x3.4 mm | ~43.5 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/P5_PLATEAU_4_CARTES_PECHE_BIVOUAC_FEU_KOBRA_S1.stl
+    - P6_PLATEAU_4_CARTES_PEIGNE_HYGIENE_SECOURS_KOBRA_S1.stl | 179.6x116.0x4.6 mm | ~42.5 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/P6_PLATEAU_4_CARTES_PEIGNE_HYGIENE_SECOURS_KOBRA_S1.stl
+    - P7_PLATEAU_4_CARTES_TOURNEVIS_TORX_VELO_KOBRA_S1.stl | 179.6x116.0x7.4 mm | ~52.6 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/P7_PLATEAU_4_CARTES_TOURNEVIS_TORX_VELO_KOBRA_S1.stl
+    - P8_PLATEAU_4_CARTES_HOMELAB_RADIO_ELEC_LOCK_KOBRA_S1.stl | 179.6x116.0x3.2 mm | ~51.8 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/P8_PLATEAU_4_CARTES_HOMELAB_RADIO_ELEC_LOCK_KOBRA_S1.stl
+    - P9_PLATEAU_4_CARTES_TECH_NFC_AIRTAG_KOBRA_S1.stl | 178.6x115.0x4.2 mm | ~54.7 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/P9_PLATEAU_4_CARTES_TECH_NFC_AIRTAG_KOBRA_S1.stl
+----------------------------------------------------------------------------------------------------
+PROJET 14 : Atelier Soudure de Poche — Boîtier Coulissant Pinecil V2 & Miniware TS101
+  DOSSIER GITHUB  : 14_atelier_soudure_poche_pinecil_v2_ts101
+  URL GITHUB      : https://github.com/ravindrajob/impression_3d/tree/main/14_atelier_soudure_poche_pinecil_v2_ts101
+  CATEGORIE       : EDC & Électronique Terrain
+  FILAMENT/SLICER : PETG ou ASA (obligatoire pour résister à la chaleur résiduelle des pannes) | 0,20 mm | 25 % Gyroïde (3 périmètres) | 0 % support
+  MATERIEL        : Fer Pinecil V2 ou Miniware TS101, pannes TS-BC2/TS-I/TS-K, câble silicone USB-C PD 65W–100W.
+  ARTICLE BLOG    : https://blog.ravindra-job.fr/edc/fer-a-souder-usb-c-pd-pinecil-v2-ts101-depannage-terrain/ (Fer à Souder USB-C PD : Pinecil V2 & TS101 en dépannage terrain)
+  FICHIERS STL (4) :
+    - 01_BOITE_ATELIER_SOUDURE_PINECIL_V2_TS101.stl | 186.0x82.0x23.0 mm | ~122.7 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/14_atelier_soudure_poche_pinecil_v2_ts101/stl/01_BOITE_ATELIER_SOUDURE_PINECIL_V2_TS101.stl
+    - 02_COUVERCLE_GLISSIERE_30DEG_BOITE_PINECIL.stl | 181.0x75.3x2.9 mm | ~44.5 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/14_atelier_soudure_poche_pinecil_v2_ts101/stl/02_COUVERCLE_GLISSIERE_30DEG_BOITE_PINECIL.stl
+    - 03_SUPPORT_V_REPOSE_FER_PINECIL_TS101.stl | 92.0x48.0x26.3 mm | ~36.0 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/14_atelier_soudure_poche_pinecil_v2_ts101/stl/03_SUPPORT_V_REPOSE_FER_PINECIL_TS101.stl
+    - 04_PLATEAU_COMPLET_ATELIER_PINECIL_KOBRA_S1.stl | 186.0x219.0x26.3 mm | ~186.7 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/14_atelier_soudure_poche_pinecil_v2_ts101/stl/04_PLATEAU_COMPLET_ATELIER_PINECIL_KOBRA_S1.stl
+----------------------------------------------------------------------------------------------------
+PROJET 15 : Caddy / Étui Rigide EDC-XS (Knipex Cobra XS + RovyVon A8 + Fisher + Prybar)
+  DOSSIER GITHUB  : 15_caddy_edc_xs_knipex_rovyvon_fisher
+  URL GITHUB      : https://github.com/ravindrajob/impression_3d/tree/main/15_caddy_edc_xs_knipex_rovyvon_fisher
+  CATEGORIE       : EDC & Électronique Terrain
+  FILAMENT/SLICER : PETG ou ASA | 0,20 mm | 30 % Gyroïde | 0 % support
+  MATERIEL        : Knipex Cobra XS 100 mm, RovyVon Aurora A8, Fisher Space Pen Bullet, mini prybar.
+  ARTICLE BLOG    : https://blog.ravindra-job.fr/edc/edc-xs/ (EDC-XS : Pochette de Survie Quotidienne)
+  ARTICLE BLOG    : https://blog.ravindra-job.fr/edc/knipex-cobra-xs-87-00-100-pince-multiprise-edc/ (Mini-Pince Multiprise Knipex Cobra XS 100 mm)
+  ARTICLE BLOG    : https://blog.ravindra-job.fr/edc/micro-lampe-porte-cles-usb-c-rovyvon-aurora-a8-uv-rouge/ (Micro-Lampe Porte-Clés USB-C RovyVon Aurora A8)
+  FICHIERS STL (3) :
+    - 01_CADDY_POCHE_4_OUTILS_KNIPEX_ROVYVON_FISHER_PRYBAR.stl | 100.5x22.8x82.0 mm | ~78.8 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/15_caddy_edc_xs_knipex_rovyvon_fisher/stl/01_CADDY_POCHE_4_OUTILS_KNIPEX_ROVYVON_FISHER_PRYBAR.stl
+    - 02_CADDY_CEINTURE_CLIP_4_OUTILS_EDC_XS.stl | 100.5x33.7x82.0 mm | ~87.6 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/15_caddy_edc_xs_knipex_rovyvon_fisher/stl/02_CADDY_CEINTURE_CLIP_4_OUTILS_EDC_XS.stl
+    - 03_CADDY_DUO_ULTRA_COMPACT_KNIPEX_ROVYVON.stl | 69.5x22.4x78.0 mm | ~45.2 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/15_caddy_edc_xs_knipex_rovyvon_fisher/stl/03_CADDY_DUO_ULTRA_COMPACT_KNIPEX_ROVYVON.stl
+----------------------------------------------------------------------------------------------------
+PROJET 16 : Coffre & Capsule Étanche Survie Numérique (2× YubiKey + Ventoy + OTG + MicroSD)
+  DOSSIER GITHUB  : 16_coffre_etanche_survie_numerique_yubikey
+  URL GITHUB      : https://github.com/ravindrajob/impression_3d/tree/main/16_coffre_etanche_survie_numerique_yubikey
+  CATEGORIE       : EDC & Cybersécurité
+  FILAMENT/SLICER : PETG ou ASA (parois épaisses 4 périmètres) | 0,16 mm ou 0,20 mm (filetage de précision) | 30 % Gyroïde | 0 % support
+  MATERIEL        : Joint torique silicone/NBR standard (dans la gorge du bouchon fileté), 2× YubiKey 5 USB-A/C, clé USB Ventoy, MicroSD.
+  ARTICLE BLOG    : https://blog.ravindra-job.fr/edc/kit-urgence-numerique-09-cles-yubikey-2fa-secours-hors-ligne/ (Kit d'Urgence #09 : Clés de sécurité 2FA YubiKey hors ligne)
+  ARTICLE BLOG    : https://blog.ravindra-job.fr/edc/usb-survie-ventoy/ (Clé USB de Survie IT : Multi-Boot Ventoy)
+  ARTICLE BLOG    : https://blog.ravindra-job.fr/edc/adaptateur-usb-c-otg-lecteur-microsd-sabot-multi-sim-edc/ (Kit Adaptateurs USB-C & OTG)
+  FICHIERS STL (4) :
+    - 01_CORPS_CAPSULE_ETANCHE_M48_JOINT_TORIQUE.stl | 66.3x54.0x88.0 mm | ~47.8 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/16_coffre_etanche_survie_numerique_yubikey/stl/01_CORPS_CAPSULE_ETANCHE_M48_JOINT_TORIQUE.stl
+    - 02_BOUCHON_CRANTE_ETANCHE_M48_VAULT_72H.stl | 55.0x55.0x20.5 mm | ~13.4 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/16_coffre_etanche_survie_numerique_yubikey/stl/02_BOUCHON_CRANTE_ETANCHE_M48_VAULT_72H.stl
+    - 03_INSERT_ORGANISEUR_2X_YUBIKEY_USB_OTG_MICROSD.stl | 42.6x42.6x64.0 mm | ~44.3 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/16_coffre_etanche_survie_numerique_yubikey/stl/03_INSERT_ORGANISEUR_2X_YUBIKEY_USB_OTG_MICROSD.stl
+    - 04_PLATEAU_COMPLET_COFFRE_NUMERIQUE_KOBRA_S1.stl | 182.3x55.0x88.0 mm | ~105.7 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/16_coffre_etanche_survie_numerique_yubikey/stl/04_PLATEAU_COMPLET_COFFRE_NUMERIQUE_KOBRA_S1.stl
+----------------------------------------------------------------------------------------------------
+PROJET 17 : Kit Sécurité & Diagnostic Voiture (ResQMe Pare-Soleil / Console + Dock OBD2 ELM327)
+  DOSSIER GITHUB  : 17_kit_securite_voiture_resqme_obd2
+  URL GITHUB      : https://github.com/ravindrajob/impression_3d/tree/main/17_kit_securite_voiture_resqme_obd2
+  CATEGORIE       : Automobile & Sécurité
+  FILAMENT/SLICER : ASA ou ABS OBLIGATOIRE (l'habitacle voiture dépasse 75 °C en été — éviter le PLA !) | 0,20 mm | 35 % Gyroïde (4 périmètres) | 0 % support
+  MATERIEL        : Outil ResQMe original, scanner OBD2 ELM327 standard, adhésif double-face VHB 3M (optionnel sur socle console).
+  ARTICLE BLOG    : https://blog.ravindra-job.fr/edc/resqme-porte-cles-securite-voiture-brise-vitre-coupe-ceinture/ (Brise-Vitre & Coupe-Ceinture Auto ResQMe)
+  ARTICLE BLOG    : https://blog.ravindra-job.fr/edc/elm37-voiture/ (OBD2 Scanner ELM327)
+  ARTICLE BLOG    : https://blog.ravindra-job.fr/edc/kit-urgence-numerique-08-depannage-auto-booster-lifepo4-obd2/ (Kit d'Urgence #08 : Booster auto LiFePO4 & OBD2)
+  FICHIERS STL (4) :
+    - 01_CLIP_PARE_SOLEIL_RESQME_EXTRACTION_RAPIDE.stl | 54.0x45.5x44.0 mm | ~23.2 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/17_kit_securite_voiture_resqme_obd2/stl/01_CLIP_PARE_SOLEIL_RESQME_EXTRACTION_RAPIDE.stl
+    - 02_SUPPORT_CONSOLE_DOUBLE_FACE_RESQME.stl | 64.0x38.0x48.0 mm | ~18.0 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/17_kit_securite_voiture_resqme_obd2/stl/02_SUPPORT_CONSOLE_DOUBLE_FACE_RESQME.stl
+    - 03_DOCK_RANGEMENT_OBD2_ELM327_MINI.stl | 73.6x32.8x35.5 mm | ~14.4 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/17_kit_securite_voiture_resqme_obd2/stl/03_DOCK_RANGEMENT_OBD2_ELM327_MINI.stl
+    - 04_PLATEAU_COMPLET_SECURITE_VOITURE_KOBRA_S1.stl | 136.8x91.4x48.0 mm | ~55.6 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/17_kit_securite_voiture_resqme_obd2/stl/04_PLATEAU_COMPLET_SECURITE_VOITURE_KOBRA_S1.stl
+----------------------------------------------------------------------------------------------------
+PROJET 18 : Pack Radio & Cyber-EDC (Quansheng UV-K5/K6 + Bjorn e-Ink + Meshtastic Heltec V3)
+  DOSSIER GITHUB  : 18_pack_radio_cyber_quansheng_bjorn_meshtastic
+  URL GITHUB      : https://github.com/ravindrajob/impression_3d/tree/main/18_pack_radio_cyber_quansheng_bjorn_meshtastic
+  CATEGORIE       : Radio LoRa & Cyber-EDC
+  FILAMENT/SLICER : PETG ou ASA | 0,20 mm | 25 % Gyroïde (3 périmètres) | 0 % support
+  MATERIEL        : Quansheng UV-K5/K6, Raspberry Pi Zero 2W + Waveshare 2,13″ e-Paper HAT, Heltec WiFi LoRa 32 V3 + batterie LiPo + antenne SMA 868 MHz.
+  ARTICLE BLOG    : https://blog.ravindra-job.fr/edc/quansheng-uv-k5-firmware-custom-f4hwn-open-source-radio/ (Quansheng UV-K5 : Firmware Custom F4HWN Open-Source)
+  ARTICLE BLOG    : https://blog.ravindra-job.fr/edc/bjorn-scanner-reseau-eink/ (Bjorn : Scanner Réseau Autonome sur E-Ink)
+  ARTICLE BLOG    : https://blog.ravindra-job.fr/edc/meshtastic-lora/ (Meshtastic, LoRa & ATAK Hors Réseau)
+  ARTICLE BLOG    : https://blog.ravindra-job.fr/edc/meshtastic-rnode-reticulum-lora/ (RNode & Reticulum : Réseau LoRa Chiffré)
+  FICHIERS STL (5) :
+    - 01_SOCLE_BUREAU_15DEG_QUANSHENG_UVK5_K6.stl | 84.0x76.0x58.0 mm | ~48.1 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/18_pack_radio_cyber_quansheng_bjorn_meshtastic/stl/01_SOCLE_BUREAU_15DEG_QUANSHENG_UVK5_K6.stl
+    - 02_GARDE_PTT_ANTI_APPUI_ET_BOBINE_ANTENNE_UVK5.stl | 123.2x78.0x42.0 mm | ~14.4 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/18_pack_radio_cyber_quansheng_bjorn_meshtastic/stl/02_GARDE_PTT_ANTI_APPUI_ET_BOBINE_ANTENNE_UVK5.stl
+    - 03_BOITIER_POCKET_BJORN_EINK_PI_ZERO_2W_2IN13.stl | 81.7x84.2x11.5 mm | ~10.3 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/18_pack_radio_cyber_quansheng_bjorn_meshtastic/stl/03_BOITIER_POCKET_BJORN_EINK_PI_ZERO_2W_2IN13.stl
+    - 04_BOITIER_TERRAIN_MESHTASTIC_HELTEC_V3_18650.stl | 92.0x94.5x18.0 mm | ~23.4 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/18_pack_radio_cyber_quansheng_bjorn_meshtastic/stl/04_BOITIER_TERRAIN_MESHTASTIC_HELTEC_V3_18650.stl
+    - 05_PLATEAU_COMPLET_RADIO_CYBER_KOBRA_S1.stl | 227.2x193.1x58.0 mm | ~96.2 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/18_pack_radio_cyber_quansheng_bjorn_meshtastic/stl/05_PLATEAU_COMPLET_RADIO_CYBER_KOBRA_S1.stl
+----------------------------------------------------------------------------------------------------
+PROJET 19 : Pack Homelab & Domotique (SLZB-MR4U/06 + Tiroirs RPi 4/5 Empilables + Boîtier Gazpar)
+  DOSSIER GITHUB  : 19_homelab_slzb_mr4u_tiroir_rpi_gazpar
+  URL GITHUB      : https://github.com/ravindrajob/impression_3d/tree/main/19_homelab_slzb_mr4u_tiroir_rpi_gazpar
+  CATEGORIE       : Homelab & Domotique 19″
+  FILAMENT/SLICER : PETG ou ASA | 0,20 mm | 25 % Gyroïde | 0 % support
+  MATERIEL        : SMLIGHT SLZB-MR4U ou SLZB-06, Raspberry Pi 4/5, capteur Reed/ESP32 Gazpar, visserie M2.5/M3.
+  ARTICLE BLOG    : https://blog.ravindra-job.fr/iot/coordinateur-zigbee-poe-reappairage-vs-migration/ (Migrer son Zigbee en PoE (SLZB-MR4U))
+  ARTICLE BLOG    : https://blog.ravindra-job.fr/iot/matter-wifi-vs-thread-otbr-slzb-mr4u/ (Matter : Wi-Fi vs Thread (SLZB-MR4U PoE))
+  ARTICLE BLOG    : https://blog.ravindra-job.fr/iot/tiroire-rpi/ (Tiroir Rack pour Raspberry Pi)
+  ARTICLE BLOG    : https://blog.ravindra-job.fr/iot/gazpar_hs/ (Récupérer les données d'un compteur Gazpar)
+  FICHIERS STL (4) :
+    - 01_SUPPORT_MURAL_ET_BAIE_SLZB_MR4U_SLZB06.stl | 162.0x31.0x32.6 mm | ~25.5 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/19_homelab_slzb_mr4u_tiroir_rpi_gazpar/stl/01_SUPPORT_MURAL_ET_BAIE_SLZB_MR4U_SLZB06.stl
+    - 02_TIROIR_MODULAIRE_RASPBERRY_PI_4_5_VENTILE.stl | 78.4x107.5x24.0 mm | ~21.3 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/19_homelab_slzb_mr4u_tiroir_rpi_gazpar/stl/02_TIROIR_MODULAIRE_RASPBERRY_PI_4_5_VENTILE.stl
+    - 03_CAGE_EMPILABLE_2X_TIROIRS_RPI_BUREAU_BAIE.stl | 88.0x79.2x96.0 mm | ~139.6 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/19_homelab_slzb_mr4u_tiroir_rpi_gazpar/stl/03_CAGE_EMPILABLE_2X_TIROIRS_RPI_BUREAU_BAIE.stl
+    - 04_BOITIER_CAPTEUR_IMPULSIONS_GAZPAR_AQARA_ESP.stl | 135.6x65.6x22.0 mm | ~21.1 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/19_homelab_slzb_mr4u_tiroir_rpi_gazpar/stl/04_BOITIER_CAPTEUR_IMPULSIONS_GAZPAR_AQARA_ESP.stl
+----------------------------------------------------------------------------------------------------
+PROJET 20 : Gestion de Câbles Sous-Bureau — Système Modulaire Tech-Hex Ventilé (Losanges 45°)
+  DOSSIER GITHUB  : 20_gestion_cables_sous_bureau_tech_hex
+  URL GITHUB      : https://github.com/ravindrajob/impression_3d/tree/main/20_gestion_cables_sous_bureau_tech_hex
+  CATEGORIE       : Bureau & Cable Management
+  FILAMENT/SLICER : PETG ou PLA+ (noir mat ou gris anthracite pour un rendu architectural) | 0,20 mm | 25 % Gyroïde (4 périmètres pour rigidité sous charge multiprise) | 0 % support (ajourages losanges à 45° auto-portants)
+  MATERIEL        : Vis bois Ø 4×16 mm (têtes fraisées ou bombées) pour fixation sous plateau de bureau (ou bande double-face VHB forte charge).
+  ARTICLE BLOG    : [A_CREER] A_CREER (📝 Article dédié à rédiger (Gestion de câbles sous-bureau Tech-Hex 3D))
+  ARTICLE BLOG    : https://blog.ravindra-job.fr/iot/baie-maison/ (Baie réseau maison (section organisation câblage))
+  FICHIERS STL (7) :
+    - 01_PANIER_MULTIPRISE_HEX_MODULAIRE_220MM.stl | 143.6x83.8x220.0 mm | ~193.6 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/20_gestion_cables_sous_bureau_tech_hex/stl/01_PANIER_MULTIPRISE_HEX_MODULAIRE_220MM.stl
+    - 02_EMBOUT_FINITION_ET_JONCTION_PANIER_HEX.stl | 121.6x103.7x24.0 mm | ~35.8 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/20_gestion_cables_sous_bureau_tech_hex/stl/02_EMBOUT_FINITION_ET_JONCTION_PANIER_HEX.stl
+    - 03_GOULOTTE_MODULAIRE_OUVRABLE_CLIP_220MM.stl | 60.4x31.6x220.0 mm | ~58.2 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/20_gestion_cables_sous_bureau_tech_hex/stl/03_GOULOTTE_MODULAIRE_OUVRABLE_CLIP_220MM.stl
+    - 04_PEIGNE_BORD_BUREAU_6_CABLES_ANTI_CHUTE.stl | 116.0x38.0x13.0 mm | ~34.0 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/20_gestion_cables_sous_bureau_tech_hex/stl/04_PEIGNE_BORD_BUREAU_6_CABLES_ANTI_CHUTE.stl
+    - 05_SUPPORT_BRIQUE_ALIM_PC_UNIVERSEL_VENTILE.stl | 131.6x101.8x26.0 mm | ~30.0 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/20_gestion_cables_sous_bureau_tech_hex/stl/05_SUPPORT_BRIQUE_ALIM_PC_UNIVERSEL_VENTILE.stl
+    - 06_KIT_6_CLIPS_ROUTAGE_SOUS_BUREAU_ET_PIED.stl | 113.0x73.5x18.0 mm | ~19.4 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/20_gestion_cables_sous_bureau_tech_hex/stl/06_KIT_6_CLIPS_ROUTAGE_SOUS_BUREAU_ET_PIED.stl
+    - 07_PLATEAU_ACCESSOIRES_COMPLET_KOBRA_S1.stl | 242.8x206.8x26.0 mm | ~119.2 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/20_gestion_cables_sous_bureau_tech_hex/stl/07_PLATEAU_ACCESSOIRES_COMPLET_KOBRA_S1.stl
+----------------------------------------------------------------------------------------------------
+PROJET 21 : Gouttière Sous-Bureau Minimaliste Style FlexiSpot CMP051L (80 × 12 × 10 cm)
+  DOSSIER GITHUB  : 21_gouttiere_bureau_style_cmp051l_80cm
+  URL GITHUB      : https://github.com/ravindrajob/impression_3d/tree/main/21_gouttiere_bureau_style_cmp051l_80cm
+  CATEGORIE       : Bureau & Cable Management
+  FILAMENT/SLICER : PETG ou PLA+ rigide | 0,20 mm | 25 % Gyroïde (4 périmètres) | 0 % support
+  MATERIEL        : Vis bois Ø 4×16 mm sous plateau (perçages oblongs intégrés aux équerres de fixation).
+  ARTICLE BLOG    : [A_CREER] A_CREER (📝 Article dédié à rédiger (Gouttière sous-bureau modulaire 80 cm style CMP051L en 3D))
+  ARTICLE BLOG    : https://blog.ravindra-job.fr/iot/baie-maison/ (Baie réseau maison (section organisation câblage))
+  FICHIERS STL (5) :
+    - 01_TRONCON_GOUTTIERE_STYLE_CMP051L_200MM.stl | 127.6x96.5x200.0 mm | ~154.5 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/21_gouttiere_bureau_style_cmp051l_80cm/stl/01_TRONCON_GOUTTIERE_STYLE_CMP051L_200MM.stl
+    - 02_EQUERRES_PONTS_QUEUE_DARONDE_X2.stl | 88.0x121.0x44.0 mm | ~93.7 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/21_gouttiere_bureau_style_cmp051l_80cm/stl/02_EQUERRES_PONTS_QUEUE_DARONDE_X2.stl
+    - 03_EMBOUTS_FINITION_GAUCHE_DROITE_CMP.stl | 134.0x204.0x12.5 mm | ~55.4 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/21_gouttiere_bureau_style_cmp051l_80cm/stl/03_EMBOUTS_FINITION_GAUCHE_DROITE_CMP.stl
+    - 04_CLIPS_GARDE_CORPS_ET_SEPARATEURS_CMP.stl | 87.0x73.2x18.0 mm | ~18.3 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/21_gouttiere_bureau_style_cmp051l_80cm/stl/04_CLIPS_GARDE_CORPS_ET_SEPARATEURS_CMP.stl
+    - 05_PLATEAU_ACCESSOIRES_CMP051L_KOBRA_S1.stl | 234.0x204.5x44.0 mm | ~167.4 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/21_gouttiere_bureau_style_cmp051l_80cm/stl/05_PLATEAU_ACCESSOIRES_CMP051L_KOBRA_S1.stl
+----------------------------------------------------------------------------------------------------
+PROJET 22 : Dock de Bureau Modulaire USB-C GaN + Vide-Poche EDC + Support Smartphone 62°
+  DOSSIER GITHUB  : 22_station_charge_bureau_usb_c_gan_et_edc_dock
+  URL GITHUB      : https://github.com/ravindrajob/impression_3d/tree/main/22_station_charge_bureau_usb_c_gan_et_edc_dock
+  CATEGORIE       : Bureau & Cable Management
+  FILAMENT/SLICER : PETG ou PLA+ mat (noir anthracite / gris ardoise) | 0,20 mm | 20–25 % Gyroïde (3 périmètres) | 0 % support (toit USB-C à 45° & dossier 64° auto-portants)
+  MATERIEL        : Chargeur secteur USB-C GaN (format jusqu'à 82 × 36 mm, ex. Anker/Ugreen 65W–140W), câbles USB-C tressés, patins antidérapants silicone optionnels sous la base.
+  ARTICLE BLOG    : [A_CREER] A_CREER (📝 Article dédié à rédiger (Dock bureau GaN USB-C + Vide-poche EDC + Support 62° en 3D))
+  ARTICLE BLOG    : https://blog.ravindra-job.fr/edc/edc-xs/ (EDC-XS : Pochette de Survie Quotidienne)
+  FICHIERS STL (4) :
+    - 01_DOCK_STATION_CHARGE_GAN_4_CABLES.stl | 116.0x74.0x46.0 mm | ~136.5 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/22_station_charge_bureau_usb_c_gan_et_edc_dock/stl/01_DOCK_STATION_CHARGE_GAN_4_CABLES.stl
+    - 02_VIDE_POCHE_EDC_MODULAIRE_CARTES_CLES.stl | 142.0x92.0x28.0 mm | ~115.2 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/22_station_charge_bureau_usb_c_gan_et_edc_dock/stl/02_VIDE_POCHE_EDC_MODULAIRE_CARTES_CLES.stl
+    - 03_SUPPORT_SMARTPHONE_62DEG_ACOUSTIQUE_USB_C.stl | 76.0x84.0x99.0 mm | ~88.6 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/22_station_charge_bureau_usb_c_gan_et_edc_dock/stl/03_SUPPORT_SMARTPHONE_62DEG_ACOUSTIQUE_USB_C.stl
+    - 04_PLATEAU_COMPLET_DOCK_BUREAU_EDC_KOBRA_S1.stl | 216.0x192.0x99.0 mm | ~340.3 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/22_station_charge_bureau_usb_c_gan_et_edc_dock/stl/04_PLATEAU_COMPLET_DOCK_BUREAU_EDC_KOBRA_S1.stl
+----------------------------------------------------------------------------------------------------
+PROJET 23 : Kit Établi Électronique & Dépannage PCB (Étau PCB + Peigne Dupont + Coffret MicroSD + Boîtier FT2232H)
+  DOSSIER GITHUB  : 23_kit_etabli_electronique_pcb_dupont_microsd
+  URL GITHUB      : https://github.com/ravindrajob/impression_3d/tree/main/23_kit_etabli_electronique_pcb_dupont_microsd
+  CATEGORIE       : Atelier, Élec & Bricolage
+  FILAMENT/SLICER : PETG ou ASA (résistance chaleur banc de soudure / ESD) | 0,20 mm (0,16 mm conseillé pour le coffret coulissant MicroSD) | 25–30 % Gyroïde (3–4 périmètres) | 0 % support (glissières queue d'aronde 45° auto-portantes)
+  MATERIEL        : Carte Tigard FT2232H (100 × 38 mm), fils Dupont 2,54 mm, grips analyseur logique, vis M4 de blocage optionnelle sur le mors mobile de l'étau PCB.
+  ARTICLE BLOG    : https://blog.ravindra-job.fr/edc/bus-pirate-5-tigard-retro-ingenierie/ (Interface série UART & JTAG — Tigard FT2232H)
+  ARTICLE BLOG    : https://blog.ravindra-job.fr/edc/hacker-hardware-2026/ (L'EDC du Hacker Hardware (2026))
+  ARTICLE BLOG    : https://blog.ravindra-job.fr/edc/edc-it/ (EDC-IT : Trousse Système & Réseau)
+  FICHIERS STL (5) :
+    - 01_BOITIER_PROTECTION_TIGARD_FT2232H_JTAG_UART.stl | 107.4x45.4x17.5 mm | ~19.3 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/23_kit_etabli_electronique_pcb_dupont_microsd/stl/01_BOITIER_PROTECTION_TIGARD_FT2232H_JTAG_UART.stl
+    - 02_PEIGNE_ORGANISEUR_12_DUPONT_ET_6_GRIPS_BENCH.stl | 132.0x36.0x24.0 mm | ~36.1 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/23_kit_etabli_electronique_pcb_dupont_microsd/stl/02_PEIGNE_ORGANISEUR_12_DUPONT_ET_6_GRIPS_BENCH.stl
+    - 03_COFFRET_POCHE_8_MICROSD_2_SD_2_SIM_OTG.stl | 190.2x58.0x12.0 mm | ~39.9 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/23_kit_etabli_electronique_pcb_dupont_microsd/stl/03_COFFRET_POCHE_8_MICROSD_2_SD_2_SIM_OTG.stl
+    - 04_ETAU_SOUDURE_PCB_GLISSIERE_V_GROOVE_20_85MM.stl | 128.0x93.0x24.0 mm | ~41.4 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/23_kit_etabli_electronique_pcb_dupont_microsd/stl/04_ETAU_SOUDURE_PCB_GLISSIERE_V_GROOVE_20_85MM.stl
+    - 05_PLATEAU_COMPLET_ETABLI_ELECTRONIQUE.stl | 206.0x221.0x24.0 mm | ~136.7 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/23_kit_etabli_electronique_pcb_dupont_microsd/stl/05_PLATEAU_COMPLET_ETABLI_ELECTRONIQUE.stl
+----------------------------------------------------------------------------------------------------
+PROJET 24 : Atelier Élec & Bricolage (Distributeur Wago 221 + Rail DIN 35 mm + Bloc 32 Embouts + Jauge M2–M10)
+  DOSSIER GITHUB  : 24_atelier_elec_wago_221_rail_din_embouts_jauge_vis
+  URL GITHUB      : https://github.com/ravindrajob/impression_3d/tree/main/24_atelier_elec_wago_221_rail_din_embouts_jauge_vis
+  CATEGORIE       : Atelier, Élec & Bricolage
+  FILAMENT/SLICER : PETG ou PLA+ rigide (PETG recommandé pour la languette élastique du clip Rail DIN 35 mm !) | 0,20 mm (0,16 mm pour les gravures M2–M10) | 25–30 % Gyroïde (4 périmètres) | 0 % support
+  MATERIEL        : Bornes Wago 221-412 (2 voies), 221-413 (3 voies), 221-415 (5 voies), rail DIN symétrique 35 mm (EN 60715), embouts hexagonaux 1/4″ (6,35 mm) et 4 mm, 2 vis Ø 4 mm pour fixation murale optionnelle du distributeur.
+  ARTICLE BLOG    : [A_CREER] A_CREER (📝 Article dédié à rédiger (Atelier Élec 3D : Distributeur Wago 221, Rail DIN, Bloc 32 Embouts & Jauge M2–M10))
+  ARTICLE BLOG    : https://blog.ravindra-job.fr/edc/edc-bricolage/ (L'Atelier de Poche : EDC Bricolage & Élec)
+  ARTICLE BLOG    : https://blog.ravindra-job.fr/edc/tournevis-precision-edc-wera-tool-check-plus-victorinox-cybertool/ (Micro-Cliquet & Embouts de Poche (Wera Tool-Check))
+  FICHIERS STL (5) :
+    - 01_DISTRIBUTEUR_WAGO_221_TRIPLE_2_3_5_VOIES.stl | 80.1x37.6x88.0 mm | ~40.5 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/24_atelier_elec_wago_221_rail_din_embouts_jauge_vis/stl/01_DISTRIBUTEUR_WAGO_221_TRIPLE_2_3_5_VOIES.stl
+    - 02_CLIP_RAIL_DIN_35MM_MODULAIRE_ET_PORTE_WAGO.stl | 52.5x42.5x18.0 mm | ~16.7 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/24_atelier_elec_wago_221_rail_din_embouts_jauge_vis/stl/02_CLIP_RAIL_DIN_35MM_MODULAIRE_ET_PORTE_WAGO.stl
+    - 03_BLOC_ATELIER_32_EMBOUTS_1_4_ET_4MM_BAC_VIS.stl | 118.0x64.0x28.0 mm | ~89.1 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/24_atelier_elec_wago_221_rail_din_embouts_jauge_vis/stl/03_BLOC_ATELIER_32_EMBOUTS_1_4_ET_4MM_BAC_VIS.stl
+    - 04_JAUGE_ATELIER_VIS_ECROUS_M2_M10_REGLE_100MM.stl | 124.0x58.0x13.0 mm | ~36.8 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/24_atelier_elec_wago_221_rail_din_embouts_jauge_vis/stl/04_JAUGE_ATELIER_VIS_ECROUS_M2_M10_REGLE_100MM.stl
+    - 05_PLATEAU_COMPLET_ATELIER_WAGO_BRICOLAGE_KOBRA_S1.stl | 212.0x190.0x88.0 mm | ~183.1 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/24_atelier_elec_wago_221_rail_din_embouts_jauge_vis/stl/05_PLATEAU_COMPLET_ATELIER_WAGO_BRICOLAGE_KOBRA_S1.stl
+----------------------------------------------------------------------------------------------------
+PROJET 25 : Pack Cyber-Field, SDR & Radio RF (Mallette Flipper/Cardputer/TinySA + Station HackRF 20° + Râtelier RF + Cage Faraday)
+  DOSSIER GITHUB  : 25_cyber_field_sdr_hackrf_tinysa_cardputer_faraday
+  URL GITHUB      : https://github.com/ravindrajob/impression_3d/tree/main/25_cyber_field_sdr_hackrf_tinysa_cardputer_faraday
+  CATEGORIE       : Radio LoRa & Cyber-EDC
+  FILAMENT/SLICER : PETG ou ASA (noir carbone / bleu pétrole) | 0,20 mm | 25 % Gyroïde (3 périmètres) | 0 % support (glissières 45° & plan incliné massif 20°)
+  MATERIEL        : Flipper Zero, M5Stack Cardputer, TinySA / TinySA Ultra, HackRF PortaPack H4M, aimants néodyme Ø 6×2 mm (mallette) & Ø 10×2,5 mm (râtelier RF), ruban adhésif cuivre conducteur 15–25 mm pour doubler la Cage de Faraday.
+  ARTICLE BLOG    : [A_CREER] A_CREER (📝 Article dédié à rédiger (Pack 3D Cyber-Field, SDR HackRF/TinySA, Antennes RF & Cage Faraday DIY))
+  ARTICLE BLOG    : https://blog.ravindra-job.fr/edc/hacker-hardware-2026/ (L'EDC du Hacker Hardware (2026))
+  ARTICLE BLOG    : https://blog.ravindra-job.fr/edc/meshtastic-lora/ (Meshtastic, LoRa & ATAK Hors Réseau)
+  FICHIERS STL (5) :
+    - 01_MALLETTE_CYBER_FIELD_FLIPPER_CARDPUTER_TINYSA_4SMA.stl | 198.0x233.6x32.0 mm | ~268.0 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/25_cyber_field_sdr_hackrf_tinysa_cardputer_faraday/stl/01_MALLETTE_CYBER_FIELD_FLIPPER_CARDPUTER_TINYSA_4SMA.stl
+    - 02_STATION_BUREAU_20DEG_HACKRF_PORTAPACK_H4M_TINYSA.stl | 204.0x96.0x56.0 mm | ~415.4 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/25_cyber_field_sdr_hackrf_tinysa_cardputer_faraday/stl/02_STATION_BUREAU_20DEG_HACKRF_PORTAPACK_H4M_TINYSA.stl
+    - 03_BUMPER_ETUI_TERRAIN_M5STACK_CARDPUTER_T_EMBED.stl | 206.4x62.8x22.0 mm | ~35.5 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/25_cyber_field_sdr_hackrf_tinysa_cardputer_faraday/stl/03_BUMPER_ETUI_TERRAIN_M5STACK_CARDPUTER_T_EMBED.stl
+    - 04_RATELIER_MUR_10_ANTENNES_RF_SMA_BNC_ADAPTATEURS.stl | 212.0x56.0x26.0 mm | ~145.2 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/25_cyber_field_sdr_hackrf_tinysa_cardputer_faraday/stl/04_RATELIER_MUR_10_ANTENNES_RF_SMA_BNC_ADAPTATEURS.stl
+    - 05_BOITIER_CAGE_FARADAY_DIY_RUBAN_CUIVRE_RFID_YUBIKEY.stl | 246.0x82.0x20.0 mm | ~83.8 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/25_cyber_field_sdr_hackrf_tinysa_cardputer_faraday/stl/05_BOITIER_CAGE_FARADAY_DIY_RUBAN_CUIVRE_RFID_YUBIKEY.stl
+----------------------------------------------------------------------------------------------------
+PROJET 26 : Pack Survie & EDC 72h (Capsule Mini-Bic + Piles FIFO + Boîte IFAK + Kit Sawyer + Tournevis 6 Embouts + Paracorde)
+  DOSSIER GITHUB  : 26_survie_edc_72h_bic_ifak_sawyer_paracorde
+  URL GITHUB      : https://github.com/ravindrajob/impression_3d/tree/main/26_survie_edc_72h_bic_ifak_sawyer_paracorde
+  CATEGORIE       : EDC & Survie 72h
+  FILAMENT/SLICER : PETG ou ASA (orange secours / vert olive mat — 4 périmètres étanches pour capsules & Sawyer) | 0,16 mm (pièces filetées : Bic, Sawyer, Tournevis) / 0,20 mm (IFAK, FIFO, Paracorde) | 25–30 % Gyroïde (100 % sur enrouleur paracorde) | 0 % support (filetages imprimables 45°)
+  MATERIEL        : Briquet Mini-Bic J5 + joint torique Ø 28×2 mm, filtre Sawyer Mini/Squeeze (filetage PET 28 mm), 6 embouts hex 1/4″ + aimant Ø 6×2,5 mm optionnel, segment de lame cutter 9 mm pour l'enrouleur paracorde.
+  ARTICLE BLOG    : [A_CREER] A_CREER (📝 Article dédié à rédiger (Pack 3D Survie 72h : Capsule Bic, Piles FIFO, IFAK Passeport, Sawyer, Tournevis & Paracorde))
+  ARTICLE BLOG    : https://blog.ravindra-job.fr/edc/edc-xl/ (EDC-XL : Sac d'Autonomie 72h & Randonnée)
+  ARTICLE BLOG    : https://blog.ravindra-job.fr/edc/briquet-capsule-etanche-joint-torique-peanut-lighter-titane/ (Briquet Étanche & Capsule Joint Torique)
+  FICHIERS STL (6) :
+    - 01_CAPSULE_ETANCHE_MINI_BIC_J5_SILEX_AMADOU_ANTI_APPUI.stl | 92.1x55.1x75.2 mm | ~38.1 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/26_survie_edc_72h_bic_ifak_sawyer_paracorde/stl/01_CAPSULE_ETANCHE_MINI_BIC_J5_SILEX_AMADOU_ANTI_APPUI.stl
+    - 02_DISTRIBUTEUR_PILES_GRAVITE_FIFO_AA_AAA_18650_CR2032.stl | 204.0x44.0x94.0 mm | ~143.2 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/26_survie_edc_72h_bic_ifak_sawyer_paracorde/stl/02_DISTRIBUTEUR_PILES_GRAVITE_FIFO_AA_AAA_18650_CR2032.stl
+    - 03_BOITE_SECOURS_IFAK_PLATE_FORMAT_PASSEPORT.stl | 130.0x188.2x18.0 mm | ~73.4 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/26_survie_edc_72h_bic_ifak_sawyer_paracorde/stl/03_BOITE_SECOURS_IFAK_PLATE_FORMAT_PASSEPORT.stl
+    - 04_KIT_ADAPTATEUR_FILTRE_SAWYER_PET_PREFILTRE_BACKFLUSH.stl | 121.2x64.0x28.0 mm | ~20.1 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/26_survie_edc_72h_bic_ifak_sawyer_paracorde/stl/04_KIT_ADAPTATEUR_FILTRE_SAWYER_PET_PREFILTRE_BACKFLUSH.stl
+    - 05_MANCHE_TOURNEVIS_COMPACT_MAGASIN_6_EMBOUTS_1_4.stl | 85.0x35.2x84.7 mm | ~34.4 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/26_survie_edc_72h_bic_ifak_sawyer_paracorde/stl/05_MANCHE_TOURNEVIS_COMPACT_MAGASIN_6_EMBOUTS_1_4.stl
+    - 06_ENROULEUR_PARACORDE_550_ANTI_NOEUD_COUPE_FIL_9MM.stl | 146.0x76.0x7.5 mm | ~37.1 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/26_survie_edc_72h_bic_ifak_sawyer_paracorde/stl/06_ENROULEUR_PARACORDE_550_ANTI_NOEUD_COUPE_FIL_9MM.stl
+----------------------------------------------------------------------------------------------------
+PROJET 27 : Pack Homelab 19″ & Domotique Extérieure (Étagère 1U NUC/Switch + Peigne 24 RJ45 + Dock FNIRSI FNB58 + Mini-Stevenson Zigbee)
+  DOSSIER GITHUB  : 27_homelab_baie_19p_etagere_1u_peigne_fnirsi_stevenson
+  URL GITHUB      : https://github.com/ravindrajob/impression_3d/tree/main/27_homelab_baie_19p_etagere_1u_peigne_fnirsi_stevenson
+  CATEGORIE       : Homelab & Domotique 19″
+  FILAMENT/SLICER : PETG ou ASA (ASA blanc OBLIGATOIRE pour l'abri extérieur Mini-Stevenson anti-UV) | 0,20 mm | 25–30 % Gyroïde (4 périmètres sur l'étagère 1U) | 0 % support (ailettes coniques 45° sur l'abri Stevenson)
+  MATERIEL        : Écrous cage M6 rack 19″, Rilsans 3,6 mm, testeur USB-C FNIRSI FNB58, sonde Zigbee Aqara WSDCGQ11LM ou Sonoff SNZB-02D.
+  ARTICLE BLOG    : [A_CREER] A_CREER (📝 Article dédié à rédiger (Pack 3D Baie 19″ : Étagère 1U modulaire, Peigne 24 RJ45, Dock FNIRSI FNB58 & Mini-Stevenson Zigbee))
+  ARTICLE BLOG    : https://blog.ravindra-job.fr/iot/baie-maison/ (Baie réseau maison (Homelab))
+  ARTICLE BLOG    : https://blog.ravindra-job.fr/iot/baie-sous-sol/ (Baie sous-sol (Homelab))
+  FICHIERS STL (4) :
+    - 01_ETAGERE_1U_MODULAIRE_NUC_SWITCH_ALIM_DEMI_TRONCON.stl | 248.3x172.0x44.0 mm | ~150.9 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/27_homelab_baie_19p_etagere_1u_peigne_fnirsi_stevenson/stl/01_ETAGERE_1U_MODULAIRE_NUC_SWITCH_ALIM_DEMI_TRONCON.stl
+    - 02_PEIGNE_BRASSAGE_BAIE_19P_24_PORTS_RJ45_ETIQUETTES.stl | 241.3x112.0x38.2 mm | ~179.4 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/27_homelab_baie_19p_etagere_1u_peigne_fnirsi_stevenson/stl/02_PEIGNE_BRASSAGE_BAIE_19P_24_PORTS_RJ45_ETIQUETTES.stl
+    - 03_DOCK_MURAL_DIAGNOSTIC_IT_FNIRSI_FNB58_VENTOY_SONDES.stl | 148.0x56.0x48.0 mm | ~74.4 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/27_homelab_baie_19p_etagere_1u_peigne_fnirsi_stevenson/stl/03_DOCK_MURAL_DIAGNOSTIC_IT_FNIRSI_FNB58_VENTOY_SONDES.stl
+    - 04_ABRI_MINI_STEVENSON_ZIGBEE_AQARA_SONOFF_SNZB02D.stl | 168.0x74.0x76.0 mm | ~93.2 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/27_homelab_baie_19p_etagere_1u_peigne_fnirsi_stevenson/stl/04_ABRI_MINI_STEVENSON_ZIGBEE_AQARA_SONOFF_SNZB02D.stl
+----------------------------------------------------------------------------------------------------
+PROJET 28 : Pack Atelier Poterie Précision (8 Estèques + Râtelier + Guide Pose d'Anses 360° + Réglettes 3–8 mm)
+  DOSSIER GITHUB  : 28_poterie_esteques_guide_anses_reglettes_epaisseur
+  URL GITHUB      : https://github.com/ravindrajob/impression_3d/tree/main/28_poterie_esteques_guide_anses_reglettes_epaisseur
+  CATEGORIE       : Poterie & Céramique 3D
+  FILAMENT/SLICER : PLA ou PETG (surfaces lisses, vert sauge / terre cuite) | 0,20 mm (0,16 mm pour les biseaux d'estèques) | 25 % Gyroïde (100 % sur les estèques 3,2 mm) | 0 % support
+  MATERIEL        : Aucun matériel requis — imprimer 2× le lot de réglettes pour obtenir les paires gauche/droite (ou 4× pour rallonger à 400 mm grâce aux queues d'aronde).
+  ARTICLE BLOG    : [A_CREER] A_CREER (📝 Article dédié à rédiger (Outillage Poterie 3D : 8 Estèques, Guide Anses 360° & Réglettes d'Épaisseur 3–8 mm))
+ARTICLE BLOG : https://blog.ravindra-job.fr/iot/tampon-potier-3d-openscad-prompt-ia/ (Outils de poterie 3D paramétriques (OpenSCAD))
+  FICHIERS STL (3) :
+    - 01_SET_8_ESTEQUES_COURBES_ET_RATELIER_EGOUTTAGE.stl | 243.0x162.0x18.0 mm | ~115.2 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/28_poterie_esteques_guide_anses_reglettes_epaisseur/stl/01_SET_8_ESTEQUES_COURBES_ET_RATELIER_EGOUTTAGE.stl
+    - 02_GUIDE_PERCAGE_POSE_ANSES_360DEG_GRADUE_15DEG.stl | 163.8x163.8x4.9 mm | ~53.8 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/28_poterie_esteques_guide_anses_reglettes_epaisseur/stl/02_GUIDE_PERCAGE_POSE_ANSES_360DEG_GRADUE_15DEG.stl
+    - 03_SYSTEME_REGLETTES_EPAISSEUR_3_A_8MM_EMBOITABLES.stl | 207.0x138.0x8.0 mm | ~84.6 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/28_poterie_esteques_guide_anses_reglettes_epaisseur/stl/03_SYSTEME_REGLETTES_EPAISSEUR_3_A_8MM_EMBOITABLES.stl
+----------------------------------------------------------------------------------------------------
+PROJET 29 : Cryptex Mécanique 5 Anneaux à Code Personnalisable (Escape Game / Opération Omega — 0 % Support)
+  DOSSIER GITHUB  : 29_cryptex_mecanique_5_anneaux_escape_game_omega
+  URL GITHUB      : https://github.com/ravindrajob/impression_3d/tree/main/29_cryptex_mecanique_5_anneaux_escape_game_omega
+  CATEGORIE       : DIY Électronique & Escape Game
+  FILAMENT/SLICER : PLA+ ou PETG (bicolore bronze/or mat + noir carbone recommandé) | 0,20 mm (0,16 mm pour chiffres 0–9 encore plus nets) | 20–25 % Gyroïde (3 périmètres) | 0 % support (ergots internes chanfreinés à 45°)
+  MATERIEL        : Aucun matériel requis — 100 % imprimé en 3D avec jeu mécanique calibré à 0,40 mm pour une rotation fluide dès la sortie du plateau.
+  ARTICLE BLOG    : [A_CREER] A_CREER (📝 Article dédié à rédiger (Cryptex mécanique 5 anneaux personnalisable 3D pour Escape Game / Opération Omega))
+  ARTICLE BLOG    : https://blog.ravindra-job.fr/iot/operation-omega-simulateur-spatial-larp-enfants-filtre-rouge-3d-audio/ (Escape Game électronique maison (Opération Omega))
+  FICHIERS STL (3) :
+    - 01_CRYPTEX_CORPS_EXTERNE_ET_NOYAU_INTERNE_CACHETTE.stl | 134.0x63.0x90.0 mm | ~71.6 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/29_cryptex_mecanique_5_anneaux_escape_game_omega/stl/01_CRYPTEX_CORPS_EXTERNE_ET_NOYAU_INTERNE_CACHETTE.stl
+    - 02_5_ANNEAUX_CHIFFRES_0_9_ET_5_BAGUES_CODE_REGLABLE.stl | 240.0x182.2x15.0 mm | ~60.0 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/29_cryptex_mecanique_5_anneaux_escape_game_omega/stl/02_5_ANNEAUX_CHIFFRES_0_9_ET_5_BAGUES_CODE_REGLABLE.stl
+    - 03_EMBOUT_FERMETURE_BAIONNETTE_CRYPTEX.stl | 62.8x61.8x11.0 mm | ~16.4 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/29_cryptex_mecanique_5_anneaux_escape_game_omega/stl/03_EMBOUT_FERMETURE_BAIONNETTE_CRYPTEX.stl
+----------------------------------------------------------------------------------------------------
+PROJET 30 : Système Gridfinity « Atelier Soudure & Électronique » (Grille 4×3 + Bacs Wago 221, Visserie M2–M3 & Pinecil V2/TS101)
+  DOSSIER GITHUB  : 30_gridfinity_atelier_soudure_electronique_wago_pinecil
+  URL GITHUB      : https://github.com/ravindrajob/impression_3d/tree/main/30_gridfinity_atelier_soudure_electronique_wago_pinecil
+  CATEGORIE       : Atelier, Élec & Bricolage
+  FILAMENT/SLICER : PETG ou PLA+ (gris anthracite + filet supérieur bleu/orange par changement filament optionnel) | 0,20 mm | 15–20 % Gyroïde (3 périmètres) | 0 % support (pieds chanfreinés standard Gridfinity 42 mm)
+  MATERIEL        : Aimants néodyme Ø 6×2 mm (optionnels, collés dans les logements sous grille et bacs), fer Pinecil V2 / TS101.
+  ARTICLE BLOG    : [A_CREER] A_CREER (📝 Article dédié à rédiger (Gridfinity Atelier Soudure & Électronique 3D : Pinecil V2, Wago 221 & Visserie M2–M3))
+  ARTICLE BLOG    : https://blog.ravindra-job.fr/edc/fer-a-souder-usb-c-pd-pinecil-v2-ts101-depannage-terrain/ (Fer à Souder USB-C PD : Pinecil V2 & TS101)
+  FICHIERS STL (4) :
+    - 01_PLAQUE_BASE_GRIDFINITY_4X3_AIMANTS_6X2MM.stl | 168.0x126.0x5.2 mm | ~21.5 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/30_gridfinity_atelier_soudure_electronique_wago_pinecil/stl/01_PLAQUE_BASE_GRIDFINITY_4X3_AIMANTS_6X2MM.stl
+    - 02_BAC_GRIDFINITY_2X1_WAGO_221_ET_GAINES_THERMO.stl | 83.5x41.5x35.0 mm | ~36.1 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/30_gridfinity_atelier_soudure_electronique_wago_pinecil/stl/02_BAC_GRIDFINITY_2X1_WAGO_221_ET_GAINES_THERMO.stl
+    - 03_BAC_GRIDFINITY_2X1_VISSERIE_M2_M25_M3_RESISTANCES.stl | 83.5x41.5x28.0 mm | ~33.8 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/30_gridfinity_atelier_soudure_electronique_wago_pinecil/stl/03_BAC_GRIDFINITY_2X1_VISSERIE_M2_M25_M3_RESISTANCES.stl
+    - 04_BAC_GRIDFINITY_3X1_PINECIL_TS101_4_PANNES_ETAIN.stl | 125.5x41.5x28.0 mm | ~55.6 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/30_gridfinity_atelier_soudure_electronique_wago_pinecil/stl/04_BAC_GRIDFINITY_3X1_PINECIL_TS101_4_PANNES_ETAIN.stl
+----------------------------------------------------------------------------------------------------
+PROJET 31 : Kit Atelier Locksport 100 % Fiable (Pinning Tray CB + Support Cylindre Européen + 3 Plug Followers + 4 Manches Crochets)
+  DOSSIER GITHUB  : 31_atelier_locksport_pinning_tray_etau_cylindre_manches
+  URL GITHUB      : https://github.com/ravindrajob/impression_3d/tree/main/31_atelier_locksport_pinning_tray_etau_cylindre_manches
+  CATEGORIE       : Atelier, Élec & Bricolage
+  FILAMENT/SLICER : PETG ou PLA+ rigide (anthracite + bleu cobalt) | 0,20 mm (0,16 mm pour les fentes 0,90 mm des manches) | 25–30 % Gyroïde (100 % sur les manches) | 0 % support
+  MATERIEL        : Cylindre d'entraînement profil européen (DIN 18252), vis M5 de fixation optionnelle, crochets plats en acier ressort 0,5–0,6 mm (type Sparrows / Multipick sans manche).
+  ARTICLE BLOG    : [A_CREER] A_CREER (📝 Article dédié à rédiger (Kit Atelier Locksport 3D : Pinning Tray, Support Cylindre Européen, Followers & Manches))
+  ARTICLE BLOG    : https://blog.ravindra-job.fr/edc/cartes-outils-survie-portefeuille-peche-crochetage-stl/ (Cartes Outils & Survie au Format Portefeuille)
+  FICHIERS STL (3) :
+    - 01_CARTE_PINNING_TRAY_FORMAT_CB_6_GOUPILLES.stl | 85.6x54.0x6.2 mm | ~14.9 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/31_atelier_locksport_pinning_tray_etau_cylindre_manches/stl/01_CARTE_PINNING_TRAY_FORMAT_CB_6_GOUPILLES.stl
+    - 02_ETAU_SUPPORT_CYLINDRE_EUROPEEN_DIN_18252.stl | 78.0x62.0x56.0 mm | ~85.9 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/31_atelier_locksport_pinning_tray_etau_cylindre_manches/stl/02_ETAU_SUPPORT_CYLINDRE_EUROPEEN_DIN_18252.stl
+    - 03_SET_3_PLUG_FOLLOWERS_ET_4_MANCHES_CROCHETS_ACIER.stl | 110.0x90.5x71.0 mm | ~31.5 g | RAW: https://raw.githubusercontent.com/ravindrajob/impression_3d/main/31_atelier_locksport_pinning_tray_etau_cylindre_manches/stl/03_SET_3_PLUG_FOLLOWERS_ET_4_MANCHES_CROCHETS_ACIER.stl

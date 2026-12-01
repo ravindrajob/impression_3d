@@ -1,0 +1,4150 @@
+[
+  {
+    "num": "01",
+    "folder": "01_rack_1u_domotique_opto_motion",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/01_rack_1u_domotique_opto_motion",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/01_rack_1u_domotique_opto_motion/README.md",
+    "title": "Rack 1U Domotique Opto-Motion (ESP32-S3 PoE, Radar HLK-LD2450, 8× Opto 24V)",
+    "category": "Homelab & Domotique 19″",
+    "summary": "Châssis modulaire 19 pouces 1U imprimable en deux demi-coques sur plateau standard (250×250 mm), conçu pour héberger un contrôleur ESP32-S3 PoE RJ45, une carte 8 optocoupleurs 24V, un radar mmWave HLK-LD2450, un buzzer, des voyants LED et des rails de fixation imprimés.",
+    "filament": "PETG ou ASA (chaleur baie réseau 19″)",
+    "layer": "0,20 mm (0,16 mm pour visserie/bouchons)",
+    "infill": "25 % Gyroïde (3 périmètres)",
+    "supports": "0 % support",
+    "hardware": "ESP32-S3-ETH (PoE), carte 8 optocoupleurs PC817 24V, capteur radar HLK-LD2450, écrous cage M6 rack 19″, visserie M3 (ou kit visserie 3D inclus).",
+    "blog_articles": [
+      {
+        "title": "Rack 1U Homelab en 3D : le projet",
+        "url": "https://blog.ravindra-job.fr/iot/projet-rack-1u-homelab-impression-3d/",
+        "status": "EXISTANT_OK"
+      },
+      {
+        "title": "ESP32 RJ45 PoE : le cerveau du Rack 1U",
+        "url": "https://blog.ravindra-job.fr/iot/esp32-rj45-poe-monitoring-rack-homelab/",
+        "status": "EXISTANT_A_ENRICHIR"
+      }
+    ],
+    "stl_count": 13,
+    "stls": [
+      {
+        "file": "00_PLATEAU_1_CHASSIS_GAUCHE_ET_DROITE_KOBRA_S1.stl",
+        "description": "Plateau d'impression groupé 1-clic (calibré 250×250 mm, FDM 250×250 mm) : Plateau 1 Chassis Gauche Et Droite FDM 250×250 mm.",
+        "dims_mm": [
+          172.9,
+          235.0,
+          44.0
+        ],
+        "vol_cm3": 161.09,
+        "est_mass_g": 116.0,
+        "triangles": 20920,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/01_rack_1u_domotique_opto_motion/stl/00_PLATEAU_1_CHASSIS_GAUCHE_ET_DROITE_KOBRA_S1.stl"
+      },
+      {
+        "file": "00_PLATEAU_2_CENTRALE_VISSERIE_ET_GOULOTTES_KOBRA_S1.stl",
+        "description": "Plateau d'impression groupé 1-clic (calibré 250×250 mm, FDM 250×250 mm) : Plateau 2 Centrale Visserie Et Goulottes FDM 250×250 mm.",
+        "dims_mm": [
+          213.2,
+          196.5,
+          44.0
+        ],
+        "vol_cm3": 106.05,
+        "est_mass_g": 76.4,
+        "triangles": 38850,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/01_rack_1u_domotique_opto_motion/stl/00_PLATEAU_2_CENTRALE_VISSERIE_ET_GOULOTTES_KOBRA_S1.stl"
+      },
+      {
+        "file": "capots_goulotte_24v_longs_2x.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Capots Goulotte 24V Longs 2X.",
+        "dims_mm": [
+          78.0,
+          33.3,
+          5.1
+        ],
+        "vol_cm3": 3.84,
+        "est_mass_g": 2.8,
+        "triangles": 272,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/01_rack_1u_domotique_opto_motion/stl/capots_goulotte_24v_longs_2x.stl"
+      },
+      {
+        "file": "clips_goulotte_24v_kit_6x.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Clips Goulotte 24V Kit 6X.",
+        "dims_mm": [
+          66.0,
+          31.3,
+          5.1
+        ],
+        "vol_cm3": 2.66,
+        "est_mass_g": 1.9,
+        "triangles": 816,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/01_rack_1u_domotique_opto_motion/stl/clips_goulotte_24v_kit_6x.stl"
+      },
+      {
+        "file": "coupon_test_leds_logo.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Coupon Test Leds Logo.",
+        "dims_mm": [
+          72.0,
+          24.0,
+          44.0
+        ],
+        "vol_cm3": 20.93,
+        "est_mass_g": 15.1,
+        "triangles": 5696,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/01_rack_1u_domotique_opto_motion/stl/coupon_test_leds_logo.stl"
+      },
+      {
+        "file": "ecrou_m3_pack6.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Ecrou M3 Pack6.",
+        "dims_mm": [
+          39.0,
+          22.1,
+          1.8
+        ],
+        "vol_cm3": 0.27,
+        "est_mass_g": 1.0,
+        "triangles": 1488,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/01_rack_1u_domotique_opto_motion/stl/ecrou_m3_pack6.stl"
+      },
+      {
+        "file": "goupilles_clips_pcb_pack8.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Goupilles Clips Pcb Pack8.",
+        "dims_mm": [
+          54.5,
+          26.5,
+          9.5
+        ],
+        "vol_cm3": 0.81,
+        "est_mass_g": 1.0,
+        "triangles": 2752,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/01_rack_1u_domotique_opto_motion/stl/goupilles_clips_pcb_pack8.stl"
+      },
+      {
+        "file": "kit_complet_visserie_3d.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Kit Complet Visserie 3D.",
+        "dims_mm": [
+          94.5,
+          75.5,
+          21.0
+        ],
+        "vol_cm3": 8.07,
+        "est_mass_g": 5.8,
+        "triangles": 17816,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/01_rack_1u_domotique_opto_motion/stl/kit_complet_visserie_3d.stl"
+      },
+      {
+        "file": "piece_1_gauche.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Piece 1 Gauche.",
+        "dims_mm": [
+          172.9,
+          114.0,
+          44.0
+        ],
+        "vol_cm3": 83.72,
+        "est_mass_g": 60.3,
+        "triangles": 8138,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/01_rack_1u_domotique_opto_motion/stl/piece_1_gauche.stl"
+      },
+      {
+        "file": "piece_2_centrale_nextgen.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Piece 2 Centrale Nextgen.",
+        "dims_mm": [
+          172.9,
+          114.0,
+          44.0
+        ],
+        "vol_cm3": 91.48,
+        "est_mass_g": 65.9,
+        "triangles": 20194,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/01_rack_1u_domotique_opto_motion/stl/piece_2_centrale_nextgen.stl"
+      },
+      {
+        "file": "piece_3_droite.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Piece 3 Droite.",
+        "dims_mm": [
+          161.0,
+          114.0,
+          44.0
+        ],
+        "vol_cm3": 77.37,
+        "est_mass_g": 55.7,
+        "triangles": 12782,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/01_rack_1u_domotique_opto_motion/stl/piece_3_droite.stl"
+      },
+      {
+        "file": "vis_m3_jonction_pack6.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Vis M3 Jonction Pack6.",
+        "dims_mm": [
+          44.5,
+          28.5,
+          13.0
+        ],
+        "vol_cm3": 1.46,
+        "est_mass_g": 1.1,
+        "triangles": 6480,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/01_rack_1u_domotique_opto_motion/stl/vis_m3_jonction_pack6.stl"
+      },
+      {
+        "file": "vis_m6_rack_pack4.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Vis M6 Rack Pack4.",
+        "dims_mm": [
+          40.5,
+          40.5,
+          21.0
+        ],
+        "vol_cm3": 5.53,
+        "est_mass_g": 4.0,
+        "triangles": 7128,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/01_rack_1u_domotique_opto_motion/stl/vis_m6_rack_pack4.stl"
+      }
+    ]
+  },
+  {
+    "num": "02",
+    "folder": "02_ventilation_baie_rackmatic_12u",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/02_ventilation_baie_rackmatic_12u",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/02_ventilation_baie_rackmatic_12u/README.md",
+    "title": "Ventilation Baie RackMatic 12U (Bi-Noctua 200 mm, Toit 120 mm, Hub Mini560)",
+    "category": "Homelab & Domotique 19″",
+    "summary": "Système complet de refroidissement ultra-silencieux pour baie murale 19″ 12U : plateau extracteur double ventilateur Noctua NF-A20 (200 mm), châssis de toit 120 mm, grilles de protection, entretoises anti-vibration et boîtier hub d'alimentation régulé Mini560 sur rail 19″.",
+    "filament": "PETG ou ASA",
+    "layer": "0,20 mm",
+    "infill": "25 % Gyroïde (3 périmètres)",
+    "supports": "0 % support",
+    "hardware": "2× Noctua NF-A20 200 mm (ou 120 mm pour le toit), convertisseur DC-DC Mini560 5V/12V, visserie M3/M4, écrous cage M6.",
+    "blog_articles": [
+      {
+        "title": "Ventilateur 3D sur-mesure pour Rack",
+        "url": "https://blog.ravindra-job.fr/iot/ventilateur-rack-homelab-impression-3d-openscad/",
+        "status": "EXISTANT_OK"
+      },
+      {
+        "title": "Baie réseau maison (Homelab)",
+        "url": "https://blog.ravindra-job.fr/iot/baie-maison/",
+        "status": "EXISTANT_A_ENRICHIR"
+      }
+    ],
+    "stl_count": 14,
+    "stls": [
+      {
+        "file": "00_PLATEAU_ACCESSOIRES_A_TOIT_120MM_ET_HUB_KOBRA_S1.stl",
+        "description": "Plateau d'impression groupé 1-clic (calibré 250×250 mm, FDM 250×250 mm) : Plateau Accessoires A Toit 120Mm Et Hub FDM 250×250 mm.",
+        "dims_mm": [
+          238.4,
+          219.2,
+          31.4
+        ],
+        "vol_cm3": 211.66,
+        "est_mass_g": 152.4,
+        "triangles": 56240,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/02_ventilation_baie_rackmatic_12u/stl/00_PLATEAU_ACCESSOIRES_A_TOIT_120MM_ET_HUB_KOBRA_S1.stl"
+      },
+      {
+        "file": "00_PLATEAU_ACCESSOIRES_B_EQUERRE_CLIPS_ET_CAPOT_KOBRA_S1.stl",
+        "description": "Plateau d'impression groupé 1-clic (calibré 250×250 mm, FDM 250×250 mm) : Plateau Accessoires B Equerre Clips Et Capot FDM 250×250 mm.",
+        "dims_mm": [
+          244.0,
+          205.2,
+          23.8
+        ],
+        "vol_cm3": 88.02,
+        "est_mass_g": 63.4,
+        "triangles": 26672,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/02_ventilation_baie_rackmatic_12u/stl/00_PLATEAU_ACCESSOIRES_B_EQUERRE_CLIPS_ET_CAPOT_KOBRA_S1.stl"
+      },
+      {
+        "file": "01_PLATEAU_19P_2x200MM_GAUCHE.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Plateau 19P 2X200Mm Gauche.",
+        "dims_mm": [
+          243.8,
+          244.0,
+          44.0
+        ],
+        "vol_cm3": 265.97,
+        "est_mass_g": 191.5,
+        "triangles": 29296,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/02_ventilation_baie_rackmatic_12u/stl/01_PLATEAU_19P_2x200MM_GAUCHE.stl"
+      },
+      {
+        "file": "02_PLATEAU_19P_2x200MM_DROIT.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Plateau 19P 2X200Mm Droit.",
+        "dims_mm": [
+          241.3,
+          244.0,
+          44.0
+        ],
+        "vol_cm3": 257.69,
+        "est_mass_g": 185.5,
+        "triangles": 29312,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/02_ventilation_baie_rackmatic_12u/stl/02_PLATEAU_19P_2x200MM_DROIT.stl"
+      },
+      {
+        "file": "03_CADRE_TOIT_120MM_QUICK_MOUNT.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Cadre Toit 120Mm Quick Mount.",
+        "dims_mm": [
+          146.4,
+          127.2,
+          31.4
+        ],
+        "vol_cm3": 107.27,
+        "est_mass_g": 77.2,
+        "triangles": 24486,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/02_ventilation_baie_rackmatic_12u/stl/03_CADRE_TOIT_120MM_QUICK_MOUNT.stl"
+      },
+      {
+        "file": "04_BOITIER_HUB_MINI560_ET_WAGO_19P.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Boitier Hub Mini560 Et Wago 19P.",
+        "dims_mm": [
+          134.0,
+          86.0,
+          26.0
+        ],
+        "vol_cm3": 72.74,
+        "est_mass_g": 52.4,
+        "triangles": 24460,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/02_ventilation_baie_rackmatic_12u/stl/04_BOITIER_HUB_MINI560_ET_WAGO_19P.stl"
+      },
+      {
+        "file": "05_COUVERCLE_VENTILE_HUB_MINI560.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Couvercle Ventile Hub Mini560.",
+        "dims_mm": [
+          116.0,
+          86.0,
+          6.4
+        ],
+        "vol_cm3": 27.85,
+        "est_mass_g": 20.1,
+        "triangles": 17922,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/02_ventilation_baie_rackmatic_12u/stl/05_COUVERCLE_VENTILE_HUB_MINI560.stl"
+      },
+      {
+        "file": "06_CLIP_PASSE_CABLE_19P_TWISTLOCK_PRO.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Clip Passe Cable 19P Twistlock Pro.",
+        "dims_mm": [
+          35.2,
+          32.0,
+          11.4
+        ],
+        "vol_cm3": 4.73,
+        "est_mass_g": 3.4,
+        "triangles": 2236,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/02_ventilation_baie_rackmatic_12u/stl/06_CLIP_PASSE_CABLE_19P_TWISTLOCK_PRO.stl"
+      },
+      {
+        "file": "07_CROCHET_JHOOK_19P_SNAPFIT_VELCRO.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Crochet Jhook 19P Snapfit Velcro.",
+        "dims_mm": [
+          31.4,
+          41.2,
+          18.0
+        ],
+        "vol_cm3": 7.82,
+        "est_mass_g": 5.6,
+        "triangles": 1206,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/02_ventilation_baie_rackmatic_12u/stl/07_CROCHET_JHOOK_19P_SNAPFIT_VELCRO.stl"
+      },
+      {
+        "file": "08_EQUERRE_ARRIERE_REGLABLE_19P.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Equerre Arriere Reglable 19P.",
+        "dims_mm": [
+          244.0,
+          43.6,
+          23.8
+        ],
+        "vol_cm3": 45.3,
+        "est_mass_g": 32.6,
+        "triangles": 12076,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/02_ventilation_baie_rackmatic_12u/stl/08_EQUERRE_ARRIERE_REGLABLE_19P.stl"
+      },
+      {
+        "file": "09_SUPPORT_SONDE_DS18B20_RAIL_19P.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Support Sonde Ds18B20 Rail 19P.",
+        "dims_mm": [
+          18.2,
+          42.5,
+          11.4
+        ],
+        "vol_cm3": 3.62,
+        "est_mass_g": 2.6,
+        "triangles": 2544,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/02_ventilation_baie_rackmatic_12u/stl/09_SUPPORT_SONDE_DS18B20_RAIL_19P.stl"
+      },
+      {
+        "file": "10_SUPPORT_AIMANTE_CONTACTEUR_PORTE_REED.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Support Aimante Contacteur Porte Reed.",
+        "dims_mm": [
+          53.9,
+          22.0,
+          10.0
+        ],
+        "vol_cm3": 5.41,
+        "est_mass_g": 3.9,
+        "triangles": 5032,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/02_ventilation_baie_rackmatic_12u/stl/10_SUPPORT_AIMANTE_CONTACTEUR_PORTE_REED.stl"
+      },
+      {
+        "file": "11_BARRETTE_MAGNETIQUE_FILTRE_POUSSIERE.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Barrette Magnetique Filtre Poussiere.",
+        "dims_mm": [
+          127.2,
+          19.6,
+          6.0
+        ],
+        "vol_cm3": 10.22,
+        "est_mass_g": 7.4,
+        "triangles": 9036,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/02_ventilation_baie_rackmatic_12u/stl/11_BARRETTE_MAGNETIQUE_FILTRE_POUSSIERE.stl"
+      },
+      {
+        "file": "12_CAPOT_GOULOTTE_CABLES_PLATEAU_1U.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Capot Goulotte Cables Plateau 1U.",
+        "dims_mm": [
+          205.2,
+          26.6,
+          6.4
+        ],
+        "vol_cm3": 14.51,
+        "est_mass_g": 10.4,
+        "triangles": 10296,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/02_ventilation_baie_rackmatic_12u/stl/12_CAPOT_GOULOTTE_CABLES_PLATEAU_1U.stl"
+      }
+    ]
+  },
+  {
+    "num": "03",
+    "folder": "03_boitier_pir_24v_stealth",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/03_boitier_pir_24v_stealth",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/03_boitier_pir_24v_stealth/README.md",
+    "title": "Boîtier PIR-8 Stealth V3 (12V–24V 8A & Adaptateur HC-SR501) Aimanté + Cale 30°",
+    "category": "Homelab & Domotique 19″",
+    "summary": "Boîtier Stealth facetté à larges chanfreins 45° (98 × 68 × 29,6 mm) avec bague circulaire Fresnel rapportée, gravure `PIR-8 12-24V` sur le biseau inférieur, fermeture par 4 vis M3 fraisées par l'arrière (façade sans vis apparente), fixation 3-en-1 (2 aimants néodyme Ø 10×2 mm pour baie 19″, mural M4 entraxe 66 mm ou cale orientable 30°) et adaptateur interne drop-in pour capteur DIY HC-SR501.",
+    "filament": "PETG ou PLA+ noir mat",
+    "layer": "0,20 mm (0,16 mm conseillé pour le capot et la bague Fresnel)",
+    "infill": "25 % Gyroïde (3 périmètres)",
+    "supports": "0 % support (chanfreins 45° & bague auto-centrante)",
+    "hardware": "Capteur PIR-8 DC 12V–24V 8A (ou module DIY HC-SR501 grâce au berceau adaptateur inclus), 2× aimants néodyme Ø 10×2 mm, 4× vis M3×14 mm tête fraisée (fermeture arrière), 2× vis M4 pour pose murale ou sur cale 30°.",
+    "blog_articles": [
+      {
+        "title": "DiY PIR : détecteur de mouvement domotique & boîtier 3D Stealth",
+        "url": "https://blog.ravindra-job.fr/iot/pir_diy/",
+        "status": "EXISTANT_OK"
+      },
+      {
+        "title": "Home Assistant : Alertes Caméra sur Telegram",
+        "url": "https://blog.ravindra-job.fr/iot/hs-motion-telegram/",
+        "status": "EXISTANT_A_ENRICHIR"
+      }
+    ],
+    "stl_count": 6,
+    "stls": [
+      {
+        "file": "00_PLATEAU_COMPLET_BOITIER_PIR_24V_KOBRA_S1.stl",
+        "description": "Plateau complet 1-clic FDM 250×250 mm (5 pièces : Base, Capot Stealth, Bague Fresnel, Cale 30°, Adaptateur HC-SR501) à Z = 0, 0 % support.",
+        "dims_mm": [
+          208.0,
+          144.6,
+          31.4
+        ],
+        "vol_cm3": 130.93,
+        "est_mass_g": 94.3,
+        "triangles": 21044,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/03_boitier_pir_24v_stealth/stl/00_PLATEAU_COMPLET_BOITIER_PIR_24V_KOBRA_S1.stl"
+      },
+      {
+        "file": "BOITIER_PIR_24V_ADAPTATEUR_HC_SR501.stl",
+        "description": "Berceau interne optionnel drop-in (entraxe 66 mm) permettant d'installer un capteur DIY HC-SR501 (PCB 32,5 × 24 mm) avec dôme centré.",
+        "dims_mm": [
+          75.2,
+          30.0,
+          18.9
+        ],
+        "vol_cm3": 10.52,
+        "est_mass_g": 7.6,
+        "triangles": 1908,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/03_boitier_pir_24v_stealth/stl/BOITIER_PIR_24V_ADAPTATEUR_HC_SR501.stl"
+      },
+      {
+        "file": "BOITIER_PIR_24V_BAGUE_FRESNEL.stl",
+        "description": "Bague circulaire Stealth surélevée (+3 mm, chanfreins 45° ext/int) à cône auto-centrant pour encadrer le dôme Fresnel Ø 23 mm sans support.",
+        "dims_mm": [
+          40.0,
+          40.0,
+          4.6
+        ],
+        "vol_cm3": 1.84,
+        "est_mass_g": 1.3,
+        "triangles": 1296,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/03_boitier_pir_24v_stealth/stl/BOITIER_PIR_24V_BAGUE_FRESNEL.stl"
+      },
+      {
+        "file": "BOITIER_PIR_24V_BASE.stl",
+        "description": "Base arrière 98 × 68 × 11,6 mm avec 2 logements aimants Ø 10×2 mm, pontet Rilsan, passe-câbles bas & arrière, 4 trous M3 fraisés.",
+        "dims_mm": [
+          98.0,
+          68.0,
+          11.6
+        ],
+        "vol_cm3": 22.11,
+        "est_mass_g": 15.9,
+        "triangles": 6336,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/03_boitier_pir_24v_stealth/stl/BOITIER_PIR_24V_BASE.stl"
+      },
+      {
+        "file": "BOITIER_PIR_24V_CAPOT.stl",
+        "description": "Capot avant Stealth 98 × 68 × 27 mm (imprimé face avant à plat) : larges chanfreins 45°, rainure octogonale, gravure `PIR-8 12-24V` sur biseau inférieur.",
+        "dims_mm": [
+          98.0,
+          68.0,
+          27.0
+        ],
+        "vol_cm3": 34.95,
+        "est_mass_g": 25.2,
+        "triangles": 8232,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/03_boitier_pir_24v_stealth/stl/BOITIER_PIR_24V_CAPOT.stl"
+      },
+      {
+        "file": "BOITIER_PIR_24V_SUPPORT_ORIENTABLE.stl",
+        "description": "Cale murale / baie inclinée à 30° (entraxe 66 mm) avec canal passe-câble et empreintes écrous hexagonaux.",
+        "dims_mm": [
+          86.0,
+          44.0,
+          31.4
+        ],
+        "vol_cm3": 61.51,
+        "est_mass_g": 44.3,
+        "triangles": 3272,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/03_boitier_pir_24v_stealth/stl/BOITIER_PIR_24V_SUPPORT_ORIENTABLE.stl"
+      }
+    ]
+  },
+  {
+    "num": "04",
+    "folder": "04_serre_tipi_parkside_irrigation",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/04_serre_tipi_parkside_irrigation",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/04_serre_tipi_parkside_irrigation/README.md",
+    "title": "Serre Tipi Parkside / Lidl — Irrigation Gravitaire 3 Voies ICTA 20",
+    "category": "Jardin, Serre & Autonomie",
+    "summary": "Pièces mécaniques d'assemblage et d'arrosage gravitaire pour serre tipi à arceaux (type Parkside/Lidl) utilisant des gaines ICTA Ø 20 mm : raccords en T/croix, répartiteurs 3 voies, fixations d'arceaux et embouts goutte-à-goutte.",
+    "filament": "PETG ou ASA (obligatoire pour tenue UV & chaleur en serre)",
+    "layer": "0,20 mm",
+    "infill": "30 % Gyroïde (4 périmètres étanches)",
+    "supports": "0 % support",
+    "hardware": "Gaine électrique ICTA Ø 20 mm, tuyau micro-irrigation 4/7 mm, cuve eau de pluie gravitaire.",
+    "blog_articles": [
+      {
+        "title": "Serre Tipi Parkside : arrosage gravitaire 3 voies en 3D (ICTA 20)",
+        "url": "https://blog.ravindra-job.fr/iot/projet-serre-connectee-autonome-homelab/",
+        "status": "EXISTANT_OK"
+      },
+      {
+        "title": "Et si on connectait notre serre ? (Serre antigel & eau de pluie)",
+        "url": "https://blog.ravindra-job.fr/iot/souverainete-botanique-serre-antigel-karipoule-eau-pluie-zigbee/",
+        "status": "EXISTANT_OK"
+      }
+    ],
+    "stl_count": 8,
+    "stls": [
+      {
+        "file": "00_ECHANTILLON_TEST_ICTA20_V4_1.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Echantillon Test Icta20 V4 1.",
+        "dims_mm": [
+          32.8,
+          32.8,
+          26.4
+        ],
+        "vol_cm3": 7.24,
+        "est_mass_g": 5.2,
+        "triangles": 5148,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/04_serre_tipi_parkside_irrigation/stl/00_ECHANTILLON_TEST_ICTA20_V4_1.stl"
+      },
+      {
+        "file": "00_PLATEAU_COMPLET_ICTA20_V4_1_KOBRA_S1.stl",
+        "description": "Plateau d'impression groupé 1-clic (calibré 250×250 mm, FDM 250×250 mm) : Plateau Complet Icta20 V4 1 FDM 250×250 mm.",
+        "dims_mm": [
+          207.9,
+          192.1,
+          66.0
+        ],
+        "vol_cm3": 208.88,
+        "est_mass_g": 150.4,
+        "triangles": 102490,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/04_serre_tipi_parkside_irrigation/stl/00_PLATEAU_COMPLET_ICTA20_V4_1_KOBRA_S1.stl"
+      },
+      {
+        "file": "01_SELLE_LONGUE_ANTI_ROTATION_LIDL_2_RILSAN_V4_1.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Selle Longue Anti Rotation Lidl 2 Rilsan V4 1.",
+        "dims_mm": [
+          43.3,
+          71.2,
+          52.0
+        ],
+        "vol_cm3": 41.86,
+        "est_mass_g": 30.1,
+        "triangles": 3564,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/04_serre_tipi_parkside_irrigation/stl/01_SELLE_LONGUE_ANTI_ROTATION_LIDL_2_RILSAN_V4_1.stl"
+      },
+      {
+        "file": "02_ETRIER_U_DEPORTE_ARRIERE_ICTA20_V4_1.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Etrier U Deporte Arriere Icta20 V4 1.",
+        "dims_mm": [
+          119.0,
+          130.4,
+          38.0
+        ],
+        "vol_cm3": 41.46,
+        "est_mass_g": 29.9,
+        "triangles": 14750,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/04_serre_tipi_parkside_irrigation/stl/02_ETRIER_U_DEPORTE_ARRIERE_ICTA20_V4_1.stl"
+      },
+      {
+        "file": "03_SPLITTER_FERME_3_VOIES_ICTA20_V4_1.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Splitter Ferme 3 Voies Icta20 V4 1.",
+        "dims_mm": [
+          101.4,
+          36.0,
+          66.0
+        ],
+        "vol_cm3": 80.85,
+        "est_mass_g": 58.2,
+        "triangles": 45288,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/04_serre_tipi_parkside_irrigation/stl/03_SPLITTER_FERME_3_VOIES_ICTA20_V4_1.stl"
+      },
+      {
+        "file": "04_COUDE_ENTREE_ZIP_360_ICTA20_V4_1.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Coude Entree Zip 360 Icta20 V4 1.",
+        "dims_mm": [
+          32.4,
+          37.9,
+          38.0
+        ],
+        "vol_cm3": 13.33,
+        "est_mass_g": 9.6,
+        "triangles": 8968,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/04_serre_tipi_parkside_irrigation/stl/04_COUDE_ENTREE_ZIP_360_ICTA20_V4_1.stl"
+      },
+      {
+        "file": "05_MOLETTE_ETOILE_SERRAGE_MAIN_M12_V4_1.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Molette Etoile Serrage Main M12 V4 1.",
+        "dims_mm": [
+          32.4,
+          28.9,
+          31.2
+        ],
+        "vol_cm3": 10.45,
+        "est_mass_g": 7.5,
+        "triangles": 13200,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/04_serre_tipi_parkside_irrigation/stl/05_MOLETTE_ETOILE_SERRAGE_MAIN_M12_V4_1.stl"
+      },
+      {
+        "file": "06_CLIP_TUTEUR_BRISE_JET_ICTA20_V4_1.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Clip Tuteur Brise Jet Icta20 V4 1.",
+        "dims_mm": [
+          65.1,
+          31.2,
+          18.0
+        ],
+        "vol_cm3": 8.71,
+        "est_mass_g": 6.3,
+        "triangles": 6434,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/04_serre_tipi_parkside_irrigation/stl/06_CLIP_TUTEUR_BRISE_JET_ICTA20_V4_1.stl"
+      }
+    ]
+  },
+  {
+    "num": "05",
+    "folder": "05_operation_omega_escape_game_enfants",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/05_operation_omega_escape_game_enfants",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/05_operation_omega_escape_game_enfants/README.md",
+    "title": "Opération Omega V3 PRO — Simulateur Spatial Escape Game Enfants (3 Éditions)",
+    "category": "DIY Électronique & Escape Game",
+    "summary": "Boîtiers de jeu pédagogique / Escape Game spatial pour enfants basé sur Wemos D1 Mini / ESP8266, écran OLED, buzzer, LEDs et interrupteurs à bascule. Décliné en 3 éditions complètes (Valisette Tactique, Noyau Plasma, Chronopack) avec adaptateurs hybrides OLED & switch.",
+    "filament": "PLA+ ou PETG (accents bicolores Orange/Cyan/Noir)",
+    "layer": "0,20 mm",
+    "infill": "20 % Gyroïde",
+    "supports": "0 % support",
+    "hardware": "Wemos D1 Mini (ESP8266), écran OLED 0,96″ ou 1,3″ I2C, interrupteurs à bascule, buzzer passif, batterie/powerbank USB.",
+    "blog_articles": [
+      {
+        "title": "Escape Game électronique maison (Opération Omega)",
+        "url": "https://blog.ravindra-job.fr/iot/operation-omega-simulateur-spatial-larp-enfants-filtre-rouge-3d-audio/",
+        "status": "EXISTANT_OK"
+      }
+    ],
+    "stl_count": 18,
+    "stls": [
+      {
+        "file": "00_ADAPTATEURS_HYBRIDES_OLED_SWITCH.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Adaptateurs Hybrides Oled Switch.",
+        "dims_mm": [
+          125.8,
+          88.4,
+          8.0
+        ],
+        "vol_cm3": 10.11,
+        "est_mass_g": 7.3,
+        "triangles": 10012,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/05_operation_omega_escape_game_enfants/stl/00_ADAPTATEURS_HYBRIDES_OLED_SWITCH.stl"
+      },
+      {
+        "file": "A1_VALISETTE_COQUE_BASSE.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Valisette Coque Basse.",
+        "dims_mm": [
+          217.2,
+          186.4,
+          51.2
+        ],
+        "vol_cm3": 311.86,
+        "est_mass_g": 224.5,
+        "triangles": 7688,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/05_operation_omega_escape_game_enfants/stl/A1_VALISETTE_COQUE_BASSE.stl"
+      },
+      {
+        "file": "A2_VALISETTE_COUVERCLE_TACTIQUE.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Valisette Couvercle Tactique.",
+        "dims_mm": [
+          217.2,
+          177.4,
+          29.2
+        ],
+        "vol_cm3": 195.01,
+        "est_mass_g": 140.4,
+        "triangles": 11492,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/05_operation_omega_escape_game_enfants/stl/A2_VALISETTE_COUVERCLE_TACTIQUE.stl"
+      },
+      {
+        "file": "A3_VALISETTE_PLATINE_CONSOLE_MODULAIRE.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Valisette Platine Console Modulaire.",
+        "dims_mm": [
+          194.0,
+          136.0,
+          23.0
+        ],
+        "vol_cm3": 165.31,
+        "est_mass_g": 119.0,
+        "triangles": 18368,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/05_operation_omega_escape_game_enfants/stl/A3_VALISETTE_PLATINE_CONSOLE_MODULAIRE.stl"
+      },
+      {
+        "file": "A5_VALISETTE_ACCENTS_ORANGE_LOQUETS_CELLULES.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Valisette Accents Orange Loquets Cellules.",
+        "dims_mm": [
+          83.0,
+          61.4,
+          46.2
+        ],
+        "vol_cm3": 29.53,
+        "est_mass_g": 21.3,
+        "triangles": 6388,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/05_operation_omega_escape_game_enfants/stl/A5_VALISETTE_ACCENTS_ORANGE_LOQUETS_CELLULES.stl"
+      },
+      {
+        "file": "B0_PLATEAU_1_NOYAU_CORPS_ET_POD.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Plateau 1 Noyau Corps Et Pod.",
+        "dims_mm": [
+          203.0,
+          110.7,
+          158.0
+        ],
+        "vol_cm3": 489.65,
+        "est_mass_g": 352.5,
+        "triangles": 16166,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/05_operation_omega_escape_game_enfants/stl/B0_PLATEAU_1_NOYAU_CORPS_ET_POD.stl"
+      },
+      {
+        "file": "B0_PLATEAU_2_NOYAU_BERCEAU_BOUCHON_TRAINEAU.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Plateau 2 Noyau Berceau Bouchon Traineau.",
+        "dims_mm": [
+          239.0,
+          236.7,
+          44.0
+        ],
+        "vol_cm3": 408.24,
+        "est_mass_g": 293.9,
+        "triangles": 6046,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/05_operation_omega_escape_game_enfants/stl/B0_PLATEAU_2_NOYAU_BERCEAU_BOUCHON_TRAINEAU.stl"
+      },
+      {
+        "file": "B1_NOYAU_CORPS_REACTEUR_OCTOGONAL.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Noyau Corps Reacteur Octogonal.",
+        "dims_mm": [
+          106.7,
+          110.7,
+          158.0
+        ],
+        "vol_cm3": 429.42,
+        "est_mass_g": 309.2,
+        "triangles": 10646,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/05_operation_omega_escape_game_enfants/stl/B1_NOYAU_CORPS_REACTEUR_OCTOGONAL.stl"
+      },
+      {
+        "file": "B2_NOYAU_POD_COMMANDE_INCLINE.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Noyau Pod Commande Incline.",
+        "dims_mm": [
+          68.0,
+          96.0,
+          35.5
+        ],
+        "vol_cm3": 60.23,
+        "est_mass_g": 43.4,
+        "triangles": 5522,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/05_operation_omega_escape_game_enfants/stl/B2_NOYAU_POD_COMMANDE_INCLINE.stl"
+      },
+      {
+        "file": "B3_NOYAU_BERCEAU_SOCLE_SCIFI.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Noyau Berceau Socle Scifi.",
+        "dims_mm": [
+          178.0,
+          120.2,
+          44.0
+        ],
+        "vol_cm3": 271.09,
+        "est_mass_g": 195.2,
+        "triangles": 4722,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/05_operation_omega_escape_game_enfants/stl/B3_NOYAU_BERCEAU_SOCLE_SCIFI.stl"
+      },
+      {
+        "file": "B4_NOYAU_BOUCHON_BAIONNETTE_ARRIERE.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Noyau Bouchon Baionnette Arriere.",
+        "dims_mm": [
+          103.5,
+          103.5,
+          24.0
+        ],
+        "vol_cm3": 93.48,
+        "est_mass_g": 67.3,
+        "triangles": 6440,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/05_operation_omega_escape_game_enfants/stl/B4_NOYAU_BOUCHON_BAIONNETTE_ARRIERE.stl"
+      },
+      {
+        "file": "B5_NOYAU_TRAINEAU_ELECTRONIQUE.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Noyau Traineau Electronique.",
+        "dims_mm": [
+          62.0,
+          133.2,
+          26.0
+        ],
+        "vol_cm3": 43.49,
+        "est_mass_g": 31.3,
+        "triangles": 6516,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/05_operation_omega_escape_game_enfants/stl/B5_NOYAU_TRAINEAU_ELECTRONIQUE.stl"
+      },
+      {
+        "file": "B6_NOYAU_ANNEAUX_PLASMA_CYAN_X2.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Noyau Anneaux Plasma Cyan X2.",
+        "dims_mm": [
+          205.0,
+          95.3,
+          7.0
+        ],
+        "vol_cm3": 15.63,
+        "est_mass_g": 11.3,
+        "triangles": 552,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/05_operation_omega_escape_game_enfants/stl/B6_NOYAU_ANNEAUX_PLASMA_CYAN_X2.stl"
+      },
+      {
+        "file": "C1_CHRONOPACK_CORPS_3_CYLINDRES_ORANGE.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Chronopack Corps 3 Cylindres Orange.",
+        "dims_mm": [
+          132.4,
+          55.0,
+          172.0
+        ],
+        "vol_cm3": 266.45,
+        "est_mass_g": 191.8,
+        "triangles": 5034,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/05_operation_omega_escape_game_enfants/stl/C1_CHRONOPACK_CORPS_3_CYLINDRES_ORANGE.stl"
+      },
+      {
+        "file": "C2_CHRONOPACK_CONSOLE_MINUTEUR_NOIR.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Chronopack Console Minuteur Noir.",
+        "dims_mm": [
+          138.0,
+          120.0,
+          39.5
+        ],
+        "vol_cm3": 156.08,
+        "est_mass_g": 112.4,
+        "triangles": 10176,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/05_operation_omega_escape_game_enfants/stl/C2_CHRONOPACK_CONSOLE_MINUTEUR_NOIR.stl"
+      },
+      {
+        "file": "C3_CHRONOPACK_CAPOT_ARRIERE_SNAP.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Chronopack Capot Arriere Snap.",
+        "dims_mm": [
+          130.0,
+          45.0,
+          17.0
+        ],
+        "vol_cm3": 39.27,
+        "est_mass_g": 28.3,
+        "triangles": 2132,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/05_operation_omega_escape_game_enfants/stl/C3_CHRONOPACK_CAPOT_ARRIERE_SNAP.stl"
+      },
+      {
+        "file": "C4_CHRONOPACK_TRAINEAU_BATTERIE.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Chronopack Traineau Batterie.",
+        "dims_mm": [
+          106.0,
+          148.0,
+          23.0
+        ],
+        "vol_cm3": 63.62,
+        "est_mass_g": 45.8,
+        "triangles": 6544,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/05_operation_omega_escape_game_enfants/stl/C4_CHRONOPACK_TRAINEAU_BATTERIE.stl"
+      },
+      {
+        "file": "C5_CHRONOPACK_SANGLES_TACTIQUES_NOIRES_X2.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Chronopack Sangles Tactiques Noires X2.",
+        "dims_mm": [
+          150.0,
+          109.3,
+          18.0
+        ],
+        "vol_cm3": 22.59,
+        "est_mass_g": 16.3,
+        "triangles": 1600,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/05_operation_omega_escape_game_enfants/stl/C5_CHRONOPACK_SANGLES_TACTIQUES_NOIRES_X2.stl"
+      }
+    ]
+  },
+  {
+    "num": "08",
+    "folder": "08_oyas_poterie_arrosage",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/08_oyas_poterie_arrosage",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/08_oyas_poterie_arrosage/README.md",
+    "title": "Oyas d'Arrosage Terre Cuite — 4 Déclinaisons Goutte (S / M / L / Bivalve)",
+    "category": "Poterie & Céramique 3D",
+    "summary": "Moules et mandrins de façonnage à la plaque pour fabriquer des oyas d'arrosage micro-poreux en terre cuite (formats S, M, L et moule bivalve), accompagnés de l'outillage de calibrage de col et de bouchon.",
+    "filament": "PLA ou PETG",
+    "layer": "0,20 mm",
+    "infill": "20 % Gyroïde",
+    "supports": "0 % support",
+    "hardware": "Terre faïence ou grès chamotté basse température (cuisson ~980–1020 °C pour préserver la porosité d'arrosage).",
+    "blog_articles": [
+      {
+        "title": "Faire un Oyas grâce à l'impression 3D",
+        "url": "https://blog.ravindra-job.fr/iot/poterie-oyas-impression-3d-arrosage/",
+        "status": "EXISTANT_OK"
+      }
+    ],
+    "stl_count": 7,
+    "stls": [
+      {
+        "file": "01S_KIT_MANDRINS_OYA_GOUTTE_S_180ML.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : 01S Kit Mandrins Oya Goutte S 180Ml.",
+        "dims_mm": [
+          183.2,
+          140.8,
+          96.2
+        ],
+        "vol_cm3": 208.11,
+        "est_mass_g": 149.8,
+        "triangles": 10640,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/08_oyas_poterie_arrosage/stl/01S_KIT_MANDRINS_OYA_GOUTTE_S_180ML.stl"
+      },
+      {
+        "file": "02M_BOUCHON_3D_PETG_TPU_UNIVERSEL.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : 02M Bouchon 3D Petg Tpu Universel.",
+        "dims_mm": [
+          49.0,
+          49.0,
+          39.5
+        ],
+        "vol_cm3": 26.31,
+        "est_mass_g": 18.9,
+        "triangles": 3816,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/08_oyas_poterie_arrosage/stl/02M_BOUCHON_3D_PETG_TPU_UNIVERSEL.stl"
+      },
+      {
+        "file": "02M_KIT_MANDRINS_OYA_GOUTTE_M_400ML.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : 02M Kit Mandrins Oya Goutte M 400Ml.",
+        "dims_mm": [
+          174.0,
+          169.0,
+          118.8
+        ],
+        "vol_cm3": 313.49,
+        "est_mass_g": 225.7,
+        "triangles": 6336,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/08_oyas_poterie_arrosage/stl/02M_KIT_MANDRINS_OYA_GOUTTE_M_400ML.stl"
+      },
+      {
+        "file": "02M_OUTILS_FINITION_ET_PRESSE_BOUCHON_M.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : 02M Outils Finition Et Presse Bouchon M.",
+        "dims_mm": [
+          169.0,
+          171.0,
+          32.0
+        ],
+        "vol_cm3": 135.39,
+        "est_mass_g": 97.5,
+        "triangles": 9448,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/08_oyas_poterie_arrosage/stl/02M_OUTILS_FINITION_ET_PRESSE_BOUCHON_M.stl"
+      },
+      {
+        "file": "03L_KIT_MANDRINS_OYA_GOUTTE_L_1000ML.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : 03L Kit Mandrins Oya Goutte L 1000Ml.",
+        "dims_mm": [
+          225.6,
+          107.6,
+          161.8
+        ],
+        "vol_cm3": 393.36,
+        "est_mass_g": 283.2,
+        "triangles": 4848,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/08_oyas_poterie_arrosage/stl/03L_KIT_MANDRINS_OYA_GOUTTE_L_1000ML.stl"
+      },
+      {
+        "file": "03L_SOCLE_COL_ET_BOUCHON_OYA_L.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : 03L Socle Col Et Bouchon Oya L.",
+        "dims_mm": [
+          183.7,
+          131.4,
+          50.0
+        ],
+        "vol_cm3": 307.31,
+        "est_mass_g": 221.3,
+        "triangles": 8212,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/08_oyas_poterie_arrosage/stl/03L_SOCLE_COL_ET_BOUCHON_OYA_L.stl"
+      },
+      {
+        "file": "04B_MOULE_BIVALVE_OYA_GOUTTE_M_2_COQUES.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : 04B Moule Bivalve Oya Goutte M 2 Coques.",
+        "dims_mm": [
+          228.0,
+          188.0,
+          54.5
+        ],
+        "vol_cm3": 1260.34,
+        "est_mass_g": 907.4,
+        "triangles": 9864,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/08_oyas_poterie_arrosage/stl/04B_MOULE_BIVALVE_OYA_GOUTTE_M_2_COQUES.stl"
+      }
+    ]
+  },
+  {
+    "num": "09",
+    "folder": "09_station_meteo_solaire_serre_tipi",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/09_station_meteo_solaire_serre_tipi",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/09_station_meteo_solaire_serre_tipi/README.md",
+    "title": "Station Météo Solaire Dual-Edition (ESP32-C3 + 18650 + Abri Stevenson)",
+    "category": "Jardin, Serre & Autonomie",
+    "summary": "Station météo autonome solaire pour serre et jardin : abri à coupelles ventilées style Stevenson, boîtier étanche pour ESP32-C3 + accu Li-Ion 18650, support orienté de panneau solaire extérieur, capuchons de sondes d'humidité du sol et support capteur Reed de porte.",
+    "filament": "ASA ou PETG blanc (impératif anti-UV et réflexion thermique sur l'abri Stevenson)",
+    "layer": "0,20 mm",
+    "infill": "25 % Gyroïde (4 périmètres)",
+    "supports": "0 % support",
+    "hardware": "ESP32-C3 SuperMini, cellule Li-Ion 18650 + chargeur solaire TP4056/CN3791, panneau solaire 5V–6V, capteur BME280/SHT40, sonde sol capacitive.",
+    "blog_articles": [
+      {
+        "title": "Serre Tipi Parkside : arrosage gravitaire & télémétrie 3D",
+        "url": "https://blog.ravindra-job.fr/iot/projet-serre-connectee-autonome-homelab/",
+        "status": "EXISTANT_OK"
+      },
+      {
+        "title": "Et si on connectait notre serre ?",
+        "url": "https://blog.ravindra-job.fr/iot/souverainete-botanique-serre-antigel-karipoule-eau-pluie-zigbee/",
+        "status": "EXISTANT_OK"
+      },
+      {
+        "title": "Télémétrie Solaire MPPT : ESP8266 & MQTT",
+        "url": "https://blog.ravindra-job.fr/iot/panel-solar-2-mqtt/",
+        "status": "EXISTANT_A_ENRICHIR"
+      }
+    ],
+    "stl_count": 10,
+    "stls": [
+      {
+        "file": "00A_PLATEAU_VERSION_SERRE_LIDL_DEPORTE_KOBRA_S1.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : 00A Plateau Version Serre Lidl Deporte FDM 250×250 mm.",
+        "dims_mm": [
+          244.0,
+          239.5,
+          62.0
+        ],
+        "vol_cm3": 307.15,
+        "est_mass_g": 221.1,
+        "triangles": 23078,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/09_station_meteo_solaire_serre_tipi/stl/00A_PLATEAU_VERSION_SERRE_LIDL_DEPORTE_KOBRA_S1.stl"
+      },
+      {
+        "file": "00B_PLATEAU_VERSION_POTAGER_MONOBLOC_KOBRA_S1.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : 00B Plateau Version Potager Monobloc FDM 250×250 mm.",
+        "dims_mm": [
+          232.0,
+          199.5,
+          80.0
+        ],
+        "vol_cm3": 439.17,
+        "est_mass_g": 316.2,
+        "triangles": 20054,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/09_station_meteo_solaire_serre_tipi/stl/00B_PLATEAU_VERSION_POTAGER_MONOBLOC_KOBRA_S1.stl"
+      },
+      {
+        "file": "01_BOITIER_ELECTRONIQUE_SOLAIRE_TIPI.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Boitier Electronique Solaire Tipi.",
+        "dims_mm": [
+          104.0,
+          89.5,
+          42.0
+        ],
+        "vol_cm3": 96.25,
+        "est_mass_g": 69.3,
+        "triangles": 8336,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/09_station_meteo_solaire_serre_tipi/stl/01_BOITIER_ELECTRONIQUE_SOLAIRE_TIPI.stl"
+      },
+      {
+        "file": "02A_CAPOT_SERRE_LIDL_INTERIEUR_BH1750.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : 02A Capot Serre Lidl Interieur Bh1750.",
+        "dims_mm": [
+          111.6,
+          93.3,
+          16.0
+        ],
+        "vol_cm3": 54.88,
+        "est_mass_g": 39.5,
+        "triangles": 11416,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/09_station_meteo_solaire_serre_tipi/stl/02A_CAPOT_SERRE_LIDL_INTERIEUR_BH1750.stl"
+      },
+      {
+        "file": "02B_TOIT_SOLAIRE_30DEG_POTAGER_MONOBLOC.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : 02B Toit Solaire 30Deg Potager Monobloc.",
+        "dims_mm": [
+          120.0,
+          92.0,
+          80.0
+        ],
+        "vol_cm3": 270.53,
+        "est_mass_g": 194.8,
+        "triangles": 6232,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/09_station_meteo_solaire_serre_tipi/stl/02B_TOIT_SOLAIRE_30DEG_POTAGER_MONOBLOC.stl"
+      },
+      {
+        "file": "03_ABRI_STEVENSON_5_LAMELLES_MONOBLOC.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Abri Stevenson 5 Lamelles Monobloc.",
+        "dims_mm": [
+          59.1,
+          60.2,
+          62.0
+        ],
+        "vol_cm3": 40.45,
+        "est_mass_g": 29.1,
+        "triangles": 7204,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/09_station_meteo_solaire_serre_tipi/stl/03_ABRI_STEVENSON_5_LAMELLES_MONOBLOC.stl"
+      },
+      {
+        "file": "04_FOND_STEVENSON_ET_BERCEAU_SHT40.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Fond Stevenson Et Berceau Sht40.",
+        "dims_mm": [
+          50.0,
+          50.0,
+          31.0
+        ],
+        "vol_cm3": 8.52,
+        "est_mass_g": 6.1,
+        "triangles": 3840,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/09_station_meteo_solaire_serre_tipi/stl/04_FOND_STEVENSON_ET_BERCEAU_SHT40.stl"
+      },
+      {
+        "file": "05_SUPPORT_REED_ET_AIMANT_ZIP_TIPI.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Support Reed Et Aimant Zip Tipi.",
+        "dims_mm": [
+          59.0,
+          14.0,
+          10.0
+        ],
+        "vol_cm3": 4.22,
+        "est_mass_g": 3.0,
+        "triangles": 2832,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/09_station_meteo_solaire_serre_tipi/stl/05_SUPPORT_REED_ET_AIMANT_ZIP_TIPI.stl"
+      },
+      {
+        "file": "06_CAPUCHON_ETANCHE_SONDE_SOL_V2.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Capuchon Etanche Sonde Sol V2.",
+        "dims_mm": [
+          31.4,
+          16.0,
+          32.0
+        ],
+        "vol_cm3": 7.79,
+        "est_mass_g": 5.6,
+        "triangles": 2472,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/09_station_meteo_solaire_serre_tipi/stl/06_CAPUCHON_ETANCHE_SONDE_SOL_V2.stl"
+      },
+      {
+        "file": "07A_SUPPORT_PANNEAU_SOLAIRE_EXTERIEUR_DEPORTE.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : 07A Support Panneau Solaire Exterieur Deporte.",
+        "dims_mm": [
+          236.0,
+          133.5,
+          15.0
+        ],
+        "vol_cm3": 79.14,
+        "est_mass_g": 57.0,
+        "triangles": 8220,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/09_station_meteo_solaire_serre_tipi/stl/07A_SUPPORT_PANNEAU_SOLAIRE_EXTERIEUR_DEPORTE.stl"
+      }
+    ]
+  },
+  {
+    "num": "10",
+    "folder": "10_outils_poterie_mandrins_emporte_pieces",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/10_outils_poterie_mandrins_emporte_pieces",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/10_outils_poterie_mandrins_emporte_pieces/README.md",
+    "title": "Outils de Poterie — Mandrins Anti-Succion, Emporte-Pièces & Guide Biseau Théière",
+    "category": "Poterie & Céramique 3D",
+    "summary": "Outillage spécialisé de céramiste pour le travail à la plaque : mandrins ajourés anti-effet-ventouse, emporte-pièces géométriques (hexagonal 70 mm, pentagonal théière 70 mm), réglettes d'épaisseur et guide de coupe biseautée à 45° pour assemblages à la barbotine.",
+    "filament": "PLA ou PETG",
+    "layer": "0,20 mm",
+    "infill": "25 % Gyroïde",
+    "supports": "0 % support",
+    "hardware": "Fil à couper l'argile, estèque bois/métal, éponge.",
+    "blog_articles": [
+      {
+        "title": "Faire un Oyas grâce à l'impression 3D",
+        "url": "https://blog.ravindra-job.fr/iot/poterie-oyas-impression-3d-arrosage/",
+        "status": "EXISTANT_OK"
+      },
+      {
+        "title": "Outils de poterie 3D paramétriques (OpenSCAD)",
+        "url": "https://blog.ravindra-job.fr/iot/tampon-potier-3d-openscad-prompt-ia/",
+        "status": "EXISTANT_OK"
+      }
+    ],
+    "stl_count": 9,
+    "stls": [
+      {
+        "file": "00_PLATEAU_COMPLET_8_OUTILS_OYAS_THEIERE_KOBRA_S1.stl",
+        "description": "Plateau d'impression groupé 1-clic (calibré 250×250 mm, FDM 250×250 mm) : Plateau Complet 8 Outils Oyas Theiere FDM 250×250 mm.",
+        "dims_mm": [
+          242.8,
+          220.0,
+          150.0
+        ],
+        "vol_cm3": 175.51,
+        "est_mass_g": 126.4,
+        "triangles": 31308,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/10_outils_poterie_mandrins_emporte_pieces/stl/00_PLATEAU_COMPLET_8_OUTILS_OYAS_THEIERE_KOBRA_S1.stl"
+      },
+      {
+        "file": "OUTIL_01_CYLINDRE_150x65.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Outil 01 Cylindre 150X65.",
+        "dims_mm": [
+          65.0,
+          65.0,
+          150.0
+        ],
+        "vol_cm3": 59.33,
+        "est_mass_g": 42.7,
+        "triangles": 768,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/10_outils_poterie_mandrins_emporte_pieces/stl/OUTIL_01_CYLINDRE_150x65.stl"
+      },
+      {
+        "file": "OUTIL_02_CYLINDRE_60x18.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Outil 02 Cylindre 60X18.",
+        "dims_mm": [
+          18.0,
+          18.0,
+          60.0
+        ],
+        "vol_cm3": 4.94,
+        "est_mass_g": 3.6,
+        "triangles": 768,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/10_outils_poterie_mandrins_emporte_pieces/stl/OUTIL_02_CYLINDRE_60x18.stl"
+      },
+      {
+        "file": "OUTIL_03_CONE_OYA_100x70.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Outil 03 Cone Oya 100X70.",
+        "dims_mm": [
+          70.0,
+          70.0,
+          100.0
+        ],
+        "vol_cm3": 24.16,
+        "est_mass_g": 17.4,
+        "triangles": 1312,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/10_outils_poterie_mandrins_emporte_pieces/stl/OUTIL_03_CONE_OYA_100x70.stl"
+      },
+      {
+        "file": "OUTIL_04_DEMI_SPHERE_OYA_70.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Outil 04 Demi Sphere Oya 70.",
+        "dims_mm": [
+          70.0,
+          70.0,
+          34.9
+        ],
+        "vol_cm3": 14.45,
+        "est_mass_g": 10.4,
+        "triangles": 10000,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/10_outils_poterie_mandrins_emporte_pieces/stl/OUTIL_04_DEMI_SPHERE_OYA_70.stl"
+      },
+      {
+        "file": "OUTIL_05_EMPORTE_PIECE_HEXAGONAL_COTE_40MM.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Outil 05 Emporte Piece Hexagonal Cote 40Mm.",
+        "dims_mm": [
+          82.4,
+          94.8,
+          22.0
+        ],
+        "vol_cm3": 17.87,
+        "est_mass_g": 12.9,
+        "triangles": 319680,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/10_outils_poterie_mandrins_emporte_pieces/stl/OUTIL_05_EMPORTE_PIECE_HEXAGONAL_COTE_40MM.stl"
+      },
+      {
+        "file": "OUTIL_06_EMPORTE_PIECE_HEXAGONAL_BOUTON_28MM.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Outil 06 Emporte Piece Hexagonal Bouton 28Mm.",
+        "dims_mm": [
+          37.8,
+          43.4,
+          18.0
+        ],
+        "vol_cm3": 5.23,
+        "est_mass_g": 3.8,
+        "triangles": 262080,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/10_outils_poterie_mandrins_emporte_pieces/stl/OUTIL_06_EMPORTE_PIECE_HEXAGONAL_BOUTON_28MM.stl"
+      },
+      {
+        "file": "OUTIL_07_EMPORTE_PIECE_PENTAGONAL_THEIERE_COTE_45MM.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Outil 07 Emporte Piece Pentagonal Theiere Cote 45Mm.",
+        "dims_mm": [
+          83.8,
+          87.9,
+          22.0
+        ],
+        "vol_cm3": 16.88,
+        "est_mass_g": 12.2,
+        "triangles": 319680,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/10_outils_poterie_mandrins_emporte_pieces/stl/OUTIL_07_EMPORTE_PIECE_PENTAGONAL_THEIERE_COTE_45MM.stl"
+      },
+      {
+        "file": "OUTIL_08_GUIDE_BISEAU_THEIERE_31_7_ET_30_DEG.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Outil 08 Guide Biseau Theiere 31 7 Et 30 Deg.",
+        "dims_mm": [
+          35.9,
+          70.0,
+          20.0
+        ],
+        "vol_cm3": 32.65,
+        "est_mass_g": 23.5,
+        "triangles": 60,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/10_outils_poterie_mandrins_emporte_pieces/stl/OUTIL_08_GUIDE_BISEAU_THEIERE_31_7_ET_30_DEG.stl"
+      }
+    ]
+  },
+  {
+    "num": "11",
+    "folder": "11_moules_modulaires_demontables_poterie",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/11_moules_modulaires_demontables_poterie",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/11_moules_modulaires_demontables_poterie/README.md",
+    "title": "Moules Modulaires Démontables de Poterie (Noyau Étoilé + 8 Pétales)",
+    "category": "Poterie & Céramique 3D",
+    "summary": "Système mécanique ingénieux de moules internes démontables pour former des vases, tasses ou sphères fermées en argile : on retire d'abord le noyau central étoilé par le goulot, ce qui permet aux 8 pétales périphériques de se replier vers l'intérieur et de sortir sans jamais déformer la terre fraîche !",
+    "filament": "PLA ou PETG (surfaces lisses, couture aléatoire ou alignée en creux)",
+    "layer": "0,20 mm (0,16 mm recommandé)",
+    "infill": "20 % Gyroïde (3 périmètres)",
+    "supports": "0 % support",
+    "hardware": "Aucun matériel requis — assemblage 100 % imprimé en 3D par emboîtement mécanique précis.",
+    "blog_articles": [
+      {
+        "title": "📝 Article dédié à rédiger (Moules démontables noyau étoilé & 8 pétales)",
+        "url": null,
+        "status": "A_CREER"
+      },
+      {
+        "title": "Outils de poterie 3D paramétriques (OpenSCAD) (guide parent poterie)",
+        "url": "https://blog.ravindra-job.fr/iot/tampon-potier-3d-openscad-prompt-ia/",
+        "status": "EXISTANT_A_ENRICHIR"
+      }
+    ],
+    "stl_count": 8,
+    "stls": [
+      {
+        "file": "00_COUPON_TEST_GLISSIERE_EN_T_10MIN.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Coupon Test Glissiere En T 10Min.",
+        "dims_mm": [
+          99.6,
+          63.3,
+          12.0
+        ],
+        "vol_cm3": 22.42,
+        "est_mass_g": 16.1,
+        "triangles": 8692,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/11_moules_modulaires_demontables_poterie/stl/00_COUPON_TEST_GLISSIERE_EN_T_10MIN.stl"
+      },
+      {
+        "file": "01A_CLES_ORBE_M_X4.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : 01A Cles Orbe M X4.",
+        "dims_mm": [
+          154.0,
+          154.0,
+          82.0
+        ],
+        "vol_cm3": 95.48,
+        "est_mass_g": 68.7,
+        "triangles": 5612,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/11_moules_modulaires_demontables_poterie/stl/01A_CLES_ORBE_M_X4.stl"
+      },
+      {
+        "file": "01A_NOYAU_ETOILE_UNIVERSEL_M.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : 01A Noyau Etoile Universel M.",
+        "dims_mm": [
+          51.2,
+          51.2,
+          82.0
+        ],
+        "vol_cm3": 95.12,
+        "est_mass_g": 68.5,
+        "triangles": 5408,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/11_moules_modulaires_demontables_poterie/stl/01A_NOYAU_ETOILE_UNIVERSEL_M.stl"
+      },
+      {
+        "file": "01A_PLATEAU_COMPLET_TASSE_ORBE_M_9_PIECES_KOBRA_S1.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : 01A Plateau Complet Tasse Orbe M 9 Pieces FDM 250×250 mm.",
+        "dims_mm": [
+          178.0,
+          178.0,
+          82.0
+        ],
+        "vol_cm3": 434.36,
+        "est_mass_g": 312.7,
+        "triangles": 21580,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/11_moules_modulaires_demontables_poterie/stl/01A_PLATEAU_COMPLET_TASSE_ORBE_M_9_PIECES_KOBRA_S1.stl"
+      },
+      {
+        "file": "01A_QUARTIERS_ORBE_M_X4.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : 01A Quartiers Orbe M X4.",
+        "dims_mm": [
+          135.4,
+          135.4,
+          82.0
+        ],
+        "vol_cm3": 243.75,
+        "est_mass_g": 175.5,
+        "triangles": 10808,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/11_moules_modulaires_demontables_poterie/stl/01A_QUARTIERS_ORBE_M_X4.stl"
+      },
+      {
+        "file": "02B_PLATEAU_COMPLET_EXPRESSO_ORBE_P_9_PIECES_KOBRA_S1.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : 02B Plateau Complet Expresso Orbe P 9 Pieces FDM 250×250 mm.",
+        "dims_mm": [
+          143.0,
+          143.0,
+          64.0
+        ],
+        "vol_cm3": 221.76,
+        "est_mass_g": 159.7,
+        "triangles": 21684,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/11_moules_modulaires_demontables_poterie/stl/02B_PLATEAU_COMPLET_EXPRESSO_ORBE_P_9_PIECES_KOBRA_S1.stl"
+      },
+      {
+        "file": "03C_PLATEAU_PETALES_ALMOFADA_M_8_PIECES_KOBRA_S1.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : 03C Plateau Petales Almofada M 8 Pieces FDM 250×250 mm.",
+        "dims_mm": [
+          175.0,
+          175.0,
+          82.0
+        ],
+        "vol_cm3": 382.28,
+        "est_mass_g": 275.2,
+        "triangles": 13940,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/11_moules_modulaires_demontables_poterie/stl/03C_PLATEAU_PETALES_ALMOFADA_M_8_PIECES_KOBRA_S1.stl"
+      },
+      {
+        "file": "04D_PLATEAU_COMPLET_MUG_TORSADE_RODOPIO_G_9_PIECES_KOBRA_S1.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : 04D Plateau Complet Mug Torsade Rodopio G 9 Pieces FDM 250×250 mm.",
+        "dims_mm": [
+          193.0,
+          193.0,
+          98.0
+        ],
+        "vol_cm3": 613.85,
+        "est_mass_g": 442.0,
+        "triangles": 21828,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/11_moules_modulaires_demontables_poterie/stl/04D_PLATEAU_COMPLET_MUG_TORSADE_RODOPIO_G_9_PIECES_KOBRA_S1.stl"
+      }
+    ]
+  },
+  {
+    "num": "12",
+    "folder": "12_mandrin_autocentrant_spirale_poterie",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/12_mandrin_autocentrant_spirale_poterie",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/12_mandrin_autocentrant_spirale_poterie/README.md",
+    "title": "Mandrin Auto-Centrant 3 Mors (Spirale d'Archimède) + Tournette 360° de Potier",
+    "category": "Poterie & Céramique 3D",
+    "summary": "Mandrin de tournassage auto-centrant inspiré du célèbre Giffin Grip : une couronne à spirale d'Archimède synchronise 3 mors coulissants pour centrer instantanément bols, tasses et vases, accompagné d'une tournette 360° et d'un guide de filet d'émail.",
+    "filament": "PETG ou PLA+ rigide",
+    "layer": "0,20 mm (0,16 mm pour les dents de la spirale d'Archimède)",
+    "infill": "30 % Gyroïde (4 périmètres)",
+    "supports": "0 % support",
+    "hardware": "Billes acier ou roulement 608 selon version de tournette, patins silicone/mousse antidérapants en option sur les mors.",
+    "blog_articles": [
+      {
+        "title": "📝 Article dédié à rédiger (Mandrin auto-centrant 3 mors style Giffin Grip 3D)",
+        "url": null,
+        "status": "A_CREER"
+      },
+      {
+        "title": "Outils de poterie 3D paramétriques (OpenSCAD) (guide parent poterie)",
+        "url": "https://blog.ravindra-job.fr/iot/tampon-potier-3d-openscad-prompt-ia/",
+        "status": "EXISTANT_A_ENRICHIR"
+      }
+    ],
+    "stl_count": 7,
+    "stls": [
+      {
+        "file": "00_COUPON_TEST_SPIRALE_ET_QUEUE_DARONDE_10MIN.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Coupon Test Spirale Et Queue Daronde 10Min.",
+        "dims_mm": [
+          84.0,
+          79.2,
+          16.9
+        ],
+        "vol_cm3": 25.24,
+        "est_mass_g": 18.2,
+        "triangles": 10132,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/12_mandrin_autocentrant_spirale_poterie/stl/00_COUPON_TEST_SPIRALE_ET_QUEUE_DARONDE_10MIN.stl"
+      },
+      {
+        "file": "01_COURONNE_SPIRALE_ARCHIMEDE_216MM.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Couronne Spirale Archimede 216Mm.",
+        "dims_mm": [
+          215.8,
+          215.8,
+          21.6
+        ],
+        "vol_cm3": 303.04,
+        "est_mass_g": 218.2,
+        "triangles": 19032,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/12_mandrin_autocentrant_spirale_poterie/stl/01_COURONNE_SPIRALE_ARCHIMEDE_216MM.stl"
+      },
+      {
+        "file": "02_PLATEAU_SUPERIEUR_3_RAILS_360DEG.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Plateau Superieur 3 Rails 360Deg.",
+        "dims_mm": [
+          215.7,
+          216.0,
+          12.0
+        ],
+        "vol_cm3": 370.45,
+        "est_mass_g": 266.7,
+        "triangles": 15420,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/12_mandrin_autocentrant_spirale_poterie/stl/02_PLATEAU_SUPERIEUR_3_RAILS_360DEG.stl"
+      },
+      {
+        "file": "03_PLATEAU_MORS_ECROU_ET_DOIGTS_BAS_KOBRA_S1.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Plateau Mors Ecrou Et Doigts Bas FDM 250×250 mm.",
+        "dims_mm": [
+          175.0,
+          82.5,
+          33.8
+        ],
+        "vol_cm3": 53.28,
+        "est_mass_g": 38.4,
+        "triangles": 11240,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/12_mandrin_autocentrant_spirale_poterie/stl/03_PLATEAU_MORS_ECROU_ET_DOIGTS_BAS_KOBRA_S1.stl"
+      },
+      {
+        "file": "04_DOIGTS_HAUTS_TASSES_VENTRUES_X3.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Doigts Hauts Tasses Ventrues X3.",
+        "dims_mm": [
+          128.0,
+          19.0,
+          65.8
+        ],
+        "vol_cm3": 46.73,
+        "est_mass_g": 33.6,
+        "triangles": 156,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/12_mandrin_autocentrant_spirale_poterie/stl/04_DOIGTS_HAUTS_TASSES_VENTRUES_X3.stl"
+      },
+      {
+        "file": "05_BASE_TOURNETTE_360_SANS_ROULEMENT.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Base Tournette 360 Sans Roulement.",
+        "dims_mm": [
+          212.0,
+          168.0,
+          33.0
+        ],
+        "vol_cm3": 237.99,
+        "est_mass_g": 171.4,
+        "triangles": 8588,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/12_mandrin_autocentrant_spirale_poterie/stl/05_BASE_TOURNETTE_360_SANS_ROULEMENT.stl"
+      },
+      {
+        "file": "06_GUIDE_DECORS_ET_TOURNASSAGE_REPOSE_MAIN.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Guide Decors Et Tournassage Repose Main.",
+        "dims_mm": [
+          132.2,
+          18.0,
+          8.4
+        ],
+        "vol_cm3": 12.65,
+        "est_mass_g": 9.1,
+        "triangles": 2404,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/12_mandrin_autocentrant_spirale_poterie/stl/06_GUIDE_DECORS_ET_TOURNASSAGE_REPOSE_MAIN.stl"
+      }
+    ]
+  },
+  {
+    "num": "13",
+    "folder": "13_cartes_edc_portefeuille_collection",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/13_cartes_edc_portefeuille_collection",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/13_cartes_edc_portefeuille_collection/README.md",
+    "title": "Collection Ultime : 56 Cartes EDC Portefeuille Format CB (ISO ID-1) + Étui 6 Cartes + 14 Plateaux",
+    "category": "EDC & Cartes Portefeuille",
+    "summary": "Collection complète ultime de 56 cartes outils fonctionnelles au format exact carte bancaire ISO ID-1 (85,6 × 54,0 mm), 1 étui rigide coulissant 6 cartes et 14 plateaux d'impression 1-clic (FDM 250×250 mm 250×250 mm, P1 à P14) : Survie, Pêche, Bivouac, Feu, Peigne/Miroir, Sifflet bitonal, Pilulier, Tournevis Cruci/Torx 1/4″ & 4 mm, Vélo, Homelab RJ45, Radio LoRa SMA, Plieuse SMD, Étui Crochetage — PLUS les 24 nouvelles cartes Pack 3 (P9–P14) : NFC NTAG215, Bouchons USB-C/RJ45, Porte-YubiKey, AirTag CB, Règle pliante 15 cm, Pied à coulisse 60 mm, Spudgers Zigbee, Guide Wago 221, Stand Phone pliable, Pinces sachet, Cale porte hôtel, Ouvre-canette, Niveau à bulle, Cachette billets, Fiche ICE médicale, Blindage RFID, Clés techniques EDF/GRDF, Jauge pneus 1,6/3/4 mm, Porte-clé secours, Fusibles auto, Jauge piles Zigbee, Peigne Reset, Gabarit perçage Ø 5–10 mm et Support lampe aimanté.",
+    "filament": "PETG ou ASA (indispensable pour tenue chaleur poche/voiture ; PETG obligatoire pour charnières souples living-hinge)",
+    "layer": "0,20 mm (0,16 mm pour gravures/dents fines)",
+    "infill": "100 % (cartes fines) / 25 % (étui rigide 6 cartes)",
+    "supports": "0 % support",
+    "hardware": "Compatible embouts hexagonaux 1/4″ (6,35 mm) et 4 mm (Wera/iFixit), tiges ferrocerium Ø 4 mm, lentilles Fresnel format CB, tag NFC NTAG215 Ø 25 mm, Apple AirTag Ø 31,9 mm, mini-fioles niveau Ø 6×15 mm, aimants néodyme Ø 6×2 mm, fusibles auto ATO/Mini.",
+    "blog_articles": [
+      {
+        "title": "Cartes Outils & Survie au Format Portefeuille (Hub)",
+        "url": "https://blog.ravindra-job.fr/edc/cartes-outils-survie-portefeuille-peche-crochetage-stl/",
+        "status": "EXISTANT_OK"
+      },
+      {
+        "title": "Cartes EDC 3D #01 : Pêche, Survie, Feu & Bivouac",
+        "url": "https://blog.ravindra-job.fr/edc/cartes-edc-3d-01-survie-peche-bivouac/",
+        "status": "EXISTANT_OK"
+      },
+      {
+        "title": "Cartes EDC 3D #02 : Peigne, Secours, Hygiène & Quotidien",
+        "url": "https://blog.ravindra-job.fr/edc/cartes-edc-3d-02-secours-hygiene-peigne-quotidien/",
+        "status": "EXISTANT_OK"
+      },
+      {
+        "title": "Cartes EDC 3D #03 : Tournevis Cruci/Torx, Vélo & Atelier",
+        "url": "https://blog.ravindra-job.fr/edc/cartes-edc-3d-03-outillage-tournevis-cruci-torx-velo/",
+        "status": "EXISTANT_OK"
+      },
+      {
+        "title": "Cartes EDC 3D #04 : Homelab RJ45, Radio LoRa, Élec & Étui",
+        "url": "https://blog.ravindra-job.fr/edc/cartes-edc-3d-04-tech-homelab-radio-electronique-crochetage/",
+        "status": "EXISTANT_OK"
+      },
+      {
+        "title": "📝 Articles #05 & #06 à rédiger : les 24 nouvelles cartes P9–P14 (NFC, AirTag, Mesure, Hôtel, ICE, Voiture, Zigbee)",
+        "url": null,
+        "status": "A_CREER"
+      }
+    ],
+    "stl_count": 71,
+    "stls": [
+      {
+        "file": "01_CARTE_BOBINE_PECHE_KEVLAR_PLOMBS.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Carte Bobine Peche Kevlar Plombs.",
+        "dims_mm": [
+          85.6,
+          54.0,
+          2.8
+        ],
+        "vol_cm3": 9.1,
+        "est_mass_g": 10.5,
+        "triangles": 9116,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/01_CARTE_BOBINE_PECHE_KEVLAR_PLOMBS.stl"
+      },
+      {
+        "file": "02_CARTE_BOBINE_PARACORDE_ET_RUBAN_TOILE.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Carte Bobine Paracorde Et Ruban Toile.",
+        "dims_mm": [
+          85.6,
+          54.0,
+          3.2
+        ],
+        "vol_cm3": 11.76,
+        "est_mass_g": 13.5,
+        "triangles": 11908,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/02_CARTE_BOBINE_PARACORDE_ET_RUBAN_TOILE.stl"
+      },
+      {
+        "file": "03_CARTE_SIFFLET_URGENCE_PLAT_110DB.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Carte Sifflet Urgence Plat 110Db.",
+        "dims_mm": [
+          85.6,
+          54.0,
+          3.6
+        ],
+        "vol_cm3": 14.92,
+        "est_mass_g": 17.2,
+        "triangles": 12196,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/03_CARTE_SIFFLET_URGENCE_PLAT_110DB.stl"
+      },
+      {
+        "file": "04_CARTE_BOUSSOLE_SOLAIRE_IGN_REGLE.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Carte Boussole Solaire Ign Regle.",
+        "dims_mm": [
+          85.6,
+          54.0,
+          2.4
+        ],
+        "vol_cm3": 10.77,
+        "est_mass_g": 12.4,
+        "triangles": 17276,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/04_CARTE_BOUSSOLE_SOLAIRE_IGN_REGLE.stl"
+      },
+      {
+        "file": "05_CARTE_MEDICALE_TIRE_TIQUE_ET_PINCE.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Carte Medicale Tire Tique Et Pince.",
+        "dims_mm": [
+          85.6,
+          54.0,
+          2.2
+        ],
+        "vol_cm3": 7.3,
+        "est_mass_g": 8.4,
+        "triangles": 8260,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/05_CARTE_MEDICALE_TIRE_TIQUE_ET_PINCE.stl"
+      },
+      {
+        "file": "06_CARTE_COUTURE_4_FILS_ET_BOUTONS.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Carte Couture 4 Fils Et Boutons.",
+        "dims_mm": [
+          85.6,
+          54.0,
+          2.6
+        ],
+        "vol_cm3": 9.21,
+        "est_mass_g": 10.6,
+        "triangles": 11928,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/06_CARTE_COUTURE_4_FILS_ET_BOUTONS.stl"
+      },
+      {
+        "file": "07_CARTE_PILULIER_4_CASES_COULISSANT.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Carte Pilulier 4 Cases Coulissant.",
+        "dims_mm": [
+          85.6,
+          93.9,
+          3.8
+        ],
+        "vol_cm3": 15.78,
+        "est_mass_g": 18.1,
+        "triangles": 10280,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/07_CARTE_PILULIER_4_CASES_COULISSANT.stl"
+      },
+      {
+        "file": "08_CARTE_COFFRE_SD_MICROSD_SIM_PIN.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Carte Coffre Sd Microsd Sim Pin.",
+        "dims_mm": [
+          85.6,
+          54.0,
+          3.2
+        ],
+        "vol_cm3": 11.24,
+        "est_mass_g": 12.9,
+        "triangles": 7476,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/08_CARTE_COFFRE_SD_MICROSD_SIM_PIN.stl"
+      },
+      {
+        "file": "09_CARTE_ENROULEUR_USB_ET_SUPPORT_TEL.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Carte Enrouleur Usb Et Support Tel.",
+        "dims_mm": [
+          85.6,
+          54.0,
+          3.0
+        ],
+        "vol_cm3": 10.06,
+        "est_mass_g": 11.6,
+        "triangles": 6600,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/09_CARTE_ENROULEUR_USB_ET_SUPPORT_TEL.stl"
+      },
+      {
+        "file": "10_CARTE_PORTE_EMBOUTS_4MM_TOURNEVIS.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Carte Porte Embouts 4Mm Tournevis.",
+        "dims_mm": [
+          85.6,
+          54.0,
+          4.6
+        ],
+        "vol_cm3": 17.93,
+        "est_mass_g": 12.9,
+        "triangles": 9000,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/10_CARTE_PORTE_EMBOUTS_4MM_TOURNEVIS.stl"
+      },
+      {
+        "file": "11_CARTE_JAUGE_VIS_M2_M10_ECROUS_REGLE.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Carte Jauge Vis M2 M10 Ecrous Regle.",
+        "dims_mm": [
+          85.6,
+          54.0,
+          2.6
+        ],
+        "vol_cm3": 10.73,
+        "est_mass_g": 12.3,
+        "triangles": 16312,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/11_CARTE_JAUGE_VIS_M2_M10_ECROUS_REGLE.stl"
+      },
+      {
+        "file": "12_CARTE_JAUGE_RAYONS_CONGES_CAO.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Carte Jauge Rayons Conges Cao.",
+        "dims_mm": [
+          85.6,
+          54.0,
+          2.4
+        ],
+        "vol_cm3": 10.02,
+        "est_mass_g": 11.5,
+        "triangles": 14264,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/12_CARTE_JAUGE_RAYONS_CONGES_CAO.stl"
+      },
+      {
+        "file": "13_CARTE_EQUERRE_45_90_PEIGNE_5MM.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Carte Equerre 45 90 Peigne 5Mm.",
+        "dims_mm": [
+          85.6,
+          54.0,
+          2.8
+        ],
+        "vol_cm3": 9.75,
+        "est_mass_g": 11.2,
+        "triangles": 16472,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/13_CARTE_EQUERRE_45_90_PEIGNE_5MM.stl"
+      },
+      {
+        "file": "14_CARTE_JETON_CADDIE_DECAPSULEUR_PINCE.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Carte Jeton Caddie Decapsuleur Pince.",
+        "dims_mm": [
+          85.6,
+          54.0,
+          2.4
+        ],
+        "vol_cm3": 8.95,
+        "est_mass_g": 10.3,
+        "triangles": 8284,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/14_CARTE_JETON_CADDIE_DECAPSULEUR_PINCE.stl"
+      },
+      {
+        "file": "15_CARTE_VOYAGE_3_CACHES_WEBCAM_PEIGNE.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Carte Voyage 3 Caches Webcam Peigne.",
+        "dims_mm": [
+          85.6,
+          54.0,
+          2.4
+        ],
+        "vol_cm3": 9.31,
+        "est_mass_g": 10.7,
+        "triangles": 11980,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/15_CARTE_VOYAGE_3_CACHES_WEBCAM_PEIGNE.stl"
+      },
+      {
+        "file": "16_CARTE_FEU_FERRO_4MM_ET_PORTE_LAME.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Carte Feu Ferro 4Mm Et Porte Lame.",
+        "dims_mm": [
+          85.6,
+          90.9,
+          3.6
+        ],
+        "vol_cm3": 14.22,
+        "est_mass_g": 16.4,
+        "triangles": 11376,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/16_CARTE_FEU_FERRO_4MM_ET_PORTE_LAME.stl"
+      },
+      {
+        "file": "17_ETUI_RIGIDE_6_CARTES_EDC_POCHE.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Etui Rigide 6 Cartes Edc Poche.",
+        "dims_mm": [
+          72.7,
+          22.4,
+          89.9
+        ],
+        "vol_cm3": 32.79,
+        "est_mass_g": 23.6,
+        "triangles": 5236,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/17_ETUI_RIGIDE_6_CARTES_EDC_POCHE.stl"
+      },
+      {
+        "file": "18_CARTE_PECHE_FLOTTEURS_DEGORGEOIR_PLIOIRS.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Carte Peche Flotteurs Degorgeoir Plioirs.",
+        "dims_mm": [
+          85.6,
+          54.0,
+          3.2
+        ],
+        "vol_cm3": 10.73,
+        "est_mass_g": 12.3,
+        "triangles": 7880,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/18_CARTE_PECHE_FLOTTEURS_DEGORGEOIR_PLIOIRS.stl"
+      },
+      {
+        "file": "19_CARTE_PECHE_COFFRE_HAMECONS_NOEUDS_REGLE.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Carte Peche Coffre Hamecons Noeuds Regle.",
+        "dims_mm": [
+          85.6,
+          54.0,
+          3.4
+        ],
+        "vol_cm3": 11.69,
+        "est_mass_g": 13.4,
+        "triangles": 11936,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/19_CARTE_PECHE_COFFRE_HAMECONS_NOEUDS_REGLE.stl"
+      },
+      {
+        "file": "20_CARTE_BIVOUAC_4_TENDEURS_TARP_ET_EPISSOIRS.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Carte Bivouac 4 Tendeurs Tarp Et Epissoirs.",
+        "dims_mm": [
+          85.6,
+          54.0,
+          3.0
+        ],
+        "vol_cm3": 9.66,
+        "est_mass_g": 11.1,
+        "triangles": 9360,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/20_CARTE_BIVOUAC_4_TENDEURS_TARP_ET_EPISSOIRS.stl"
+      },
+      {
+        "file": "21_CARTE_FEU_CADRE_LOUPE_FRESNEL_ET_AMADOU.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Carte Feu Cadre Loupe Fresnel Et Amadou.",
+        "dims_mm": [
+          85.6,
+          54.0,
+          3.0
+        ],
+        "vol_cm3": 5.59,
+        "est_mass_g": 6.4,
+        "triangles": 7900,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/21_CARTE_FEU_CADRE_LOUPE_FRESNEL_ET_AMADOU.stl"
+      },
+      {
+        "file": "22_CARTE_PEIGNE_CHEVEUX_BARBE_ET_MIROIR.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Carte Peigne Cheveux Barbe Et Miroir.",
+        "dims_mm": [
+          85.6,
+          54.0,
+          3.0
+        ],
+        "vol_cm3": 10.72,
+        "est_mass_g": 12.3,
+        "triangles": 11080,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/22_CARTE_PEIGNE_CHEVEUX_BARBE_ET_MIROIR.stl"
+      },
+      {
+        "file": "23_CARTE_HYGIENE_POUSSOIR_GRATTOIR_CURE_DENTS.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Carte Hygiene Poussoir Grattoir Cure Dents.",
+        "dims_mm": [
+          84.2,
+          54.0,
+          3.2
+        ],
+        "vol_cm3": 11.12,
+        "est_mass_g": 12.8,
+        "triangles": 7528,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/23_CARTE_HYGIENE_POUSSOIR_GRATTOIR_CURE_DENTS.stl"
+      },
+      {
+        "file": "24_CARTE_REPARATION_LUNETTES_MICRO_VIS_EMBOUTS.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Carte Reparation Lunettes Micro Vis Embouts.",
+        "dims_mm": [
+          85.6,
+          54.0,
+          4.6
+        ],
+        "vol_cm3": 18.61,
+        "est_mass_g": 13.4,
+        "triangles": 8660,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/24_CARTE_REPARATION_LUNETTES_MICRO_VIS_EMBOUTS.stl"
+      },
+      {
+        "file": "25_CARTE_SIGNALISATION_SIFFLET_BITONAL_IGN_MIROIR.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Carte Signalisation Sifflet Bitonal Ign Miroir.",
+        "dims_mm": [
+          85.6,
+          54.0,
+          4.4
+        ],
+        "vol_cm3": 18.48,
+        "est_mass_g": 13.3,
+        "triangles": 10828,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/25_CARTE_SIGNALISATION_SIFFLET_BITONAL_IGN_MIROIR.stl"
+      },
+      {
+        "file": "26_CARTE_TOURNEVIS_1_4_CRUCI_TORX_FORT_COUPLE.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Carte Tournevis 1 4 Cruci Torx Fort Couple.",
+        "dims_mm": [
+          85.6,
+          54.0,
+          7.4
+        ],
+        "vol_cm3": 28.08,
+        "est_mass_g": 20.2,
+        "triangles": 10344,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/26_CARTE_TOURNEVIS_1_4_CRUCI_TORX_FORT_COUPLE.stl"
+      },
+      {
+        "file": "27_CARTE_TOURNEVIS_PRECISION_8_EMBOUTS_TORX_4MM.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Carte Tournevis Precision 8 Embouts Torx 4Mm.",
+        "dims_mm": [
+          85.6,
+          54.0,
+          5.2
+        ],
+        "vol_cm3": 18.97,
+        "est_mass_g": 13.7,
+        "triangles": 7192,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/27_CARTE_TOURNEVIS_PRECISION_8_EMBOUTS_TORX_4MM.stl"
+      },
+      {
+        "file": "28_CARTE_VELO_DEMONTE_PNEU_ALLEN_ET_PRESTA.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Carte Velo Demonte Pneu Allen Et Presta.",
+        "dims_mm": [
+          85.6,
+          53.5,
+          3.8
+        ],
+        "vol_cm3": 15.32,
+        "est_mass_g": 17.6,
+        "triangles": 8992,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/28_CARTE_VELO_DEMONTE_PNEU_ALLEN_ET_PRESTA.stl"
+      },
+      {
+        "file": "29_CARTE_DEPANNAGE_RILSANS_SCOTCH_JAUGE_AWG.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Carte Depannage Rilsans Scotch Jauge Awg.",
+        "dims_mm": [
+          85.6,
+          54.0,
+          3.0
+        ],
+        "vol_cm3": 10.59,
+        "est_mass_g": 12.2,
+        "triangles": 11416,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/29_CARTE_DEPANNAGE_RILSANS_SCOTCH_JAUGE_AWG.stl"
+      },
+      {
+        "file": "30_CARTE_HOMELAB_PEIGNE_RJ45_ET_DEBLOQUE_CLIP.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Carte Homelab Peigne Rj45 Et Debloque Clip.",
+        "dims_mm": [
+          85.6,
+          54.0,
+          2.8
+        ],
+        "vol_cm3": 11.4,
+        "est_mass_g": 13.1,
+        "triangles": 17484,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/30_CARTE_HOMELAB_PEIGNE_RJ45_ET_DEBLOQUE_CLIP.stl"
+      },
+      {
+        "file": "31_CARTE_RADIO_ANTENNE_433_868_CLE_SMA_MORSE.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Carte Radio Antenne 433 868 Cle Sma Morse.",
+        "dims_mm": [
+          85.6,
+          54.0,
+          3.2
+        ],
+        "vol_cm3": 12.4,
+        "est_mass_g": 14.3,
+        "triangles": 19300,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/31_CARTE_RADIO_ANTENNE_433_868_CLE_SMA_MORSE.stl"
+      },
+      {
+        "file": "32_CARTE_ELECTRONIQUE_PLIEUSE_RESISTANCES_SMD.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Carte Electronique Plieuse Resistances Smd.",
+        "dims_mm": [
+          85.6,
+          54.0,
+          2.8
+        ],
+        "vol_cm3": 11.13,
+        "est_mass_g": 12.8,
+        "triangles": 20100,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/32_CARTE_ELECTRONIQUE_PLIEUSE_RESISTANCES_SMD.stl"
+      },
+      {
+        "file": "33_CARTE_ETUI_CROCHETAGE_PICKS_ACIER_TENSEURS.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Carte Etui Crochetage Picks Acier Tenseurs.",
+        "dims_mm": [
+          85.6,
+          54.0,
+          3.2
+        ],
+        "vol_cm3": 9.81,
+        "est_mass_g": 11.3,
+        "triangles": 10568,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/33_CARTE_ETUI_CROCHETAGE_PICKS_ACIER_TENSEURS.stl"
+      },
+      {
+        "file": "34_CARTE_NFC_QR_WIFI_VCARD_NTAG215.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Carte Nfc Qr Wifi Vcard Ntag215.",
+        "dims_mm": [
+          85.6,
+          54.0,
+          2.4
+        ],
+        "vol_cm3": 10.32,
+        "est_mass_g": 11.9,
+        "triangles": 5740,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/34_CARTE_NFC_QR_WIFI_VCARD_NTAG215.stl"
+      },
+      {
+        "file": "35_CARTE_BOUCHONS_ANTI_POUSSIERE_USBC_USBA_RJ45.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Carte Bouchons Anti Poussiere Usbc Usba Rj45.",
+        "dims_mm": [
+          85.6,
+          54.0,
+          3.2
+        ],
+        "vol_cm3": 8.04,
+        "est_mass_g": 9.2,
+        "triangles": 6048,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/35_CARTE_BOUCHONS_ANTI_POUSSIERE_USBC_USBA_RJ45.stl"
+      },
+      {
+        "file": "36_CARTE_PORTE_YUBIKEY_ET_CLE_USB_VENTOY.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Carte Porte Yubikey Et Cle Usb Ventoy.",
+        "dims_mm": [
+          85.6,
+          54.0,
+          4.0
+        ],
+        "vol_cm3": 13.19,
+        "est_mass_g": 15.2,
+        "triangles": 7340,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/36_CARTE_PORTE_YUBIKEY_ET_CLE_USB_VENTOY.stl"
+      },
+      {
+        "file": "37_CARTE_SUPPORT_AIRTAG_SMARTTAG_FORMAT_CB.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Carte Support Airtag Smarttag Format Cb.",
+        "dims_mm": [
+          85.6,
+          54.0,
+          4.2
+        ],
+        "vol_cm3": 16.0,
+        "est_mass_g": 18.4,
+        "triangles": 4300,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/37_CARTE_SUPPORT_AIRTAG_SMARTTAG_FORMAT_CB.stl"
+      },
+      {
+        "file": "38_CARTE_REGLE_PLIANTE_15CM_CHARNIERE_SOUPLE.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Carte Regle Pliante 15Cm Charniere Souple.",
+        "dims_mm": [
+          85.6,
+          52.0,
+          2.4
+        ],
+        "vol_cm3": 9.26,
+        "est_mass_g": 10.6,
+        "triangles": 9032,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/38_CARTE_REGLE_PLIANTE_15CM_CHARNIERE_SOUPLE.stl"
+      },
+      {
+        "file": "39_CARTE_PIED_A_COULISSE_MINI_60MM_2_PIECES.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Carte Pied A Coulisse Mini 60Mm 2 Pieces.",
+        "dims_mm": [
+          84.0,
+          50.0,
+          2.8
+        ],
+        "vol_cm3": 5.97,
+        "est_mass_g": 6.9,
+        "triangles": 5334,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/39_CARTE_PIED_A_COULISSE_MINI_60MM_2_PIECES.stl"
+      },
+      {
+        "file": "40_CARTE_SPUDGERS_2X_LEVIERS_ELECTRONIQUE_ZIGBEE.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Carte Spudgers 2X Leviers Electronique Zigbee.",
+        "dims_mm": [
+          85.6,
+          54.0,
+          2.6
+        ],
+        "vol_cm3": 6.42,
+        "est_mass_g": 7.4,
+        "triangles": 2954,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/40_CARTE_SPUDGERS_2X_LEVIERS_ELECTRONIQUE_ZIGBEE.stl"
+      },
+      {
+        "file": "41_CARTE_GUIDE_DENUDAGE_WAGO_221_ET_JAUGE_FILS.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Carte Guide Denudage Wago 221 Et Jauge Fils.",
+        "dims_mm": [
+          85.6,
+          54.0,
+          2.8
+        ],
+        "vol_cm3": 12.26,
+        "est_mass_g": 14.1,
+        "triangles": 13360,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/41_CARTE_GUIDE_DENUDAGE_WAGO_221_ET_JAUGE_FILS.stl"
+      },
+      {
+        "file": "42_CARTE_SUPPORT_SMARTPHONE_PLIABLE_LIVING_HINGE.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Carte Support Smartphone Pliable Living Hinge.",
+        "dims_mm": [
+          85.6,
+          54.0,
+          2.6
+        ],
+        "vol_cm3": 10.57,
+        "est_mass_g": 12.2,
+        "triangles": 3600,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/42_CARTE_SUPPORT_SMARTPHONE_PLIABLE_LIVING_HINGE.stl"
+      },
+      {
+        "file": "43_CARTE_2X_MINI_PINCES_FERME_SACHET_RESSORT.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Carte 2X Mini Pinces Ferme Sachet Ressort.",
+        "dims_mm": [
+          85.6,
+          54.0,
+          3.0
+        ],
+        "vol_cm3": 8.89,
+        "est_mass_g": 10.2,
+        "triangles": 2280,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/43_CARTE_2X_MINI_PINCES_FERME_SACHET_RESSORT.stl"
+      },
+      {
+        "file": "44_CARTE_BLOQUE_PORTE_CALE_SECURITE_HOTEL_2P.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Carte Bloque Porte Cale Securite Hotel 2P.",
+        "dims_mm": [
+          82.0,
+          52.0,
+          3.2
+        ],
+        "vol_cm3": 6.27,
+        "est_mass_g": 7.2,
+        "triangles": 1596,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/44_CARTE_BLOQUE_PORTE_CALE_SECURITE_HOTEL_2P.stl"
+      },
+      {
+        "file": "45_CARTE_OUVRE_CANETTE_ET_COUVERCLE_ANTI_GUEPES.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Carte Ouvre Canette Et Couvercle Anti Guepes.",
+        "dims_mm": [
+          85.6,
+          54.0,
+          2.8
+        ],
+        "vol_cm3": 12.28,
+        "est_mass_g": 14.1,
+        "triangles": 8096,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/45_CARTE_OUVRE_CANETTE_ET_COUVERCLE_ANTI_GUEPES.stl"
+      },
+      {
+        "file": "46_CARTE_NIVEAU_A_BULLE_MINI_FIOLE_6X15MM.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Carte Niveau A Bulle Mini Fiole 6X15Mm.",
+        "dims_mm": [
+          85.6,
+          54.0,
+          6.6
+        ],
+        "vol_cm3": 28.51,
+        "est_mass_g": 20.5,
+        "triangles": 7412,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/46_CARTE_NIVEAU_A_BULLE_MINI_FIOLE_6X15MM.stl"
+      },
+      {
+        "file": "47_CARTE_ORGANISEUR_BILLETS_ET_COMPARTIMENT_SECRET.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Carte Organiseur Billets Et Compartiment Secret.",
+        "dims_mm": [
+          85.6,
+          54.0,
+          4.0
+        ],
+        "vol_cm3": 14.77,
+        "est_mass_g": 17.0,
+        "triangles": 7728,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/47_CARTE_ORGANISEUR_BILLETS_ET_COMPARTIMENT_SECRET.stl"
+      },
+      {
+        "file": "48_CARTE_FICHE_ICE_MEDICALE_URGENCES_15_18_112.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Carte Fiche Ice Medicale Urgences 15 18 112.",
+        "dims_mm": [
+          85.6,
+          54.0,
+          2.2
+        ],
+        "vol_cm3": 7.77,
+        "est_mass_g": 8.9,
+        "triangles": 14172,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/48_CARTE_FICHE_ICE_MEDICALE_URGENCES_15_18_112.stl"
+      },
+      {
+        "file": "49_CARTE_PROTECTION_RFID_SANDWICH_PAUSE_LAYER.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Carte Protection Rfid Sandwich Pause Layer.",
+        "dims_mm": [
+          85.6,
+          54.0,
+          1.8
+        ],
+        "vol_cm3": 6.53,
+        "est_mass_g": 7.5,
+        "triangles": 7608,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/49_CARTE_PROTECTION_RFID_SANDWICH_PAUSE_LAYER.stl"
+      },
+      {
+        "file": "50_CARTE_CLES_TECHNIQUES_SECOURS_TRIANGLE_CARRE.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Carte Cles Techniques Secours Triangle Carre.",
+        "dims_mm": [
+          85.6,
+          54.0,
+          3.6
+        ],
+        "vol_cm3": 15.96,
+        "est_mass_g": 18.4,
+        "triangles": 5760,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/50_CARTE_CLES_TECHNIQUES_SECOURS_TRIANGLE_CARRE.stl"
+      },
+      {
+        "file": "51_CARTE_JAUGE_PROFONDEUR_PNEUS_1_6_3_4MM.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Carte Jauge Profondeur Pneus 1 6 3 4Mm.",
+        "dims_mm": [
+          85.6,
+          54.0,
+          2.6
+        ],
+        "vol_cm3": 10.59,
+        "est_mass_g": 12.2,
+        "triangles": 8724,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/51_CARTE_JAUGE_PROFONDEUR_PNEUS_1_6_3_4MM.stl"
+      },
+      {
+        "file": "52_CARTE_PORTE_CLE_MECANIQUE_SECOURS_VOITURE.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Carte Porte Cle Mecanique Secours Voiture.",
+        "dims_mm": [
+          85.6,
+          54.0,
+          3.2
+        ],
+        "vol_cm3": 10.91,
+        "est_mass_g": 12.5,
+        "triangles": 6292,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/52_CARTE_PORTE_CLE_MECANIQUE_SECOURS_VOITURE.stl"
+      },
+      {
+        "file": "53_CARTE_PORTE_FUSIBLES_AUTO_MINI_ATO_ET_PINCE.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Carte Porte Fusibles Auto Mini Ato Et Pince.",
+        "dims_mm": [
+          85.6,
+          54.0,
+          4.2
+        ],
+        "vol_cm3": 16.55,
+        "est_mass_g": 19.0,
+        "triangles": 4212,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/53_CARTE_PORTE_FUSIBLES_AUTO_MINI_ATO_ET_PINCE.stl"
+      },
+      {
+        "file": "54_CARTE_JAUGE_PILES_BOUTON_ZIGBEE_CR2032_EXTRACT.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Carte Jauge Piles Bouton Zigbee Cr2032 Extract.",
+        "dims_mm": [
+          85.6,
+          54.0,
+          3.2
+        ],
+        "vol_cm3": 11.11,
+        "est_mass_g": 12.8,
+        "triangles": 8012,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/54_CARTE_JAUGE_PILES_BOUTON_ZIGBEE_CR2032_EXTRACT.stl"
+      },
+      {
+        "file": "55_CARTE_PEIGNE_RESET_ROUTEUR_CAPTEURS_TROMBONE.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Carte Peigne Reset Routeur Capteurs Trombone.",
+        "dims_mm": [
+          85.1,
+          54.0,
+          2.6
+        ],
+        "vol_cm3": 9.49,
+        "est_mass_g": 10.9,
+        "triangles": 7796,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/55_CARTE_PEIGNE_RESET_ROUTEUR_CAPTEURS_TROMBONE.stl"
+      },
+      {
+        "file": "56_CARTE_GABARIT_PERCAGE_CHEVILLES_5_6_8_10MM.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Carte Gabarit Percage Chevilles 5 6 8 10Mm.",
+        "dims_mm": [
+          85.6,
+          54.0,
+          3.2
+        ],
+        "vol_cm3": 14.1,
+        "est_mass_g": 16.2,
+        "triangles": 9196,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/56_CARTE_GABARIT_PERCAGE_CHEVILLES_5_6_8_10MM.stl"
+      },
+      {
+        "file": "57_CARTE_SUPPORT_AIMANTE_LAMPE_EDC_ROVYVON_A8.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Carte Support Aimante Lampe Edc Rovyvon A8.",
+        "dims_mm": [
+          85.6,
+          54.0,
+          4.2
+        ],
+        "vol_cm3": 17.6,
+        "est_mass_g": 20.2,
+        "triangles": 8372,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/57_CARTE_SUPPORT_AIMANTE_LAMPE_EDC_ROVYVON_A8.stl"
+      },
+      {
+        "file": "P10_PLATEAU_4_CARTES_MESURE_WAGO_SPUDGER_KOBRA_S1.stl",
+        "description": "Plateau d'impression groupé 1-clic (calibré 250×250 mm, FDM 250×250 mm) : Plateau 4 Cartes Mesure Wago Spudger FDM 250×250 mm.",
+        "dims_mm": [
+          178.6,
+          114.0,
+          2.8
+        ],
+        "vol_cm3": 33.91,
+        "est_mass_g": 39.0,
+        "triangles": 30680,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/P10_PLATEAU_4_CARTES_MESURE_WAGO_SPUDGER_KOBRA_S1.stl"
+      },
+      {
+        "file": "P11_PLATEAU_4_CARTES_VOYAGE_HOTEL_PRATIQUE_KOBRA_S1.stl",
+        "description": "Plateau d'impression groupé 1-clic (calibré 250×250 mm, FDM 250×250 mm) : Plateau 4 Cartes Voyage Hotel Pratique FDM 250×250 mm.",
+        "dims_mm": [
+          178.6,
+          115.0,
+          3.2
+        ],
+        "vol_cm3": 38.01,
+        "est_mass_g": 43.7,
+        "triangles": 15572,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/P11_PLATEAU_4_CARTES_VOYAGE_HOTEL_PRATIQUE_KOBRA_S1.stl"
+      },
+      {
+        "file": "P12_PLATEAU_4_CARTES_SECOURS_ICE_NIVEAU_RFID_KOBRA_S1.stl",
+        "description": "Plateau d'impression groupé 1-clic (calibré 250×250 mm, FDM 250×250 mm) : Plateau 4 Cartes Secours Ice Niveau Rfid FDM 250×250 mm.",
+        "dims_mm": [
+          178.6,
+          115.0,
+          6.6
+        ],
+        "vol_cm3": 57.59,
+        "est_mass_g": 41.5,
+        "triangles": 36920,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/P12_PLATEAU_4_CARTES_SECOURS_ICE_NIVEAU_RFID_KOBRA_S1.stl"
+      },
+      {
+        "file": "P13_PLATEAU_4_CARTES_VOITURE_CLES_FUSIBLES_KOBRA_S1.stl",
+        "description": "Plateau d'impression groupé 1-clic (calibré 250×250 mm, FDM 250×250 mm) : Plateau 4 Cartes Voiture Cles Fusibles FDM 250×250 mm.",
+        "dims_mm": [
+          178.6,
+          115.0,
+          4.2
+        ],
+        "vol_cm3": 54.01,
+        "est_mass_g": 62.1,
+        "triangles": 24988,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/P13_PLATEAU_4_CARTES_VOITURE_CLES_FUSIBLES_KOBRA_S1.stl"
+      },
+      {
+        "file": "P14_PLATEAU_4_CARTES_ZIGBEE_PERCAGE_LAMPE_KOBRA_S1.stl",
+        "description": "Plateau d'impression groupé 1-clic (calibré 250×250 mm, FDM 250×250 mm) : Plateau 4 Cartes Zigbee Percage Lampe FDM 250×250 mm.",
+        "dims_mm": [
+          178.6,
+          115.0,
+          4.2
+        ],
+        "vol_cm3": 52.3,
+        "est_mass_g": 60.1,
+        "triangles": 33376,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/P14_PLATEAU_4_CARTES_ZIGBEE_PERCAGE_LAMPE_KOBRA_S1.stl"
+      },
+      {
+        "file": "P1_PLATEAU_4_CARTES_SURVIE_PECHE_KOBRA_S1.stl",
+        "description": "Plateau d'impression groupé 1-clic (calibré 250×250 mm, FDM 250×250 mm) : Plateau 4 Cartes Survie Peche FDM 250×250 mm.",
+        "dims_mm": [
+          181.6,
+          122.0,
+          3.6
+        ],
+        "vol_cm3": 46.81,
+        "est_mass_g": 53.8,
+        "triangles": 31300,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/P1_PLATEAU_4_CARTES_SURVIE_PECHE_KOBRA_S1.stl"
+      },
+      {
+        "file": "P2_PLATEAU_4_CARTES_SECOURS_TECH_KOBRA_S1.stl",
+        "description": "Plateau d'impression groupé 1-clic (calibré 250×250 mm, FDM 250×250 mm) : Plateau 4 Cartes Secours Tech FDM 250×250 mm.",
+        "dims_mm": [
+          181.6,
+          161.9,
+          3.8
+        ],
+        "vol_cm3": 43.58,
+        "est_mass_g": 50.1,
+        "triangles": 25224,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/P2_PLATEAU_4_CARTES_SECOURS_TECH_KOBRA_S1.stl"
+      },
+      {
+        "file": "P3_PLATEAU_4_CARTES_TECH_ATELIER_KOBRA_S1.stl",
+        "description": "Plateau d'impression groupé 1-clic (calibré 250×250 mm, FDM 250×250 mm) : Plateau 4 Cartes Tech Atelier FDM 250×250 mm.",
+        "dims_mm": [
+          181.6,
+          122.0,
+          4.6
+        ],
+        "vol_cm3": 48.79,
+        "est_mass_g": 35.1,
+        "triangles": 31708,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/P3_PLATEAU_4_CARTES_TECH_ATELIER_KOBRA_S1.stl"
+      },
+      {
+        "file": "P4_PLATEAU_4_CARTES_ATELIER_QUOTIDIEN_KOBRA_S1.stl",
+        "description": "Plateau d'impression groupé 1-clic (calibré 250×250 mm, FDM 250×250 mm) : Plateau 4 Cartes Atelier Quotidien FDM 250×250 mm.",
+        "dims_mm": [
+          181.6,
+          158.9,
+          3.6
+        ],
+        "vol_cm3": 42.42,
+        "est_mass_g": 48.8,
+        "triangles": 28248,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/P4_PLATEAU_4_CARTES_ATELIER_QUOTIDIEN_KOBRA_S1.stl"
+      },
+      {
+        "file": "P5_PLATEAU_4_CARTES_PECHE_BIVOUAC_FEU_KOBRA_S1.stl",
+        "description": "Plateau d'impression groupé 1-clic (calibré 250×250 mm, FDM 250×250 mm) : Plateau 4 Cartes Peche Bivouac Feu FDM 250×250 mm.",
+        "dims_mm": [
+          179.6,
+          116.0,
+          3.4
+        ],
+        "vol_cm3": 37.79,
+        "est_mass_g": 43.5,
+        "triangles": 24048,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/P5_PLATEAU_4_CARTES_PECHE_BIVOUAC_FEU_KOBRA_S1.stl"
+      },
+      {
+        "file": "P6_PLATEAU_4_CARTES_PEIGNE_HYGIENE_SECOURS_KOBRA_S1.stl",
+        "description": "Plateau d'impression groupé 1-clic (calibré 250×250 mm, FDM 250×250 mm) : Plateau 4 Cartes Peigne Hygiene Secours FDM 250×250 mm.",
+        "dims_mm": [
+          179.6,
+          116.0,
+          4.6
+        ],
+        "vol_cm3": 58.98,
+        "est_mass_g": 42.5,
+        "triangles": 25376,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/P6_PLATEAU_4_CARTES_PEIGNE_HYGIENE_SECOURS_KOBRA_S1.stl"
+      },
+      {
+        "file": "P7_PLATEAU_4_CARTES_TOURNEVIS_TORX_VELO_KOBRA_S1.stl",
+        "description": "Plateau d'impression groupé 1-clic (calibré 250×250 mm, FDM 250×250 mm) : Plateau 4 Cartes Tournevis Torx Velo FDM 250×250 mm.",
+        "dims_mm": [
+          179.6,
+          116.0,
+          7.4
+        ],
+        "vol_cm3": 73.07,
+        "est_mass_g": 52.6,
+        "triangles": 23648,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/P7_PLATEAU_4_CARTES_TOURNEVIS_TORX_VELO_KOBRA_S1.stl"
+      },
+      {
+        "file": "P8_PLATEAU_4_CARTES_HOMELAB_RADIO_ELEC_LOCK_KOBRA_S1.stl",
+        "description": "Plateau d'impression groupé 1-clic (calibré 250×250 mm, FDM 250×250 mm) : Plateau 4 Cartes Homelab Radio Elec Lock FDM 250×250 mm.",
+        "dims_mm": [
+          179.6,
+          116.0,
+          3.2
+        ],
+        "vol_cm3": 45.02,
+        "est_mass_g": 51.8,
+        "triangles": 45764,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/P8_PLATEAU_4_CARTES_HOMELAB_RADIO_ELEC_LOCK_KOBRA_S1.stl"
+      },
+      {
+        "file": "P9_PLATEAU_4_CARTES_TECH_NFC_AIRTAG_KOBRA_S1.stl",
+        "description": "Plateau d'impression groupé 1-clic (calibré 250×250 mm, FDM 250×250 mm) : Plateau 4 Cartes Tech Nfc Airtag FDM 250×250 mm.",
+        "dims_mm": [
+          178.6,
+          115.0,
+          4.2
+        ],
+        "vol_cm3": 47.54,
+        "est_mass_g": 54.7,
+        "triangles": 23428,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/P9_PLATEAU_4_CARTES_TECH_NFC_AIRTAG_KOBRA_S1.stl"
+      }
+    ]
+  },
+  {
+    "num": "14",
+    "folder": "14_atelier_soudure_poche_pinecil_v2_ts101",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/14_atelier_soudure_poche_pinecil_v2_ts101",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/14_atelier_soudure_poche_pinecil_v2_ts101/README.md",
+    "title": "Atelier Soudure de Poche — Boîtier Coulissant Pinecil V2 & Miniware TS101",
+    "category": "EDC & Électronique Terrain",
+    "summary": "Boîtier de transport coulissant ultra-compact à verrou à friction pour fer à souder USB-C PD (Pinecil V2 ou Miniware TS101), avec rangement dédié pour 3 pannes de rechange, bobine de fil d'étain et mini-repose-fer d'atelier.",
+    "filament": "PETG ou ASA (obligatoire pour résister à la chaleur résiduelle des pannes)",
+    "layer": "0,20 mm",
+    "infill": "25 % Gyroïde (3 périmètres)",
+    "supports": "0 % support",
+    "hardware": "Fer Pinecil V2 ou Miniware TS101, pannes TS-BC2/TS-I/TS-K, câble silicone USB-C PD 65W–100W.",
+    "blog_articles": [
+      {
+        "title": "Fer à Souder USB-C PD : Pinecil V2 & TS101 en dépannage terrain",
+        "url": "https://blog.ravindra-job.fr/edc/fer-a-souder-usb-c-pd-pinecil-v2-ts101-depannage-terrain/",
+        "status": "EXISTANT_A_ENRICHIR"
+      }
+    ],
+    "stl_count": 4,
+    "stls": [
+      {
+        "file": "01_BOITE_ATELIER_SOUDURE_PINECIL_V2_TS101.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Boite Atelier Soudure Pinecil V2 Ts101.",
+        "dims_mm": [
+          186.0,
+          82.0,
+          23.0
+        ],
+        "vol_cm3": 170.44,
+        "est_mass_g": 122.7,
+        "triangles": 10912,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/14_atelier_soudure_poche_pinecil_v2_ts101/stl/01_BOITE_ATELIER_SOUDURE_PINECIL_V2_TS101.stl"
+      },
+      {
+        "file": "02_COUVERCLE_GLISSIERE_30DEG_BOITE_PINECIL.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Couvercle Glissiere 30Deg Boite Pinecil.",
+        "dims_mm": [
+          181.0,
+          75.3,
+          2.9
+        ],
+        "vol_cm3": 38.68,
+        "est_mass_g": 44.5,
+        "triangles": 9620,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/14_atelier_soudure_poche_pinecil_v2_ts101/stl/02_COUVERCLE_GLISSIERE_30DEG_BOITE_PINECIL.stl"
+      },
+      {
+        "file": "03_SUPPORT_V_REPOSE_FER_PINECIL_TS101.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Support V Repose Fer Pinecil Ts101.",
+        "dims_mm": [
+          92.0,
+          48.0,
+          26.3
+        ],
+        "vol_cm3": 49.97,
+        "est_mass_g": 36.0,
+        "triangles": 6672,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/14_atelier_soudure_poche_pinecil_v2_ts101/stl/03_SUPPORT_V_REPOSE_FER_PINECIL_TS101.stl"
+      },
+      {
+        "file": "04_PLATEAU_COMPLET_ATELIER_PINECIL_KOBRA_S1.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Plateau Complet Atelier Pinecil FDM 250×250 mm.",
+        "dims_mm": [
+          186.0,
+          219.0,
+          26.3
+        ],
+        "vol_cm3": 259.26,
+        "est_mass_g": 186.7,
+        "triangles": 15572,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/14_atelier_soudure_poche_pinecil_v2_ts101/stl/04_PLATEAU_COMPLET_ATELIER_PINECIL_KOBRA_S1.stl"
+      }
+    ]
+  },
+  {
+    "num": "15",
+    "folder": "15_caddy_edc_xs_knipex_rovyvon_fisher",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/15_caddy_edc_xs_knipex_rovyvon_fisher",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/15_caddy_edc_xs_knipex_rovyvon_fisher/README.md",
+    "title": "Caddy / Étui Rigide EDC-XS (Knipex Cobra XS + RovyVon A8 + Fisher + Prybar)",
+    "category": "EDC & Électronique Terrain",
+    "summary": "Organiseur rigide de poche imprimé sur-mesure pour le quatuor EDC ultra-compact : pince multiprise Knipex Cobra XS (87 00 100), lampe porte-clés RovyVon Aurora A8, stylo pressurisé Fisher Space Pen Bullet et mini-levier prybar titane.",
+    "filament": "PETG ou ASA",
+    "layer": "0,20 mm",
+    "infill": "30 % Gyroïde",
+    "supports": "0 % support",
+    "hardware": "Knipex Cobra XS 100 mm, RovyVon Aurora A8, Fisher Space Pen Bullet, mini prybar.",
+    "blog_articles": [
+      {
+        "title": "EDC-XS : Pochette de Survie Quotidienne",
+        "url": "https://blog.ravindra-job.fr/edc/edc-xs/",
+        "status": "EXISTANT_A_ENRICHIR"
+      },
+      {
+        "title": "Mini-Pince Multiprise Knipex Cobra XS 100 mm",
+        "url": "https://blog.ravindra-job.fr/edc/knipex-cobra-xs-87-00-100-pince-multiprise-edc/",
+        "status": "EXISTANT_A_ENRICHIR"
+      },
+      {
+        "title": "Micro-Lampe Porte-Clés USB-C RovyVon Aurora A8",
+        "url": "https://blog.ravindra-job.fr/edc/micro-lampe-porte-cles-usb-c-rovyvon-aurora-a8-uv-rouge/",
+        "status": "EXISTANT_A_ENRICHIR"
+      }
+    ],
+    "stl_count": 3,
+    "stls": [
+      {
+        "file": "01_CADDY_POCHE_4_OUTILS_KNIPEX_ROVYVON_FISHER_PRYBAR.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Caddy Poche 4 Outils Knipex Rovyvon Fisher Prybar.",
+        "dims_mm": [
+          100.5,
+          22.8,
+          82.0
+        ],
+        "vol_cm3": 109.39,
+        "est_mass_g": 78.8,
+        "triangles": 6470,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/15_caddy_edc_xs_knipex_rovyvon_fisher/stl/01_CADDY_POCHE_4_OUTILS_KNIPEX_ROVYVON_FISHER_PRYBAR.stl"
+      },
+      {
+        "file": "02_CADDY_CEINTURE_CLIP_4_OUTILS_EDC_XS.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Caddy Ceinture Clip 4 Outils Edc Xs.",
+        "dims_mm": [
+          100.5,
+          33.7,
+          82.0
+        ],
+        "vol_cm3": 121.6,
+        "est_mass_g": 87.6,
+        "triangles": 6510,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/15_caddy_edc_xs_knipex_rovyvon_fisher/stl/02_CADDY_CEINTURE_CLIP_4_OUTILS_EDC_XS.stl"
+      },
+      {
+        "file": "03_CADDY_DUO_ULTRA_COMPACT_KNIPEX_ROVYVON.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Caddy Duo Ultra Compact Knipex Rovyvon.",
+        "dims_mm": [
+          69.5,
+          22.4,
+          78.0
+        ],
+        "vol_cm3": 62.77,
+        "est_mass_g": 45.2,
+        "triangles": 3420,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/15_caddy_edc_xs_knipex_rovyvon_fisher/stl/03_CADDY_DUO_ULTRA_COMPACT_KNIPEX_ROVYVON.stl"
+      }
+    ]
+  },
+  {
+    "num": "16",
+    "folder": "16_coffre_etanche_survie_numerique_yubikey",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/16_coffre_etanche_survie_numerique_yubikey",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/16_coffre_etanche_survie_numerique_yubikey/README.md",
+    "title": "Coffre & Capsule Étanche Survie Numérique (2× YubiKey + Ventoy + OTG + MicroSD)",
+    "category": "EDC & Cybersécurité",
+    "summary": "Capsule cylindrique vissée étanche à gorge de joint torique et insert interne antichoc sur-mesure pour sécuriser hors-ligne 2 clés 2FA YubiKey 5, 1 clé USB Ventoy chiffrée, un adaptateur OTG USB-C et des cartes MicroSD de secours.",
+    "filament": "PETG ou ASA (parois épaisses 4 périmètres)",
+    "layer": "0,16 mm ou 0,20 mm (filetage de précision)",
+    "infill": "30 % Gyroïde",
+    "supports": "0 % support",
+    "hardware": "Joint torique silicone/NBR standard (dans la gorge du bouchon fileté), 2× YubiKey 5 USB-A/C, clé USB Ventoy, MicroSD.",
+    "blog_articles": [
+      {
+        "title": "Kit d'Urgence #09 : Clés de sécurité 2FA YubiKey hors ligne",
+        "url": "https://blog.ravindra-job.fr/edc/kit-urgence-numerique-09-cles-yubikey-2fa-secours-hors-ligne/",
+        "status": "EXISTANT_A_ENRICHIR"
+      },
+      {
+        "title": "Clé USB de Survie IT : Multi-Boot Ventoy",
+        "url": "https://blog.ravindra-job.fr/edc/usb-survie-ventoy/",
+        "status": "EXISTANT_A_ENRICHIR"
+      },
+      {
+        "title": "Kit Adaptateurs USB-C & OTG",
+        "url": "https://blog.ravindra-job.fr/edc/adaptateur-usb-c-otg-lecteur-microsd-sabot-multi-sim-edc/",
+        "status": "EXISTANT_A_ENRICHIR"
+      }
+    ],
+    "stl_count": 4,
+    "stls": [
+      {
+        "file": "01_CORPS_CAPSULE_ETANCHE_M48_JOINT_TORIQUE.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Corps Capsule Etanche M48 Joint Torique.",
+        "dims_mm": [
+          66.3,
+          54.0,
+          88.0
+        ],
+        "vol_cm3": 66.39,
+        "est_mass_g": 47.8,
+        "triangles": 18110,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/16_coffre_etanche_survie_numerique_yubikey/stl/01_CORPS_CAPSULE_ETANCHE_M48_JOINT_TORIQUE.stl"
+      },
+      {
+        "file": "02_BOUCHON_CRANTE_ETANCHE_M48_VAULT_72H.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Bouchon Crante Etanche M48 Vault 72H.",
+        "dims_mm": [
+          55.0,
+          55.0,
+          20.5
+        ],
+        "vol_cm3": 18.65,
+        "est_mass_g": 13.4,
+        "triangles": 17710,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/16_coffre_etanche_survie_numerique_yubikey/stl/02_BOUCHON_CRANTE_ETANCHE_M48_VAULT_72H.stl"
+      },
+      {
+        "file": "03_INSERT_ORGANISEUR_2X_YUBIKEY_USB_OTG_MICROSD.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Insert Organiseur 2X Yubikey Usb Otg Microsd.",
+        "dims_mm": [
+          42.6,
+          42.6,
+          64.0
+        ],
+        "vol_cm3": 61.56,
+        "est_mass_g": 44.3,
+        "triangles": 7828,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/16_coffre_etanche_survie_numerique_yubikey/stl/03_INSERT_ORGANISEUR_2X_YUBIKEY_USB_OTG_MICROSD.stl"
+      },
+      {
+        "file": "04_PLATEAU_COMPLET_COFFRE_NUMERIQUE_KOBRA_S1.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Plateau Complet Coffre Numerique FDM 250×250 mm.",
+        "dims_mm": [
+          182.3,
+          55.0,
+          88.0
+        ],
+        "vol_cm3": 146.78,
+        "est_mass_g": 105.7,
+        "triangles": 28024,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/16_coffre_etanche_survie_numerique_yubikey/stl/04_PLATEAU_COMPLET_COFFRE_NUMERIQUE_KOBRA_S1.stl"
+      }
+    ]
+  },
+  {
+    "num": "17",
+    "folder": "17_kit_securite_voiture_resqme_obd2",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/17_kit_securite_voiture_resqme_obd2",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/17_kit_securite_voiture_resqme_obd2/README.md",
+    "title": "Kit Sécurité & Diagnostic Voiture (ResQMe Pare-Soleil / Console + Dock OBD2 ELM327)",
+    "category": "Automobile & Sécurité",
+    "summary": "Kit de sécurité et diagnostic automobile : clip pare-soleil et socle console à extraction rapide d'une main pour brise-vitre/coupe-ceinture ResQMe, accompagné d'un dock de rangement fixe pour scanner OBD2 ELM327 Bluetooth/Wi-Fi.",
+    "filament": "ASA ou ABS OBLIGATOIRE (l'habitacle voiture dépasse 75 °C en été — éviter le PLA !)",
+    "layer": "0,20 mm",
+    "infill": "35 % Gyroïde (4 périmètres)",
+    "supports": "0 % support",
+    "hardware": "Outil ResQMe original, scanner OBD2 ELM327 standard, adhésif double-face VHB 3M (optionnel sur socle console).",
+    "blog_articles": [
+      {
+        "title": "Brise-Vitre & Coupe-Ceinture Auto ResQMe",
+        "url": "https://blog.ravindra-job.fr/edc/resqme-porte-cles-securite-voiture-brise-vitre-coupe-ceinture/",
+        "status": "EXISTANT_A_ENRICHIR"
+      },
+      {
+        "title": "OBD2 Scanner ELM327",
+        "url": "https://blog.ravindra-job.fr/edc/elm37-voiture/",
+        "status": "EXISTANT_A_ENRICHIR"
+      },
+      {
+        "title": "Kit d'Urgence #08 : Booster auto LiFePO4 & OBD2",
+        "url": "https://blog.ravindra-job.fr/edc/kit-urgence-numerique-08-depannage-auto-booster-lifepo4-obd2/",
+        "status": "EXISTANT_A_ENRICHIR"
+      }
+    ],
+    "stl_count": 4,
+    "stls": [
+      {
+        "file": "01_CLIP_PARE_SOLEIL_RESQME_EXTRACTION_RAPIDE.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Clip Pare Soleil Resqme Extraction Rapide.",
+        "dims_mm": [
+          54.0,
+          45.5,
+          44.0
+        ],
+        "vol_cm3": 32.2,
+        "est_mass_g": 23.2,
+        "triangles": 3164,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/17_kit_securite_voiture_resqme_obd2/stl/01_CLIP_PARE_SOLEIL_RESQME_EXTRACTION_RAPIDE.stl"
+      },
+      {
+        "file": "02_SUPPORT_CONSOLE_DOUBLE_FACE_RESQME.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Support Console Double Face Resqme.",
+        "dims_mm": [
+          64.0,
+          38.0,
+          48.0
+        ],
+        "vol_cm3": 25.06,
+        "est_mass_g": 18.0,
+        "triangles": 7536,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/17_kit_securite_voiture_resqme_obd2/stl/02_SUPPORT_CONSOLE_DOUBLE_FACE_RESQME.stl"
+      },
+      {
+        "file": "03_DOCK_RANGEMENT_OBD2_ELM327_MINI.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Dock Rangement Obd2 Elm327 Mini.",
+        "dims_mm": [
+          73.6,
+          32.8,
+          35.5
+        ],
+        "vol_cm3": 19.96,
+        "est_mass_g": 14.4,
+        "triangles": 5736,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/17_kit_securite_voiture_resqme_obd2/stl/03_DOCK_RANGEMENT_OBD2_ELM327_MINI.stl"
+      },
+      {
+        "file": "04_PLATEAU_COMPLET_SECURITE_VOITURE_KOBRA_S1.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Plateau Complet Securite Voiture FDM 250×250 mm.",
+        "dims_mm": [
+          136.8,
+          91.4,
+          48.0
+        ],
+        "vol_cm3": 77.24,
+        "est_mass_g": 55.6,
+        "triangles": 10200,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/17_kit_securite_voiture_resqme_obd2/stl/04_PLATEAU_COMPLET_SECURITE_VOITURE_KOBRA_S1.stl"
+      }
+    ]
+  },
+  {
+    "num": "18",
+    "folder": "18_pack_radio_cyber_quansheng_bjorn_meshtastic",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/18_pack_radio_cyber_quansheng_bjorn_meshtastic",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/18_pack_radio_cyber_quansheng_bjorn_meshtastic/README.md",
+    "title": "Pack Radio & Cyber-EDC (Quansheng UV-K5/K6 + Bjorn e-Ink + Meshtastic Heltec V3)",
+    "category": "Radio LoRa & Cyber-EDC",
+    "summary": "Pack complet de supports et boîtiers sur-mesure pour la radio et l'audit réseau portable : dock de bureau stable pour talkie-walkie Quansheng UV-K5/K6 (firmware F4HWN), boîtier ventilé pour scanner autonome Bjorn sur Raspberry Pi Zero + écran e-Ink Waveshare 2,13″, et coque robuste pour nœud LoRa Meshtastic Heltec V3.",
+    "filament": "PETG ou ASA",
+    "layer": "0,20 mm",
+    "infill": "25 % Gyroïde (3 périmètres)",
+    "supports": "0 % support",
+    "hardware": "Quansheng UV-K5/K6, Raspberry Pi Zero 2W + Waveshare 2,13″ e-Paper HAT, Heltec WiFi LoRa 32 V3 + batterie LiPo + antenne SMA 868 MHz.",
+    "blog_articles": [
+      {
+        "title": "Quansheng UV-K5 : Firmware Custom F4HWN Open-Source",
+        "url": "https://blog.ravindra-job.fr/edc/quansheng-uv-k5-firmware-custom-f4hwn-open-source-radio/",
+        "status": "EXISTANT_A_ENRICHIR"
+      },
+      {
+        "title": "Bjorn : Scanner Réseau Autonome sur E-Ink",
+        "url": "https://blog.ravindra-job.fr/edc/bjorn-scanner-reseau-eink/",
+        "status": "EXISTANT_A_ENRICHIR"
+      },
+      {
+        "title": "Meshtastic, LoRa & ATAK Hors Réseau",
+        "url": "https://blog.ravindra-job.fr/edc/meshtastic-lora/",
+        "status": "EXISTANT_A_ENRICHIR"
+      },
+      {
+        "title": "RNode & Reticulum : Réseau LoRa Chiffré",
+        "url": "https://blog.ravindra-job.fr/edc/meshtastic-rnode-reticulum-lora/",
+        "status": "EXISTANT_A_ENRICHIR"
+      }
+    ],
+    "stl_count": 5,
+    "stls": [
+      {
+        "file": "01_SOCLE_BUREAU_15DEG_QUANSHENG_UVK5_K6.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Socle Bureau 15Deg Quansheng Uvk5 K6.",
+        "dims_mm": [
+          84.0,
+          76.0,
+          58.0
+        ],
+        "vol_cm3": 66.77,
+        "est_mass_g": 48.1,
+        "triangles": 892,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/18_pack_radio_cyber_quansheng_bjorn_meshtastic/stl/01_SOCLE_BUREAU_15DEG_QUANSHENG_UVK5_K6.stl"
+      },
+      {
+        "file": "02_GARDE_PTT_ANTI_APPUI_ET_BOBINE_ANTENNE_UVK5.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Garde Ptt Anti Appui Et Bobine Antenne Uvk5.",
+        "dims_mm": [
+          123.2,
+          78.0,
+          42.0
+        ],
+        "vol_cm3": 19.98,
+        "est_mass_g": 14.4,
+        "triangles": 5348,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/18_pack_radio_cyber_quansheng_bjorn_meshtastic/stl/02_GARDE_PTT_ANTI_APPUI_ET_BOBINE_ANTENNE_UVK5.stl"
+      },
+      {
+        "file": "03_BOITIER_POCKET_BJORN_EINK_PI_ZERO_2W_2IN13.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Boitier Pocket Bjorn Eink Pi Zero 2W 2In13.",
+        "dims_mm": [
+          81.7,
+          84.2,
+          11.5
+        ],
+        "vol_cm3": 14.3,
+        "est_mass_g": 10.3,
+        "triangles": 9120,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/18_pack_radio_cyber_quansheng_bjorn_meshtastic/stl/03_BOITIER_POCKET_BJORN_EINK_PI_ZERO_2W_2IN13.stl"
+      },
+      {
+        "file": "04_BOITIER_TERRAIN_MESHTASTIC_HELTEC_V3_18650.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Boitier Terrain Meshtastic Heltec V3 18650.",
+        "dims_mm": [
+          92.0,
+          94.5,
+          18.0
+        ],
+        "vol_cm3": 32.52,
+        "est_mass_g": 23.4,
+        "triangles": 4806,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/18_pack_radio_cyber_quansheng_bjorn_meshtastic/stl/04_BOITIER_TERRAIN_MESHTASTIC_HELTEC_V3_18650.stl"
+      },
+      {
+        "file": "05_PLATEAU_COMPLET_RADIO_CYBER_KOBRA_S1.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Plateau Complet Radio Cyber FDM 250×250 mm.",
+        "dims_mm": [
+          227.2,
+          193.1,
+          58.0
+        ],
+        "vol_cm3": 133.6,
+        "est_mass_g": 96.2,
+        "triangles": 11686,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/18_pack_radio_cyber_quansheng_bjorn_meshtastic/stl/05_PLATEAU_COMPLET_RADIO_CYBER_KOBRA_S1.stl"
+      }
+    ]
+  },
+  {
+    "num": "19",
+    "folder": "19_homelab_slzb_mr4u_tiroir_rpi_gazpar",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/19_homelab_slzb_mr4u_tiroir_rpi_gazpar",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/19_homelab_slzb_mr4u_tiroir_rpi_gazpar/README.md",
+    "title": "Pack Homelab & Domotique (SLZB-MR4U/06 + Tiroirs RPi 4/5 Empilables + Boîtier Gazpar)",
+    "category": "Homelab & Domotique 19″",
+    "summary": "Quatuor d'accessoires indispensables pour Homelab Home Assistant : support mural/baie pour coordinateur Zigbee/Thread PoE SMLIGHT SLZB-MR4U / SLZB-06, tiroirs empilables ventilés pour cluster Raspberry Pi 4 & 5, et boîtier protecteur pour capteur d'impulsions compteur Gazpar (Reed/ESPHome).",
+    "filament": "PETG ou ASA",
+    "layer": "0,20 mm",
+    "infill": "25 % Gyroïde",
+    "supports": "0 % support",
+    "hardware": "SMLIGHT SLZB-MR4U ou SLZB-06, Raspberry Pi 4/5, capteur Reed/ESP32 Gazpar, visserie M2.5/M3.",
+    "blog_articles": [
+      {
+        "title": "Migrer son Zigbee en PoE (SLZB-MR4U)",
+        "url": "https://blog.ravindra-job.fr/iot/coordinateur-zigbee-poe-reappairage-vs-migration/",
+        "status": "EXISTANT_A_ENRICHIR"
+      },
+      {
+        "title": "Matter : Wi-Fi vs Thread (SLZB-MR4U PoE)",
+        "url": "https://blog.ravindra-job.fr/iot/matter-wifi-vs-thread-otbr-slzb-mr4u/",
+        "status": "EXISTANT_A_ENRICHIR"
+      },
+      {
+        "title": "Tiroir Rack pour Raspberry Pi",
+        "url": "https://blog.ravindra-job.fr/iot/tiroire-rpi/",
+        "status": "EXISTANT_A_ENRICHIR"
+      },
+      {
+        "title": "Récupérer les données d'un compteur Gazpar",
+        "url": "https://blog.ravindra-job.fr/iot/gazpar_hs/",
+        "status": "EXISTANT_A_ENRICHIR"
+      }
+    ],
+    "stl_count": 4,
+    "stls": [
+      {
+        "file": "01_SUPPORT_MURAL_ET_BAIE_SLZB_MR4U_SLZB06.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Support Mural Et Baie Slzb Mr4U Slzb06.",
+        "dims_mm": [
+          162.0,
+          31.0,
+          32.6
+        ],
+        "vol_cm3": 35.43,
+        "est_mass_g": 25.5,
+        "triangles": 5108,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/19_homelab_slzb_mr4u_tiroir_rpi_gazpar/stl/01_SUPPORT_MURAL_ET_BAIE_SLZB_MR4U_SLZB06.stl"
+      },
+      {
+        "file": "02_TIROIR_MODULAIRE_RASPBERRY_PI_4_5_VENTILE.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Tiroir Modulaire Raspberry Pi 4 5 Ventile.",
+        "dims_mm": [
+          78.4,
+          107.5,
+          24.0
+        ],
+        "vol_cm3": 29.58,
+        "est_mass_g": 21.3,
+        "triangles": 7844,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/19_homelab_slzb_mr4u_tiroir_rpi_gazpar/stl/02_TIROIR_MODULAIRE_RASPBERRY_PI_4_5_VENTILE.stl"
+      },
+      {
+        "file": "03_CAGE_EMPILABLE_2X_TIROIRS_RPI_BUREAU_BAIE.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Cage Empilable 2X Tiroirs Rpi Bureau Baie.",
+        "dims_mm": [
+          88.0,
+          79.2,
+          96.0
+        ],
+        "vol_cm3": 193.9,
+        "est_mass_g": 139.6,
+        "triangles": 2076,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/19_homelab_slzb_mr4u_tiroir_rpi_gazpar/stl/03_CAGE_EMPILABLE_2X_TIROIRS_RPI_BUREAU_BAIE.stl"
+      },
+      {
+        "file": "04_BOITIER_CAPTEUR_IMPULSIONS_GAZPAR_AQARA_ESP.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Boitier Capteur Impulsions Gazpar Aqara Esp.",
+        "dims_mm": [
+          135.6,
+          65.6,
+          22.0
+        ],
+        "vol_cm3": 29.28,
+        "est_mass_g": 21.1,
+        "triangles": 6260,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/19_homelab_slzb_mr4u_tiroir_rpi_gazpar/stl/04_BOITIER_CAPTEUR_IMPULSIONS_GAZPAR_AQARA_ESP.stl"
+      }
+    ]
+  },
+  {
+    "num": "20",
+    "folder": "20_gestion_cables_sous_bureau_tech_hex",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/20_gestion_cables_sous_bureau_tech_hex",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/20_gestion_cables_sous_bureau_tech_hex/README.md",
+    "title": "Gestion de Câbles Sous-Bureau — Système Modulaire Tech-Hex Ventilé (Losanges 45°)",
+    "category": "Bureau & Cable Management",
+    "summary": "Système modulaire élégant de rangement de câbles sous bureau : goulottes ventilées à motif losanges 45° (dissipation thermique des blocs d'alimentation PC/USB-C), connecteurs modulaires, berceau multiprise, peigne de guidage de cordons et clips passe-câbles invisibles.",
+    "filament": "PETG ou PLA+ (noir mat ou gris anthracite pour un rendu architectural)",
+    "layer": "0,20 mm",
+    "infill": "25 % Gyroïde (4 périmètres pour rigidité sous charge multiprise)",
+    "supports": "0 % support (ajourages losanges à 45° auto-portants)",
+    "hardware": "Vis bois Ø 4×16 mm (têtes fraisées ou bombées) pour fixation sous plateau de bureau (ou bande double-face VHB forte charge).",
+    "blog_articles": [
+      {
+        "title": "📝 Article dédié à rédiger (Gestion de câbles sous-bureau Tech-Hex 3D)",
+        "url": null,
+        "status": "A_CREER"
+      },
+      {
+        "title": "Baie réseau maison (section organisation câblage)",
+        "url": "https://blog.ravindra-job.fr/iot/baie-maison/",
+        "status": "EXISTANT_A_ENRICHIR"
+      }
+    ],
+    "stl_count": 7,
+    "stls": [
+      {
+        "file": "01_PANIER_MULTIPRISE_HEX_MODULAIRE_220MM.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Panier Multiprise Hex Modulaire 220Mm.",
+        "dims_mm": [
+          143.6,
+          83.8,
+          220.0
+        ],
+        "vol_cm3": 268.82,
+        "est_mass_g": 193.6,
+        "triangles": 2964,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/20_gestion_cables_sous_bureau_tech_hex/stl/01_PANIER_MULTIPRISE_HEX_MODULAIRE_220MM.stl"
+      },
+      {
+        "file": "02_EMBOUT_FINITION_ET_JONCTION_PANIER_HEX.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Embout Finition Et Jonction Panier Hex.",
+        "dims_mm": [
+          121.6,
+          103.7,
+          24.0
+        ],
+        "vol_cm3": 49.73,
+        "est_mass_g": 35.8,
+        "triangles": 6928,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/20_gestion_cables_sous_bureau_tech_hex/stl/02_EMBOUT_FINITION_ET_JONCTION_PANIER_HEX.stl"
+      },
+      {
+        "file": "03_GOULOTTE_MODULAIRE_OUVRABLE_CLIP_220MM.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Goulotte Modulaire Ouvrable Clip 220Mm.",
+        "dims_mm": [
+          60.4,
+          31.6,
+          220.0
+        ],
+        "vol_cm3": 80.86,
+        "est_mass_g": 58.2,
+        "triangles": 1772,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/20_gestion_cables_sous_bureau_tech_hex/stl/03_GOULOTTE_MODULAIRE_OUVRABLE_CLIP_220MM.stl"
+      },
+      {
+        "file": "04_PEIGNE_BORD_BUREAU_6_CABLES_ANTI_CHUTE.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Peigne Bord Bureau 6 Cables Anti Chute.",
+        "dims_mm": [
+          116.0,
+          38.0,
+          13.0
+        ],
+        "vol_cm3": 47.26,
+        "est_mass_g": 34.0,
+        "triangles": 6260,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/20_gestion_cables_sous_bureau_tech_hex/stl/04_PEIGNE_BORD_BUREAU_6_CABLES_ANTI_CHUTE.stl"
+      },
+      {
+        "file": "05_SUPPORT_BRIQUE_ALIM_PC_UNIVERSEL_VENTILE.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Support Brique Alim Pc Universel Ventile.",
+        "dims_mm": [
+          131.6,
+          101.8,
+          26.0
+        ],
+        "vol_cm3": 41.65,
+        "est_mass_g": 30.0,
+        "triangles": 2000,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/20_gestion_cables_sous_bureau_tech_hex/stl/05_SUPPORT_BRIQUE_ALIM_PC_UNIVERSEL_VENTILE.stl"
+      },
+      {
+        "file": "06_KIT_6_CLIPS_ROUTAGE_SOUS_BUREAU_ET_PIED.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Kit 6 Clips Routage Sous Bureau Et Pied.",
+        "dims_mm": [
+          113.0,
+          73.5,
+          18.0
+        ],
+        "vol_cm3": 26.88,
+        "est_mass_g": 19.4,
+        "triangles": 4600,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/20_gestion_cables_sous_bureau_tech_hex/stl/06_KIT_6_CLIPS_ROUTAGE_SOUS_BUREAU_ET_PIED.stl"
+      },
+      {
+        "file": "07_PLATEAU_ACCESSOIRES_COMPLET_KOBRA_S1.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Plateau Accessoires Complet FDM 250×250 mm.",
+        "dims_mm": [
+          242.8,
+          206.8,
+          26.0
+        ],
+        "vol_cm3": 165.54,
+        "est_mass_g": 119.2,
+        "triangles": 15300,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/20_gestion_cables_sous_bureau_tech_hex/stl/07_PLATEAU_ACCESSOIRES_COMPLET_KOBRA_S1.stl"
+      }
+    ]
+  },
+  {
+    "num": "21",
+    "folder": "21_gouttiere_bureau_style_cmp051l_80cm",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/21_gouttiere_bureau_style_cmp051l_80cm",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/21_gouttiere_bureau_style_cmp051l_80cm/README.md",
+    "title": "Gouttière Sous-Bureau Minimaliste Style FlexiSpot CMP051L (80 × 12 × 10 cm)",
+    "category": "Bureau & Cable Management",
+    "summary": "Alternative open-source imprimable en 3D sur plateau standard (250×250 mm) au panier sous-bureau FlexiSpot CMP051L : 4 modules de 200 mm s'assemblant en une gouttière rigide continue de 80 × 12 × 10 cm via équerres glissières à queue d'aronde, fentes de passage de câbles et embouts de finition propres.",
+    "filament": "PETG ou PLA+ rigide",
+    "layer": "0,20 mm",
+    "infill": "25 % Gyroïde (4 périmètres)",
+    "supports": "0 % support",
+    "hardware": "Vis bois Ø 4×16 mm sous plateau (perçages oblongs intégrés aux équerres de fixation).",
+    "blog_articles": [
+      {
+        "title": "📝 Article dédié à rédiger (Gouttière sous-bureau modulaire 80 cm style CMP051L en 3D)",
+        "url": null,
+        "status": "A_CREER"
+      },
+      {
+        "title": "Baie réseau maison (section organisation câblage)",
+        "url": "https://blog.ravindra-job.fr/iot/baie-maison/",
+        "status": "EXISTANT_A_ENRICHIR"
+      }
+    ],
+    "stl_count": 5,
+    "stls": [
+      {
+        "file": "01_TRONCON_GOUTTIERE_STYLE_CMP051L_200MM.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Troncon Gouttiere Style Cmp051L 200Mm.",
+        "dims_mm": [
+          127.6,
+          96.5,
+          200.0
+        ],
+        "vol_cm3": 214.56,
+        "est_mass_g": 154.5,
+        "triangles": 1208,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/21_gouttiere_bureau_style_cmp051l_80cm/stl/01_TRONCON_GOUTTIERE_STYLE_CMP051L_200MM.stl"
+      },
+      {
+        "file": "02_EQUERRES_PONTS_QUEUE_DARONDE_X2.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Equerres Ponts Queue Daronde X2.",
+        "dims_mm": [
+          88.0,
+          121.0,
+          44.0
+        ],
+        "vol_cm3": 130.12,
+        "est_mass_g": 93.7,
+        "triangles": 3780,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/21_gouttiere_bureau_style_cmp051l_80cm/stl/02_EQUERRES_PONTS_QUEUE_DARONDE_X2.stl"
+      },
+      {
+        "file": "03_EMBOUTS_FINITION_GAUCHE_DROITE_CMP.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Embouts Finition Gauche Droite Cmp.",
+        "dims_mm": [
+          134.0,
+          204.0,
+          12.5
+        ],
+        "vol_cm3": 76.91,
+        "est_mass_g": 55.4,
+        "triangles": 6616,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/21_gouttiere_bureau_style_cmp051l_80cm/stl/03_EMBOUTS_FINITION_GAUCHE_DROITE_CMP.stl"
+      },
+      {
+        "file": "04_CLIPS_GARDE_CORPS_ET_SEPARATEURS_CMP.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Clips Garde Corps Et Separateurs Cmp.",
+        "dims_mm": [
+          87.0,
+          73.2,
+          18.0
+        ],
+        "vol_cm3": 25.45,
+        "est_mass_g": 18.3,
+        "triangles": 3744,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/21_gouttiere_bureau_style_cmp051l_80cm/stl/04_CLIPS_GARDE_CORPS_ET_SEPARATEURS_CMP.stl"
+      },
+      {
+        "file": "05_PLATEAU_ACCESSOIRES_CMP051L_KOBRA_S1.stl",
+        "description": "Pièce unitaire prête à imprimer (0 % support) : Plateau Accessoires Cmp051L FDM 250×250 mm.",
+        "dims_mm": [
+          234.0,
+          204.5,
+          44.0
+        ],
+        "vol_cm3": 232.5,
+        "est_mass_g": 167.4,
+        "triangles": 11896,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/21_gouttiere_bureau_style_cmp051l_80cm/stl/05_PLATEAU_ACCESSOIRES_CMP051L_KOBRA_S1.stl"
+      }
+    ]
+  },
+  {
+    "num": "22",
+    "folder": "22_station_charge_bureau_usb_c_gan_et_edc_dock",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/22_station_charge_bureau_usb_c_gan_et_edc_dock",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/22_station_charge_bureau_usb_c_gan_et_edc_dock/README.md",
+    "title": "Dock de Bureau Modulaire USB-C GaN + Vide-Poche EDC + Support Smartphone 62°",
+    "category": "Bureau & Cable Management",
+    "summary": "Ensemble de bureau architecturé complétant les goulottes sous-bureau (Projets 20 & 21) : berceau ventilé pour chargeur USB-C GaN 65W–140W avec 4 encoches frontales anti-chute de câbles, vide-poche EDC accouplable par queue d'aronde (slot vertical pour 5–6 cartes CB EDC du Projet 13 + plateau Knipex/RovyVon/stylo) et support smartphone 62° à arche USB-C sans support.",
+    "filament": "PETG ou PLA+ mat (noir anthracite / gris ardoise)",
+    "layer": "0,20 mm",
+    "infill": "20–25 % Gyroïde (3 périmètres)",
+    "supports": "0 % support (toit USB-C à 45° & dossier 64° auto-portants)",
+    "hardware": "Chargeur secteur USB-C GaN (format jusqu'à 82 × 36 mm, ex. Anker/Ugreen 65W–140W), câbles USB-C tressés, patins antidérapants silicone optionnels sous la base.",
+    "blog_articles": [
+      {
+        "title": "📝 Article dédié à rédiger (Dock bureau GaN USB-C + Vide-poche EDC + Support 62° en 3D)",
+        "url": null,
+        "status": "A_CREER"
+      },
+      {
+        "title": "EDC-XS : Pochette de Survie Quotidienne",
+        "url": "https://blog.ravindra-job.fr/edc/edc-xs/",
+        "status": "EXISTANT_A_ENRICHIR"
+      }
+    ],
+    "stl_count": 4,
+    "stls": [
+      {
+        "file": "01_DOCK_STATION_CHARGE_GAN_4_CABLES.stl",
+        "description": "Berceau ventilé pour chargeur USB-C GaN (cavité 82 × 36 mm) avec 4 slots frontaux de parking câbles anti-chute et queue d'aronde latérale d'assemblage.",
+        "dims_mm": [
+          116.0,
+          74.0,
+          46.0
+        ],
+        "vol_cm3": 189.6,
+        "est_mass_g": 136.5,
+        "triangles": 7164,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/22_station_charge_bureau_usb_c_gan_et_edc_dock/stl/01_DOCK_STATION_CHARGE_GAN_4_CABLES.stl"
+      },
+      {
+        "file": "02_VIDE_POCHE_EDC_MODULAIRE_CARTES_CLES.stl",
+        "description": "Vide-poche modulaire accouplable au dock GaN : fente verticale ISO ID-1 (87,2 × 16,5 mm) pour 5–6 cartes EDC, puits lampe/clé USB et plateau avant Knipex/stylo/clés.",
+        "dims_mm": [
+          142.0,
+          92.0,
+          28.0
+        ],
+        "vol_cm3": 160.03,
+        "est_mass_g": 115.2,
+        "triangles": 6580,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/22_station_charge_bureau_usb_c_gan_et_edc_dock/stl/02_VIDE_POCHE_EDC_MODULAIRE_CARTES_CLES.stl"
+      },
+      {
+        "file": "03_SUPPORT_SMARTPHONE_62DEG_ACOUSTIQUE_USB_C.stl",
+        "description": "Support smartphone incliné rigide (dossier auto-portant 0 % support) avec large canal USB-C central (toit 45°) et double butée frontale compatible coque épaisse.",
+        "dims_mm": [
+          76.0,
+          84.0,
+          99.0
+        ],
+        "vol_cm3": 123.03,
+        "est_mass_g": 88.6,
+        "triangles": 6940,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/22_station_charge_bureau_usb_c_gan_et_edc_dock/stl/03_SUPPORT_SMARTPHONE_62DEG_ACOUSTIQUE_USB_C.stl"
+      },
+      {
+        "file": "04_PLATEAU_COMPLET_DOCK_BUREAU_EDC_KOBRA_S1.stl",
+        "description": "Plateau complet 1-clic regroupant les 3 pièces du kit bureau sur plateau 250 × 250 mm (plateau 250×250 mm).",
+        "dims_mm": [
+          216.0,
+          192.0,
+          99.0
+        ],
+        "vol_cm3": 472.67,
+        "est_mass_g": 340.3,
+        "triangles": 20684,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/22_station_charge_bureau_usb_c_gan_et_edc_dock/stl/04_PLATEAU_COMPLET_DOCK_BUREAU_EDC_KOBRA_S1.stl"
+      }
+    ]
+  },
+  {
+    "num": "23",
+    "folder": "23_kit_etabli_electronique_pcb_dupont_microsd",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/23_kit_etabli_electronique_pcb_dupont_microsd",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/23_kit_etabli_electronique_pcb_dupont_microsd/README.md",
+    "title": "Kit Établi Électronique & Dépannage PCB (Étau PCB + Peigne Dupont + Coffret MicroSD + Boîtier FT2232H)",
+    "category": "Atelier, Élec & Bricolage",
+    "summary": "Kit d'établi pour la soudure et le dépannage de cartes électroniques : étau PCB 20-85 mm, peigne 12 fils Dupont + 6 grips, coffret 8x MicroSD/SD/SIM/OTG et boîtier Tigard FT2232H.",
+    "filament": "PETG ou ASA (résistance chaleur banc de soudure / ESD)",
+    "layer": "0,20 mm (0,16 mm conseillé pour le coffret coulissant MicroSD)",
+    "infill": "25–30 % Gyroïde (3–4 périmètres)",
+    "supports": "0 % support (glissières queue d'aronde 45° auto-portantes)",
+    "hardware": "Carte Tigard FT2232H (100 × 38 mm), fils Dupont 2,54 mm, grips analyseur logique, vis M4 de blocage optionnelle sur le mors mobile de l'étau PCB.",
+    "blog_articles": [
+      {
+        "title": "Interface série UART & JTAG (Tigard FT2232H)",
+        "url": "https://blog.ravindra-job.fr/edc/bus-pirate-5-tigard-retro-ingenierie/",
+        "status": "EXISTANT_A_ENRICHIR"
+      },
+      {
+        "title": "Outillage électronique de terrain (2026)",
+        "url": "https://blog.ravindra-job.fr/edc/hacker-hardware-2026/",
+        "status": "EXISTANT_A_ENRICHIR"
+      },
+      {
+        "title": "EDC-IT : Trousse Système & Réseau",
+        "url": "https://blog.ravindra-job.fr/edc/edc-it/",
+        "status": "EXISTANT_A_ENRICHIR"
+      }
+    ],
+    "stl_count": 5,
+    "stls": [
+      {
+        "file": "01_BOITIER_PROTECTION_TIGARD_FT2232H_JTAG_UART.stl",
+        "description": "Berceau protecteur sur-mesure (cavité 100,6 × 38,6 mm + dégagement soudures dessous 2 mm) avec fenêtres ouvertes pour USB-C, switchs tension et nappes JTAG/SWD/UART.",
+        "dims_mm": [
+          107.4,
+          45.4,
+          17.5
+        ],
+        "vol_cm3": 26.86,
+        "est_mass_g": 19.3,
+        "triangles": 6356,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/23_kit_hacker_hardware_tigard_dupont_microsd_etau/stl/01_BOITIER_PROTECTION_TIGARD_FT2232H_JTAG_UART.stl"
+      },
+      {
+        "file": "02_PEIGNE_ORGANISEUR_12_DUPONT_ET_6_GRIPS_BENCH.stl",
+        "description": "Peigne d'établi lesté à 12 fentes fines (fils Dupont 2,54 mm) et 6 fentes larges (pinces-grips analyseur logique) pour un câblage sans nœud.",
+        "dims_mm": [
+          132.0,
+          36.0,
+          24.0
+        ],
+        "vol_cm3": 50.08,
+        "est_mass_g": 36.1,
+        "triangles": 7828,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/23_kit_hacker_hardware_tigard_dupont_microsd_etau/stl/02_PEIGNE_ORGANISEUR_12_DUPONT_ET_6_GRIPS_BENCH.stl"
+      },
+      {
+        "file": "03_COFFRET_POCHE_8_MICROSD_2_SD_2_SIM_OTG.stl",
+        "description": "Coffret coulissant 2 pièces (base + couvercle biseauté 45°) pour 8× MicroSD, 2× SD, 2× nano-SIM, aiguille d'éjection et adaptateur USB-C OTG.",
+        "dims_mm": [
+          190.2,
+          58.0,
+          12.0
+        ],
+        "vol_cm3": 55.45,
+        "est_mass_g": 39.9,
+        "triangles": 14024,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/23_kit_hacker_hardware_tigard_dupont_microsd_etau/stl/03_COFFRET_POCHE_8_MICROSD_2_SD_2_SIM_OTG.stl"
+      },
+      {
+        "file": "04_ETAU_SOUDURE_PCB_GLISSIERE_V_GROOVE_20_85MM.stl",
+        "description": "Étau PCB d'établi 2 pièces (rail cranté queue d'aronde + mors mobile à gorges en V 45°) pour maintenir ESP32, RPi ou PCB lors du probing UART/soudure.",
+        "dims_mm": [
+          128.0,
+          93.0,
+          24.0
+        ],
+        "vol_cm3": 57.54,
+        "est_mass_g": 41.4,
+        "triangles": 7744,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/23_kit_hacker_hardware_tigard_dupont_microsd_etau/stl/04_ETAU_SOUDURE_PCB_GLISSIERE_V_GROOVE_20_85MM.stl"
+      },
+      {
+        "file": "05_PLATEAU_COMPLET_HACKER_HARDWARE_KOBRA_S1.stl",
+        "description": "Plateau complet 1-clic regroupant tout le kit Hacker Hardware sur plateau 250 × 250 mm (plateau 250×250 mm).",
+        "dims_mm": [
+          206.0,
+          221.0,
+          24.0
+        ],
+        "vol_cm3": 189.93,
+        "est_mass_g": 136.7,
+        "triangles": 35952,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/23_kit_hacker_hardware_tigard_dupont_microsd_etau/stl/05_PLATEAU_COMPLET_HACKER_HARDWARE_KOBRA_S1.stl"
+      }
+    ]
+  },
+  {
+    "num": "24",
+    "folder": "24_atelier_elec_wago_221_rail_din_embouts_jauge_vis",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/24_atelier_elec_wago_221_rail_din_embouts_jauge_vis",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/24_atelier_elec_wago_221_rail_din_embouts_jauge_vis/README.md",
+    "title": "Atelier Élec & Bricolage (Distributeur Wago 221 + Rail DIN 35 mm + Bloc 32 Embouts + Jauge M2–M10)",
+    "category": "Atelier, Élec & Bricolage",
+    "summary": "Quatuor d'organisation pour l'établi électrique et le tableau domotique : distributeur vertical triple colonnes pour bornes Wago 221 (2, 3 et 5 voies aux cotes datasheet exactes + jauge dénudage 11 mm), clip universel Rail DIN 35 mm à languette ressort et double berceau Wago 221, bloc atelier 2 gradins pour 32 embouts (20× 1/4″ + 12× 4 mm + bac vis) et jauge rapide vis/écrous M2–M10 avec goulotte 100 mm.",
+    "filament": "PETG ou PLA+ rigide (PETG recommandé pour la languette élastique du clip Rail DIN 35 mm !)",
+    "layer": "0,20 mm (0,16 mm pour les gravures M2–M10)",
+    "infill": "25–30 % Gyroïde (4 périmètres)",
+    "supports": "0 % support",
+    "hardware": "Bornes Wago 221-412 (2 voies), 221-413 (3 voies), 221-415 (5 voies), rail DIN symétrique 35 mm (EN 60715), embouts hexagonaux 1/4″ (6,35 mm) et 4 mm, 2 vis Ø 4 mm pour fixation murale optionnelle du distributeur.",
+    "blog_articles": [
+      {
+        "title": "📝 Article dédié à rédiger (Atelier Élec 3D : Distributeur Wago 221, Rail DIN, Bloc 32 Embouts & Jauge M2–M10)",
+        "url": null,
+        "status": "A_CREER"
+      },
+      {
+        "title": "L'Atelier de Poche : EDC Bricolage & Élec",
+        "url": "https://blog.ravindra-job.fr/edc/edc-bricolage/",
+        "status": "EXISTANT_A_ENRICHIR"
+      },
+      {
+        "title": "Micro-Cliquet & Embouts de Poche (Wera Tool-Check)",
+        "url": "https://blog.ravindra-job.fr/edc/tournevis-precision-edc-wera-tool-check-plus-victorinox-cybertool/",
+        "status": "EXISTANT_A_ENRICHIR"
+      }
+    ],
+    "stl_count": 5,
+    "stls": [
+      {
+        "file": "01_DISTRIBUTEUR_WAGO_221_TRIPLE_2_3_5_VOIES.stl",
+        "description": "Distributeur vertical 3 colonnes (Wago 221-412 / 221-413 / 221-415) à fenêtres frontales de niveau, sortie basse 45°, jauge de dénudage 11 mm et perçages muraux.",
+        "dims_mm": [
+          80.1,
+          37.6,
+          88.0
+        ],
+        "vol_cm3": 56.27,
+        "est_mass_g": 40.5,
+        "triangles": 7476,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/24_atelier_elec_wago_221_rail_din_embouts_jauge_vis/stl/01_DISTRIBUTEUR_WAGO_221_TRIPLE_2_3_5_VOIES.stl"
+      },
+      {
+        "file": "02_CLIP_RAIL_DIN_35MM_MODULAIRE_ET_PORTE_WAGO.stl",
+        "description": "Clip Rail DIN 35 mm imprimé à plat sur le flanc (languette ressort ultra-résistante, 0 % support) avec double berceau clipsé pour Wago 221-413 & 221-412.",
+        "dims_mm": [
+          52.5,
+          42.5,
+          18.0
+        ],
+        "vol_cm3": 23.18,
+        "est_mass_g": 16.7,
+        "triangles": 4972,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/24_atelier_elec_wago_221_rail_din_embouts_jauge_vis/stl/02_CLIP_RAIL_DIN_35MM_MODULAIRE_ET_PORTE_WAGO.stl"
+      },
+      {
+        "file": "03_BLOC_ATELIER_32_EMBOUTS_1_4_ET_4MM_BAC_VIS.stl",
+        "description": "Bloc d'établi à 2 gradins organisant 20 embouts 1/4″ (6,35 mm) + 12 embouts de précision 4 mm + bac avant à vis/aimant.",
+        "dims_mm": [
+          118.0,
+          64.0,
+          28.0
+        ],
+        "vol_cm3": 123.7,
+        "est_mass_g": 89.1,
+        "triangles": 7100,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/24_atelier_elec_wago_221_rail_din_embouts_jauge_vis/stl/03_BLOC_ATELIER_32_EMBOUTS_1_4_ET_4MM_BAC_VIS.stl"
+      },
+      {
+        "file": "04_JAUGE_ATELIER_VIS_ECROUS_M2_M10_REGLE_100MM.stl",
+        "description": "Jauge rapide d'atelier : 8 perçages traversants calibrés M2 à M10, 8 empreintes d'écrous hexagonaux ISO 4032 et goulotte en V graduée 0–100 mm.",
+        "dims_mm": [
+          124.0,
+          58.0,
+          13.0
+        ],
+        "vol_cm3": 51.13,
+        "est_mass_g": 36.8,
+        "triangles": 14674,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/24_atelier_elec_wago_221_rail_din_embouts_jauge_vis/stl/04_JAUGE_ATELIER_VIS_ECROUS_M2_M10_REGLE_100MM.stl"
+      },
+      {
+        "file": "05_PLATEAU_COMPLET_ATELIER_WAGO_BRICOLAGE_KOBRA_S1.stl",
+        "description": "Plateau complet 1-clic regroupant les 4 outils d'atelier électrique sur plateau 250 × 250 mm (plateau 250×250 mm).",
+        "dims_mm": [
+          212.0,
+          190.0,
+          88.0
+        ],
+        "vol_cm3": 254.28,
+        "est_mass_g": 183.1,
+        "triangles": 34222,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/24_atelier_elec_wago_221_rail_din_embouts_jauge_vis/stl/05_PLATEAU_COMPLET_ATELIER_WAGO_BRICOLAGE_KOBRA_S1.stl"
+      }
+    ]
+  },
+  {
+    "num": "25",
+    "folder": "25_cyber_field_sdr_hackrf_tinysa_cardputer_faraday",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/25_cyber_field_sdr_hackrf_tinysa_cardputer_faraday",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/25_cyber_field_sdr_hackrf_tinysa_cardputer_faraday/README.md",
+    "title": "Pack Cyber-Field, SDR & Radio RF (Mallette Flipper/Cardputer/TinySA + Station HackRF 20° + Râtelier RF + Cage Faraday)",
+    "category": "Radio LoRa & Cyber-EDC",
+    "summary": "Écosystème complet pour l'audit RF, la radio SDR et le matériel cyber portable : mallette tactique alvéolée à glissière & verrouillage magnétique (Flipper Zero + M5Stack Cardputer + TinySA + 4 antennes SMA), station de bureau inclinée à 20° pour HackRF PortaPack H4M + TinySA Ultra avec râtelier 6 antennes arrière, bumper antichoc terrain avec capot coulissant pour Cardputer / T-Embed, râtelier aimanté 10 antennes RF (SMA/BNC/UHF) + 6 adaptateurs + charge 50 Ω, et boîtier Cage de Faraday DIY double paroi à chicane pour doublage ruban cuivre conducteur.",
+    "filament": "PETG ou ASA (noir carbone / bleu pétrole)",
+    "layer": "0,20 mm",
+    "infill": "25 % Gyroïde (3 périmètres)",
+    "supports": "0 % support (glissières 45° & plan incliné massif 20°)",
+    "hardware": "Flipper Zero, M5Stack Cardputer, TinySA / TinySA Ultra, HackRF PortaPack H4M, aimants néodyme Ø 6×2 mm (mallette) & Ø 10×2,5 mm (râtelier RF), ruban adhésif cuivre conducteur 15–25 mm pour doubler la Cage de Faraday.",
+    "blog_articles": [
+      {
+        "title": "📝 Article dédié à rédiger (Pack 3D Cyber-Field, SDR HackRF/TinySA, Antennes RF & Cage Faraday DIY)",
+        "url": null,
+        "status": "A_CREER"
+      },
+      {
+        "title": "L'EDC du Hacker Hardware (2026)",
+        "url": "https://blog.ravindra-job.fr/edc/hacker-hardware-2026/",
+        "status": "EXISTANT_A_ENRICHIR"
+      },
+      {
+        "title": "Meshtastic, LoRa & ATAK Hors Réseau",
+        "url": "https://blog.ravindra-job.fr/edc/meshtastic-lora/",
+        "status": "EXISTANT_A_ENRICHIR"
+      }
+    ],
+    "stl_count": 5,
+    "stls": [
+      {
+        "file": "01_MALLETTE_CYBER_FIELD_FLIPPER_CARDPUTER_TINYSA_4SMA.stl",
+        "description": "Mallette alvéolée + couvercle glissière 45° (logements Flipper Zero, M5Stack Cardputer, TinySA, 4 antennes SMA et 4 aimants Ø 6×2 mm).",
+        "dims_mm": [
+          198.0,
+          233.6,
+          32.0
+        ],
+        "vol_cm3": 372.23,
+        "est_mass_g": 268.0,
+        "triangles": 13786,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/25_cyber_field_sdr_hackrf_tinysa_cardputer_faraday/stl/01_MALLETTE_CYBER_FIELD_FLIPPER_CARDPUTER_TINYSA_4SMA.stl"
+      },
+      {
+        "file": "02_STATION_BUREAU_20DEG_HACKRF_PORTAPACK_H4M_TINYSA.stl",
+        "description": "Station de bureau inclinée à 20° pour HackRF PortaPack H4M + TinySA Ultra avec passe-câbles USB-C et râtelier arrière 6 antennes (4× SMA + 2× BNC).",
+        "dims_mm": [
+          204.0,
+          96.0,
+          56.0
+        ],
+        "vol_cm3": 576.98,
+        "est_mass_g": 415.4,
+        "triangles": 7132,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/25_cyber_field_sdr_hackrf_tinysa_cardputer_faraday/stl/02_STATION_BUREAU_20DEG_HACKRF_PORTAPACK_H4M_TINYSA.stl"
+      },
+      {
+        "file": "03_BUMPER_ETUI_TERRAIN_M5STACK_CARDPUTER_T_EMBED.stl",
+        "description": "Bumper antichoc de terrain (cavité 84,8 × 54,8 mm, œillet dragonne, découpes USB-C/SD/Grove) + capot protège-clavier/écran coulissant 45°.",
+        "dims_mm": [
+          206.4,
+          62.8,
+          22.0
+        ],
+        "vol_cm3": 49.35,
+        "est_mass_g": 35.5,
+        "triangles": 12824,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/25_cyber_field_sdr_hackrf_tinysa_cardputer_faraday/stl/03_BUMPER_ETUI_TERRAIN_M5STACK_CARDPUTER_T_EMBED.stl"
+      },
+      {
+        "file": "04_RATELIER_MUR_10_ANTENNES_RF_SMA_BNC_ADAPTATEURS.stl",
+        "description": "Râtelier aimanté (4× aimants Ø 10×2,5 mm) pour 10 antennes RF (6× SMA + 2× BNC + 2× UHF/PL259), 6 adaptateurs coudés et 1 charge fictive 50 Ω.",
+        "dims_mm": [
+          212.0,
+          56.0,
+          26.0
+        ],
+        "vol_cm3": 201.69,
+        "est_mass_g": 145.2,
+        "triangles": 9152,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/25_cyber_field_sdr_hackrf_tinysa_cardputer_faraday/stl/04_RATELIER_MUR_10_ANTENNES_RF_SMA_BNC_ADAPTATEURS.stl"
+      },
+      {
+        "file": "05_BOITIER_CAGE_FARADAY_DIY_RUBAN_CUIVRE_RFID_YUBIKEY.stl",
+        "description": "Boîtier Faraday double paroi à gorge en chicane (100 × 64 mm utile) conçu pour être doublé de ruban cuivre conducteur adhésif (YubiKey, badges RFID, clés keyless).",
+        "dims_mm": [
+          246.0,
+          82.0,
+          20.0
+        ],
+        "vol_cm3": 116.37,
+        "est_mass_g": 83.8,
+        "triangles": 12744,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/25_cyber_field_sdr_hackrf_tinysa_cardputer_faraday/stl/05_BOITIER_CAGE_FARADAY_DIY_RUBAN_CUIVRE_RFID_YUBIKEY.stl"
+      }
+    ]
+  },
+  {
+    "num": "26",
+    "folder": "26_survie_edc_72h_bic_ifak_sawyer_paracorde",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/26_survie_edc_72h_bic_ifak_sawyer_paracorde",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/26_survie_edc_72h_bic_ifak_sawyer_paracorde/README.md",
+    "title": "Pack Survie & EDC 72h (Capsule Mini-Bic + Piles FIFO + Boîte IFAK + Kit Sawyer + Tournevis 6 Embouts + Paracorde)",
+    "category": "EDC & Survie 72h",
+    "summary": "Six outils indispensables pour sac d'évacuation 72h, randonnée et voiture : capsule étanche vissée M30 avec collerette anti-appui pour Mini-Bic J5 + réserve amadou/silex, distributeur de piles Gravité FIFO 4 colonnes (CR2032 / AAA / AA / 18650), boîte secours IFAK plate format passeport avec croix bicolore, kit adaptateur universel filtre Sawyer / bouteille PET 28 mm + préfiltre + bouchon backflush imperdable, manche tournevis compact à magasin interne 6 embouts 1/4″ fileté M24, et enrouleur rapide anti-nœud pour 15 m de paracorde 550 avec gorge coupe-fil lame 9 mm.",
+    "filament": "PETG ou ASA (orange secours / vert olive mat — 4 périmètres étanches pour capsules & Sawyer)",
+    "layer": "0,16 mm (pièces filetées : Bic, Sawyer, Tournevis) / 0,20 mm (IFAK, FIFO, Paracorde)",
+    "infill": "25–30 % Gyroïde (100 % sur enrouleur paracorde)",
+    "supports": "0 % support (filetages imprimables 45°)",
+    "hardware": "Briquet Mini-Bic J5 + joint torique Ø 28×2 mm, filtre Sawyer Mini/Squeeze (filetage PET 28 mm), 6 embouts hex 1/4″ + aimant Ø 6×2,5 mm optionnel, segment de lame cutter 9 mm pour l'enrouleur paracorde.",
+    "blog_articles": [
+      {
+        "title": "📝 Article dédié à rédiger (Pack 3D Survie 72h : Capsule Bic, Piles FIFO, IFAK Passeport, Sawyer, Tournevis & Paracorde)",
+        "url": null,
+        "status": "A_CREER"
+      },
+      {
+        "title": "EDC-XL : Sac d'Autonomie 72h & Randonnée",
+        "url": "https://blog.ravindra-job.fr/edc/edc-xl/",
+        "status": "EXISTANT_A_ENRICHIR"
+      },
+      {
+        "title": "Briquet Étanche & Capsule Joint Torique",
+        "url": "https://blog.ravindra-job.fr/edc/briquet-capsule-etanche-joint-torique-peanut-lighter-titane/",
+        "status": "EXISTANT_A_ENRICHIR"
+      }
+    ],
+    "stl_count": 6,
+    "stls": [
+      {
+        "file": "01_CAPSULE_ETANCHE_MINI_BIC_J5_SILEX_AMADOU_ANTI_APPUI.stl",
+        "description": "Capsule étanche filetée M30×3 (45°, 0 % support) pour Mini-Bic J5 + puits amadou/silex + bague anti-appui gaz + bouchon œillet.",
+        "dims_mm": [
+          92.1,
+          55.1,
+          75.2
+        ],
+        "vol_cm3": 52.98,
+        "est_mass_g": 38.1,
+        "triangles": 14248,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/26_survie_edc_72h_bic_ifak_sawyer_paracorde/stl/01_CAPSULE_ETANCHE_MINI_BIC_J5_SILEX_AMADOU_ANTI_APPUI.stl"
+      },
+      {
+        "file": "02_DISTRIBUTEUR_PILES_GRAVITE_FIFO_AA_AAA_18650_CR2032.stl",
+        "description": "Distributeur gravitaire FIFO 4 colonnes (CR2032, AAA, AA, 18650) : chargement par le haut, sortie basse de la pile la plus ancienne, perçages muraux.",
+        "dims_mm": [
+          204.0,
+          44.0,
+          94.0
+        ],
+        "vol_cm3": 198.92,
+        "est_mass_g": 143.2,
+        "triangles": 6664,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/26_survie_edc_72h_bic_ifak_sawyer_paracorde/stl/02_DISTRIBUTEUR_PILES_GRAVITE_FIFO_AA_AAA_18650_CR2032.stl"
+      },
+      {
+        "file": "03_BOITE_SECOURS_IFAK_PLATE_FORMAT_PASSEPORT.stl",
+        "description": "Boîte IFAK plate format passeport (130 × 92 × 18 mm) à 3 compartiments (pansements/Steri-Strip, compresses/alcool, unidoses sérum phy + pince) + couvercle croix en relief.",
+        "dims_mm": [
+          130.0,
+          188.2,
+          18.0
+        ],
+        "vol_cm3": 101.96,
+        "est_mass_g": 73.4,
+        "triangles": 11072,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/26_survie_edc_72h_bic_ifak_sawyer_paracorde/stl/03_BOITE_SECOURS_IFAK_PLATE_FORMAT_PASSEPORT.stl"
+      },
+      {
+        "file": "04_KIT_ADAPTATEUR_FILTRE_SAWYER_PET_PREFILTRE_BACKFLUSH.stl",
+        "description": "Coupleur double-femelle 28 mm PCO (rétrolavage backflush Sawyer/PET) + coupelle préfiltre grille + bouchon imperdable avec anneau goulot.",
+        "dims_mm": [
+          121.2,
+          64.0,
+          28.0
+        ],
+        "vol_cm3": 27.97,
+        "est_mass_g": 20.1,
+        "triangles": 14346,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/26_survie_edc_72h_bic_ifak_sawyer_paracorde/stl/04_KIT_ADAPTATEUR_FILTRE_SAWYER_PET_PREFILTRE_BACKFLUSH.stl"
+      },
+      {
+        "file": "05_MANCHE_TOURNEVIS_COMPACT_MAGASIN_6_EMBOUTS_1_4.stl",
+        "description": "Manche ergonomique moleté à douille 1/4″ (aimant Ø 6 mm en option) + magasin interne 6 embouts hex fermé par bouchon fileté M24×3.",
+        "dims_mm": [
+          85.0,
+          35.2,
+          84.7
+        ],
+        "vol_cm3": 47.74,
+        "est_mass_g": 34.4,
+        "triangles": 11528,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/26_survie_edc_72h_bic_ifak_sawyer_paracorde/stl/05_MANCHE_TOURNEVIS_COMPACT_MAGASIN_6_EMBOUTS_1_4.stl"
+      },
+      {
+        "file": "06_ENROULEUR_PARACORDE_550_ANTI_NOEUD_COUPE_FIL_9MM.stl",
+        "description": "Bobine rapide anti-nœud (15 m de paracorde 550) à poignée doigt, 4 fentes d'accroche et gorge sécurisée coupe-fil pour segment de lame 9 mm.",
+        "dims_mm": [
+          146.0,
+          76.0,
+          7.5
+        ],
+        "vol_cm3": 51.51,
+        "est_mass_g": 37.1,
+        "triangles": 6792,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/26_survie_edc_72h_bic_ifak_sawyer_paracorde/stl/06_ENROULEUR_PARACORDE_550_ANTI_NOEUD_COUPE_FIL_9MM.stl"
+      }
+    ]
+  },
+  {
+    "num": "27",
+    "folder": "27_homelab_baie_19p_etagere_1u_peigne_fnirsi_stevenson",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/27_homelab_baie_19p_etagere_1u_peigne_fnirsi_stevenson",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/27_homelab_baie_19p_etagere_1u_peigne_fnirsi_stevenson/README.md",
+    "title": "Pack Homelab 19″ & Domotique Extérieure (Étagère 1U NUC/Switch + Peigne 24 RJ45 + Dock FNIRSI FNB58 + Mini-Stevenson Zigbee)",
+    "category": "Homelab & Domotique 19″",
+    "summary": "Quatre pièces d'ingénierie pour structurer une baie 19″ et une station domotique extérieure : étagère 1U modulaire en 2 demi-tronçons à queue d'aronde (imprimable sur 250×250 mm, ventilation nid d'abeille & passages Rilsans pour Mini-PC NUC/Switch/alim), peigne de brassage 1U 24 ports RJ45 avec porte-étiquettes coulissantes, dock mural diagnostic IT pour testeur USB-C FNIRSI FNB58 + 3 clés Ventoy, et abri Mini-Stevenson monobloc 5 coupelles à 45° avec pince sans vis sur gouttière/rambarde pour sonde Zigbee Aqara / Sonoff SNZB-02D.",
+    "filament": "PETG ou ASA (ASA blanc OBLIGATOIRE pour l'abri extérieur Mini-Stevenson anti-UV)",
+    "layer": "0,20 mm",
+    "infill": "25–30 % Gyroïde (4 périmètres sur l'étagère 1U)",
+    "supports": "0 % support (ailettes coniques 45° sur l'abri Stevenson)",
+    "hardware": "Écrous cage M6 rack 19″, Rilsans 3,6 mm, testeur USB-C FNIRSI FNB58, sonde Zigbee Aqara WSDCGQ11LM ou Sonoff SNZB-02D.",
+    "blog_articles": [
+      {
+        "title": "📝 Article dédié à rédiger (Pack 3D Baie 19″ : Étagère 1U modulaire, Peigne 24 RJ45, Dock FNIRSI FNB58 & Mini-Stevenson Zigbee)",
+        "url": null,
+        "status": "A_CREER"
+      },
+      {
+        "title": "Baie réseau maison (Homelab)",
+        "url": "https://blog.ravindra-job.fr/iot/baie-maison/",
+        "status": "EXISTANT_A_ENRICHIR"
+      },
+      {
+        "title": "Baie sous-sol (Homelab)",
+        "url": "https://blog.ravindra-job.fr/iot/baie-sous-sol/",
+        "status": "EXISTANT_A_ENRICHIR"
+      }
+    ],
+    "stl_count": 4,
+    "stls": [
+      {
+        "file": "01_ETAGERE_1U_MODULAIRE_NUC_SWITCH_ALIM_DEMI_TRONCON.stl",
+        "description": "Demi-étagère 1U 19″ (241,3 × 172 mm, imprimer 1× normal + 1× miroir X pour obtenir 482,6 mm exact) à ventilation nid d'abeille, oreilles EIA-310 et passages Rilsans.",
+        "dims_mm": [
+          248.3,
+          172.0,
+          44.0
+        ],
+        "vol_cm3": 209.65,
+        "est_mass_g": 150.9,
+        "triangles": 8924,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/27_homelab_baie_19p_etagere_1u_peigne_fnirsi_stevenson/stl/01_ETAGERE_1U_MODULAIRE_NUC_SWITCH_ALIM_DEMI_TRONCON.stl"
+      },
+      {
+        "file": "02_PEIGNE_BRASSAGE_BAIE_19P_24_PORTS_RJ45_ETIQUETTES.stl",
+        "description": "Paire de 2 demi-peignes 1U (2×12 = 24 ports RJ45) à doigts anti-échappement chanfreinés 45° et glissière d'étiquetage papier amovible.",
+        "dims_mm": [
+          241.3,
+          112.0,
+          38.2
+        ],
+        "vol_cm3": 249.22,
+        "est_mass_g": 179.4,
+        "triangles": 17960,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/27_homelab_baie_19p_etagere_1u_peigne_fnirsi_stevenson/stl/02_PEIGNE_BRASSAGE_BAIE_19P_24_PORTS_RJ45_ETIQUETTES.stl"
+      },
+      {
+        "file": "03_DOCK_MURAL_DIAGNOSTIC_IT_FNIRSI_FNB58_VENTOY_SONDES.stl",
+        "description": "Dock mural / bureau pour testeur USB-C FNIRSI FNB58 (fenêtre écran dégagée) + 3 slots clés USB Ventoy + 2 logements sondes/adaptateurs.",
+        "dims_mm": [
+          148.0,
+          56.0,
+          48.0
+        ],
+        "vol_cm3": 103.38,
+        "est_mass_g": 74.4,
+        "triangles": 7840,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/27_homelab_baie_19p_etagere_1u_peigne_fnirsi_stevenson/stl/03_DOCK_MURAL_DIAGNOSTIC_IT_FNIRSI_FNB58_VENTOY_SONDES.stl"
+      },
+      {
+        "file": "04_ABRI_MINI_STEVENSON_ZIGBEE_AQARA_SONOFF_SNZB02D.stl",
+        "description": "Abri météo Mini-Stevenson monobloc 5 coupelles à 45° (0 % support) + socle porte-capteur Aqara/Sonoff et pince sans vis pour gouttière/rambarde.",
+        "dims_mm": [
+          168.0,
+          74.0,
+          76.0
+        ],
+        "vol_cm3": 129.48,
+        "est_mass_g": 93.2,
+        "triangles": 10190,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/27_homelab_baie_19p_etagere_1u_peigne_fnirsi_stevenson/stl/04_ABRI_MINI_STEVENSON_ZIGBEE_AQARA_SONOFF_SNZB02D.stl"
+      }
+    ]
+  },
+  {
+    "num": "28",
+    "folder": "28_poterie_esteques_guide_anses_reglettes_epaisseur",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/28_poterie_esteques_guide_anses_reglettes_epaisseur",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/28_poterie_esteques_guide_anses_reglettes_epaisseur/README.md",
+    "title": "Pack Atelier Poterie Précision (8 Estèques + Râtelier + Guide Pose d'Anses 360° + Réglettes 3–8 mm)",
+    "category": "Poterie & Céramique 3D",
+    "summary": "Trio complet d'outillage céramique pour le travail à la plaque et le tournage : set de 8 estèques ergonomiques (rein, droite/biseau 45°, dentelée barbotine, courbe S + 4 mini-estèques de précision) avec râtelier d'égouttage ajouré 8 fentes, rapporteur/guide de centrage 360° gradué tous les 15° (repères 180°/120°/90° et cercles concentriques Ø 50–130 mm) pour poser anses et becs verseurs symétriquement, et jeu de 6 réglettes d'épaisseur emboîtables à queue d'aronde (3 / 4 / 5 / 6 / 7 / 8 mm, rallongeables à 400 mm).",
+    "filament": "PLA ou PETG (surfaces lisses, vert sauge / terre cuite)",
+    "layer": "0,20 mm (0,16 mm pour les biseaux d'estèques)",
+    "infill": "25 % Gyroïde (100 % sur les estèques 3,2 mm)",
+    "supports": "0 % support",
+    "hardware": "Aucun matériel requis — imprimer 2× le lot de réglettes pour obtenir les paires gauche/droite (ou 4× pour rallonger à 400 mm grâce aux queues d'aronde).",
+    "blog_articles": [
+      {
+        "title": "📝 Article dédié à rédiger (Outillage Poterie 3D : 8 Estèques, Guide Anses 360° & Réglettes d'Épaisseur 3–8 mm)",
+        "url": null,
+        "status": "A_CREER"
+      },
+      {
+        "title": "Outils de poterie 3D paramétriques (OpenSCAD)",
+        "url": "https://blog.ravindra-job.fr/iot/tampon-potier-3d-openscad-prompt-ia/",
+        "status": "EXISTANT_A_ENRICHIR"
+      }
+    ],
+    "stl_count": 3,
+    "stls": [
+      {
+        "file": "01_SET_8_ESTEQUES_COURBES_ET_RATELIER_EGOUTTAGE.stl",
+        "description": "8 estèques céramiste (rein, droite/biseau, dentelée, courbe S, 4 mini-estèques) + râtelier d'égouttage ajouré 8 fentes.",
+        "dims_mm": [
+          243.0,
+          162.0,
+          18.0
+        ],
+        "vol_cm3": 159.97,
+        "est_mass_g": 115.2,
+        "triangles": 12164,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/28_poterie_esteques_guide_anses_reglettes_epaisseur/stl/01_SET_8_ESTEQUES_COURBES_ET_RATELIER_EGOUTTAGE.stl"
+      },
+      {
+        "file": "02_GUIDE_PERCAGE_POSE_ANSES_360DEG_GRADUE_15DEG.stl",
+        "description": "Disque rapporteur de potier Ø 164 mm gradué tous les 15° avec encoches de traçage tous les 30°, 4 fenêtres de visée et cercles concentriques Ø 50–130 mm.",
+        "dims_mm": [
+          163.8,
+          163.8,
+          4.9
+        ],
+        "vol_cm3": 74.66,
+        "est_mass_g": 53.8,
+        "triangles": 4740,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/28_poterie_esteques_guide_anses_reglettes_epaisseur/stl/02_GUIDE_PERCAGE_POSE_ANSES_360DEG_GRADUE_15DEG.stl"
+      },
+      {
+        "file": "03_SYSTEME_REGLETTES_EPAISSEUR_3_A_8MM_EMBOITABLES.stl",
+        "description": "Jeu de 6 réglettes calibrées (3, 4, 5, 6, 7 et 8 mm × 200 mm) avec gravures lisibles et queues d'aronde bout-à-bout.",
+        "dims_mm": [
+          207.0,
+          138.0,
+          8.0
+        ],
+        "vol_cm3": 117.5,
+        "est_mass_g": 84.6,
+        "triangles": 35464,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/28_poterie_esteques_guide_anses_reglettes_epaisseur/stl/03_SYSTEME_REGLETTES_EPAISSEUR_3_A_8MM_EMBOITABLES.stl"
+      }
+    ]
+  },
+  {
+    "num": "29",
+    "folder": "29_cryptex_mecanique_5_anneaux_escape_game_omega",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/29_cryptex_mecanique_5_anneaux_escape_game_omega",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/29_cryptex_mecanique_5_anneaux_escape_game_omega/README.md",
+    "title": "Cryptex Mécanique 5 Anneaux à Code Personnalisable (Escape Game / Opération Omega — 0 % Support)",
+    "category": "DIY Électronique & Escape Game",
+    "summary": "Cryptex mécanique fonctionnel à 5 anneaux rotatifs (100 000 combinaisons 00000–99999) inspiré de l'univers Escape Game / Opération Omega : la chambre interne creuse (Ø 28 × 82 mm) cache un parchemin, une clé USB ou un indice, et le code secret se change en 10 secondes sans outil en réorientant simplement les 5 bagues internes crantées avant fermeture de l'embout baïonnette !",
+    "filament": "PLA+ ou PETG (bicolore bronze/or mat + noir carbone recommandé)",
+    "layer": "0,20 mm (0,16 mm pour chiffres 0–9 encore plus nets)",
+    "infill": "20–25 % Gyroïde (3 périmètres)",
+    "supports": "0 % support (ergots internes chanfreinés à 45°)",
+    "hardware": "Aucun matériel requis — 100 % imprimé en 3D avec jeu mécanique calibré à 0,40 mm pour une rotation fluide dès la sortie du plateau.",
+    "blog_articles": [
+      {
+        "title": "📝 Article dédié à rédiger (Cryptex mécanique 5 anneaux personnalisable 3D pour Escape Game / Opération Omega)",
+        "url": null,
+        "status": "A_CREER"
+      },
+      {
+        "title": "Escape Game électronique maison (Opération Omega)",
+        "url": "https://blog.ravindra-job.fr/iot/operation-omega-simulateur-spatial-larp-enfants-filtre-rouge-3d-audio/",
+        "status": "EXISTANT_A_ENRICHIR"
+      }
+    ],
+    "stl_count": 3,
+    "stls": [
+      {
+        "file": "01_CRYPTEX_CORPS_EXTERNE_ET_NOYAU_INTERNE_CACHETTE.stl",
+        "description": "Manchon externe fendu avec flèche de repère + noyau interne creux cachette (Ø 28 × 82 mm) à 5 ergots de verrouillage 45°.",
+        "dims_mm": [
+          134.0,
+          63.0,
+          90.0
+        ],
+        "vol_cm3": 99.47,
+        "est_mass_g": 71.6,
+        "triangles": 13754,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/29_cryptex_mecanique_5_anneaux_escape_game_omega/stl/01_CRYPTEX_CORPS_EXTERNE_ET_NOYAU_INTERNE_CACHETTE.stl"
+      },
+      {
+        "file": "02_5_ANNEAUX_CHIFFRES_0_9_ET_5_BAGUES_CODE_REGLABLE.stl",
+        "description": "5 anneaux extérieurs gravés 0–9 (10 crans internes) + 5 bagues internes réorientables permettant de choisir n'importe quel code secret à 5 chiffres.",
+        "dims_mm": [
+          240.0,
+          182.2,
+          15.0
+        ],
+        "vol_cm3": 83.28,
+        "est_mass_g": 60.0,
+        "triangles": 14750,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/29_cryptex_mecanique_5_anneaux_escape_game_omega/stl/02_5_ANNEAUX_CHIFFRES_0_9_ET_5_BAGUES_CODE_REGLABLE.stl"
+      },
+      {
+        "file": "03_EMBOUT_FERMETURE_BAIONNETTE_CRYPTEX.stl",
+        "description": "Embout terminal moleté à verrouillage baïonnette retenant l'empilement des 5 anneaux sur le manchon.",
+        "dims_mm": [
+          62.8,
+          61.8,
+          11.0
+        ],
+        "vol_cm3": 22.82,
+        "est_mass_g": 16.4,
+        "triangles": 6756,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/29_cryptex_mecanique_5_anneaux_escape_game_omega/stl/03_EMBOUT_FERMETURE_BAIONNETTE_CRYPTEX.stl"
+      }
+    ]
+  },
+  {
+    "num": "30",
+    "folder": "30_gridfinity_atelier_soudure_electronique_wago_pinecil",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/30_gridfinity_atelier_soudure_electronique_wago_pinecil",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/30_gridfinity_atelier_soudure_electronique_wago_pinecil/README.md",
+    "title": "Système Gridfinity « Atelier Soudure & Électronique » (Grille 4×3 + Bacs Wago 221, Visserie M2–M3 & Pinecil V2/TS101)",
+    "category": "Atelier, Élec & Bricolage",
+    "summary": "Ensemble modulaire 100 % compatible avec le standard ouvert Gridfinity (pas exact 42,0 mm, aimants Ø 6×2 mm) conçu pour organiser un poste de soudure et prototypage : grille magnétique 4×3 (168 × 126 mm), bac 2×1 4 compartiments pour Wago 221 et gaines thermorétractables, bac 2×1 6 alvéoles pour visserie M2/M2.5/M3 et résistances, et bac 3×1 sur-mesure accueillant un fer Pinecil V2 / TS101, 4 pannes et une mini-bobine d'étain.",
+    "filament": "PETG ou PLA+ (gris anthracite + filet supérieur bleu/orange par changement filament optionnel)",
+    "layer": "0,20 mm",
+    "infill": "15–20 % Gyroïde (3 périmètres)",
+    "supports": "0 % support (pieds chanfreinés standard Gridfinity 42 mm)",
+    "hardware": "Aimants néodyme Ø 6×2 mm (optionnels, collés dans les logements sous grille et bacs), fer Pinecil V2 / TS101.",
+    "blog_articles": [
+      {
+        "title": "📝 Article dédié à rédiger (Gridfinity Atelier Soudure & Électronique 3D : Pinecil V2, Wago 221 & Visserie M2–M3)",
+        "url": null,
+        "status": "A_CREER"
+      },
+      {
+        "title": "Fer à Souder USB-C PD : Pinecil V2 & TS101",
+        "url": "https://blog.ravindra-job.fr/edc/fer-a-souder-usb-c-pd-pinecil-v2-ts101-depannage-terrain/",
+        "status": "EXISTANT_A_ENRICHIR"
+      }
+    ],
+    "stl_count": 4,
+    "stls": [
+      {
+        "file": "01_PLAQUE_BASE_GRIDFINITY_4X3_AIMANTS_6X2MM.stl",
+        "description": "Grille de base Gridfinity 4×3 (168 × 126 × 5,2 mm, pas exact 42,0 mm) avec logements aimants Ø 6×2 mm.",
+        "dims_mm": [
+          168.0,
+          126.0,
+          5.2
+        ],
+        "vol_cm3": 29.9,
+        "est_mass_g": 21.5,
+        "triangles": 7484,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/30_gridfinity_atelier_soudure_electronique_wago_pinecil/stl/01_PLAQUE_BASE_GRIDFINITY_4X3_AIMANTS_6X2MM.stl"
+      },
+      {
+        "file": "02_BAC_GRIDFINITY_2X1_WAGO_221_ET_GAINES_THERMO.stl",
+        "description": "Bac Gridfinity 2×1 (4 compartiments profonds) pour bornes Wago 221 et gaines thermorétractables.",
+        "dims_mm": [
+          83.5,
+          41.5,
+          35.0
+        ],
+        "vol_cm3": 50.11,
+        "est_mass_g": 36.1,
+        "triangles": 7548,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/30_gridfinity_atelier_soudure_electronique_wago_pinecil/stl/02_BAC_GRIDFINITY_2X1_WAGO_221_ET_GAINES_THERMO.stl"
+      },
+      {
+        "file": "03_BAC_GRIDFINITY_2X1_VISSERIE_M2_M25_M3_RESISTANCES.stl",
+        "description": "Bac Gridfinity 2×1 (6 alvéoles 3×2) pour visserie métrique M2 / M2.5 / M3, entretoises et résistances.",
+        "dims_mm": [
+          83.5,
+          41.5,
+          28.0
+        ],
+        "vol_cm3": 46.88,
+        "est_mass_g": 33.8,
+        "triangles": 7836,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/30_gridfinity_atelier_soudure_electronique_wago_pinecil/stl/03_BAC_GRIDFINITY_2X1_VISSERIE_M2_M25_M3_RESISTANCES.stl"
+      },
+      {
+        "file": "04_BAC_GRIDFINITY_3X1_PINECIL_TS101_4_PANNES_ETAIN.stl",
+        "description": "Bac Gridfinity 3×1 dédié soudure : berceau Pinecil V2 / TS101 (104 mm), logements pannes TS100/TS101 et puits mini-bobine d'étain.",
+        "dims_mm": [
+          125.5,
+          41.5,
+          28.0
+        ],
+        "vol_cm3": 77.17,
+        "est_mass_g": 55.6,
+        "triangles": 8350,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/30_gridfinity_atelier_soudure_electronique_wago_pinecil/stl/04_BAC_GRIDFINITY_3X1_PINECIL_TS101_4_PANNES_ETAIN.stl"
+      }
+    ]
+  },
+  {
+    "num": "31",
+    "folder": "31_atelier_locksport_pinning_tray_etau_cylindre_manches",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/31_atelier_locksport_pinning_tray_etau_cylindre_manches",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/31_atelier_locksport_pinning_tray_etau_cylindre_manches/README.md",
+    "title": "Kit Atelier Locksport 100 % Fiable (Pinning Tray CB + Support Cylindre Européen + 3 Plug Followers + 4 Manches Crochets)",
+    "category": "Atelier, Élec & Bricolage",
+    "summary": "Kit complet d'entraînement locksport à domicile (sur ses propres cadenas et cylindres) combinant impression 3D fiable et vrais outils en acier ressort : plateau de démontage Pinning Tray format CB à 6 rainures numérotées, support d'établi calibré pour cylindre européen DIN 18252 (Ø 17 mm / 33 mm), set de 3 Plug Followers calibrés (Ø 12,0 / 12,7 / 13,9 mm) et 4 manches ergonomiques à glisser sur des crochets acier plats 0,5–0,6 mm.",
+    "filament": "PETG ou PLA+ rigide (anthracite + bleu cobalt)",
+    "layer": "0,20 mm (0,16 mm pour les fentes 0,90 mm des manches)",
+    "infill": "25–30 % Gyroïde (100 % sur les manches)",
+    "supports": "0 % support",
+    "hardware": "Cylindre d'entraînement profil européen (DIN 18252), vis M5 de fixation optionnelle, crochets plats en acier ressort 0,5–0,6 mm (type Sparrows / Multipick sans manche).",
+    "blog_articles": [
+      {
+        "title": "📝 Article dédié à rédiger (Kit Atelier Locksport 3D : Pinning Tray, Support Cylindre Européen, Followers & Manches)",
+        "url": null,
+        "status": "A_CREER"
+      },
+      {
+        "title": "Cartes Outils & Survie au Format Portefeuille",
+        "url": "https://blog.ravindra-job.fr/edc/cartes-outils-survie-portefeuille-peche-crochetage-stl/",
+        "status": "EXISTANT_A_ENRICHIR"
+      }
+    ],
+    "stl_count": 3,
+    "stls": [
+      {
+        "file": "01_CARTE_PINNING_TRAY_FORMAT_CB_6_GOUPILLES.stl",
+        "description": "Plateau de démontage Pinning Tray format CB (85,6 × 54,0 × 6,2 mm) avec 6 rainures numérotées (goupilles & ressorts), bac rotor et rainure tenseur.",
+        "dims_mm": [
+          85.6,
+          54.0,
+          6.2
+        ],
+        "vol_cm3": 20.63,
+        "est_mass_g": 14.9,
+        "triangles": 7660,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/31_atelier_locksport_pinning_tray_etau_cylindre_manches/stl/01_CARTE_PINNING_TRAY_FORMAT_CB_6_GOUPILLES.stl"
+      },
+      {
+        "file": "02_ETAU_SUPPORT_CYLINDRE_EUROPEEN_DIN_18252.stl",
+        "description": "Support d'établi stable à empreinte profil européen exacte (clé de voûte 45° sans support, fente de serrage et passage vis M5).",
+        "dims_mm": [
+          78.0,
+          62.0,
+          56.0
+        ],
+        "vol_cm3": 119.33,
+        "est_mass_g": 85.9,
+        "triangles": 6620,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/31_atelier_locksport_pinning_tray_etau_cylindre_manches/stl/02_ETAU_SUPPORT_CYLINDRE_EUROPEEN_DIN_18252.stl"
+      },
+      {
+        "file": "03_SET_3_PLUG_FOLLOWERS_ET_4_MANCHES_CROCHETS_ACIER.stl",
+        "description": "3 Plug Followers calibrés (Ø 12,0 / 12,7 / 13,9 mm à encoche came) + 4 manches ergonomiques (fente 0,90 mm) pour crochets acier plats.",
+        "dims_mm": [
+          110.0,
+          90.5,
+          71.0
+        ],
+        "vol_cm3": 43.78,
+        "est_mass_g": 31.5,
+        "triangles": 11400,
+        "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/31_atelier_locksport_pinning_tray_etau_cylindre_manches/stl/03_SET_3_PLUG_FOLLOWERS_ET_4_MANCHES_CROCHETS_ACIER.stl"
+      }
+    ]
+  }
+]
