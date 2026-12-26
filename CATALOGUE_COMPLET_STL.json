@@ -195,7 +195,8 @@
         "triangles": 7128,
         "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/01_rack_1u_domotique_opto_motion/stl/vis_m6_rack_pack4.stl"
       }
-    ]
+    ],
+    "threemf_count": 0
   },
   {
     "num": "02",
@@ -406,7 +407,8 @@
         "triangles": 10296,
         "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/02_ventilation_baie_rackmatic_12u/stl/12_CAPOT_GOULOTTE_CABLES_PLATEAU_1U.stl"
       }
-    ]
+    ],
+    "threemf_count": 0
   },
   {
     "num": "03",
@@ -513,7 +515,8 @@
         "triangles": 3272,
         "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/03_boitier_pir_24v_stealth/stl/BOITIER_PIR_24V_SUPPORT_ORIENTABLE.stl"
       }
-    ]
+    ],
+    "threemf_count": 0
   },
   {
     "num": "04",
@@ -646,7 +649,8 @@
         "triangles": 6434,
         "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/04_serre_tipi_parkside_irrigation/stl/06_CLIP_TUTEUR_BRISE_JET_ICTA20_V4_1.stl"
       }
-    ]
+    ],
+    "threemf_count": 0
   },
   {
     "num": "05",
@@ -904,7 +908,138 @@
         "triangles": 1600,
         "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/05_operation_omega_escape_game_enfants/stl/C5_CHRONOPACK_SANGLES_TACTIQUES_NOIRES_X2.stl"
       }
+    ],
+    "threemf_count": 0
+  },
+  {
+    "num": "06",
+    "folder": "06_distributeur_frigo_compotes_universel_nid_abeille",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/06_distributeur_frigo_compotes_universel_nid_abeille",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/06_distributeur_frigo_compotes_universel_nid_abeille/README.md",
+    "title": "Distributeur Frigo Compotes Universel Nid d'Abeille (Chaînable + Étiquettes Clipsables + .3mf)",
+    "category": "Maison & Rangement 3D",
+    "summary": "Distributeur réfrigérateur universel pour 10–12 gourdes de compote 90 g : parois nid d'abeille 60° (air 4 °C, 0 % support), pente gravitaire interne 4,5°, chaînage latéral par queues d'aronde, 3 plaques étiquettes vierges clipsables et signature QR 25×25 mm avec .3mf Kobra S1 ACE Pro.",
+    "filament": "PETG (alimentaire / lavable) ou PLA+",
+    "layer": "0,20 mm (Arachne · 1re couche 0,40 mm · EF 0,18 mm)",
+    "infill": "15–20 % Gyroïde (3 périmètres)",
+    "supports": "0 % support",
+    "blog_articles": [],
+    "stl_count": 2,
+    "threemf_count": 1,
+    "files": [
+      {
+        "file": "06A_distributeur_compotes_v2.stl",
+        "dimensions": "122.3 × 236.0 × 66.0 mm",
+        "weight_est": "~126.3 g"
+      },
+      {
+        "file": "06B_plaques_etiquettes_x3.stl",
+        "dimensions": "56.0 × 55.0 × 1.4 mm",
+        "weight_est": "~2.4 g"
+      }
+    ],
+    "threemf_files": [
+      "06A_distributeur_compotes_v2.3mf"
     ]
+  },
+  {
+    "num": "07",
+    "folder": "07_tampons_poterie_chouette_libellule",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/07_tampons_poterie_chouette_libellule",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/07_tampons_poterie_chouette_libellule/README.md",
+    "title": "Collections de Tampons Poterie — Chouette Maître Potier (5×) & Libellule V1–V4 (8×)",
+    "category": "Poterie & Céramique 3D",
+    "summary": "13 tampons céramique à dépouille 14° anti-collage (collections Chouette & Libellule V1 à V4 Art Nouveau / Kamon / Vitrail) accompagnés de leurs 2 plateaux complets 1-clic.",
+    "filament": "PLA ou PETG (0,12–0,16 mm, Arachne)",
+    "layer": "0,20 mm (Arachne · 1re couche 0,40 mm · EF 0,18 mm)",
+    "infill": "15–20 % Gyroïde (3 périmètres)",
+    "supports": "0 % support",
+    "blog_articles": [
+      {
+        "title": "Outils de poterie 3D paramétriques (OpenSCAD)",
+        "url": "https://blog.ravindra-job.fr/iot/tampon-potier-3d-openscad-prompt-ia/"
+      }
+    ],
+    "stl_count": 15,
+    "threemf_count": 0,
+    "files": [
+      {
+        "file": "00_PLATEAU_COMPLET_5_TAMPONS_CHOUETTE_KOBRA_S1.stl",
+        "dimensions": "228.0 × 40.0 × 74.6 mm",
+        "weight_est": "~189.5 g"
+      },
+      {
+        "file": "01_CHOUETTE_CAMEE_PLEINE_LUMIERE_POINCON_26MM.stl",
+        "dimensions": "40.0 × 40.0 × 74.4 mm",
+        "weight_est": "~40.7 g"
+      },
+      {
+        "file": "02_CHOUETTE_HIBOU_DETOURE_GRANDS_YEUX_POINCON_24MM.stl",
+        "dimensions": "40.0 × 40.0 × 74.6 mm",
+        "weight_est": "~39.8 g"
+      },
+      {
+        "file": "03_CHOUETTE_EFFRAIE_MASQUE_COEUR_POINCON_24MM.stl",
+        "dimensions": "40.0 × 40.0 × 74.4 mm",
+        "weight_est": "~39.6 g"
+      },
+      {
+        "file": "04_CHOUETTE_TOTEM_LINOGRAVURE_CHAMOTTE_POINCON_22MM.stl",
+        "dimensions": "38.0 × 38.0 × 73.6 mm",
+        "weight_est": "~35.1 g"
+      },
+      {
+        "file": "05_CHOUETTE_MINI_SIGNATURE_PIED_TASSE_POINCON_20MM.stl",
+        "dimensions": "38.0 × 38.0 × 73.4 mm",
+        "weight_est": "~34.2 g"
+      },
+      {
+        "file": "00_PLATEAU_COMPLET_8_TAMPONS_LIBELLULE_KOBRA_S1.stl",
+        "dimensions": "243.6 × 75.8 × 50.5 mm",
+        "weight_est": "~107.7 g"
+      },
+      {
+        "file": "00_TAMPON_TATOUAGE_ORIGINAL.stl",
+        "dimensions": "34.0 × 34.0 × 50.5 mm",
+        "weight_est": "~16.5 g"
+      },
+      {
+        "file": "01_TAMPON_LIBELLULE_CALLIGRAPHIE.stl",
+        "dimensions": "33.8 × 33.8 × 50.5 mm",
+        "weight_est": "~14.3 g"
+      },
+      {
+        "file": "02_TAMPON_LIBELLULE_SILHOUETTE.stl",
+        "dimensions": "33.8 × 33.8 × 50.5 mm",
+        "weight_est": "~14.3 g"
+      },
+      {
+        "file": "03_TAMPON_LIBELLULE_V3_INTELLIGENT_34MM.stl",
+        "dimensions": "33.9 × 33.9 × 49.6 mm",
+        "weight_est": "~14.4 g"
+      },
+      {
+        "file": "04_TAMPON_LIBELLULE_V3_COMPACT_22MM.stl",
+        "dimensions": "21.9 × 21.9 × 39.4 mm",
+        "weight_est": "~4.9 g"
+      },
+      {
+        "file": "05_TAMPON_LIBELLULE_V4_IMPERIALE_ART_NOUVEAU_34MM.stl",
+        "dimensions": "33.9 × 33.9 × 49.6 mm",
+        "weight_est": "~14.4 g"
+      },
+      {
+        "file": "06_TAMPON_LIBELLULE_V4_ZEN_AKITSU_KAMON_34MM.stl",
+        "dimensions": "33.9 × 33.9 × 49.6 mm",
+        "weight_est": "~14.4 g"
+      },
+      {
+        "file": "07_TAMPON_LIBELLULE_V4_JOAILLERIE_VITRAIL_34MM.stl",
+        "dimensions": "33.9 × 33.9 × 49.6 mm",
+        "weight_est": "~14.4 g"
+      }
+    ],
+    "threemf_files": []
   },
   {
     "num": "08",
@@ -1019,7 +1154,8 @@
         "triangles": 9864,
         "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/08_oyas_poterie_arrosage/stl/04B_MOULE_BIVALVE_OYA_GOUTTE_M_2_COQUES.stl"
       }
-    ]
+    ],
+    "threemf_count": 0
   },
   {
     "num": "09",
@@ -1183,7 +1319,8 @@
         "triangles": 8220,
         "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/09_station_meteo_solaire_serre_tipi/stl/07A_SUPPORT_PANNEAU_SOLAIRE_EXTERIEUR_DEPORTE.stl"
       }
-    ]
+    ],
+    "threemf_count": 0
   },
   {
     "num": "10",
@@ -1329,7 +1466,8 @@
         "triangles": 60,
         "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/10_outils_poterie_mandrins_emporte_pieces/stl/OUTIL_08_GUIDE_BISEAU_THEIERE_31_7_ET_30_DEG.stl"
       }
-    ]
+    ],
+    "threemf_count": 0
   },
   {
     "num": "11",
@@ -1462,7 +1600,8 @@
         "triangles": 21828,
         "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/11_moules_modulaires_demontables_poterie/stl/04D_PLATEAU_COMPLET_MUG_TORSADE_RODOPIO_G_9_PIECES_KOBRA_S1.stl"
       }
-    ]
+    ],
+    "threemf_count": 0
   },
   {
     "num": "12",
@@ -1582,7 +1721,8 @@
         "triangles": 2404,
         "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/12_mandrin_autocentrant_spirale_poterie/stl/06_GUIDE_DECORS_ET_TOURNASSAGE_REPOSE_MAIN.stl"
       }
-    ]
+    ],
+    "threemf_count": 0
   },
   {
     "num": "13",
@@ -2554,7 +2694,8 @@
         "triangles": 23428,
         "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/13_cartes_edc_portefeuille_collection/stl/P9_PLATEAU_4_CARTES_TECH_NFC_AIRTAG_KOBRA_S1.stl"
       }
-    ]
+    ],
+    "threemf_count": 0
   },
   {
     "num": "14",
@@ -2630,7 +2771,8 @@
         "triangles": 15572,
         "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/14_atelier_soudure_poche_pinecil_v2_ts101/stl/04_PLATEAU_COMPLET_ATELIER_PINECIL_KOBRA_S1.stl"
       }
-    ]
+    ],
+    "threemf_count": 0
   },
   {
     "num": "15",
@@ -2703,7 +2845,8 @@
         "triangles": 3420,
         "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/15_caddy_edc_xs_knipex_rovyvon_fisher/stl/03_CADDY_DUO_ULTRA_COMPACT_KNIPEX_ROVYVON.stl"
       }
-    ]
+    ],
+    "threemf_count": 0
   },
   {
     "num": "16",
@@ -2789,7 +2932,8 @@
         "triangles": 28024,
         "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/16_coffre_etanche_survie_numerique_yubikey/stl/04_PLATEAU_COMPLET_COFFRE_NUMERIQUE_KOBRA_S1.stl"
       }
-    ]
+    ],
+    "threemf_count": 0
   },
   {
     "num": "17",
@@ -2875,7 +3019,8 @@
         "triangles": 10200,
         "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/17_kit_securite_voiture_resqme_obd2/stl/04_PLATEAU_COMPLET_SECURITE_VOITURE_KOBRA_S1.stl"
       }
-    ]
+    ],
+    "threemf_count": 0
   },
   {
     "num": "18",
@@ -2979,7 +3124,8 @@
         "triangles": 11686,
         "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/18_pack_radio_cyber_quansheng_bjorn_meshtastic/stl/05_PLATEAU_COMPLET_RADIO_CYBER_KOBRA_S1.stl"
       }
-    ]
+    ],
+    "threemf_count": 0
   },
   {
     "num": "19",
@@ -3070,7 +3216,8 @@
         "triangles": 6260,
         "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/19_homelab_slzb_mr4u_tiroir_rpi_gazpar/stl/04_BOITIER_CAPTEUR_IMPULSIONS_GAZPAR_AQARA_ESP.stl"
       }
-    ]
+    ],
+    "threemf_count": 0
   },
   {
     "num": "20",
@@ -3190,7 +3337,8 @@
         "triangles": 15300,
         "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/20_gestion_cables_sous_bureau_tech_hex/stl/07_PLATEAU_ACCESSOIRES_COMPLET_KOBRA_S1.stl"
       }
-    ]
+    ],
+    "threemf_count": 0
   },
   {
     "num": "21",
@@ -3284,7 +3432,8 @@
         "triangles": 11896,
         "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/21_gouttiere_bureau_style_cmp051l_80cm/stl/05_PLATEAU_ACCESSOIRES_CMP051L_KOBRA_S1.stl"
       }
-    ]
+    ],
+    "threemf_count": 0
   },
   {
     "num": "22",
@@ -3365,7 +3514,8 @@
         "triangles": 20684,
         "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/22_station_charge_bureau_usb_c_gan_et_edc_dock/stl/04_PLATEAU_COMPLET_DOCK_BUREAU_EDC_KOBRA_S1.stl"
       }
-    ]
+    ],
+    "threemf_count": 0
   },
   {
     "num": "23",
@@ -3464,7 +3614,8 @@
         "triangles": 35952,
         "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/23_kit_hacker_hardware_tigard_dupont_microsd_etau/stl/05_PLATEAU_COMPLET_HACKER_HARDWARE_KOBRA_S1.stl"
       }
-    ]
+    ],
+    "threemf_count": 0
   },
   {
     "num": "24",
@@ -3563,7 +3714,8 @@
         "triangles": 34222,
         "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/24_atelier_elec_wago_221_rail_din_embouts_jauge_vis/stl/05_PLATEAU_COMPLET_ATELIER_WAGO_BRICOLAGE_KOBRA_S1.stl"
       }
-    ]
+    ],
+    "threemf_count": 0
   },
   {
     "num": "25",
@@ -3662,7 +3814,8 @@
         "triangles": 12744,
         "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/25_cyber_field_sdr_hackrf_tinysa_cardputer_faraday/stl/05_BOITIER_CAGE_FARADAY_DIY_RUBAN_CUIVRE_RFID_YUBIKEY.stl"
       }
-    ]
+    ],
+    "threemf_count": 0
   },
   {
     "num": "26",
@@ -3774,7 +3927,8 @@
         "triangles": 6792,
         "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/26_survie_edc_72h_bic_ifak_sawyer_paracorde/stl/06_ENROULEUR_PARACORDE_550_ANTI_NOEUD_COUPE_FIL_9MM.stl"
       }
-    ]
+    ],
+    "threemf_count": 0
   },
   {
     "num": "27",
@@ -3860,7 +4014,8 @@
         "triangles": 10190,
         "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/27_homelab_baie_19p_etagere_1u_peigne_fnirsi_stevenson/stl/04_ABRI_MINI_STEVENSON_ZIGBEE_AQARA_SONOFF_SNZB02D.stl"
       }
-    ]
+    ],
+    "threemf_count": 0
   },
   {
     "num": "28",
@@ -3928,7 +4083,8 @@
         "triangles": 35464,
         "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/28_poterie_esteques_guide_anses_reglettes_epaisseur/stl/03_SYSTEME_REGLETTES_EPAISSEUR_3_A_8MM_EMBOITABLES.stl"
       }
-    ]
+    ],
+    "threemf_count": 0
   },
   {
     "num": "29",
@@ -3996,7 +4152,8 @@
         "triangles": 6756,
         "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/29_cryptex_mecanique_5_anneaux_escape_game_omega/stl/03_EMBOUT_FERMETURE_BAIONNETTE_CRYPTEX.stl"
       }
-    ]
+    ],
+    "threemf_count": 0
   },
   {
     "num": "30",
@@ -4077,7 +4234,8 @@
         "triangles": 8350,
         "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/30_gridfinity_atelier_soudure_electronique_wago_pinecil/stl/04_BAC_GRIDFINITY_3X1_PINECIL_TS101_4_PANNES_ETAIN.stl"
       }
-    ]
+    ],
+    "threemf_count": 0
   },
   {
     "num": "31",
@@ -4145,6 +4303,2832 @@
         "triangles": 11400,
         "raw_url": "https://raw.githubusercontent.com/ravindrajob/impression_3d/main/31_atelier_locksport_pinning_tray_etau_cylindre_manches/stl/03_SET_3_PLUG_FOLLOWERS_ET_4_MANCHES_CROCHETS_ACIER.stl"
       }
+    ],
+    "threemf_count": 0
+  },
+  {
+    "num": "32",
+    "folder": "32_boitiers_electronique_diy_esphome",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/32_boitiers_electronique_diy_esphome",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/32_boitiers_electronique_diy_esphome/README.md",
+    "title": "Boîtiers Électronique DIY & ESPHome (Relais, Capteurs & Modules)",
+    "category": "Homelab & Domotique 19″",
+    "summary": "Collection de boîtiers modulaires 0 % support pour cartes ESP32/ESP8266, relais et capteurs domotiques ESPHome / Home Assistant.",
+    "filament": "PETG ou PLA+",
+    "layer": "0,20 mm (Arachne · 1re couche 0,40 mm · EF 0,18 mm)",
+    "infill": "15–20 % Gyroïde (3 périmètres)",
+    "supports": "0 % support",
+    "blog_articles": [],
+    "stl_count": 11,
+    "threemf_count": 0,
+    "files": [
+      {
+        "file": "01_BOITIER_RADAR_MMWAVE_LD2450_ESPHOME_ET_SOCLE.stl",
+        "dimensions": "146.0 × 105.0 × 44.0 mm",
+        "weight_est": "~30.1 g"
+      },
+      {
+        "file": "02_BOITIER_CAPTEUR_AIR_BME680_ISOLE_ESPHOME.stl",
+        "dimensions": "158.0 × 52.0 × 22.0 mm",
+        "weight_est": "~21.6 g"
+      },
+      {
+        "file": "03_BOITIER_PUPITRE_OLED_I2C_SSD1306_096_ESPHOME.stl",
+        "dimensions": "138.0 × 56.0 × 24.0 mm",
+        "weight_est": "~20.4 g"
+      },
+      {
+        "file": "04_BOITIER_CADRE_DASHBOARD_LILYGO_T5_47_EPAPER.stl",
+        "dimensions": "136.0 × 174.0 × 21.0 mm",
+        "weight_est": "~40.8 g"
+      },
+      {
+        "file": "05_BOITIER_COMPTEUR_EAU_WATER_METER_REED_TCRT5000.stl",
+        "dimensions": "105.0 × 122.0 × 24.0 mm",
+        "weight_est": "~24.9 g"
+      },
+      {
+        "file": "06_BOITIER_NIVEAU_CUVE_IBC_ULTRASON_HCSR04.stl",
+        "dimensions": "95.0 × 122.0 × 28.0 mm",
+        "weight_est": "~24.3 g"
+      },
+      {
+        "file": "07_BOITIER_ENCEINTE_DFPLAYER_MINI_MP3_HP40MM.stl",
+        "dimensions": "92.0 × 132.0 × 28.0 mm",
+        "weight_est": "~31.2 g"
+      },
+      {
+        "file": "08_BOITIER_AFFICHEUR_BATTERIE_7SEG_TM1651.stl",
+        "dimensions": "154.0 × 52.0 × 24.0 mm",
+        "weight_est": "~21.0 g"
+      },
+      {
+        "file": "09_BOITIER_TELEMETRIE_SOLAIRE_MPPT_INA219.stl",
+        "dimensions": "109.0 × 122.0 × 24.0 mm",
+        "weight_est": "~25.6 g"
+      },
+      {
+        "file": "10_BOITIER_SERRURE_BAIE_RFID_RC522_WT32_ETH01_RELAIS.stl",
+        "dimensions": "106.0 × 164.0 × 31.8 mm",
+        "weight_est": "~45.3 g"
+      },
+      {
+        "file": "11_BOITIER_CAMERA_POTAGER_VISION_ESP32S3_CAM_18650.stl",
+        "dimensions": "123.0 × 140.0 × 35.8 mm",
+        "weight_est": "~44.0 g"
+      }
+    ],
+    "threemf_files": []
+  },
+  {
+    "num": "33",
+    "folder": "33_radar_portable_esp32_s3_ld2450",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/33_radar_portable_esp32_s3_ld2450",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/33_radar_portable_esp32_s3_ld2450/README.md",
+    "title": "Radar Portable mmWave 24 GHz (ESP32-S3 + HLK-LD2450 + Écran)",
+    "category": "DIY Électronique & Capteurs",
+    "summary": "Boîtier ergonomique portable pour radar mmWave HLK-LD2450 piloté par ESP32-S3 : détection multi-cibles 2D temps réel, batterie 18650 et 0 % support.",
+    "filament": "PETG ou PLA+",
+    "layer": "0,20 mm (Arachne · 1re couche 0,40 mm · EF 0,18 mm)",
+    "infill": "15–20 % Gyroïde (3 périmètres)",
+    "supports": "0 % support",
+    "blog_articles": [
+      {
+        "title": "Radar portable ESP32-S3 & HLK-LD2450",
+        "url": "https://blog.ravindra-job.fr/iot/radar-portable-esp32-s3-ld2450/"
+      }
+    ],
+    "stl_count": 4,
+    "threemf_count": 0,
+    "files": [
+      {
+        "file": "00_PLATEAU_COMPLET_RADAR_PORTABLE_KOBRA_S1.stl",
+        "dimensions": "145.8 × 201.9 × 19.0 mm",
+        "weight_est": "~46.0 g"
+      },
+      {
+        "file": "01_COQUE_AVANT_ECRAN_ET_MANCHE.stl",
+        "dimensions": "66.0 × 172.0 × 10.5 mm",
+        "weight_est": "~16.0 g"
+      },
+      {
+        "file": "02_COQUE_ARRIERE_BATTERIE_ET_RADOME.stl",
+        "dimensions": "67.8 × 172.0 × 19.0 mm",
+        "weight_est": "~28.0 g"
+      },
+      {
+        "file": "03_CAPOT_RADOME_NEZ_MMWAVE_LD2450.stl",
+        "dimensions": "50.0 × 23.9 × 6.1 mm",
+        "weight_est": "~2.0 g"
+      }
+    ],
+    "threemf_files": []
+  },
+  {
+    "num": "34",
+    "folder": "34_pack_lidar_roborock_mmwave_wifi",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/34_pack_lidar_roborock_mmwave_wifi",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/34_pack_lidar_roborock_mmwave_wifi/README.md",
+    "title": "Pack Capteur LiDAR Roborock & mmWave Wi-Fi",
+    "category": "DIY Électronique & Capteurs",
+    "summary": "Boîtiers et supports dédiés au recyclage de têtes LiDAR Roborock couplées à des radars mmWave sur ESP32 Wi-Fi pour cartographie et présence domotique.",
+    "filament": "PETG ou ASA",
+    "layer": "0,20 mm (Arachne · 1re couche 0,40 mm · EF 0,18 mm)",
+    "infill": "15–20 % Gyroïde (3 périmètres)",
+    "supports": "0 % support",
+    "blog_articles": [
+      {
+        "title": "Pack capteur LiDAR Roborock & mmWave Wi-Fi",
+        "url": "https://blog.ravindra-job.fr/iot/pack-capteur-lidar-roborock-mmwave-wifi/"
+      }
+    ],
+    "stl_count": 6,
+    "threemf_count": 0,
+    "files": [
+      {
+        "file": "00_PLATEAU_COMPLET_PACK_LIDAR_MMWAVE_KOBRA_S1.stl",
+        "dimensions": "215.9 × 190.4 × 64.0 mm",
+        "weight_est": "~127.5 g"
+      },
+      {
+        "file": "01_CORPS_CYLINDRIQUE_POD_LIDAR_MMWAVE.stl",
+        "dimensions": "98.4 × 97.1 × 64.0 mm",
+        "weight_est": "~58.5 g"
+      },
+      {
+        "file": "02_COUVERCLE_FOND_TREPIED_1_4_ET_AIMANTS.stl",
+        "dimensions": "98.4 × 95.6 × 15.7 mm",
+        "weight_est": "~40.6 g"
+      },
+      {
+        "file": "03_ADAPTATEUR_LIDAR_ROBOROCK_LDS02RR.stl",
+        "dimensions": "83.7 × 83.7 × 9.4 mm",
+        "weight_est": "~10.1 g"
+      },
+      {
+        "file": "04_ADAPTATEUR_LIDAR_LD06_LD19_UNIVERSEL.stl",
+        "dimensions": "83.7 × 83.7 × 7.3 mm",
+        "weight_est": "~16.8 g"
+      },
+      {
+        "file": "05_CAPOT_RADOME_FRONTAL_LD2450.stl",
+        "dimensions": "46.0 × 21.4 × 4.9 mm",
+        "weight_est": "~1.4 g"
+      }
+    ],
+    "threemf_files": []
+  },
+  {
+    "num": "35",
+    "folder": "35_chasseur_ble_rssi_bargraphe_esp32",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/35_chasseur_ble_rssi_bargraphe_esp32",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/35_chasseur_ble_rssi_bargraphe_esp32/README.md",
+    "title": "Chasseur BLE Anti-Tracker RSSI à Bargraphe LED (ESP32)",
+    "category": "Radio LoRa & Cyber-EDC",
+    "summary": "Boîtier de poche avec fenêtre OLED et bargraphe LED pour détecteur passif de balises Bluetooth Low Energy (AirTag / trackers BLE) par niveau RSSI.",
+    "filament": "PETG ou PLA+",
+    "layer": "0,20 mm (Arachne · 1re couche 0,40 mm · EF 0,18 mm)",
+    "infill": "15–20 % Gyroïde (3 périmètres)",
+    "supports": "0 % support",
+    "blog_articles": [
+      {
+        "title": "Chasseur BLE anti-tracker RSSI sur ESP32",
+        "url": "https://blog.ravindra-job.fr/iot/chasseur-ble-anti-tracker-rssi-esp32/"
+      }
+    ],
+    "stl_count": 5,
+    "threemf_count": 0,
+    "files": [
+      {
+        "file": "00_PLATEAU_COMPLET_CHASSEUR_BLE_KOBRA_S1.stl",
+        "dimensions": "146.3 × 108.0 × 32.0 mm",
+        "weight_est": "~34.7 g"
+      },
+      {
+        "file": "01_COQUE_AVANT_BARGRAPHE_8_LED.stl",
+        "dimensions": "58.0 × 80.0 × 10.0 mm",
+        "weight_est": "~11.0 g"
+      },
+      {
+        "file": "02_COQUE_ARRIERE_ESP32_SMA_BUZZER.stl",
+        "dimensions": "58.4 × 80.0 × 18.3 mm",
+        "weight_est": "~17.2 g"
+      },
+      {
+        "file": "03_DIFFUSEUR_BARGRAPHE_8_LED_BLANC.stl",
+        "dimensions": "8.6 × 59.1 × 2.7 mm",
+        "weight_est": "~1.0 g"
+      },
+      {
+        "file": "04_CLIP_SUPPORT_SMARTPHONE_MAIN_UNIQUE.stl",
+        "dimensions": "59.5 × 15.7 × 32.0 mm",
+        "weight_est": "~5.9 g"
+      }
+    ],
+    "threemf_files": []
+  },
+  {
+    "num": "36",
+    "folder": "36_console_radar_alien_giga_r1_display",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/36_console_radar_alien_giga_r1_display",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/36_console_radar_alien_giga_r1_display/README.md",
+    "title": "Console Radar Alien (Arduino GIGA R1 + Display Shield)",
+    "category": "DIY Électronique & Capteurs",
+    "summary": "Châssis inspiré du détecteur de mouvements sci-fi conçu sur-mesure pour Arduino GIGA R1 WiFi et son GIGA Display Shield tactile.",
+    "filament": "PETG ou PLA+",
+    "layer": "0,20 mm (Arachne · 1re couche 0,40 mm · EF 0,18 mm)",
+    "infill": "15–20 % Gyroïde (3 périmètres)",
+    "supports": "0 % support",
+    "blog_articles": [
+      {
+        "title": "Console Radar Alien sur Arduino GIGA Display",
+        "url": "https://blog.ravindra-job.fr/iot/console-radar-alien-arduino-giga-display/"
+      }
+    ],
+    "stl_count": 5,
+    "threemf_count": 0,
+    "files": [
+      {
+        "file": "00_PLATEAU_COMPLET_CONSOLE_GIGA_RADAR_KOBRA_S1.stl",
+        "dimensions": "205.0 × 228.5 × 39.0 mm",
+        "weight_est": "~121.5 g"
+      },
+      {
+        "file": "01_BOITIER_ARRIERE_CONSOLE_GIGA_CORNES.stl",
+        "dimensions": "130.0 × 116.5 × 39.0 mm",
+        "weight_est": "~63.7 g"
+      },
+      {
+        "file": "02_CADRE_FACADE_ECRAN_GIGA_DISPLAY.stl",
+        "dimensions": "130.0 × 102.0 × 10.5 mm",
+        "weight_est": "~41.0 g"
+      },
+      {
+        "file": "03_TRAINEAU_BATTERIE_LIPO_TP4056_MT3608.stl",
+        "dimensions": "56.0 × 76.0 × 7.4 mm",
+        "weight_est": "~8.9 g"
+      },
+      {
+        "file": "04_SUPPORT_RADAR_HLK_LD2450_SUR_CORNES.stl",
+        "dimensions": "88.0 × 20.4 × 14.0 mm",
+        "weight_est": "~7.9 g"
+      }
+    ],
+    "threemf_files": []
+  },
+  {
+    "num": "37",
+    "folder": "37_scanner_balise_omega_escape_game_enfants",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/37_scanner_balise_omega_escape_game_enfants",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/37_scanner_balise_omega_escape_game_enfants/README.md",
+    "title": "Scanner Balise Opération Omega (Escape Game Enfants · ESP32)",
+    "category": "DIY Électronique & Escape Game",
+    "summary": "Boîtier de terrain robuste pour enfants avec poignée ergonomique et fenêtre écran/LEDs, conçu pour la chasse aux balises BLE/Wi-Fi de l'Escape Game Opération Omega.",
+    "filament": "PETG ou PLA+",
+    "layer": "0,20 mm (Arachne · 1re couche 0,40 mm · EF 0,18 mm)",
+    "infill": "15–20 % Gyroïde (3 périmètres)",
+    "supports": "0 % support",
+    "blog_articles": [
+      {
+        "title": "Scanner Balise Omega — Escape Game enfants ESP32",
+        "url": "https://blog.ravindra-job.fr/iot/scanner-balise-omega-escape-game-enfants-esp32/"
+      }
+    ],
+    "stl_count": 6,
+    "threemf_count": 0,
+    "files": [
+      {
+        "file": "00_PLATEAU_COMPLET_SCANNER_OMEGA_KOBRA_S1.stl",
+        "dimensions": "219.0 × 132.0 × 18.3 mm",
+        "weight_est": "~53.0 g"
+      },
+      {
+        "file": "01_COQUE_AVANT_SCANNER_OMEGA.stl",
+        "dimensions": "68.0 × 132.0 × 11.5 mm",
+        "weight_est": "~18.2 g"
+      },
+      {
+        "file": "02_COQUE_ARRIERE_INTER_ROUGE_14x10_ET_SMA.stl",
+        "dimensions": "70.4 × 132.0 × 18.3 mm",
+        "weight_est": "~28.5 g"
+      },
+      {
+        "file": "03_PLASTRON_OMEGA_BICOLORE_SANS_AMS.stl",
+        "dimensions": "44.0 × 80.0 × 4.5 mm",
+        "weight_est": "~4.9 g"
+      },
+      {
+        "file": "04_DIFFUSEUR_8_LED_RACK1U_PAS_7MM_BLANC.stl",
+        "dimensions": "9.4 × 57.9 × 2.9 mm",
+        "weight_est": "~1.0 g"
+      },
+      {
+        "file": "05_COLLERETTE_PARE_CHOCS_ANTENNE_SMA.stl",
+        "dimensions": "18.0 × 15.6 × 9.0 mm",
+        "weight_est": "~1.0 g"
+      }
+    ],
+    "threemf_files": []
+  },
+  {
+    "num": "38",
+    "folder": "38_station_lidar_lds02rr_3_formats",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/38_station_lidar_lds02rr_3_formats",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/38_station_lidar_lds02rr_3_formats/README.md",
+    "title": "Station LiDAR LDS02RR — 3 Formats (OLED, TFT & PIR)",
+    "category": "DIY Électronique & Capteurs",
+    "summary": "Stations complètes imprimables sans support pour recycler le LiDAR laser 360° Xiaomi LDS02RR en 3 déclinaisons (bureau OLED, TFT couleur et module PIR).",
+    "filament": "PETG ou PLA+",
+    "layer": "0,20 mm (Arachne · 1re couche 0,40 mm · EF 0,18 mm)",
+    "infill": "15–20 % Gyroïde (3 périmètres)",
+    "supports": "0 % support",
+    "blog_articles": [
+      {
+        "title": "Station LiDAR LDS02RR en 3 formats (OLED, TFT, PIR)",
+        "url": "https://blog.ravindra-job.fr/iot/station-lidar-lds02rr-3-formats-oled-tft-pir-3d/"
+      }
+    ],
+    "stl_count": 4,
+    "threemf_count": 0,
+    "files": [
+      {
+        "file": "00_PLATEAU_COMPLET_3_FORMATS_LDS02RR_KOBRA_S1.stl",
+        "dimensions": "202.0 × 234.2 × 62.0 mm",
+        "weight_est": "~244.5 g"
+      },
+      {
+        "file": "01_FORMAT1_POCKET_OLED_096_LDS02RR.stl",
+        "dimensions": "84.0 × 116.0 × 38.0 mm",
+        "weight_est": "~66.7 g"
+      },
+      {
+        "file": "02_FORMAT2_CONSOLE_TFT_28_LDS02RR.stl",
+        "dimensions": "106.0 × 126.0 × 62.0 mm",
+        "weight_est": "~80.1 g"
+      },
+      {
+        "file": "03_FORMAT3_SENTINELLE_FIXE_PIR_MQTT_LDS02RR.stl",
+        "dimensions": "92.0 × 94.2 × 46.0 mm",
+        "weight_est": "~97.7 g"
+      }
+    ],
+    "threemf_files": []
+  },
+  {
+    "num": "39",
+    "folder": "39_lampe_torche_modulaire_oled_lipo_kcd11",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/39_lampe_torche_modulaire_oled_lipo_kcd11",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/39_lampe_torche_modulaire_oled_lipo_kcd11/README.md",
+    "title": "Lampe Torche Modulaire Vissable M42 (OLED, 18650/LiPo, KCD11 & 15+ Embouts)",
+    "category": "EDC & Électronique Terrain",
+    "summary": "Système complet de lampe torche modulaire à filetage M42 imprimable sans support : corps 2×18650/TP4056, module OLED XIAO, tiroirs extractibles, poignée latérale, lanterne 360°, rail Picatinny, trépied 1/4″ et module sirène.",
+    "filament": "PETG ou ASA (filetages M42 fluides)",
+    "layer": "0,20 mm (Arachne · 1re couche 0,40 mm · EF 0,18 mm)",
+    "infill": "15–20 % Gyroïde (3 périmètres)",
+    "supports": "0 % support",
+    "blog_articles": [
+      {
+        "title": "Lampe torche modulaire vissable OLED / LiPo / KCD11",
+        "url": "https://blog.ravindra-job.fr/iot/lampe-torche-modulaire-vissable-oled-lipo-kcd11/"
+      }
+    ],
+    "stl_count": 41,
+    "threemf_count": 0,
+    "files": [
+      {
+        "file": "00_PLATEAU_0_MA_TORCHE_SANS_OLED_TIROIR_LED_KOBRA_S1.stl",
+        "dimensions": "179.0 × 145.2 × 238.0 mm",
+        "weight_est": "~263.0 g"
+      },
+      {
+        "file": "00_PLATEAU_10_EMBOUT_LARGE_LEST_26X90_KOBRA_S1.stl",
+        "dimensions": "135.2 × 75.4 × 128.0 mm",
+        "weight_est": "~52.6 g"
+      },
+      {
+        "file": "00_PLATEAU_1_STANDARD_7PIECES_KOBRA_S1.stl",
+        "dimensions": "180.9 × 170.5 × 238.0 mm",
+        "weight_est": "~333.0 g"
+      },
+      {
+        "file": "00_PLATEAU_2_TIROIRS_EXTRACTIBLES_KOBRA_S1.stl",
+        "dimensions": "84.7 × 172.0 × 70.0 mm",
+        "weight_est": "~27.0 g"
+      },
+      {
+        "file": "00_PLATEAU_3_OPTION_A_EMBOUTS_M42_KOBRA_S1.stl",
+        "dimensions": "184.0 × 122.4 × 128.0 mm",
+        "weight_est": "~229.8 g"
+      },
+      {
+        "file": "00_PLATEAU_4_VERSION_MINI_KOBRA_S1.stl",
+        "dimensions": "119.8 × 163.6 × 134.0 mm",
+        "weight_est": "~204.3 g"
+      },
+      {
+        "file": "00_PLATEAU_5_DUO_RALLONGES_XXL_KOBRA_S1.stl",
+        "dimensions": "114.2 × 50.2 × 192.0 mm",
+        "weight_est": "~179.0 g"
+      },
+      {
+        "file": "00_PLATEAU_6_VERSION_POIGNEE_LATERALE_POUCE_KOBRA_S1.stl",
+        "dimensions": "216.5 × 163.2 × 238.0 mm",
+        "weight_est": "~368.1 g"
+      },
+      {
+        "file": "00_PLATEAU_7_KIT_POIGNEE_LATERALE_SEULE_KOBRA_S1.stl",
+        "dimensions": "133.0 × 59.8 × 98.0 mm",
+        "weight_est": "~105.2 g"
+      },
+      {
+        "file": "00_PLATEAU_8_PACK_EVOLUTIF_DISSUASION_SECURITE_KOBRA_S1.stl",
+        "dimensions": "181.8 × 92.9 × 64.0 mm",
+        "weight_est": "~78.3 g"
+      },
+      {
+        "file": "00_PLATEAU_9_KIT_MINI_TORCHE_RECUP_A02_KOBRA_S1.stl",
+        "dimensions": "167.6 × 73.6 × 120.0 mm",
+        "weight_est": "~63.7 g"
+      },
+      {
+        "file": "A_01_TUBE_CONTROLE_OLED_XIAO.stl",
+        "dimensions": "47.6 × 49.2 × 96.0 mm",
+        "weight_est": "~36.8 g"
+      },
+      {
+        "file": "A_02_TUBE_BASE_2X18650_TP4056_KCD11.stl",
+        "dimensions": "53.5 × 49.9 × 238.0 mm",
+        "weight_est": "~96.7 g"
+      },
+      {
+        "file": "A_03_TUBE_RALLONGE_80MM.stl",
+        "dimensions": "49.9 × 49.9 × 92.0 mm",
+        "weight_est": "~37.0 g"
+      },
+      {
+        "file": "A_04_CULOT_ARRIERE_DRAGONNE_AIMANT.stl",
+        "dimensions": "47.6 × 47.6 × 26.0 mm",
+        "weight_est": "~14.4 g"
+      },
+      {
+        "file": "A_05_TETE_LED_MONOBLOC_BAIE_64MM.stl",
+        "dimensions": "56.0 × 56.0 × 134.0 mm",
+        "weight_est": "~140.4 g"
+      },
+      {
+        "file": "A_06_DIFFUSEUR_OPTIQUE_LED_BLANC.stl",
+        "dimensions": "48.1 × 48.1 × 5.2 mm",
+        "weight_est": "~1.9 g"
+      },
+      {
+        "file": "A_08_GRANDE_RALLONGE_180MM.stl",
+        "dimensions": "50.2 × 50.2 × 192.0 mm",
+        "weight_est": "~89.5 g"
+      },
+      {
+        "file": "A_11_BAGUE_MAINTIEN_MODULE_TETE.stl",
+        "dimensions": "39.1 × 39.1 × 11.3 mm",
+        "weight_est": "~5.8 g"
+      },
+      {
+        "file": "B_12_TIROIR_CHASSIS_2X18650_EXTRACTIBLE.stl",
+        "dimensions": "22.3 × 172.0 × 24.2 mm",
+        "weight_est": "~14.3 g"
+      },
+      {
+        "file": "B_13_TIROIR_ELECTRONIQUE_UNIVERSEL_70MM.stl",
+        "dimensions": "24.4 × 31.2 × 70.0 mm",
+        "weight_est": "~6.9 g"
+      },
+      {
+        "file": "B_14_TIROIR_TETE_MAX_80MM.stl",
+        "dimensions": "39.1 × 39.1 × 89.5 mm",
+        "weight_est": "~5.0 g"
+      },
+      {
+        "file": "D_07_TUBE_MINI_POCHE_LIPO_TOUT_EN_UN.stl",
+        "dimensions": "52.3 × 49.2 × 110.0 mm",
+        "weight_est": "~41.8 g"
+      },
+      {
+        "file": "C_15_BAIE_UNIVERSELLE_64MM_DOUBLE_M42.stl",
+        "dimensions": "56.0 × 56.0 × 128.0 mm",
+        "weight_est": "~91.9 g"
+      },
+      {
+        "file": "C_16_EMBOUT_LED_TORCHE_COURT_M42.stl",
+        "dimensions": "56.0 × 56.0 × 54.0 mm",
+        "weight_est": "~40.7 g"
+      },
+      {
+        "file": "C_17_EMBOUT_IR_VISION_NOCTURNE_M42.stl",
+        "dimensions": "56.0 × 56.0 × 52.0 mm",
+        "weight_est": "~32.6 g"
+      },
+      {
+        "file": "C_18_EMBOUT_RAIL_PICATINNY_VISEUR_M42.stl",
+        "dimensions": "48.8 × 56.4 × 54.0 mm",
+        "weight_est": "~42.2 g"
+      },
+      {
+        "file": "C_19_EMBOUT_LANTERNE_360_BIVOUAC_M42.stl",
+        "dimensions": "47.6 × 47.6 × 75.0 mm",
+        "weight_est": "~24.6 g"
+      },
+      {
+        "file": "C_20_EMBOUT_TREPIED_1_4_20_UNIVERSEL_M42.stl",
+        "dimensions": "47.6 × 47.6 × 34.0 mm",
+        "weight_est": "~22.4 g"
+      },
+      {
+        "file": "G_28_BOUCHON_BAS_TIROIR_18650_TP4056.stl",
+        "dimensions": "47.6 × 47.6 × 82.0 mm",
+        "weight_est": "~15.4 g"
+      },
+      {
+        "file": "G_29_EMBOUT_CONIQUE_LED_30MM_M42.stl",
+        "dimensions": "47.6 × 47.6 × 48.0 mm",
+        "weight_est": "~16.4 g"
+      },
+      {
+        "file": "G_30_CALE_FINITION_KCD11_DUO.stl",
+        "dimensions": "11.8 × 15.6 × 4.0 mm",
+        "weight_est": "~1.0 g"
+      },
+      {
+        "file": "G_31_EMBOUT_CONIQUE_LONG_LED_30MM_M42.stl",
+        "dimensions": "47.6 × 47.6 × 120.0 mm",
+        "weight_est": "~31.7 g"
+      },
+      {
+        "file": "G_32_EMBOUT_LARGE_LEST_26X90_M42.stl",
+        "dimensions": "47.6 × 47.6 × 128.0 mm",
+        "weight_est": "~46.6 g"
+      },
+      {
+        "file": "G_33_KIT_BLOCAGE_LEST_M34_BAGUES_26MM.stl",
+        "dimensions": "74.1 × 75.4 × 10.5 mm",
+        "weight_est": "~6.0 g"
+      },
+      {
+        "file": "E_22_RACCORD_POIGNEE_LATERALE_M42.stl",
+        "dimensions": "47.6 × 57.8 × 96.0 mm",
+        "weight_est": "~49.8 g"
+      },
+      {
+        "file": "E_23_POIGNEE_LATERALE_POUCE_KCD11.stl",
+        "dimensions": "44.0 × 51.6 × 98.0 mm",
+        "weight_est": "~54.9 g"
+      },
+      {
+        "file": "E_24_OBTURATEUR_KCD11_BASE.stl",
+        "dimensions": "14.4 × 17.8 × 5.2 mm",
+        "weight_est": "~1.0 g"
+      },
+      {
+        "file": "F_25_MODULE_ALARME_SIRENE_120DB_M42.stl",
+        "dimensions": "47.6 × 47.6 × 64.0 mm",
+        "weight_est": "~20.5 g"
+      },
+      {
+        "file": "F_26_CULOT_DRAGONNE_GOUPILLE_ARRACHEMENT_M42.stl",
+        "dimensions": "47.6 × 47.6 × 36.0 mm",
+        "weight_est": "~18.7 g"
+      },
+      {
+        "file": "F_27_EMBOUT_FLASH_CAMERA_REC_ET_LED_32MM_M42.stl",
+        "dimensions": "56.0 × 56.0 × 58.0 mm",
+        "weight_est": "~38.0 g"
+      }
+    ],
+    "threemf_files": []
+  },
+  {
+    "num": "40",
+    "folder": "40_station_plante_timelapse_esp32_s3_cam",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/40_station_plante_timelapse_esp32_s3_cam",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/40_station_plante_timelapse_esp32_s3_cam/README.md",
+    "title": "Station Plante Timelapse Photo (ESP32-S3-CAM + Support Articulé)",
+    "category": "Jardin, Serre & Autonomie",
+    "summary": "Support orientable et boîtier ventilé pour ESP32-S3-CAM dédié au suivi de croissance végétale et timelapse automatique Home Assistant.",
+    "filament": "PETG ou ASA",
+    "layer": "0,20 mm (Arachne · 1re couche 0,40 mm · EF 0,18 mm)",
+    "infill": "15–20 % Gyroïde (3 périmètres)",
+    "supports": "0 % support",
+    "blog_articles": [
+      {
+        "title": "Station plante timelapse photo ESP32-S3-CAM en 3D",
+        "url": "https://blog.ravindra-job.fr/iot/station-plante-timelapse-photo-esp32-s3-cam-impression-3d/"
+      }
+    ],
+    "stl_count": 6,
+    "threemf_count": 0,
+    "files": [
+      {
+        "file": "00_PLATEAU_COMPLET_STATION_PLANTE_KOBRA_S1.stl",
+        "dimensions": "199.0 × 205.0 × 91.0 mm",
+        "weight_est": "~166.9 g"
+      },
+      {
+        "file": "01_CORPS_AVANT_STATION_PLANTE_CAM.stl",
+        "dimensions": "88.0 × 117.7 × 26.0 mm",
+        "weight_est": "~59.3 g"
+      },
+      {
+        "file": "02_COUVERCLE_ARRIERE_ESP32_USBC.stl",
+        "dimensions": "88.0 × 111.0 × 14.8 mm",
+        "weight_est": "~34.6 g"
+      },
+      {
+        "file": "03_DIFFUSEUR_LED_5000K_PLA_BLANC.stl",
+        "dimensions": "38.3 × 11.6 × 2.2 mm",
+        "weight_est": "~1.0 g"
+      },
+      {
+        "file": "04_SOCLE_LESTE_BERCEAU_INCLINABLE_0_15_30.stl",
+        "dimensions": "110.0 × 72.0 × 91.0 mm",
+        "weight_est": "~70.6 g"
+      },
+      {
+        "file": "05_MOLETTE_M4_ET_PASSE_FIL_SONDES_PG7.stl",
+        "dimensions": "68.8 × 20.0 × 8.5 mm",
+        "weight_est": "~2.0 g"
+      }
+    ],
+    "threemf_files": []
+  },
+  {
+    "num": "41",
+    "folder": "41_coffre_secret_modulaire_3_camouflages",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/41_coffre_secret_modulaire_3_camouflages",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/41_coffre_secret_modulaire_3_camouflages/README.md",
+    "title": "Coffre Secret Modulaire — 3 Camouflages (Sous-Meuble, Placo, Prise Legrand & Verrou Aimant)",
+    "category": "Maison & Rangement 3D",
+    "summary": "Écosystème complet de coffres dissimulés imprimables sans support : versions S/L sous-meuble à verrou magnétique invisible, version murale Placo BA13, façade fausse prise double Legrand et plinthe basculante.",
+    "filament": "PETG ou PLA+",
+    "layer": "0,20 mm (Arachne · 1re couche 0,40 mm · EF 0,18 mm)",
+    "infill": "15–20 % Gyroïde (3 périmètres)",
+    "supports": "0 % support",
+    "blog_articles": [
+      {
+        "title": "Coffre secret modulaire 3 camouflages (aimant & geste)",
+        "url": "https://blog.ravindra-job.fr/iot/coffre-secret-modulaire-3-camouflages-aimant-geste/"
+      }
+    ],
+    "stl_count": 36,
+    "threemf_count": 0,
+    "files": [
+      {
+        "file": "00_PLATEAU_1_COFFRE_S_COMPLET_KOBRA_S1.stl",
+        "dimensions": "223.5 × 166.9 × 172.0 mm",
+        "weight_est": "~306.2 g"
+      },
+      {
+        "file": "00_PLATEAU_2_COFFRE_L_BOITIER_ET_VERROUS_KOBRA_S1.stl",
+        "dimensions": "207.5 × 140.8 × 242.0 mm",
+        "weight_est": "~387.0 g"
+      },
+      {
+        "file": "00_PLATEAU_3_COFFRE_L_TIROIR_ET_CAMOUFLAGE_KOBRA_S1.stl",
+        "dimensions": "228.0 × 236.9 × 60.8 mm",
+        "weight_est": "~191.9 g"
+      },
+      {
+        "file": "00_PLATEAU_4_PACK_CAMOUFLAGES_S_KOBRA_S1.stl",
+        "dimensions": "242.0 × 216.0 × 22.0 mm",
+        "weight_est": "~103.9 g"
+      },
+      {
+        "file": "00_PLATEAU_5_MUR_PLACO_BA13_M48_COMPLET_KOBRA_S1.stl",
+        "dimensions": "232.3 × 210.0 × 198.8 mm",
+        "weight_est": "~293.3 g"
+      },
+      {
+        "file": "00_PLATEAU_6_PACK_INTER_MINI38_PLINTHE_KOBRA_S1.stl",
+        "dimensions": "235.5 × 234.3 × 164.6 mm",
+        "weight_est": "~214.8 g"
+      },
+      {
+        "file": "00_PLATEAU_7_PACK_PORTE_LEGRAND_SERRURE_KOBRA_S1.stl",
+        "dimensions": "141.8 × 218.6 × 31.5 mm",
+        "weight_est": "~117.8 g"
+      },
+      {
+        "file": "A_01_BOITIER_COFFRE_S_SOUS_MEUBLE.stl",
+        "dimensions": "126.0 × 50.0 × 172.0 mm",
+        "weight_est": "~208.4 g"
+      },
+      {
+        "file": "A_02_TIROIR_SECRET_S_PASSEPORT_BILLETS.stl",
+        "dimensions": "116.5 × 166.9 × 38.8 mm",
+        "weight_est": "~87.9 g"
+      },
+      {
+        "file": "B_01_BOITIER_COFFRE_L_SOUS_MEUBLE.stl",
+        "dimensions": "148.0 × 72.0 × 242.0 mm",
+        "weight_est": "~368.4 g"
+      },
+      {
+        "file": "B_02_TIROIR_SECRET_L_TORCHE_ARGENT.stl",
+        "dimensions": "138.5 × 236.9 × 60.8 mm",
+        "weight_est": "~178.3 g"
+      },
+      {
+        "file": "B_03_CLOISON_AMOVIBLE_TIROIR_L.stl",
+        "dimensions": "105.3 × 56.8 × 2.2 mm",
+        "weight_est": "~8.8 g"
+      },
+      {
+        "file": "C_01_VERROU_MAGNETIQUE_INVISIBLE_20X3.stl",
+        "dimensions": "32.8 × 32.6 × 24.0 mm",
+        "weight_est": "~3.4 g"
+      },
+      {
+        "file": "C_02_VERROU_GESTE_SECRET_SANS_OUTIL.stl",
+        "dimensions": "37.5 × 31.7 × 23.6 mm",
+        "weight_est": "~4.8 g"
+      },
+      {
+        "file": "C_03_CLE_MAGNETIQUE_PORTE_CLES_20X3.stl",
+        "dimensions": "36.5 × 28.0 × 6.4 mm",
+        "weight_est": "~1.6 g"
+      },
+      {
+        "file": "D_01_BAC_LEURRE_DOUBLE_FOND_S.stl",
+        "dimensions": "130.4 × 176.4 × 22.0 mm",
+        "weight_est": "~76.8 g"
+      },
+      {
+        "file": "D_02_BAC_LEURRE_DOUBLE_FOND_L.stl",
+        "dimensions": "152.4 × 246.4 × 22.0 mm",
+        "weight_est": "~112.2 g"
+      },
+      {
+        "file": "E_01_FACADE_FAUSSE_BOITE_ELEC_S.stl",
+        "dimensions": "132.0 × 56.0 × 5.4 mm",
+        "weight_est": "~8.8 g"
+      },
+      {
+        "file": "E_02_FACADE_FAUSSE_BOITE_ELEC_L.stl",
+        "dimensions": "154.0 × 78.0 × 5.4 mm",
+        "weight_est": "~13.7 g"
+      },
+      {
+        "file": "E_03_CADRE_ENCASTREMENT_MUR_PLACO_S.stl",
+        "dimensions": "150.0 × 74.0 × 14.0 mm",
+        "weight_est": "~18.3 g"
+      },
+      {
+        "file": "E_04_CADRE_ENCASTREMENT_MUR_PLACO_L.stl",
+        "dimensions": "172.0 × 96.0 × 14.0 mm",
+        "weight_est": "~22.5 g"
+      },
+      {
+        "file": "F_01_BOITIER_MURAL_M48_BASCULANT.stl",
+        "dimensions": "183.6 × 210.0 × 45.0 mm",
+        "weight_est": "~182.5 g"
+      },
+      {
+        "file": "F_02_PORTE_PORTE_PLACO_BA13_BASCULANTE.stl",
+        "dimensions": "157.7 × 41.0 × 198.8 mm",
+        "weight_est": "~110.8 g"
+      },
+      {
+        "file": "G_01_PORTE_CARRELAGE_SDB_150_200.stl",
+        "dimensions": "153.8 × 37.8 × 153.8 mm",
+        "weight_est": "~92.6 g"
+      },
+      {
+        "file": "G_02_JOINT_TPU_SDB.stl",
+        "dimensions": "150.3 × 150.3 × 2.8 mm",
+        "weight_est": "~2.3 g"
+      },
+      {
+        "file": "J_01_FACADE_GRILLE_VMC_150X150.stl",
+        "dimensions": "156.0 × 156.0 × 13.5 mm",
+        "weight_est": "~62.1 g"
+      },
+      {
+        "file": "H_01_CORPS_BOITE_67MM_ENTRAXE_60.stl",
+        "dimensions": "72.0 × 72.0 × 39.5 mm",
+        "weight_est": "~27.3 g"
+      },
+      {
+        "file": "H_02_TIROIR_BASCULANT_INTERRUPTEUR.stl",
+        "dimensions": "64.0 × 37.0 × 64.0 mm",
+        "weight_est": "~18.8 g"
+      },
+      {
+        "file": "I_01_BOITIER_MINI_VERTICAL_38MM.stl",
+        "dimensions": "115.0 × 175.0 × 38.0 mm",
+        "weight_est": "~82.4 g"
+      },
+      {
+        "file": "I_02_POCHE_MINI_BASCULANTE_38MM.stl",
+        "dimensions": "112.7 × 26.2 × 164.6 mm",
+        "weight_est": "~60.4 g"
+      },
+      {
+        "file": "K_01_CHARNIERE_PLINTHE_BASCULANTE_22MM.stl",
+        "dimensions": "95.5 × 86.2 × 16.0 mm",
+        "weight_est": "~25.9 g"
+      },
+      {
+        "file": "L_01A_COFFRE_ARREGUI_LEGRAND_PLACO_DIRECT_145MM.stl",
+        "dimensions": "151.4 × 80.4 × 145.0 mm",
+        "weight_est": "~143.7 g"
+      },
+      {
+        "file": "L_01B_COFFRE_ARREGUI_LEGRAND_GRAND_VOLUME_145MM.stl",
+        "dimensions": "198.0 × 106.0 × 145.0 mm",
+        "weight_est": "~206.0 g"
+      },
+      {
+        "file": "L_02_PORTE_COFFRE_ARREGUI_SERRURE_19MM.stl",
+        "dimensions": "141.7 × 70.4 × 8.5 mm",
+        "weight_est": "~30.3 g"
+      },
+      {
+        "file": "L_03_BOITIER_ENCASTRABLE_2_POSTES_LEGRAND.stl",
+        "dimensions": "141.6 × 70.6 × 31.5 mm",
+        "weight_est": "~81.3 g"
+      },
+      {
+        "file": "L_04_KIT_SERRURE_19MM_CLES_ET_GOUPILLE_PETG.stl",
+        "dimensions": "91.5 × 83.0 × 18.8 mm",
+        "weight_est": "~6.2 g"
+      }
+    ],
+    "threemf_files": []
+  },
+  {
+    "num": "42",
+    "folder": "42_atelier_pate_a_modeler_enfants_boite_volet",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/42_atelier_pate_a_modeler_enfants_boite_volet",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/42_atelier_pate_a_modeler_enfants_boite_volet/README.md",
+    "title": "Atelier Pâte à Modeler Enfants (12 Emporte-Pièces, 4 Tampons, 3 Rouleaux & Boîte à Volet Roulant)",
+    "category": "Jeux, Enfants & Famille",
+    "summary": "Kit créatif complet kid-safe bords arrondis (0 % support) : 12 emporte-pièces, 4 tampons, 3 rouleaux texturés, spatules et boîte de rangement avec couvercle à volet roulant articulé Print-in-Place PLA/PETG.",
+    "filament": "PLA+ ou PETG",
+    "layer": "0,20 mm (Arachne · 1re couche 0,40 mm · EF 0,18 mm)",
+    "infill": "15–20 % Gyroïde (3 périmètres)",
+    "supports": "0 % support",
+    "blog_articles": [
+      {
+        "title": "Emporte-pièces & atelier pâte à modeler enfants en 3D",
+        "url": "https://blog.ravindra-job.fr/iot/emporte-pieces-atelier-pate-a-modeler-enfants-impression-3d/"
+      }
+    ],
+    "stl_count": 37,
+    "threemf_count": 0,
+    "files": [
+      {
+        "file": "00_PLATEAU_1_FORMES_CLASSIQUES_6_PIECES_KOBRA_S1.stl",
+        "dimensions": "219.2 × 143.9 × 16.0 mm",
+        "weight_est": "~35.0 g"
+      },
+      {
+        "file": "00_PLATEAU_2_FORMES_MAGIQUES_6_PIECES_KOBRA_S1.stl",
+        "dimensions": "225.6 × 146.4 × 16.0 mm",
+        "weight_est": "~37.0 g"
+      },
+      {
+        "file": "00_PLATEAU_3_ATELIER_OUTILS_ET_TAMPONS_KOBRA_S1.stl",
+        "dimensions": "204.0 × 156.0 × 198.0 mm",
+        "weight_est": "~256.1 g"
+      },
+      {
+        "file": "00_PLATEAU_4_PACK_DEMARRAGE_EXPRESS_KOBRA_S1.stl",
+        "dimensions": "217.7 × 230.4 × 27.8 mm",
+        "weight_est": "~64.9 g"
+      },
+      {
+        "file": "00_PLATEAU_5_SELECTION_DUO_1_FORMES_TAMPONS_OUTILS_KOBRA_S1.stl",
+        "dimensions": "222.7 × 225.6 × 27.8 mm",
+        "weight_est": "~64.5 g"
+      },
+      {
+        "file": "00_PLATEAU_6_SELECTION_DUO_2_FORMES_TAMPONS_OUTILS_KOBRA_S1.stl",
+        "dimensions": "217.7 × 222.2 × 27.8 mm",
+        "weight_est": "~64.9 g"
+      },
+      {
+        "file": "00_PLATEAU_7_SELECTION_DUO_3_LES_3_ROULEAUX_KOBRA_S1.stl",
+        "dimensions": "148.0 × 121.0 × 198.0 mm",
+        "weight_est": "~293.7 g"
+      },
+      {
+        "file": "A_01_EMPORTE_PIECE_COEUR.stl",
+        "dimensions": "63.2 × 58.0 × 16.0 mm",
+        "weight_est": "~5.6 g"
+      },
+      {
+        "file": "A_02_EMPORTE_PIECE_ETOILE_5_BRANCHES.stl",
+        "dimensions": "58.2 × 56.1 × 16.0 mm",
+        "weight_est": "~5.7 g"
+      },
+      {
+        "file": "A_03_EMPORTE_PIECE_ROND_CERCLE.stl",
+        "dimensions": "60.2 × 60.2 × 16.0 mm",
+        "weight_est": "~5.5 g"
+      },
+      {
+        "file": "A_04_EMPORTE_PIECE_CARRE.stl",
+        "dimensions": "59.2 × 59.2 × 16.0 mm",
+        "weight_est": "~6.5 g"
+      },
+      {
+        "file": "A_05_EMPORTE_PIECE_TRIANGLE.stl",
+        "dimensions": "65.7 × 59.7 × 16.0 mm",
+        "weight_est": "~5.9 g"
+      },
+      {
+        "file": "A_06_EMPORTE_PIECE_FLEUR_6_PETALES.stl",
+        "dimensions": "63.2 × 59.0 × 16.0 mm",
+        "weight_est": "~5.9 g"
+      },
+      {
+        "file": "B_01_EMPORTE_PIECE_NUAGE.stl",
+        "dimensions": "67.2 × 46.5 × 16.0 mm",
+        "weight_est": "~5.4 g"
+      },
+      {
+        "file": "B_02_EMPORTE_PIECE_LUNE_CROISSANT.stl",
+        "dimensions": "53.2 × 62.2 × 16.0 mm",
+        "weight_est": "~5.8 g"
+      },
+      {
+        "file": "B_03_EMPORTE_PIECE_COURONNE.stl",
+        "dimensions": "66.4 × 50.1 × 16.0 mm",
+        "weight_est": "~7.0 g"
+      },
+      {
+        "file": "B_04_EMPORTE_PIECE_PAPILLON.stl",
+        "dimensions": "68.8 × 55.2 × 16.0 mm",
+        "weight_est": "~6.9 g"
+      },
+      {
+        "file": "B_05_EMPORTE_PIECE_FUSEE_SPATIALE.stl",
+        "dimensions": "60.0 × 62.7 × 16.0 mm",
+        "weight_est": "~6.0 g"
+      },
+      {
+        "file": "B_06_EMPORTE_PIECE_MAISON.stl",
+        "dimensions": "61.6 × 57.3 × 16.0 mm",
+        "weight_est": "~5.9 g"
+      },
+      {
+        "file": "C_01_TAMPON_SMILEY_SOURIRE.stl",
+        "dimensions": "38.0 × 38.0 × 27.8 mm",
+        "weight_est": "~11.2 g"
+      },
+      {
+        "file": "C_02_TAMPON_COEUR_DOUBLE.stl",
+        "dimensions": "38.0 × 38.0 × 27.8 mm",
+        "weight_est": "~11.2 g"
+      },
+      {
+        "file": "C_03_TAMPON_PATTE_ANIMAUX.stl",
+        "dimensions": "38.0 × 38.0 × 27.8 mm",
+        "weight_est": "~11.2 g"
+      },
+      {
+        "file": "C_04_TAMPON_SOLEIL_RAYONS.stl",
+        "dimensions": "38.0 × 38.0 × 27.8 mm",
+        "weight_est": "~11.1 g"
+      },
+      {
+        "file": "D_01_ROULEAU_A_PATISSERIE_ENFANT_6MM.stl",
+        "dimensions": "44.0 × 44.0 × 198.0 mm",
+        "weight_est": "~101.6 g"
+      },
+      {
+        "file": "D_02_ROULEAU_TEXTURES_COEURS_ETOILES.stl",
+        "dimensions": "38.0 × 38.0 × 163.0 mm",
+        "weight_est": "~90.5 g"
+      },
+      {
+        "file": "D_03_COUTEAU_DOUX_ET_SPATULE_DEMOULEUR.stl",
+        "dimensions": "140.0 × 84.7 × 7.0 mm",
+        "weight_est": "~19.3 g"
+      },
+      {
+        "file": "D_04_BOITE_RANGEMENT_EMPORTE_PIECES.stl",
+        "dimensions": "220.0 × 165.0 × 38.0 mm",
+        "weight_est": "~160.9 g"
+      },
+      {
+        "file": "D_05_BOITE_DUO_ETAGE_1_BAC_BAS_ROULEAUX_OUTILS_TAMPONS.stl",
+        "dimensions": "238.4 × 242.0 × 51.8 mm",
+        "weight_est": "~195.6 g"
+      },
+      {
+        "file": "D_06_BOITE_DUO_ETAGE_2_PLATEAU_HAUT_8_EMPORTE_PIECES.stl",
+        "dimensions": "238.4 × 228.4 × 23.2 mm",
+        "weight_est": "~134.2 g"
+      },
+      {
+        "file": "D_07_BOITE_DUO_COUVERCLE_EMBOITABLE_ATELIER.stl",
+        "dimensions": "238.4 × 234.8 × 5.5 mm",
+        "weight_est": "~80.1 g"
+      },
+      {
+        "file": "D_08_KIT_FERMOIRS_CLIC_CLAC_ET_POIGNEE_MALLETTE.stl",
+        "dimensions": "115.0 × 145.8 × 15.2 mm",
+        "weight_est": "~26.5 g"
+      },
+      {
+        "file": "D_09_VOLET_PLATEAU_1_FLANCS_RAILS_ET_CAPOT_HAUT.stl",
+        "dimensions": "242.0 × 238.0 × 25.0 mm",
+        "weight_est": "~163.6 g"
+      },
+      {
+        "file": "D_10_VOLET_PLATEAU_2_CAISSON_BAS_11_OUTILS_PICTOS.stl",
+        "dimensions": "229.4 × 232.8 × 73.2 mm",
+        "weight_est": "~193.0 g"
+      },
+      {
+        "file": "D_11_VOLET_PLATEAU_3_PLATEAU_HAUT_CAPOT_BAS_PINS.stl",
+        "dimensions": "240.2 × 243.1 × 22.0 mm",
+        "weight_est": "~131.5 g"
+      },
+      {
+        "file": "D_12_VOLET_PLATEAU_4_RIDEAU_ARTICULE_PETG.stl",
+        "dimensions": "237.2 × 231.8 × 13.2 mm",
+        "weight_est": "~92.4 g"
+      },
+      {
+        "file": "D_13_VOLET_PLATEAU_4_RIDEAU_ARTICULE_PLA_PRINT_IN_PLACE.stl",
+        "dimensions": "237.2 × 229.8 × 13.2 mm",
+        "weight_est": "~158.5 g"
+      },
+      {
+        "file": "D_14_VOLET_RIDEAU_PLA_GLISSE_LIBRE_V2.stl",
+        "dimensions": "235.4 × 229.8 × 13.2 mm",
+        "weight_est": "~155.6 g"
+      }
+    ],
+    "threemf_files": []
+  },
+  {
+    "num": "43",
+    "folder": "43_console_desactivation_reacteur_omega_escape_game",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/43_console_desactivation_reacteur_omega_escape_game",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/43_console_desactivation_reacteur_omega_escape_game/README.md",
+    "title": "Console de Désactivation Réacteur — Valisette Tactique MK-II (Opération Omega)",
+    "category": "DIY Électronique & Escape Game",
+    "summary": "Valisette tactique complète avec 8 interrupteurs KCD11, écran OLED 24°, portail maître du jeu ESP32 et serrures à cadenas (0 % support, multi-couleurs sans AMS).",
+    "filament": "PETG ou PLA+",
+    "layer": "0,20 mm (Arachne · 1re couche 0,40 mm · EF 0,18 mm)",
+    "infill": "15–20 % Gyroïde (3 périmètres)",
+    "supports": "0 % support",
+    "blog_articles": [
+      {
+        "title": "Opération Omega — Simulateur spatial & Escape Game",
+        "url": "https://blog.ravindra-job.fr/iot/operation-omega-simulateur-spatial-larp-enfants-filtre-rouge-3d-audio/"
+      }
+    ],
+    "stl_count": 7,
+    "threemf_count": 0,
+    "files": [
+      {
+        "file": "01_VALISETTE_COQUE_BASSE_NOIR.stl",
+        "dimensions": "234.8 × 200.7 × 59.2 mm",
+        "weight_est": "~274.8 g"
+      },
+      {
+        "file": "02_VALISETTE_COUVERCLE_TACTIQUE_NOIR.stl",
+        "dimensions": "234.8 × 191.7 × 37.2 mm",
+        "weight_est": "~175.2 g"
+      },
+      {
+        "file": "03_PLATINE_COCKPIT_10_KCD11_OLED_NOIR.stl",
+        "dimensions": "218.0 × 156.0 × 22.8 mm",
+        "weight_est": "~112.3 g"
+      },
+      {
+        "file": "04_PLASTRON_OMEGA_JAUNE_BICOLORE.stl",
+        "dimensions": "216.4 × 154.4 × 5.2 mm",
+        "weight_est": "~41.5 g"
+      },
+      {
+        "file": "05_PLATEAU_ACCENTS_ORANGE_LOQUETS_CELLULES_ADAPTATEURS.stl",
+        "dimensions": "163.6 × 111.1 × 41.0 mm",
+        "weight_est": "~17.7 g"
+      },
+      {
+        "file": "06_CAPOT_AVION_ARM_ET_RIVETS_ROUGE.stl",
+        "dimensions": "56.5 × 38.0 × 18.4 mm",
+        "weight_est": "~3.1 g"
+      },
+      {
+        "file": "07_DIFFUSEUR_COEUR_OMEGA_ET_CABOCHONS_BLANC.stl",
+        "dimensions": "86.5 × 69.2 × 10.0 mm",
+        "weight_est": "~5.0 g"
+      }
+    ],
+    "threemf_files": []
+  },
+  {
+    "num": "44",
+    "folder": "44_pack_exploration_duo_radar_max7219_omega",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/44_pack_exploration_duo_radar_max7219_omega",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/44_pack_exploration_duo_radar_max7219_omega/README.md",
+    "title": "Pack Exploration Duo — Tricorder Radar MAX7219 & Kit Éclaireuse (Opération Omega)",
+    "category": "DIY Électronique & Escape Game",
+    "summary": "Duo d'accessoires d'exploration coopératif : boîtier Tricorder matrice LED 4×8×8 MAX7219 + roue de César mécanique et 2 capsules secrètes sans soudure.",
+    "filament": "PETG ou PLA+",
+    "layer": "0,20 mm (Arachne · 1re couche 0,40 mm · EF 0,18 mm)",
+    "infill": "15–20 % Gyroïde (3 périmètres)",
+    "supports": "0 % support",
+    "blog_articles": [
+      {
+        "title": "Opération Omega — Simulateur spatial & Escape Game",
+        "url": "https://blog.ravindra-job.fr/iot/operation-omega-simulateur-spatial-larp-enfants-filtre-rouge-3d-audio/"
+      }
+    ],
+    "stl_count": 7,
+    "threemf_count": 0,
+    "files": [
+      {
+        "file": "01_TRICORDER_COQUE_AVANT_MAX7219_NOIR.stl",
+        "dimensions": "171.5 × 115.0 × 10.0 mm",
+        "weight_est": "~41.1 g"
+      },
+      {
+        "file": "02_TRICORDER_COQUE_ARRIERE_BERCEAUX_NOIR.stl",
+        "dimensions": "171.4 × 108.0 × 24.0 mm",
+        "weight_est": "~76.5 g"
+      },
+      {
+        "file": "03_TRICORDER_PLASTRON_BICOLORE_JAUNE.stl",
+        "dimensions": "163.6 × 103.6 × 10.6 mm",
+        "weight_est": "~23.2 g"
+      },
+      {
+        "file": "04_TRICORDER_DIFFUSEUR_MAX7219_BLANC.stl",
+        "dimensions": "129.0 × 58.2 × 2.6 mm",
+        "weight_est": "~2.9 g"
+      },
+      {
+        "file": "05_ACCENTS_ROUGE_RIVETS_BOUCHONS_CAPSULES_SMA.stl",
+        "dimensions": "91.5 × 50.4 × 26.4 mm",
+        "weight_est": "~5.7 g"
+      },
+      {
+        "file": "06_ECLAIREUSE_TABLETTE_TERRAIN_NOIR.stl",
+        "dimensions": "161.3 × 164.0 × 12.0 mm",
+        "weight_est": "~90.6 g"
+      },
+      {
+        "file": "07_ECLAIREUSE_ROUE_DECODEUSE_ET_CAPSULES_JAUNE_ORANGE.stl",
+        "dimensions": "87.9 × 54.8 × 56.0 mm",
+        "weight_est": "~16.9 g"
+      }
+    ],
+    "threemf_files": []
+  },
+  {
+    "num": "45",
+    "folder": "45_rouleaux_poterie_quadrillage_damier_modulaire",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/45_rouleaux_poterie_quadrillage_damier_modulaire",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/45_rouleaux_poterie_quadrillage_damier_modulaire/README.md",
+    "title": "Rouleaux de Poterie Modulaires (Quadrillage, Damier & Textures Argile)",
+    "category": "Poterie & Céramique 3D",
+    "summary": "Système de rouleaux interchangeables sur axe ergonomique pour imprimer des motifs géométriques propres sur plaques d'argile fraîche.",
+    "filament": "PLA ou PETG",
+    "layer": "0,20 mm (Arachne · 1re couche 0,40 mm · EF 0,18 mm)",
+    "infill": "15–20 % Gyroïde (3 périmètres)",
+    "supports": "0 % support",
+    "blog_articles": [
+      {
+        "title": "Outils de poterie 3D paramétriques (OpenSCAD)",
+        "url": "https://blog.ravindra-job.fr/iot/tampon-potier-3d-openscad-prompt-ia/"
+      }
+    ],
+    "stl_count": 16,
+    "threemf_count": 0,
+    "files": [
+      {
+        "file": "00_PLATEAU_1_QUADRILLAGE_3_TAILLES_KOBRA_S1.stl",
+        "dimensions": "149.7 × 107.4 × 188.0 mm",
+        "weight_est": "~511.7 g"
+      },
+      {
+        "file": "00_PLATEAU_2_DAMIER_3_TAILLES_KOBRA_S1.stl",
+        "dimensions": "149.7 × 110.0 × 188.0 mm",
+        "weight_est": "~532.5 g"
+      },
+      {
+        "file": "00_PLATEAU_3_KIT_AXE_POIGNEES_GOUPILLES_KOBRA_S1.stl",
+        "dimensions": "228.0 × 99.5 × 88.0 mm",
+        "weight_est": "~108.0 g"
+      },
+      {
+        "file": "A_01_MANCHON_QUADRILLAGE_3MM.stl",
+        "dimensions": "39.4 × 39.4 × 188.0 mm",
+        "weight_est": "~113.5 g"
+      },
+      {
+        "file": "A_02_MANCHON_QUADRILLAGE_10MM.stl",
+        "dimensions": "40.1 × 40.1 × 188.0 mm",
+        "weight_est": "~110.2 g"
+      },
+      {
+        "file": "A_03_MANCHON_QUADRILLAGE_30MM.stl",
+        "dimensions": "59.7 × 57.3 × 188.0 mm",
+        "weight_est": "~287.9 g"
+      },
+      {
+        "file": "D_01_MANCHON_RAINURES_30MM_QUADRILLAGE.stl",
+        "dimensions": "59.5 × 59.5 × 188.0 mm",
+        "weight_est": "~287.4 g"
+      },
+      {
+        "file": "D_02_MANCHON_RAINURES_10MM_QUADRILLAGE.stl",
+        "dimensions": "39.8 × 39.8 × 188.0 mm",
+        "weight_est": "~115.0 g"
+      },
+      {
+        "file": "D_03_MANCHON_RAINURES_30MM_INVERSE_EN_CREUX.stl",
+        "dimensions": "59.3 × 59.3 × 188.0 mm",
+        "weight_est": "~321.5 g"
+      },
+      {
+        "file": "B_01_MANCHON_DAMIER_3MM.stl",
+        "dimensions": "39.4 × 39.4 × 188.0 mm",
+        "weight_est": "~116.3 g"
+      },
+      {
+        "file": "B_02_MANCHON_DAMIER_10MM.stl",
+        "dimensions": "40.1 × 40.1 × 188.0 mm",
+        "weight_est": "~115.7 g"
+      },
+      {
+        "file": "B_03_MANCHON_DAMIER_30MM.stl",
+        "dimensions": "59.7 × 59.9 × 188.0 mm",
+        "weight_est": "~300.5 g"
+      },
+      {
+        "file": "C_01_AXE_CENTRAL_RENFORCE_HORIZONTAL.stl",
+        "dimensions": "228.0 × 15.6 × 14.4 mm",
+        "weight_est": "~28.2 g"
+      },
+      {
+        "file": "C_02_POIGNEE_ERGONOMIQUE_TOURNANTE_X2.stl",
+        "dimensions": "77.0 × 33.0 × 88.0 mm",
+        "weight_est": "~77.2 g"
+      },
+      {
+        "file": "C_03_GOUPILLES_VERROUILLAGE_CLIC_X4.stl",
+        "dimensions": "38.7 × 59.4 × 5.2 mm",
+        "weight_est": "~2.7 g"
+      },
+      {
+        "file": "C_04_SOCLE_EGOUTTAGE_ATELIER_6_MANCHONS.stl",
+        "dimensions": "212.0 × 154.0 × 25.3 mm",
+        "weight_est": "~229.7 g"
+      }
+    ],
+    "threemf_files": []
+  },
+  {
+    "num": "46",
+    "folder": "46_cercles_poterie_anneaux_de_pied_xs_a_xl",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/46_cercles_poterie_anneaux_de_pied_xs_a_xl",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/46_cercles_poterie_anneaux_de_pied_xs_a_xl/README.md",
+    "title": "Cercles de Poterie & Anneaux de Tournassage / Pieds (XS à XL)",
+    "category": "Poterie & Céramique 3D",
+    "summary": "Jeu gradué d'anneaux de calibrage et gabarits circulaires (tailles XS à XL) pour le centrage, la découpe et le tournassage de bols et tasses.",
+    "filament": "PLA ou PETG",
+    "layer": "0,20 mm (Arachne · 1re couche 0,40 mm · EF 0,18 mm)",
+    "infill": "15–20 % Gyroïde (3 périmètres)",
+    "supports": "0 % support",
+    "blog_articles": [
+      {
+        "title": "Outils de poterie 3D paramétriques (OpenSCAD)",
+        "url": "https://blog.ravindra-job.fr/iot/tampon-potier-3d-openscad-prompt-ia/"
+      }
+    ],
+    "stl_count": 7,
+    "threemf_count": 0,
+    "files": [
+      {
+        "file": "00_PLATEAU_COMPLET_5_CERCLES_XS_A_XL_KOBRA_S1.stl",
+        "dimensions": "237.7 × 214.5 × 12.5 mm",
+        "weight_est": "~193.9 g"
+      },
+      {
+        "file": "01_CERCLE_PIED_XS_3CM.stl",
+        "dimensions": "46.6 × 46.6 × 10.0 mm",
+        "weight_est": "~8.3 g"
+      },
+      {
+        "file": "02_CERCLE_PIED_S_4CM.stl",
+        "dimensions": "59.0 × 59.0 × 10.5 mm",
+        "weight_est": "~14.3 g"
+      },
+      {
+        "file": "03_CERCLE_PIED_M_6CM.stl",
+        "dimensions": "82.0 × 82.0 × 11.5 mm",
+        "weight_est": "~31.3 g"
+      },
+      {
+        "file": "04_CERCLE_PIED_L_8CM.stl",
+        "dimensions": "104.4 × 104.4 × 12.0 mm",
+        "weight_est": "~54.4 g"
+      },
+      {
+        "file": "05_CERCLE_PIED_XL_10CM.stl",
+        "dimensions": "127.0 × 127.0 × 12.5 mm",
+        "weight_est": "~85.6 g"
+      },
+      {
+        "file": "06_SOCLE_RANGEMENT_EGOUTTAGE_5_CERCLES_QR.stl",
+        "dimensions": "148.0 × 112.0 × 22.0 mm",
+        "weight_est": "~191.8 g"
+      }
+    ],
+    "threemf_files": []
+  },
+  {
+    "num": "47",
+    "folder": "47_bloqueurs_aiguilles_tricot_chouette_mandrin",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/47_bloqueurs_aiguilles_tricot_chouette_mandrin",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/47_bloqueurs_aiguilles_tricot_chouette_mandrin/README.md",
+    "title": "Bloqueurs d'Aiguilles à Tricoter « Chouette & Hibou » à Serrage Mandrin",
+    "category": "Maison & Rangement 3D",
+    "summary": "Protège-pointes d'aiguilles à tricoter sculptés en forme de chouettes/hiboux avec mécanisme de serrage à mandrin conique multi-diamètres (toutes les pièces individuelles, 0 % support).",
+    "filament": "PLA / PLA Silk ou PETG (0,12–0,16 mm)",
+    "layer": "0,20 mm (Arachne · 1re couche 0,40 mm · EF 0,18 mm)",
+    "infill": "15–20 % Gyroïde (3 périmètres)",
+    "supports": "0 % support",
+    "blog_articles": [],
+    "stl_count": 11,
+    "threemf_count": 0,
+    "files": [
+      {
+        "file": "00_PLATEAU_2_PINCES_MANDRIN_8_PIECES_KOBRA_S1.stl",
+        "dimensions": "140.5 × 62.5 × 30.0 mm",
+        "weight_est": "~27.4 g"
+      },
+      {
+        "file": "A_01_PAIRE_CHOUETTES_SM_2_A_5_5MM.stl",
+        "dimensions": "88.1 × 73.2 × 46.2 mm",
+        "weight_est": "~40.2 g"
+      },
+      {
+        "file": "A_02_PAIRE_CHOUETTES_LXL_5_5_A_10MM.stl",
+        "dimensions": "99.8 × 83.9 × 53.1 mm",
+        "weight_est": "~59.2 g"
+      },
+      {
+        "file": "A_03_PAIRE_CHOUETTES_TETE_RONDE_V3_SM_2_A_5_5MM.stl",
+        "dimensions": "88.1 × 73.2 × 45.1 mm",
+        "weight_est": "~39.3 g"
+      },
+      {
+        "file": "A_04_PAIRE_CHOUETTES_TETE_RONDE_V3_LXL_5_5_A_10MM.stl",
+        "dimensions": "99.8 × 83.9 × 51.9 mm",
+        "weight_est": "~57.8 g"
+      },
+      {
+        "file": "A_05_PAIRE_HIBOU_BONNET_TRICOT_V4_SM_2_A_5_5MM.stl",
+        "dimensions": "88.1 × 75.2 × 55.3 mm",
+        "weight_est": "~46.2 g"
+      },
+      {
+        "file": "A_06_PAIRE_HIBOU_BONNET_TRICOT_V4_LXL_5_5_A_10MM.stl",
+        "dimensions": "99.8 × 85.9 × 63.6 mm",
+        "weight_est": "~68.3 g"
+      },
+      {
+        "file": "B_01_PAIRE_PATTES_CHAT_SM_2_A_5_5MM.stl",
+        "dimensions": "71.1 × 60.9 × 44.5 mm",
+        "weight_est": "~23.9 g"
+      },
+      {
+        "file": "B_02_PAIRE_PATTES_CHAT_LXL_5_5_A_10MM.stl",
+        "dimensions": "79.5 × 70.6 × 51.2 mm",
+        "weight_est": "~34.5 g"
+      },
+      {
+        "file": "C_01_KIT_4_PINCES_RECHANGE_2SM_2LXL.stl",
+        "dimensions": "64.5 × 60.5 × 30.0 mm",
+        "weight_est": "~13.7 g"
+      },
+      {
+        "file": "D_01_SOCLE_JAUGE_AIGUILLES_2_5_A_10MM_ET_RANGEMENT_QR.stl",
+        "dimensions": "152.0 × 88.0 × 9.0 mm",
+        "weight_est": "~70.2 g"
+      }
+    ],
+    "threemf_files": []
+  },
+  {
+    "num": "48",
+    "folder": "48_grenade_futuriste_omega_eclatement_modulaire",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/48_grenade_futuriste_omega_eclatement_modulaire",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/48_grenade_futuriste_omega_eclatement_modulaire/README.md",
+    "title": "Capsule / Grenade Sci-Fi Modulaire à Éclatement Lumineux (Opération Omega)",
+    "category": "DIY Électronique & Escape Game",
+    "summary": "Accessoire de jeu de rôle lumineux démontable (goupille captive, noyau LED/buzzer, coque modulaire sci-fi, 0 % support).",
+    "filament": "PETG ou PLA+",
+    "layer": "0,20 mm (Arachne · 1re couche 0,40 mm · EF 0,18 mm)",
+    "infill": "15–20 % Gyroïde (3 périmètres)",
+    "supports": "0 % support",
+    "blog_articles": [
+      {
+        "title": "Opération Omega — Simulateur spatial & Escape Game",
+        "url": "https://blog.ravindra-job.fr/iot/operation-omega-simulateur-spatial-larp-enfants-filtre-rouge-3d-audio/"
+      }
+    ],
+    "stl_count": 11,
+    "threemf_count": 0,
+    "files": [
+      {
+        "file": "00_LOT_1_NOIR_MAT_ARMURE_6_QUARTIERS_TETE_CUILLERE.stl",
+        "dimensions": "172.7 × 102.8 × 78.5 mm",
+        "weight_est": "~72.6 g"
+      },
+      {
+        "file": "00_LOT_2_COEUR_ENERGIE_NOYAU_COLLIER_RESSORT.stl",
+        "dimensions": "154.1 × 48.4 × 111.5 mm",
+        "weight_est": "~56.4 g"
+      },
+      {
+        "file": "00_PLATEAU_COMPLET_GRENADE_OMEGA_1_CLIC_KOBRA_S1.stl",
+        "dimensions": "212.1 × 171.5 × 111.5 mm",
+        "weight_est": "~132.5 g"
+      },
+      {
+        "file": "01_NOYAU_COEUR_OMEGA.stl",
+        "dimensions": "47.6 × 47.6 × 111.5 mm",
+        "weight_est": "~50.7 g"
+      },
+      {
+        "file": "02_TETE_TACTIQUE_OMEGA.stl",
+        "dimensions": "43.7 × 32.0 × 23.5 mm",
+        "weight_est": "~7.9 g"
+      },
+      {
+        "file": "03_COLLIER_VERROUILLAGE_CAPTIF.stl",
+        "dimensions": "48.4 × 48.4 × 12.0 mm",
+        "weight_est": "~5.0 g"
+      },
+      {
+        "file": "04_CUILLERE_TACTIQUE_LEVIER.stl",
+        "dimensions": "57.4 × 97.5 × 10.4 mm",
+        "weight_est": "~4.4 g"
+      },
+      {
+        "file": "05_GOUPILLE_ANNEAU_ROUGE_X2.stl",
+        "dimensions": "60.9 × 76.0 × 4.3 mm",
+        "weight_est": "~3.5 g"
+      },
+      {
+        "file": "06_RESSORT_ONDULE_COL_PETG.stl",
+        "dimensions": "32.6 × 32.6 × 20.4 mm",
+        "weight_est": "~1.0 g"
+      },
+      {
+        "file": "07_LES_6_QUARTIERS_PAVES_ARMURE_COMPLETS.stl",
+        "dimensions": "80.0 × 78.0 × 78.5 mm",
+        "weight_est": "~60.2 g"
+      },
+      {
+        "file": "07_QUARTIER_PAVE_ARMURE_X1_UNITAIRE.stl",
+        "dimensions": "16.0 × 26.0 × 78.5 mm",
+        "weight_est": "~10.0 g"
+      }
+    ],
+    "threemf_files": []
+  },
+  {
+    "num": "49",
+    "folder": "49_pack_5_objets_mecaniques_escape_game_omega",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/49_pack_5_objets_mecaniques_escape_game_omega",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/49_pack_5_objets_mecaniques_escape_game_omega/README.md",
+    "title": "Pack 5 Objets Mécaniques Escape Game (Sans Électronique — Opération Omega)",
+    "category": "DIY Électronique & Escape Game",
+    "summary": "5 casse-têtes et accessoires purement mécaniques imprimables sans support pour animer un Escape Game maison sans aucun composant électronique.",
+    "filament": "PLA+ ou PETG",
+    "layer": "0,20 mm (Arachne · 1re couche 0,40 mm · EF 0,18 mm)",
+    "infill": "15–20 % Gyroïde (3 périmètres)",
+    "supports": "0 % support",
+    "blog_articles": [
+      {
+        "title": "Opération Omega — Simulateur spatial & Escape Game",
+        "url": "https://blog.ravindra-job.fr/iot/operation-omega-simulateur-spatial-larp-enfants-filtre-rouge-3d-audio/"
+      }
+    ],
+    "stl_count": 20,
+    "threemf_count": 0,
+    "files": [
+      {
+        "file": "01_PLATEAU_COMPLET_OBJ1_DECODEUR_CESAR_OMEGA.stl",
+        "dimensions": "169.7 × 108.2 × 14.8 mm",
+        "weight_est": "~35.4 g"
+      },
+      {
+        "file": "A_01_DECODEUR_BASE_FIXE.stl",
+        "dimensions": "93.0 × 98.3 × 14.8 mm",
+        "weight_est": "~25.8 g"
+      },
+      {
+        "file": "A_02_DECODEUR_DISQUE_INTERNE.stl",
+        "dimensions": "66.4 × 66.4 × 5.0 mm",
+        "weight_est": "~6.6 g"
+      },
+      {
+        "file": "A_03_DECODEUR_ECROU_CAPTIF.stl",
+        "dimensions": "30.0 × 30.0 × 9.8 mm",
+        "weight_est": "~2.9 g"
+      },
+      {
+        "file": "02_PLATEAU_COMPLET_OBJ2_CAPSULE_LABYRINTHE_OMEGA.stl",
+        "dimensions": "119.8 × 51.4 × 94.0 mm",
+        "weight_est": "~88.5 g"
+      },
+      {
+        "file": "B_01_CAPSULE_TUBE_LABYRINTHE.stl",
+        "dimensions": "51.4 × 51.4 × 94.0 mm",
+        "weight_est": "~44.0 g"
+      },
+      {
+        "file": "B_02_CAPSULE_FOURREAU_BLINDE.stl",
+        "dimensions": "52.2 × 51.3 × 84.0 mm",
+        "weight_est": "~44.6 g"
+      },
+      {
+        "file": "03_PLATEAU_COMPLET_OBJ3_GRILLE_CARDAN_SCANNER_OMEGA.stl",
+        "dimensions": "205.4 × 98.0 × 8.6 mm",
+        "weight_est": "~46.8 g"
+      },
+      {
+        "file": "C_01_SCANNER_BOITIER_CARDAN.stl",
+        "dimensions": "112.0 × 98.0 × 8.6 mm",
+        "weight_est": "~34.2 g"
+      },
+      {
+        "file": "C_02_GRILLE_CARDAN_4_POSITIONS.stl",
+        "dimensions": "82.8 × 82.8 × 3.0 mm",
+        "weight_est": "~12.6 g"
+      },
+      {
+        "file": "04_PLATEAU_COMPLET_OBJ4_COFFRET_TRILOCK_3_CLES_OMEGA.stl",
+        "dimensions": "212.3 × 122.4 × 76.0 mm",
+        "weight_est": "~152.9 g"
+      },
+      {
+        "file": "D_01_COFFRET_BLINDE_TRILOCK.stl",
+        "dimensions": "104.0 × 44.0 × 76.0 mm",
+        "weight_est": "~96.4 g"
+      },
+      {
+        "file": "D_02_TIROIR_SECRET_TRILOCK.stl",
+        "dimensions": "92.7 × 81.5 × 29.3 mm",
+        "weight_est": "~47.5 g"
+      },
+      {
+        "file": "D_03_LES_3_CLES_CODEES_CARRE_TRI_HEX.stl",
+        "dimensions": "71.0 × 19.0 × 24.0 mm",
+        "weight_est": "~5.9 g"
+      },
+      {
+        "file": "D_04_BARRETTE_3_LOQUETS_RESSORT.stl",
+        "dimensions": "86.7 × 23.2 × 8.2 mm",
+        "weight_est": "~3.0 g"
+      },
+      {
+        "file": "05_PLATEAU_COMPLET_OBJ5_CADENAS_3_CADRANS_OMEGA.stl",
+        "dimensions": "226.0 × 124.5 × 20.2 mm",
+        "weight_est": "~49.2 g"
+      },
+      {
+        "file": "E_01_CADENAS_CORPS_BASE.stl",
+        "dimensions": "112.0 × 52.0 × 20.2 mm",
+        "weight_est": "~30.7 g"
+      },
+      {
+        "file": "E_02_CADENAS_CAPOT_COULISSANT.stl",
+        "dimensions": "104.0 × 40.4 × 2.8 mm",
+        "weight_est": "~7.4 g"
+      },
+      {
+        "file": "E_03_CADENAS_3_ROUES_CODEES.stl",
+        "dimensions": "98.2 × 30.2 × 8.0 mm",
+        "weight_est": "~6.1 g"
+      },
+      {
+        "file": "E_04_CADENAS_ANSE_VERROU.stl",
+        "dimensions": "75.2 × 52.9 × 8.4 mm",
+        "weight_est": "~5.0 g"
+      }
+    ],
+    "threemf_files": []
+  },
+  {
+    "num": "52",
+    "folder": "52_gantelet_tactique_radar_decodeur_uv_18650_omega",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/52_gantelet_tactique_radar_decodeur_uv_18650_omega",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/52_gantelet_tactique_radar_decodeur_uv_18650_omega/README.md",
+    "title": "Gantelet Tactique Poignet (Radar OLED + Décodeur UV + 18650 — Opération Omega)",
+    "category": "DIY Électronique & Escape Game",
+    "summary": "Bracelet/gantelet de poignet sci-fi pour enfants avec écran OLED, lampe UV décodeuse, batterie 18650 et portail maître du jeu.",
+    "filament": "PETG ou PLA+",
+    "layer": "0,20 mm (Arachne · 1re couche 0,40 mm · EF 0,18 mm)",
+    "infill": "15–20 % Gyroïde (3 périmètres)",
+    "supports": "0 % support",
+    "blog_articles": [
+      {
+        "title": "Gantelet tactique G1-Omega Pro V3 (ESP32-C3)",
+        "url": "https://blog.ravindra-job.fr/iot/gantelet-tactique-g1-omega-pro-v3-esp32-c3/"
+      }
+    ],
+    "stl_count": 7,
+    "threemf_count": 0,
+    "files": [
+      {
+        "file": "00_PLATEAU_1_CORPS_NOIR_KOBRA_S1.stl",
+        "dimensions": "175.7 × 209.0 × 28.7 mm",
+        "weight_est": "~73.7 g"
+      },
+      {
+        "file": "00_PLATEAU_2_PLASTRON_OR_ET_DIFFUSEUR_BLANC_KOBRA_S1.stl",
+        "dimensions": "106.1 × 125.6 × 6.6 mm",
+        "weight_est": "~9.8 g"
+      },
+      {
+        "file": "01_COQUE_COCKPIT_SUPERIEURE_NOIR.stl",
+        "dimensions": "74.2 × 142.0 × 21.6 mm",
+        "weight_est": "~28.6 g"
+      },
+      {
+        "file": "02_CHASSIS_BERCEAUX_18650_NOIR.stl",
+        "dimensions": "85.2 × 142.0 × 28.7 mm",
+        "weight_est": "~42.5 g"
+      },
+      {
+        "file": "03_TRAPPE_18650_COULISSANTE_NOIR.stl",
+        "dimensions": "17.3 × 84.0 × 4.0 mm",
+        "weight_est": "~2.6 g"
+      },
+      {
+        "file": "04_PLASTRON_ARMURE_MONOBLOC_OR_SOIE.stl",
+        "dimensions": "55.6 × 125.6 × 5.2 mm",
+        "weight_est": "~8.8 g"
+      },
+      {
+        "file": "05_DIFFUSEUR_8LED_ET_BOUTONS_BLANC.stl",
+        "dimensions": "28.7 × 59.5 × 6.6 mm",
+        "weight_est": "~1.0 g"
+      }
+    ],
+    "threemf_files": []
+  },
+  {
+    "num": "53",
+    "folder": "53_sabre_neopixel_cristal_kyber_hyperion_18650",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/53_sabre_neopixel_cristal_kyber_hyperion_18650",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/53_sabre_neopixel_cristal_kyber_hyperion_18650/README.md",
+    "title": "Sabre Lumineux NeoPixel « Cristal Kyber Hyperion » (18650 & Chambre Cristal)",
+    "category": "DIY Électronique & Escape Game",
+    "summary": "Poignée de sabre lumineux modulaire vissable avec chambre à cristal visible, logement batterie 18650 et diffuseur NeoPixel (0 % support).",
+    "filament": "PETG ou PLA Silk",
+    "layer": "0,20 mm (Arachne · 1re couche 0,40 mm · EF 0,18 mm)",
+    "infill": "15–20 % Gyroïde (3 périmètres)",
+    "supports": "0 % support",
+    "blog_articles": [
+      {
+        "title": "Opération Omega — Simulateur spatial & Escape Game",
+        "url": "https://blog.ravindra-job.fr/iot/operation-omega-simulateur-spatial-larp-enfants-filtre-rouge-3d-audio/"
+      }
+    ],
+    "stl_count": 12,
+    "threemf_count": 0,
+    "files": [
+      {
+        "file": "00_PLATEAU_1_CORPS_NOIR_KOBRA_S1.stl",
+        "dimensions": "200.5 × 168.2 × 145.6 mm",
+        "weight_est": "~187.0 g"
+      },
+      {
+        "file": "00_PLATEAU_2_ACCENTS_OR_SOIE_KOBRA_S1.stl",
+        "dimensions": "132.4 × 56.4 × 45.0 mm",
+        "weight_est": "~16.8 g"
+      },
+      {
+        "file": "00_PLATEAU_3_CRISTAL_ET_LAME_BLANC_KOBRA_S1.stl",
+        "dimensions": "116.5 × 96.5 × 202.0 mm",
+        "weight_est": "~65.0 g"
+      },
+      {
+        "file": "01_MANCHE_BAS_18650_OLED_KCD11_NOIR.stl",
+        "dimensions": "50.0 × 49.8 × 145.6 mm",
+        "weight_est": "~58.3 g"
+      },
+      {
+        "file": "02_CHAMBRE_CRISTAL_KYBER_CAGE_NOIR.stl",
+        "dimensions": "47.6 × 47.6 × 75.5 mm",
+        "weight_est": "~30.1 g"
+      },
+      {
+        "file": "03_CARTER_COULISSANT_CHAMBRE_OR_SOIE.stl",
+        "dimensions": "56.4 × 54.4 × 45.0 mm",
+        "weight_est": "~11.4 g"
+      },
+      {
+        "file": "04_EMETTEUR_GARDE_AILETTES_HYPERION_NOIR.stl",
+        "dimensions": "118.0 × 51.0 × 67.6 mm",
+        "weight_est": "~57.2 g"
+      },
+      {
+        "file": "05_BAGUE_TURBINE_GARDE_OR_SOIE.stl",
+        "dimensions": "56.4 × 56.4 × 15.0 mm",
+        "weight_est": "~5.4 g"
+      },
+      {
+        "file": "06_POMMEAU_ACOUSTIQUE_HP28_M42_NOIR.stl",
+        "dimensions": "51.0 × 51.0 × 34.0 mm",
+        "weight_est": "~22.3 g"
+      },
+      {
+        "file": "07_TIROIR_INTERNE_18650_XIAO_TP4056_NOIR.stl",
+        "dimensions": "37.2 × 119.3 × 33.1 mm",
+        "weight_est": "~19.1 g"
+      },
+      {
+        "file": "08_CRISTAL_KYBER_ET_AILETTES_PLASMA_BLANC.stl",
+        "dimensions": "116.5 × 27.5 × 34.0 mm",
+        "weight_est": "~4.9 g"
+      },
+      {
+        "file": "09_LAME_DIFFUSEUR_3SEGMENTS_BLANC.stl",
+        "dimensions": "97.4 × 25.4 × 202.0 mm",
+        "weight_est": "~60.1 g"
+      }
+    ],
+    "threemf_files": []
+  },
+  {
+    "num": "55",
+    "folder": "55_projet_omega_final_gantelet_g1_pro_grenade_r4",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/55_projet_omega_final_gantelet_g1_pro_grenade_r4",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/55_projet_omega_final_gantelet_g1_pro_grenade_r4/README.md",
+    "title": "Pack Final Opération Omega V3 (Gantelet G1-PRO Squelette/Boucliers, Grenade R4 Ananas, Scanner S1 & Carte)",
+    "category": "DIY Électronique & Escape Game",
+    "summary": "Édition finale complète de l'écosystème Opération Omega : Gantelet G1-PRO V3 (chassis + boucliers or/anthracite), Grenade R4 à corolle lumineuse, Scanner S1, écusson et carte bicolore.",
+    "filament": "PETG / PLA Silk Or & Anthracite",
+    "layer": "0,20 mm (Arachne · 1re couche 0,40 mm · EF 0,18 mm)",
+    "infill": "15–20 % Gyroïde (3 périmètres)",
+    "supports": "0 % support",
+    "blog_articles": [
+      {
+        "title": "Gantelet tactique G1-Omega Pro V3 (ESP32-C3)",
+        "url": "https://blog.ravindra-job.fr/iot/gantelet-tactique-g1-omega-pro-v3-esp32-c3/"
+      },
+      {
+        "title": "Opération Omega — Simulateur spatial & Escape Game",
+        "url": "https://blog.ravindra-job.fr/iot/operation-omega-simulateur-spatial-larp-enfants-filtre-rouge-3d-audio/"
+      }
+    ],
+    "stl_count": 46,
+    "threemf_count": 0,
+    "files": [
+      {
+        "file": "00_PLATEAU_1_ANTHRACITE_KOBRA_S1.stl",
+        "dimensions": "174.6 × 144.0 × 38.0 mm",
+        "weight_est": "~74.0 g"
+      },
+      {
+        "file": "00_PLATEAU_2_OR_SATINE_KOBRA_S1.stl",
+        "dimensions": "115.5 × 129.6 × 11.0 mm",
+        "weight_est": "~12.8 g"
+      },
+      {
+        "file": "01_COQUE_SUPERIEURE_ANTHRACITE.stl",
+        "dimensions": "77.9 × 144.0 × 18.6 mm",
+        "weight_est": "~28.6 g"
+      },
+      {
+        "file": "02_CHASSIS_BASE_BERCEAUX_ANTHRACITE.stl",
+        "dimensions": "89.2 × 144.0 × 38.0 mm",
+        "weight_est": "~45.3 g"
+      },
+      {
+        "file": "03_TRAPPE_18650_COULISSANTE_OR.stl",
+        "dimensions": "17.5 × 84.0 × 4.0 mm",
+        "weight_est": "~2.6 g"
+      },
+      {
+        "file": "04_KIT_OR_PLASTRON_MOLETTE_BOUCLIER.stl",
+        "dimensions": "86.2 × 129.6 × 11.0 mm",
+        "weight_est": "~10.2 g"
+      },
+      {
+        "file": "05_DIFFUSEUR_8LED_ET_BOUTONS_BLANC.stl",
+        "dimensions": "28.6 × 60.1 × 9.7 mm",
+        "weight_est": "~1.9 g"
+      },
+      {
+        "file": "PROTO_TEST_2_BOUTONS_6x6_20MIN.stl",
+        "dimensions": "104.2 × 34.0 × 9.7 mm",
+        "weight_est": "~8.0 g"
+      },
+      {
+        "file": "STL__00_PLATEAU_1_ANTHRACITE_KOBRA_S1.stl",
+        "dimensions": "159.2 × 74.1 × 117.0 mm",
+        "weight_est": "~190.7 g"
+      },
+      {
+        "file": "01_COQUE_ANANAS_RAINURES_ANTHRACITE.stl",
+        "dimensions": "73.6 × 74.1 × 112.0 mm",
+        "weight_est": "~67.8 g"
+      },
+      {
+        "file": "02_TUBE_DIFFUSEUR_PLASMA_BLANC.stl",
+        "dimensions": "60.9 × 60.9 × 91.0 mm",
+        "weight_est": "~14.1 g"
+      },
+      {
+        "file": "03_NOYAU_ELECTRONIQUE_ET_BASE_ANTHRACITE.stl",
+        "dimensions": "68.8 × 68.8 × 117.0 mm",
+        "weight_est": "~122.9 g"
+      },
+      {
+        "file": "04_BAGUE_COL_MOLETEE_OR_SATINE.stl",
+        "dimensions": "77.5 × 69.5 × 23.8 mm",
+        "weight_est": "~36.9 g"
+      },
+      {
+        "file": "05_GOUPILLE_TACTIQUE_CAPTIVE_ROUGE.stl",
+        "dimensions": "60.0 × 32.0 × 4.6 mm",
+        "weight_est": "~1.9 g"
+      },
+      {
+        "file": "01_COURONNE_CHARNIERE_COROLLE_ANTHRACITE.stl",
+        "dimensions": "87.2 × 87.2 × 15.0 mm",
+        "weight_est": "~11.0 g"
+      },
+      {
+        "file": "02_PETALE_ANANAS_COROLLE_UNITAIRE.stl",
+        "dimensions": "18.8 × 46.9 × 106.1 mm",
+        "weight_est": "~18.5 g"
+      },
+      {
+        "file": "02_PLATEAU_4_PETALES_COROLLE_ANTHRACITE.stl",
+        "dimensions": "126.8 × 46.9 × 106.1 mm",
+        "weight_est": "~73.9 g"
+      },
+      {
+        "file": "03_BAGUE_VERROU_COROLLE_OR_SATINE.stl",
+        "dimensions": "87.2 × 79.1 × 20.0 mm",
+        "weight_est": "~34.2 g"
+      },
+      {
+        "file": "TEST_TOLERANCE_15MIN_KOBRA_S1.stl",
+        "dimensions": "103.5 × 32.0 × 6.0 mm",
+        "weight_est": "~10.0 g"
+      },
+      {
+        "file": "01_CARTE_OMEGA_BASE_ANTHRACITE.stl",
+        "dimensions": "85.6 × 54.0 × 3.0 mm",
+        "weight_est": "~8.2 g"
+      },
+      {
+        "file": "02_CARTE_OMEGA_INSERTS_OR.stl",
+        "dimensions": "85.6 × 62.0 × 1.1 mm",
+        "weight_est": "~1.2 g"
+      },
+      {
+        "file": "03_LOGO_OMEGA_ECUSSON_80MM_OR.stl",
+        "dimensions": "73.9 × 76.8 × 4.0 mm",
+        "weight_est": "~6.7 g"
+      },
+      {
+        "file": "01_SQUELETTE_LEGO_G1_GRIS.stl",
+        "dimensions": "87.0 × 50.2 × 170.2 mm",
+        "weight_est": "~98.6 g"
+      },
+      {
+        "file": "02_BOUCLIER_CAPOT_G1_ANTHRACITE.stl",
+        "dimensions": "154.3 × 103.3 × 4.2 mm",
+        "weight_est": "~11.5 g"
+      },
+      {
+        "file": "03_PLAQUES_FLANCS_G1_ANTHRACITE.stl",
+        "dimensions": "153.9 × 129.0 × 77.3 mm",
+        "weight_est": "~15.1 g"
+      },
+      {
+        "file": "04_PLAQUES_BOUCLIERS_G1_OR.stl",
+        "dimensions": "77.2 × 84.9 × 150.2 mm",
+        "weight_est": "~7.2 g"
+      },
+      {
+        "file": "04_V96_OR_COMPLET_A_PLAT_ET_DECO.stl",
+        "dimensions": "140.9 × 150.2 × 11.5 mm",
+        "weight_est": "~7.6 g"
+      },
+      {
+        "file": "05_DIFFUSEURS_ET_TOUCHES_G1_BLANC.stl",
+        "dimensions": "54.4 × 52.5 × 7.2 mm",
+        "weight_est": "~2.2 g"
+      },
+      {
+        "file": "02_MK2_BOUCLIER_CAPOT_ANTHRACITE.stl",
+        "dimensions": "154.3 × 103.3 × 6.9 mm",
+        "weight_est": "~18.9 g"
+      },
+      {
+        "file": "03_MK2_PLAQUES_FLANCS_ARR_ANTHRACITE.stl",
+        "dimensions": "135.2 × 115.8 × 6.4 mm",
+        "weight_est": "~14.4 g"
+      },
+      {
+        "file": "04_MK2_KIT_OR_HERO.stl",
+        "dimensions": "127.0 × 150.2 × 10.6 mm",
+        "weight_est": "~6.9 g"
+      },
+      {
+        "file": "05_MK2_DIFFUSEUR_ET_TOUCHES_BLANC.stl",
+        "dimensions": "46.8 × 52.5 × 8.0 mm",
+        "weight_est": "~1.5 g"
+      },
+      {
+        "file": "06_MK2_SEMELLE_ERGO_P05.stl",
+        "dimensions": "67.3 × 24.0 × 77.3 mm",
+        "weight_est": "~7.0 g"
+      },
+      {
+        "file": "06b_MK22_SEMELLE_P05_PONTS_EXTERNES.stl",
+        "dimensions": "67.3 × 24.0 × 77.3 mm",
+        "weight_est": "~8.9 g"
+      },
+      {
+        "file": "07_MK22_ACCESSOIRES_PACK.stl",
+        "dimensions": "76.3 × 60.5 × 6.6 mm",
+        "weight_est": "~3.3 g"
+      },
+      {
+        "file": "01_SQUELETTE_LEGO_S1_GRIS.stl",
+        "dimensions": "176.0 × 128.0 × 25.0 mm",
+        "weight_est": "~109.5 g"
+      },
+      {
+        "file": "02_BOUCLIER_AVANT_S1_ANTHRACITE.stl",
+        "dimensions": "176.0 × 128.0 × 5.5 mm",
+        "weight_est": "~52.0 g"
+      },
+      {
+        "file": "03_BOUCLIER_ARRIERE_S1_ANTHRACITE.stl",
+        "dimensions": "176.0 × 128.0 × 3.0 mm",
+        "weight_est": "~28.0 g"
+      },
+      {
+        "file": "04_PLAQUES_COINS_ET_CADRES_S1_OR.stl",
+        "dimensions": "95.2 × 60.4 × 11.2 mm",
+        "weight_est": "~6.8 g"
+      },
+      {
+        "file": "05_DIFFUSEURS_TORCHE_ET_LED_S1_BLANC.stl",
+        "dimensions": "50.4 × 65.2 × 3.4 mm",
+        "weight_est": "~2.6 g"
+      },
+      {
+        "file": "06_TRAPPE_18650_S1_ANTHRACITE.stl",
+        "dimensions": "81.3 × 26.3 × 3.9 mm",
+        "weight_est": "~2.3 g"
+      },
+      {
+        "file": "01_SQUELETTE_LEGO_R2_GRIS.stl",
+        "dimensions": "65.6 × 66.4 × 113.5 mm",
+        "weight_est": "~47.5 g"
+      },
+      {
+        "file": "02_TUBE_DIFFUSEUR_5_ETAGES_R2_BLANC.stl",
+        "dimensions": "58.8 × 58.8 × 80.2 mm",
+        "weight_est": "~13.9 g"
+      },
+      {
+        "file": "03_DEMI_BOUCLIERS_ANANAS_R2_ANTHRACITE.stl",
+        "dimensions": "75.2 × 87.0 × 94.0 mm",
+        "weight_est": "~66.9 g"
+      },
+      {
+        "file": "04_COIFFE_CONIQUE_ET_LOGO_R2_OR.stl",
+        "dimensions": "68.5 × 51.6 × 21.6 mm",
+        "weight_est": "~11.9 g"
+      },
+      {
+        "file": "05_GOUPILLE_ANNEAU_CAPTIF_R2_ROUGE.stl",
+        "dimensions": "45.0 × 28.0 × 3.4 mm",
+        "weight_est": "~1.0 g"
+      }
+    ],
+    "threemf_files": []
+  },
+  {
+    "num": "56",
+    "folder": "56_kit_poterie_coupelle_florale_botanique",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/56_kit_poterie_coupelle_florale_botanique",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/56_kit_poterie_coupelle_florale_botanique/README.md",
+    "title": "Kit Poterie Coupelle Florale & Botanique (Moules, Estèques & Empreintes)",
+    "category": "Poterie & Céramique 3D",
+    "summary": "Kit de 12 outils et moules de formage botaniques pour façonner des coupelles florales texturées en argile ou porcelaine.",
+    "filament": "PLA ou PETG",
+    "layer": "0,20 mm (Arachne · 1re couche 0,40 mm · EF 0,18 mm)",
+    "infill": "15–20 % Gyroïde (3 périmètres)",
+    "supports": "0 % support",
+    "blog_articles": [
+      {
+        "title": "Outils de poterie 3D paramétriques (OpenSCAD)",
+        "url": "https://blog.ravindra-job.fr/iot/tampon-potier-3d-openscad-prompt-ia/"
+      }
+    ],
+    "stl_count": 12,
+    "threemf_count": 0,
+    "files": [
+      {
+        "file": "01A_MANCHON_FLORAL_BOTANIQUE_188MM_COMPAT_45.stl",
+        "dimensions": "41.8 × 41.8 × 188.0 mm",
+        "weight_est": "~128.5 g"
+      },
+      {
+        "file": "01B_ROULEAU_MAIN_FLORAL_COMPACT_68MM.stl",
+        "dimensions": "36.7 × 36.6 × 68.0 mm",
+        "weight_est": "~37.3 g"
+      },
+      {
+        "file": "01C_TAMPON_PLAT_FLORAL_128MM.stl",
+        "dimensions": "128.0 × 128.0 × 8.0 mm",
+        "weight_est": "~58.2 g"
+      },
+      {
+        "file": "01D_MANCHE_ETRIER_BLINDE_ROULEAU_68MM.stl",
+        "dimensions": "97.9 × 182.7 × 16.5 mm",
+        "weight_est": "~53.7 g"
+      },
+      {
+        "file": "01E_POIGNEE_BOUTON_TAMPON_128MM.stl",
+        "dimensions": "59.0 × 59.0 × 45.0 mm",
+        "weight_est": "~45.8 g"
+      },
+      {
+        "file": "02A_GABARIT_DECOUPE_COUPELLE_S_110MM.stl",
+        "dimensions": "110.0 × 110.0 × 6.5 mm",
+        "weight_est": "~18.5 g"
+      },
+      {
+        "file": "02B_GABARIT_DECOUPE_COUPELLE_M_130MM.stl",
+        "dimensions": "130.0 × 130.0 × 6.5 mm",
+        "weight_est": "~23.7 g"
+      },
+      {
+        "file": "02C_GABARIT_DECOUPE_COUPELLE_L_150MM.stl",
+        "dimensions": "150.0 × 150.0 × 6.5 mm",
+        "weight_est": "~28.6 g"
+      },
+      {
+        "file": "03A_MOULE_DOME_FORMAGE_S_110MM.stl",
+        "dimensions": "105.2 × 105.2 × 30.0 mm",
+        "weight_est": "~94.6 g"
+      },
+      {
+        "file": "03B_MOULE_DOME_FORMAGE_M_130MM.stl",
+        "dimensions": "124.3 × 124.3 × 34.0 mm",
+        "weight_est": "~141.9 g"
+      },
+      {
+        "file": "03C_MOULE_DOME_FORMAGE_L_150MM.stl",
+        "dimensions": "143.4 × 143.4 × 37.0 mm",
+        "weight_est": "~191.9 g"
+      },
+      {
+        "file": "04_PAIRE_REGLES_EPAISSEUR_4MM_ET_5MM.stl",
+        "dimensions": "190.0 × 87.0 × 5.0 mm",
+        "weight_est": "~40.8 g"
+      }
+    ],
+    "threemf_files": []
+  },
+  {
+    "num": "57",
+    "folder": "57_pod_carrefour_etage_esp32c6_ld2450_tof",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/57_pod_carrefour_etage_esp32c6_ld2450_tof",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/57_pod_carrefour_etage_esp32c6_ld2450_tof/README.md",
+    "title": "Pod Domotique Carrefour d'Étage (ESP32-C6 + Radar LD2450 + Double ToF VL53L1X)",
+    "category": "Homelab & Domotique 19″",
+    "summary": "Boîtier mural design multi-capteurs (radar mmWave HLK-LD2450 + double capteur de temps de vol optique + façade lisse ou PIR AM312) pour suivi de présence d'étage dans Home Assistant.",
+    "filament": "PETG ou PLA Mat Blanc",
+    "layer": "0,20 mm (Arachne · 1re couche 0,40 mm · EF 0,18 mm)",
+    "infill": "15–20 % Gyroïde (3 périmètres)",
+    "supports": "0 % support",
+    "blog_articles": [
+      {
+        "title": "Radar mmWave HLK-LD2450 sous ESPHome",
+        "url": "https://blog.ravindra-job.fr/iot/radar-mmwave-ld2450-esphome/"
+      }
+    ],
+    "stl_count": 8,
+    "threemf_count": 0,
+    "files": [
+      {
+        "file": "01_CORPS_PRINCIPAL_POD.stl",
+        "dimensions": "104.0 × 82.0 × 30.0 mm",
+        "weight_est": "~51.6 g"
+      },
+      {
+        "file": "02A_FACADE_MINIMALISTE_LISSE.stl",
+        "dimensions": "104.0 × 82.0 × 11.2 mm",
+        "weight_est": "~19.5 g"
+      },
+      {
+        "file": "02B_FACADE_AVEC_PIR_AM312.stl",
+        "dimensions": "104.0 × 82.0 × 11.2 mm",
+        "weight_est": "~19.6 g"
+      },
+      {
+        "file": "03_INSERT_OPTIQUE_LIDAR_GAUCHE.stl",
+        "dimensions": "24.4 × 53.7 × 18.0 mm",
+        "weight_est": "~5.9 g"
+      },
+      {
+        "file": "04_DIFFUSEUR_LED_LECHE_MUR.stl",
+        "dimensions": "55.0 × 23.4 × 3.6 mm",
+        "weight_est": "~1.0 g"
+      },
+      {
+        "file": "05_PLATINE_MURALE_INVISIBLE.stl",
+        "dimensions": "66.0 × 48.0 × 7.3 mm",
+        "weight_est": "~8.7 g"
+      },
+      {
+        "file": "06_LISERE_DECO_FACADE.stl",
+        "dimensions": "94.9 × 72.9 × 1.1 mm",
+        "weight_est": "~1.0 g"
+      },
+      {
+        "file": "07_ADAPTATEUR_ESP32C6_SUPERMINI.stl",
+        "dimensions": "52.0 × 25.6 × 6.5 mm",
+        "weight_est": "~2.2 g"
+      }
+    ],
+    "threemf_files": []
+  },
+  {
+    "num": "58",
+    "folder": "58_generateur_sans_pile_v2_v3_solaire_lora",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/58_generateur_sans_pile_v2_v3_solaire_lora",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/58_generateur_sans_pile_v2_v3_solaire_lora/README.md",
+    "title": "Générateur Sans Pile V2 Solaire & V3 Expédition (Dynamo BLDC + Supercondensateurs + LoRa)",
+    "category": "EDC & Survie 72h",
+    "summary": "Deux châssis complets de générateur autonome à manivelle sans batterie lithium classique : V2 Solaire banc 6S + USB-C et V3 Expédition hybride LiC/Na-Ion avec manivelle renforcée planétaire.",
+    "filament": "PETG ou ASA (renforcé 4 périmètres)",
+    "layer": "0,20 mm (Arachne · 1re couche 0,40 mm · EF 0,18 mm)",
+    "infill": "15–20 % Gyroïde (3 périmètres)",
+    "supports": "0 % support",
+    "blog_articles": [
+      {
+        "title": "Générateur à manivelle sans pile (dynamo, LED, radio, USB)",
+        "url": "https://blog.ravindra-job.fr/edc/generateur-manivelle-sans-pile-dynamo-led-radio-usb/"
+      }
+    ],
+    "stl_count": 7,
+    "threemf_count": 0,
+    "files": [
+      {
+        "file": "00_PLATEAU_V2_GENERATEUR_SOLAIRE.stl",
+        "dimensions": "138.0 × 196.0 × 38.0 mm",
+        "weight_est": "~129.2 g"
+      },
+      {
+        "file": "00_PLATEAU_V3_GENERATEUR_EXPEDITION.stl",
+        "dimensions": "198.8 × 202.0 × 48.5 mm",
+        "weight_est": "~185.4 g"
+      },
+      {
+        "file": "V2_01_COQUE_AVANT_SOLAIRE_USBC.stl",
+        "dimensions": "138.0 × 94.0 × 38.0 mm",
+        "weight_est": "~78.0 g"
+      },
+      {
+        "file": "V2_02_COUVERCLE_ARRIERE_BANC_6S.stl",
+        "dimensions": "138.0 × 94.0 × 20.0 mm",
+        "weight_est": "~51.2 g"
+      },
+      {
+        "file": "V3_01_COQUE_EXPEDITION_BLDC_LORA.stl",
+        "dimensions": "148.0 × 98.0 × 40.0 mm",
+        "weight_est": "~103.6 g"
+      },
+      {
+        "file": "V3_02_COUVERCLE_HYBRIDE_LIC_NAION.stl",
+        "dimensions": "148.0 × 98.0 × 22.0 mm",
+        "weight_est": "~66.1 g"
+      },
+      {
+        "file": "V3_03_MANIVELLE_RENFORCEE_PLANETAIRE.stl",
+        "dimensions": "88.0 × 44.8 × 48.5 mm",
+        "weight_est": "~15.7 g"
+      }
+    ],
+    "threemf_files": []
+  },
+  {
+    "num": "59",
+    "folder": "59_boitier_rack_1u_din_esp32_s3_eth_pc817",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/59_boitier_rack_1u_din_esp32_s3_eth_pc817",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/59_boitier_rack_1u_din_esp32_s3_eth_pc817/README.md",
+    "title": "Boîtier Rail DIN 35 mm / Rack 1U pour ESP32-S3-ETH PoE + 8× Optocoupleurs PC817",
+    "category": "Homelab & Domotique 19″",
+    "summary": "Boîtier tableau électrique rail DIN 35 mm et baie 19″ avec capot ventilé, découpes RJ45 PoE / borniers et 2 clips DIN imprimables sans support.",
+    "filament": "PETG ou ASA",
+    "layer": "0,20 mm (Arachne · 1re couche 0,40 mm · EF 0,18 mm)",
+    "infill": "15–20 % Gyroïde (3 périmètres)",
+    "supports": "0 % support",
+    "blog_articles": [
+      {
+        "title": "ESP32 RJ45 PoE : monitoring de rack Homelab",
+        "url": "https://blog.ravindra-job.fr/iot/esp32-rj45-poe-monitoring-rack-homelab/"
+      }
+    ],
+    "stl_count": 4,
+    "threemf_count": 0,
+    "files": [
+      {
+        "file": "00_PLATEAU_ESP32_S3_ETH_PC817_DIN.stl",
+        "dimensions": "192.0 × 201.7 × 34.0 mm",
+        "weight_est": "~120.9 g"
+      },
+      {
+        "file": "01_BASE_ESP32_S3_ETH_PC817_DIN.stl",
+        "dimensions": "192.0 × 88.0 × 34.0 mm",
+        "weight_est": "~80.3 g"
+      },
+      {
+        "file": "02_CAPOT_AERE_RJ45_BORNIERS.stl",
+        "dimensions": "154.0 × 88.0 × 14.0 mm",
+        "weight_est": "~34.2 g"
+      },
+      {
+        "file": "03_CLIPS_RAIL_DIN_35MM_X2.stl",
+        "dimensions": "115.0 × 11.7 × 16.0 mm",
+        "weight_est": "~6.4 g"
+      }
+    ],
+    "threemf_files": []
+  },
+  {
+    "num": "60",
+    "folder": "60_socle_universel_lidar_lds02rr_esp32_mosfet",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/60_socle_universel_lidar_lds02rr_esp32_mosfet",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/60_socle_universel_lidar_lds02rr_esp32_mosfet/README.md",
+    "title": "Banc & Socle Universel LiDAR Xiaomi LDS02RR (ESP32-S3 + Tiroir MOSFET PWM)",
+    "category": "DIY Électronique & Capteurs",
+    "summary": "Socle de test compact et tiroir glissière pour alimenter et piloter un capteur LiDAR laser 360° LDS02RR en PWM via MOSFET et ESP32-S3.",
+    "filament": "PETG ou PLA+",
+    "layer": "0,20 mm (Arachne · 1re couche 0,40 mm · EF 0,18 mm)",
+    "infill": "15–20 % Gyroïde (3 périmètres)",
+    "supports": "0 % support",
+    "blog_articles": [
+      {
+        "title": "Recycler un LiDAR Xiaomi LDS02RR sur ESP32",
+        "url": "https://blog.ravindra-job.fr/iot/recycler-lidar-xiaomi-lds02rr-esp32/"
+      }
+    ],
+    "stl_count": 3,
+    "threemf_count": 0,
+    "files": [
+      {
+        "file": "00_PLATEAU_BANC_LIDAR_LDS02RR.stl",
+        "dimensions": "112.0 × 201.0 × 58.0 mm",
+        "weight_est": "~351.2 g"
+      },
+      {
+        "file": "01_SOCLE_LDS02RR_ESP32_MOSFET.stl",
+        "dimensions": "112.0 × 114.0 × 58.0 mm",
+        "weight_est": "~335.9 g"
+      },
+      {
+        "file": "02_TIROIR_ESP32_S3_MOSFET.stl",
+        "dimensions": "96.0 × 77.0 × 14.4 mm",
+        "weight_est": "~15.3 g"
+      }
+    ],
+    "threemf_files": []
+  },
+  {
+    "num": "61",
+    "folder": "61_flipper_zero_diy_esp32_s3_bruce",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/61_flipper_zero_diy_esp32_s3_bruce",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/61_flipper_zero_diy_esp32_s3_bruce/README.md",
+    "title": "Boîtier Flipper Zero DIY (ESP32-S3 + CC1101 + IR 5 mm + 18650 — Firmware Bruce)",
+    "category": "Radio LoRa & Cyber-EDC",
+    "summary": "Boîtier de poche 3 pièces (coque basse 18650, couvercle OLED/D-Pad/grille HP et platine interne boutons 6×6) avec alésage LED IR Ø 5,4 mm calibré pour kit CHANZON et firmware Bruce.",
+    "filament": "PETG ou PLA+",
+    "layer": "0,20 mm (Arachne · 1re couche 0,40 mm · EF 0,18 mm)",
+    "infill": "15–20 % Gyroïde (3 périmètres)",
+    "supports": "0 % support",
+    "blog_articles": [
+      {
+        "title": "Flipper Zero DIY : ESP32-S3 + CC1101 + Firmware Bruce",
+        "url": "https://blog.ravindra-job.fr/edc/flipper-zero-diy-esp32-s3-cc1101-bruce/"
+      }
+    ],
+    "stl_count": 4,
+    "threemf_count": 0,
+    "files": [
+      {
+        "file": "00_PLATEAU_COMPLET_FLIPPER_DIY_KOBRA_S1.stl",
+        "dimensions": "191.6 × 174.0 × 24.0 mm",
+        "weight_est": "~66.0 g"
+      },
+      {
+        "file": "01_COQUE_BASSE_FLIPPER_DIY_S3_18650.stl",
+        "dimensions": "134.0 × 84.0 × 24.0 mm",
+        "weight_est": "~43.4 g"
+      },
+      {
+        "file": "02_COUVERCLE_OLED_DPAD_GRILLE_HP.stl",
+        "dimensions": "134.0 × 84.0 × 7.0 mm",
+        "weight_est": "~19.9 g"
+      },
+      {
+        "file": "03_PLATINE_INTERNE_BOUTONS_6X6_ET_CABOCHONS.stl",
+        "dimensions": "45.8 × 57.2 × 8.5 mm",
+        "weight_est": "~2.6 g"
+      }
+    ],
+    "threemf_files": []
+  },
+  {
+    "num": "62",
+    "folder": "62_passerelle_pac_ecodan_cn105_aimantee",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/62_passerelle_pac_ecodan_cn105_aimantee",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/62_passerelle_pac_ecodan_cn105_aimantee/README.md",
+    "title": "Passerelle PAC Mitsubishi Ecodan CN105 Aimantée (ESP32 + ESPHome)",
+    "category": "Homelab & Domotique 19″",
+    "summary": "Boîtier ventilé à fixation magnétique directe sur la carrosserie métallique d'une pompe à chaleur Mitsubishi Ecodan (connecteur CN105, passage câble propre, 0 % support).",
+    "filament": "PETG ou ASA",
+    "layer": "0,20 mm (Arachne · 1re couche 0,40 mm · EF 0,18 mm)",
+    "infill": "15–20 % Gyroïde (3 périmètres)",
+    "supports": "0 % support",
+    "blog_articles": [
+      {
+        "title": "Piloter une PAC Mitsubishi Ecodan CN105 avec ESPHome",
+        "url": "https://blog.ravindra-job.fr/iot/pac-mitsubishi-ecodan-cn105-esphome-home-assistant/"
+      }
+    ],
+    "stl_count": 3,
+    "threemf_count": 0,
+    "files": [
+      {
+        "file": "00_PLATEAU_ECODAN_CN105_KOBRA_S1.stl",
+        "dimensions": "152.0 × 50.0 × 18.0 mm",
+        "weight_est": "~23.9 g"
+      },
+      {
+        "file": "01_BASE_AIMANTEE_ECODAN_CN105.stl",
+        "dimensions": "72.0 × 50.0 × 18.0 mm",
+        "weight_est": "~17.8 g"
+      },
+      {
+        "file": "02_CAPOT_VENTILE_ECODAN_CN105.stl",
+        "dimensions": "72.0 × 50.0 × 6.0 mm",
+        "weight_est": "~6.1 g"
+      }
+    ],
+    "threemf_files": []
+  },
+  {
+    "num": "63",
+    "folder": "63_compteur_eau_optique_esp32_cam_ai_edge",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/63_compteur_eau_optique_esp32_cam_ai_edge",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/63_compteur_eau_optique_esp32_cam_ai_edge/README.md",
+    "title": "Cloche Optique Compteur d'Eau Ø 88 mm (ESP32-CAM + AI-on-the-Edge + Antenne SMA)",
+    "category": "Homelab & Domotique 19″",
+    "summary": "Cloche anti-reflets à focale fixe pour lire automatiquement un compteur d'eau mécanique via ESP32-CAM et AI-on-the-Edge-device (passage antenne Wi-Fi externe SMA).",
+    "filament": "PETG Noir Mat (anti-reflets internes)",
+    "layer": "0,20 mm (Arachne · 1re couche 0,40 mm · EF 0,18 mm)",
+    "infill": "15–20 % Gyroïde (3 périmètres)",
+    "supports": "0 % support",
+    "blog_articles": [],
+    "stl_count": 3,
+    "threemf_count": 0,
+    "files": [
+      {
+        "file": "00_PLATEAU_COMPTEUR_EAU_ESP32_CAM.stl",
+        "dimensions": "180.7 × 95.0 × 76.0 mm",
+        "weight_est": "~77.7 g"
+      },
+      {
+        "file": "01_CLOCHE_OPTIQUE_COMPTEUR_EAU_88MM.stl",
+        "dimensions": "103.4 × 95.0 × 76.0 mm",
+        "weight_est": "~62.2 g"
+      },
+      {
+        "file": "02_CAPOT_SUPERIEUR_ESP32_CAM_SMA.stl",
+        "dimensions": "66.0 × 52.0 × 20.0 mm",
+        "weight_est": "~15.5 g"
+      }
+    ],
+    "threemf_files": []
+  },
+  {
+    "num": "64",
+    "folder": "64_passerelle_subghz_cc1101_oled_433_868",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/64_passerelle_subghz_cc1101_oled_433_868",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/64_passerelle_subghz_cc1101_oled_433_868/README.md",
+    "title": "Passerelle Sub-GHz 433/868 MHz (ESP32-C3 + CC1101 SMA + OLED 0,42″)",
+    "category": "Radio LoRa & Cyber-EDC",
+    "summary": "Boîtier compact aimanté pour passerelle radio bidirectionnelle CC1101 433/868 MHz avec connecteur SMA externe et fenêtre micro-écran OLED 0,42″.",
+    "filament": "PETG ou PLA+",
+    "layer": "0,20 mm (Arachne · 1re couche 0,40 mm · EF 0,18 mm)",
+    "infill": "15–20 % Gyroïde (3 périmètres)",
+    "supports": "0 % support",
+    "blog_articles": [
+      {
+        "title": "CC1101 : remplacer le FS1000A en 433/868 MHz sur ESP32",
+        "url": "https://blog.ravindra-job.fr/iot/cc1101-remplacer-fs1000a-433-868-esp32/"
+      }
+    ],
+    "stl_count": 3,
+    "threemf_count": 0,
+    "files": [
+      {
+        "file": "00_PLATEAU_PASSERELLE_CC1101_OLED.stl",
+        "dimensions": "160.0 × 52.0 × 20.0 mm",
+        "weight_est": "~27.2 g"
+      },
+      {
+        "file": "01_BASE_PASSERELLE_CC1101_SMA_AIMANTEE.stl",
+        "dimensions": "76.0 × 52.0 × 20.0 mm",
+        "weight_est": "~20.4 g"
+      },
+      {
+        "file": "02_COUVERCLE_FENETRE_OLED_042.stl",
+        "dimensions": "76.0 × 52.0 × 6.0 mm",
+        "weight_est": "~6.8 g"
+      }
+    ],
+    "threemf_files": []
+  },
+  {
+    "num": "65",
+    "folder": "65_cle_fido2_passkey_waveshare_rp2350_usba",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/65_cle_fido2_passkey_waveshare_rp2350_usba",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/65_cle_fido2_passkey_waveshare_rp2350_usba/README.md",
+    "title": "Boîtier Clé FIDO2 / Passkey DIY (Waveshare RP2350-One USB-A + Touches Flex)",
+    "category": "EDC & Cybersécurité",
+    "summary": "Coque porte-clés ultra-compacte à boutons flexibles intégrés (BOOT/RESET) pour transformer une carte Waveshare RP2350-One en clé matérielle FIDO2 / Pico-FIDO2 (plateau paire inclus).",
+    "filament": "PETG ou PLA+ (0,12–0,16 mm)",
+    "layer": "0,20 mm (Arachne · 1re couche 0,40 mm · EF 0,18 mm)",
+    "infill": "15–20 % Gyroïde (3 périmètres)",
+    "supports": "0 % support",
+    "blog_articles": [
+      {
+        "title": "Passkey FIDO2 : YubiKey vs clé DIY RP2350",
+        "url": "https://blog.ravindra-job.fr/cloud/passkey-fido2-yubikey-vs-rp2350-diy/"
+      }
+    ],
+    "stl_count": 3,
+    "threemf_count": 0,
+    "files": [
+      {
+        "file": "00_PLATEAU_PAIRE_CLES_FIDO2_RP2350.stl",
+        "dimensions": "100.0 × 79.5 × 8.5 mm",
+        "weight_est": "~10.4 g"
+      },
+      {
+        "file": "01_COQUE_BASSE_RP2350_USBA_KEYRING.stl",
+        "dimensions": "46.0 × 39.5 × 8.5 mm",
+        "weight_est": "~3.4 g"
+      },
+      {
+        "file": "02_CAPOT_TOUCHES_FLEX_BOOT_RESET.stl",
+        "dimensions": "46.0 × 30.0 × 4.2 mm",
+        "weight_est": "~1.8 g"
+      }
+    ],
+    "threemf_files": []
+  },
+  {
+    "num": "66",
+    "folder": "66_boitier_banc_test_pwm_xylpwm_aod4184",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/66_boitier_banc_test_pwm_xylpwm_aod4184",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/66_boitier_banc_test_pwm_xylpwm_aod4184/README.md",
+    "title": "Boîtier Banc de Test PWM 4-en-1 (XY-LPWM + MOSFET AOD4184 + Mini360)",
+    "category": "Atelier, Élec & Bricolage",
+    "summary": "Boîtier d'établi 0 % support regroupant un générateur PWM LCD XY-LPWM, un étage de puissance MOSFET AOD4184 et un abaisseur Mini360 pour tester ventilateurs, LEDs et moteurs DC.",
+    "filament": "PETG ou PLA+",
+    "layer": "0,20 mm (Arachne · 1re couche 0,40 mm · EF 0,18 mm)",
+    "infill": "15–20 % Gyroïde (3 périmètres)",
+    "supports": "0 % support",
+    "blog_articles": [
+      {
+        "title": "Banc de test PWM 4-en-1 (XY-LPWM + AOD4184)",
+        "url": "https://blog.ravindra-job.fr/iot/xy-lpwm-banc-test-pwm-4-en-1/"
+      }
+    ],
+    "stl_count": 3,
+    "threemf_count": 0,
+    "files": [
+      {
+        "file": "00_PLATEAU_COMPLET_BANC_PWM_KOBRA_S1.stl",
+        "dimensions": "95.0 × 130.0 × 22.0 mm",
+        "weight_est": "~32.9 g"
+      },
+      {
+        "file": "01_COQUE_BASSE_BANC_PWM_XYLPWM_AOD4184.stl",
+        "dimensions": "95.0 × 60.0 × 22.0 mm",
+        "weight_est": "~23.7 g"
+      },
+      {
+        "file": "02_COUVERCLE_LCD_4_BOUTONS_XYLPWM.stl",
+        "dimensions": "95.0 × 60.0 × 6.0 mm",
+        "weight_est": "~9.2 g"
+      }
+    ],
+    "threemf_files": []
+  },
+  {
+    "num": "67",
+    "folder": "67_jeu_complet_dames_chinoises_121_trous_et_pions",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/67_jeu_complet_dames_chinoises_121_trous_et_pions",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/67_jeu_complet_dames_chinoises_121_trous_et_pions/README.md",
+    "title": "Jeu Complet de Dames Chinoises (Plateau Étoile 121 Trous 1 Pièce + 60 Pions Ø 9,20 mm + .3mf)",
+    "category": "Jeux, Enfants & Famille",
+    "summary": "Jeu complet imprimable en 1 pièce sur plateau 250×250 mm : plateau étoile 6 branches (208×238 mm, 121 trous chanfreinés 45°, 6 camps en relief) + lot de 10 pions calibrés Ø 9,20 mm (+ tolérances 9,05 / 9,20 / 9,30 mm pour plateaux bois) + .3mf ACE Pro.",
+    "filament": "PLA+ (0,20 mm plateau / 0,12–0,16 mm pions)",
+    "layer": "0,20 mm (Arachne · 1re couche 0,40 mm · EF 0,18 mm)",
+    "infill": "15–20 % Gyroïde (3 périmètres)",
+    "supports": "0 % support",
+    "blog_articles": [],
+    "stl_count": 9,
+    "threemf_count": 2,
+    "files": [
+      {
+        "file": "00_PLATEAU_LOT_5_PIONS_9_20MM_KOBRA_S1.stl",
+        "dimensions": "51.5 × 29.5 × 26.3 mm",
+        "weight_est": "~7.2 g"
+      },
+      {
+        "file": "00_PLATEAU_TEST_3_TOLERANCES_905_920_930.stl",
+        "dimensions": "51.5 × 11.5 × 26.3 mm",
+        "weight_est": "~4.3 g"
+      },
+      {
+        "file": "01_PION_DAME_CHINOISE_RECOMMANDE_9_20MM.stl",
+        "dimensions": "11.5 × 11.5 × 26.3 mm",
+        "weight_est": "~1.4 g"
+      },
+      {
+        "file": "02_PION_DAME_CHINOISE_EXACT_9_30MM.stl",
+        "dimensions": "11.5 × 11.5 × 26.3 mm",
+        "weight_est": "~1.5 g"
+      },
+      {
+        "file": "03_PION_DAME_CHINOISE_JEU_9_05MM.stl",
+        "dimensions": "11.5 × 11.5 × 26.3 mm",
+        "weight_est": "~1.4 g"
+      },
+      {
+        "file": "67A_plateau_dames_chinoises_121.stl",
+        "dimensions": "207.7 × 238.0 × 11.8 mm",
+        "weight_est": "~159.2 g"
+      },
+      {
+        "file": "67B_lot_10_pions_1_couleur.stl",
+        "dimensions": "91.5 × 31.5 × 26.3 mm",
+        "weight_est": "~14.4 g"
+      },
+      {
+        "file": "pion.stl",
+        "dimensions": "11.5 × 11.5 × 26.3 mm",
+        "weight_est": "~1.4 g"
+      },
+      {
+        "file": "pions3.stl",
+        "dimensions": "51.5 × 11.5 × 26.3 mm",
+        "weight_est": "~4.3 g"
+      }
+    ],
+    "threemf_files": [
+      "67A_plateau_dames_chinoises_121.3mf",
+      "67B_lot_10_pions_1_couleur.3mf"
+    ]
+  },
+  {
+    "num": "68",
+    "folder": "68_rangement_tuiles_magnetiques_tour_voyage_et_concepts",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/68_rangement_tuiles_magnetiques_tour_voyage_et_concepts",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/68_rangement_tuiles_magnetiques_tour_voyage_et_concepts/README.md",
+    "title": "Rangements Tuiles Magnétiques Enfants — 5 Concepts dont Tour V3 Poignée Centrale de Voyage (+ .3mf)",
+    "category": "Jeux, Enfants & Famille",
+    "summary": "5 systèmes complets compatibles Magna-Tiles / Connetix 75×75 mm (0 % support) : Tour V3 monobloc avec poignée centrale diamant 45°, pictos 3D tactiles, modules latéraux chaînables (plaques 150, voiture, 2× carrés) + Caddy Montessori, Pods, Valise et Plateau Boîte à Formes.",
+    "filament": "PETG ou PLA+",
+    "layer": "0,20 mm (Arachne · 1re couche 0,40 mm · EF 0,18 mm)",
+    "infill": "15–20 % Gyroïde (3 périmètres)",
+    "supports": "0 % support",
+    "blog_articles": [],
+    "stl_count": 20,
+    "threemf_count": 3,
+    "files": [
+      {
+        "file": "01A_caddy_pro.stl",
+        "dimensions": "240.0 × 178.0 × 122.0 mm",
+        "weight_est": "~433.9 g"
+      },
+      {
+        "file": "01B_caddy_pictos.stl",
+        "dimensions": "134.0 × 18.0 × 2.6 mm",
+        "weight_est": "~2.2 g"
+      },
+      {
+        "file": "02A_pod_carres.stl",
+        "dimensions": "95.6 × 124.0 × 70.0 mm",
+        "weight_est": "~85.8 g"
+      },
+      {
+        "file": "02B_pod_tri_petits.stl",
+        "dimensions": "95.6 × 124.0 × 58.0 mm",
+        "weight_est": "~77.9 g"
+      },
+      {
+        "file": "02C_pod_tri_grands.stl",
+        "dimensions": "95.6 × 124.0 × 112.0 mm",
+        "weight_est": "~109.9 g"
+      },
+      {
+        "file": "02D_pod_voiture.stl",
+        "dimensions": "95.6 × 162.0 × 58.0 mm",
+        "weight_est": "~95.6 g"
+      },
+      {
+        "file": "02E_pod_levres.stl",
+        "dimensions": "136.0 × 36.7 × 10.0 mm",
+        "weight_est": "~9.6 g"
+      },
+      {
+        "file": "03A_playbox_base.stl",
+        "dimensions": "234.0 × 208.5 × 86.0 mm",
+        "weight_est": "~393.1 g"
+      },
+      {
+        "file": "03B_playbox_couvercle.stl",
+        "dimensions": "242.5 × 194.5 × 15.0 mm",
+        "weight_est": "~132.0 g"
+      },
+      {
+        "file": "03C_playbox_loquets.stl",
+        "dimensions": "87.0 × 52.3 × 20.0 mm",
+        "weight_est": "~15.7 g"
+      },
+      {
+        "file": "04A2_tour_base_empilable.stl",
+        "dimensions": "225.9 × 167.5 × 80.0 mm",
+        "weight_est": "~200.5 g"
+      },
+      {
+        "file": "04A_tour_voyage_poignee.stl",
+        "dimensions": "225.9 × 167.5 × 138.0 mm",
+        "weight_est": "~230.8 g"
+      },
+      {
+        "file": "04B_tour_rehausse_etage.stl",
+        "dimensions": "223.7 × 167.3 × 75.0 mm",
+        "weight_est": "~148.5 g"
+      },
+      {
+        "file": "04C_tour_rack_plaques150.stl",
+        "dimensions": "78.3 × 167.5 × 56.0 mm",
+        "weight_est": "~51.5 g"
+      },
+      {
+        "file": "04D_tour_dock_voiture.stl",
+        "dimensions": "92.8 × 167.5 × 52.0 mm",
+        "weight_est": "~52.5 g"
+      },
+      {
+        "file": "04E_tour_chapeau.stl",
+        "dimensions": "225.9 × 169.5 × 10.5 mm",
+        "weight_est": "~52.6 g"
+      },
+      {
+        "file": "04F_connecteur_double_h.stl",
+        "dimensions": "32.0 × 12.4 × 38.8 mm",
+        "weight_est": "~4.4 g"
+      },
+      {
+        "file": "04G_tour_pod_2carres.stl",
+        "dimensions": "92.3 × 167.5 × 75.0 mm",
+        "weight_est": "~82.3 g"
+      },
+      {
+        "file": "05A_plateau_boite_formes.stl",
+        "dimensions": "242.2 × 208.8 × 70.0 mm",
+        "weight_est": "~180.7 g"
+      },
+      {
+        "file": "05B_plateau_plaque_pictos.stl",
+        "dimensions": "60.0 × 39.0 × 2.6 mm",
+        "weight_est": "~1.8 g"
+      }
+    ],
+    "threemf_files": [
+      "04A2_tour_base_empilable.3mf",
+      "04A_tour_voyage_poignee.3mf",
+      "04C_tour_rack_plaques150.3mf"
+    ]
+  },
+  {
+    "num": "69",
+    "folder": "69_projecteur_et_tunnel_vitrail_tuiles_magnetiques",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/69_projecteur_et_tunnel_vitrail_tuiles_magnetiques",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/69_projecteur_et_tunnel_vitrail_tuiles_magnetiques/README.md",
+    "title": "Projecteur Orientable 0°–90° & Tunnel Cathédrale « Vitrail » pour Tuiles Magnétiques (+ .3mf)",
+    "category": "Jeux, Enfants & Famille",
+    "summary": "Transforme les tuiles magnétiques transparentes en vitraux lumineux orientables (0° tunnel, 45° mur, 90° plafond) : socle 75×75 aimanté, tête sans éblouissement (bougie LED Ø 38 mm, ESP32/WS2812B ou torche Ø 26 mm), pivots sans vis et portiques tunnel 3 vitraux.",
+    "filament": "PETG ou PLA+",
+    "layer": "0,20 mm (Arachne · 1re couche 0,40 mm · EF 0,18 mm)",
+    "infill": "15–20 % Gyroïde (3 périmètres)",
+    "supports": "0 % support",
+    "blog_articles": [],
+    "stl_count": 4,
+    "threemf_count": 4,
+    "files": [
+      {
+        "file": "69A_socle_orientable_75mm.stl",
+        "dimensions": "73.6 × 73.6 × 57.0 mm",
+        "weight_est": "~34.1 g"
+      },
+      {
+        "file": "69B_tete_projecteur_vitrail.stl",
+        "dimensions": "56.0 × 56.0 × 54.0 mm",
+        "weight_est": "~53.0 g"
+      },
+      {
+        "file": "69C_tunnel_portiques_x2.stl",
+        "dimensions": "211.0 × 87.5 × 18.0 mm",
+        "weight_est": "~36.1 g"
+      },
+      {
+        "file": "69D_kit_pivots_et_bague.stl",
+        "dimensions": "78.9 × 44.7 × 22.0 mm",
+        "weight_est": "~11.6 g"
+      }
+    ],
+    "threemf_files": [
+      "69A_socle_orientable_75mm.3mf",
+      "69B_tete_projecteur_vitrail.3mf",
+      "69C_tunnel_portiques_x2.3mf",
+      "69D_kit_pivots_et_bague.3mf"
+    ]
+  },
+  {
+    "num": "70",
+    "folder": "70_organiseur_electronique_gridfinity_4x3_nfc",
+    "github_folder_url": "https://github.com/ravindrajob/impression_3d/tree/main/70_organiseur_electronique_gridfinity_4x3_nfc",
+    "github_readme_url": "https://github.com/ravindrajob/impression_3d/blob/main/70_organiseur_electronique_gridfinity_4x3_nfc/README.md",
+    "title": "Organiseur Électronique Gridfinity 4×3 + Poches Tags NFC NTAG215 Ø 25 mm (+ .3mf)",
+    "category": "Atelier, Élec & Bricolage",
+    "summary": "Baseplate Gridfinity 4×3 et 3 bacs dédiés labo électronique (6 cases courbées passifs/LEDs, 4 baies PCB ESP32/CC1101/OLED, 3 cases Wago 221 & inserts M2/M3) avec poches frontales affleurantes pour pastilles NFC NTAG215 Ø 25 mm + .3mf ACE Pro.",
+    "filament": "PETG ou PLA+",
+    "layer": "0,20 mm (Arachne · 1re couche 0,40 mm · EF 0,18 mm)",
+    "infill": "15–20 % Gyroïde (3 périmètres)",
+    "supports": "0 % support",
+    "blog_articles": [],
+    "stl_count": 4,
+    "threemf_count": 4,
+    "files": [
+      {
+        "file": "70A_grille_gridfinity_4x3.stl",
+        "dimensions": "168.0 × 126.0 × 5.2 mm",
+        "weight_est": "~13.2 g"
+      },
+      {
+        "file": "70B_bac_composants_6cases_2x2.stl",
+        "dimensions": "83.5 × 83.5 × 38.0 mm",
+        "weight_est": "~67.3 g"
+      },
+      {
+        "file": "70C_bac_modules_esp32_2x2.stl",
+        "dimensions": "83.5 × 83.5 × 42.0 mm",
+        "weight_est": "~71.6 g"
+      },
+      {
+        "file": "70D_bac_wago_inserts_2x1.stl",
+        "dimensions": "83.5 × 41.5 × 36.0 mm",
+        "weight_est": "~34.1 g"
+      }
+    ],
+    "threemf_files": [
+      "70A_grille_gridfinity_4x3.3mf",
+      "70B_bac_composants_6cases_2x2.3mf",
+      "70C_bac_modules_esp32_2x2.3mf",
+      "70D_bac_wago_inserts_2x1.3mf"
     ]
   }
 ]
