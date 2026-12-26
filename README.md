@@ -6,9 +6,9 @@
 
 <p align="center">
   <a href="https://blog.ravindra-job.fr"><img src="https://img.shields.io/badge/Blog-blog.ravindra--job.fr-1d4ed8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Blog"/></a>
-  <img src="https://img.shields.io/badge/Projets-76-0ea5e9?style=for-the-badge" alt="Projets"/>
-  <img src="https://img.shields.io/badge/STL-700_Manifold-10b981?style=for-the-badge" alt="STL"/>
-  <img src="https://img.shields.io/badge/3MF-255_PLA%2FPETG%2FSilk-f59e0b?style=for-the-badge" alt="3MF"/>
+  <img src="https://img.shields.io/badge/Projets-77-0ea5e9?style=for-the-badge" alt="Projets"/>
+  <img src="https://img.shields.io/badge/STL-703_Manifold-10b981?style=for-the-badge" alt="STL"/>
+  <img src="https://img.shields.io/badge/3MF-258_PLA%2FPETG%2FSilk-f59e0b?style=for-the-badge" alt="3MF"/>
   <img src="https://img.shields.io/badge/Supports-0%25-22c55e?style=for-the-badge" alt="0% Support"/>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/Licence-CC_BY--SA_4.0_%2B_MIT-6366f1?style=for-the-badge" alt="Licence"/></a>
 </p>
@@ -17,11 +17,11 @@
 
 > **Blog :** [blog.ravindra-job.fr](https://blog.ravindra-job.fr) · **Catalogue Visuel Interactif :** [`CATALOGUE_3D.html`](./CATALOGUE_3D.html) · **Compatibilité FDM :** toute imprimante 3D FDM (`≤ 250 × 250 mm`, buse `0,4 mm`, `0 % support`, maillages manifold `Z = 0,000 mm`) · **Bonus Kobra S1 :** chaque projet possède 3 fichiers `.3mf` usine sans popup (**PLA**, **PETG**, **PLA Silk** — Arachne, 1re couche `0,40 mm`, pied d'éléphant `0,18 mm`).
 
-Ce dépôt regroupe mes **76 projets** (**700 fichiers `.stl`** + **255 fichiers `.3mf` pré-réglés**) prêts à imprimer partagés en accompagnement des articles sur **[blog.ravindra-job.fr](https://blog.ravindra-job.fr)** : boîtiers IoT/ESP32/RF/Homelab 19″, cartes EDC format CB, poterie, atelier électronique Gridfinity/tiroirs, jeux enfants 2–3 ans (coloriage & Montessori) et rangements malins.
+Ce dépôt regroupe mes **77 projets** (**703 fichiers `.stl`** + **258 fichiers `.3mf` pré-réglés**) prêts à imprimer partagés en accompagnement des articles sur **[blog.ravindra-job.fr](https://blog.ravindra-job.fr)** : boîtiers IoT/ESP32/RF/Homelab 19″, cartes EDC format CB, poterie, atelier électronique Gridfinity/tiroirs, jeux enfants 2–3 ans (coloriage & Montessori) et rangements malins.
 
 ---
 
-## 📚 Catalogue complet des 76 projets
+## 📚 Catalogue complet des 77 projets
 
 | # | Aperçu | Projet | Catégorie | STL / 3MF | Article(s) sur le blog |
 | :---: | :---: | :--- | :--- | :---: | :--- |
@@ -101,6 +101,7 @@ Ce dépôt regroupe mes **76 projets** (**700 fichiers `.stl`** + **255 fichiers
 | **77** | <a href="./77_tour_encastrement_montessori_4_formes_2_3_ans/README.md"><img src="./assets/thumbs/77.jpg" width="136" alt="Projet 77"/></a> | **[Tour d'Encastrement Montessori 4 Formes Géantes (2–3 ans)](./77_tour_encastrement_montessori_4_formes_2_3_ans/README.md)** | Jeux, Enfants & Famille (2–3 ans) | `2` + `4 3MF` | [blog.ravindra-job.fr](https://blog.ravindra-job.fr) |
 | **78** | <a href="./78_etabli_boulons_ecrous_geants_montessori_2_3_ans/README.md"><img src="./assets/thumbs/78.jpg" width="136" alt="Projet 78"/></a> | **[Mini-Établi Boulons & Écrous Géants Montessori + Clé Jouet (2–3 ans)](./78_etabli_boulons_ecrous_geants_montessori_2_3_ans/README.md)** | Jeux, Enfants & Famille (2–3 ans) | `4` + `4 3MF` | [blog.ravindra-job.fr](https://blog.ravindra-job.fr) |
 | **79** | <a href="./79_boitier_portail_came_zigbee_thread_diy/README.md"><img src="./assets/thumbs/79.jpg" width="136" alt="Projet 79"/></a> | **[Boîtier Extérieur Portail CAME Zigbee/Thread (ESP32-C6 · 24 V~ · 2-7 · ILS · Goulottes fils)](./79_boitier_portail_came_zigbee_thread_diy/README.md)** | Homelab & Domotique 19″ | `3` + `3 3MF` | [Domotiser son portail CAME en Thread/Zigbee](https://blog.ravindra-job.fr/iot/domotiser-portail-came-zigbee-thread-diy/) |
+| **80** | <a href="./80_boitier_controleur_wled_esp32_sn74ahct125n/README.md"><img src="./assets/thumbs/80.jpg" width="136" alt="Projet 80"/></a> | **[Boîtier Contrôleur WLED Pro (ESP32 + SN74AHCT125N + R1 330 Ω + C1 1000 µF + Fuse 10 A)](./80_boitier_controleur_wled_esp32_sn74ahct125n/README.md)** | Homelab & Domotique 19″ | `3` + `3 3MF` | [WLED sur ESP32 : WS2812B et SK6812 RGBW](https://blog.ravindra-job.fr/iot/wled-rubans-led-esp32-home-assistant/) |
 
 ---
 
@@ -131,7 +132,7 @@ Ce dépôt regroupe mes **76 projets** (**700 fichiers `.stl`** + **255 fichiers
 
 ## 📄 Catalogues
 
-- 🌐 Catalogue visuel HTML (76 projets) : [`CATALOGUE_3D.html`](./CATALOGUE_3D.html)
+- 🌐 Catalogue visuel HTML (77 projets) : [`CATALOGUE_3D.html`](./CATALOGUE_3D.html)
 - 📄 Catalogue texte : [`CATALOGUE_COMPLET_STL.txt`](./CATALOGUE_COMPLET_STL.txt)
 - 📊 Catalogue JSON : [`CATALOGUE_COMPLET_STL.json`](./CATALOGUE_COMPLET_STL.json)
 
