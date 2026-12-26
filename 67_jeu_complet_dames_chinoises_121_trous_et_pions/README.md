@@ -10,6 +10,13 @@
 
 Jeu complet imprimable en 1 pièce sur plateau 250×250 mm : plateau étoile 6 branches (208×238 mm, 121 trous chanfreinés 45°, 6 camps en relief) + lot de 10 pions calibrés Ø 9,20 mm (+ tolérances 9,05 / 9,20 / 9,30 mm pour plateaux bois) + .3mf ACE Pro.
 
+
+<!-- VIDEO_MD_START -->
+## 🎬 Démonstration pratique en vidéo
+
+- ▶️ **[Voir la vidéo d'utilisation pratique (0.52 Mo, MP4 H.264)](./videos/VIDEO_PRATIQUE_67_DAMES_CHINOISES.mp4)** *(également lisible directement dans [`CATALOGUE.html`](./CATALOGUE.html))*
+<!-- VIDEO_MD_END -->
+
 ---
 
 ## ⚡ Fichiers `.3MF` pré-réglés Kobra S1 + ACE Pro (2 fichiers)

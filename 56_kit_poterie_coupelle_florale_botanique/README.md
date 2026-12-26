@@ -10,6 +10,13 @@
 
 - 📖 **[Outils de poterie 3D paramétriques (OpenSCAD)](https://blog.ravindra-job.fr/iot/tampon-potier-3d-openscad-prompt-ia/)**
 
+
+<!-- VIDEO_MD_START -->
+## 🎬 Démonstration pratique en vidéo
+
+- ▶️ **[Voir la vidéo d'utilisation pratique (0.85 Mo, MP4 H.264)](./videos/VIDEO_PRATIQUE_56_COUPELLE_FLORALE.mp4)** *(également lisible directement dans [`CATALOGUE.html`](./CATALOGUE.html))*
+<!-- VIDEO_MD_END -->
+
 ---
 
 ## 🎯 Présentation

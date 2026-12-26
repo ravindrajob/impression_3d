@@ -10,6 +10,13 @@ Tour d'encastrement géante EN-71 (`52–60 mm`, jeu `+1,1 mm` ultra-fluide, CSG
 
 ![Aperçu CAO 3D #77](./images/preview_02.jpg)
 
+
+<!-- VIDEO_MD_START -->
+## 🎬 Démonstration pratique en vidéo
+
+- ▶️ **[Voir la vidéo d'utilisation pratique (0.50 Mo, MP4 H.264)](./videos/VIDEO_PRATIQUE_77_TOUR_MONTESSORI.mp4)** *(également lisible directement dans [`CATALOGUE.html`](./CATALOGUE.html))*
+<!-- VIDEO_MD_END -->
+
 ## Fichiers `.3mf` prêts à trancher (Anycubic Kobra S1 — PLA / PETG / PLA Silk, 0 Popup)
 
 - [`77_KOBRA_S1_PLA_SILK.3mf`](./3mf/77_KOBRA_S1_PLA_SILK.3mf) (`58 Ko`)

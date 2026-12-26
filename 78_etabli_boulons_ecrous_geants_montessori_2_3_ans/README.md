@@ -10,6 +10,13 @@ Atelier motricité fine dès 2 ans (CSG `0,000000 mm³`, 0 % support) : **4 boul
 
 ![Aperçu CAO 3D #78](./images/preview_02.jpg)
 
+
+<!-- VIDEO_MD_START -->
+## 🎬 Démonstration pratique en vidéo
+
+- ▶️ **[Voir la vidéo d'utilisation pratique (0.74 Mo, MP4 H.264)](./videos/VIDEO_PRATIQUE_78_BOULONS_GEANTS.mp4)** *(également lisible directement dans [`CATALOGUE.html`](./CATALOGUE.html))*
+<!-- VIDEO_MD_END -->
+
 ## Fichiers `.3mf` prêts à trancher (Anycubic Kobra S1 — PLA / PETG / PLA Silk, 0 Popup)
 
 - [`78_KOBRA_S1_PLA_SILK.3mf`](./3mf/78_KOBRA_S1_PLA_SILK.3mf) (`1007 Ko`)

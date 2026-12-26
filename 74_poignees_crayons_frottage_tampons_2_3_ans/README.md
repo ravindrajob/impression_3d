@@ -10,6 +10,13 @@
 
 ![Aperçu CAO 3D #74](./images/preview_02.jpg)
 
+
+<!-- VIDEO_MD_START -->
+## 🎬 Démonstration pratique en vidéo
+
+- ▶️ **[Voir la vidéo d'utilisation pratique (0.72 Mo, MP4 H.264)](./videos/VIDEO_PRATIQUE_74_POIGNEES_FROTTAGE.mp4)** *(également lisible directement dans [`CATALOGUE.html`](./CATALOGUE.html))*
+<!-- VIDEO_MD_END -->
+
 ## Fichiers `.3mf` prêts à trancher (Anycubic Kobra S1 — PLA / PETG / PLA Silk, 0 Popup)
 
 - [`74_KOBRA_S1_PLA_SILK.3mf`](./3mf/74_KOBRA_S1_PLA_SILK.3mf) (`142 Ko`)

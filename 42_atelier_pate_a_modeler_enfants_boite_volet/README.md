@@ -10,6 +10,13 @@
 
 - 📖 **[Emporte-pièces & atelier pâte à modeler enfants en 3D](https://blog.ravindra-job.fr/iot/emporte-pieces-atelier-pate-a-modeler-enfants-impression-3d/)**
 
+
+<!-- VIDEO_MD_START -->
+## 🎬 Démonstration pratique en vidéo
+
+- ▶️ **[Voir la vidéo d'utilisation pratique (0.78 Mo, MP4 H.264)](./videos/VIDEO_PRATIQUE_42_PATE_A_MODELER.mp4)** *(également lisible directement dans [`CATALOGUE.html`](./CATALOGUE.html))*
+<!-- VIDEO_MD_END -->
+
 ---
 
 ## 🎯 Présentation

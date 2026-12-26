@@ -12,6 +12,13 @@
 - **Optique calibrée (`r = 51 mm`, source à `Z = 76 mm`) :** un vitrail `75 mm` projette une fresque **`> 1,70 m`** à `1,5 m`, avec **4 gardes anti-doigts alignés à `45°` dans l'ombre des piliers = ZÉRO ombre parasite !**
 - **Trappe parentale verrouillée par 4 vis `M3` noyées dessous** + niche `KCD11` + passe-câble `5 V USB-C` + QR Code dessous + bonus 2 portiques Tunnel Cathédrale.
 
+
+<!-- VIDEO_MD_START -->
+## 🎬 Démonstration pratique en vidéo
+
+- ▶️ **[Voir la vidéo d'utilisation pratique (0.72 Mo, MP4 H.264)](./videos/VIDEO_PRATIQUE_69_PROJECTEUR_VITRAIL.mp4)** *(également lisible directement dans [`CATALOGUE.html`](./CATALOGUE.html))*
+<!-- VIDEO_MD_END -->
+
 ## Aperçu CAO 3D
 
 ![Aperçu CAO 3D V3](./images/preview_02.jpg)

@@ -4,11 +4,18 @@
 
 ![Photo Studio #76](./images/preview_01.jpg)
 
-4 planches sensorielles de pré-écriture Montessori à profondes rainures biseautées (`8,5 mm` : Lignes droites, Vagues, Montagnes Zig-Zag, Spirale Escargot) + **stylet jumbo octogonal anti-roulage** imprimé debout à `0 %` support.
+4 planches sensorielles de pré-écriture Montessori à profondes rainures biseautées (`9,2 mm` : Lignes droites, Vagues, Montagnes Zig-Zag, 3 Cercles concentriques) + **stylet jumbo octogonal anti-roulage** imprimé debout à `0 %` support.
 
 ## Aperçu CAO 3D
 
 ![Aperçu CAO 3D #76](./images/preview_02.jpg)
+
+
+<!-- VIDEO_MD_START -->
+## 🎬 Démonstration pratique en vidéo
+
+- ▶️ **[Voir la vidéo d'utilisation pratique (0.74 Mo, MP4 H.264)](./videos/VIDEO_PRATIQUE_76_TRACAGE_MONTESSORI.mp4)** *(également lisible directement dans [`CATALOGUE.html`](./CATALOGUE.html))*
+<!-- VIDEO_MD_END -->
 
 ## Fichiers `.3mf` prêts à trancher (Anycubic Kobra S1 — PLA / PETG / PLA Silk, 0 Popup)
 

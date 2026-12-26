@@ -20,6 +20,13 @@
   <img src="./images/preview_v5_unibloc_clic_slide.jpg" alt="Vues CAO 4 panneaux V6 All-In-One + Garage 2 Voitures + Coupe Clic-Slide" width="820"/>
 </p>
 
+
+<!-- VIDEO_MD_START -->
+## 🎬 Démonstration pratique en vidéo
+
+- ▶️ **[Voir la vidéo d'utilisation pratique (1.01 Mo, MP4 H.264)](./videos/VIDEO_PRATIQUE_68_RANGEMENT_TUILES.mp4)** *(également lisible directement dans [`CATALOGUE.html`](./CATALOGUE.html))*
+<!-- VIDEO_MD_END -->
+
 ---
 
 ## ⚡ Plateaux `.3MF` dédiés Kobra S1 — PLA 1 Couleur (0 Popup · 0 Purge · 0 % Support)

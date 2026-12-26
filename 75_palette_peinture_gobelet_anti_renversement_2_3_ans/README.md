@@ -4,11 +4,18 @@
 
 ![Photo Studio #75](./images/preview_01.jpg)
 
-Tout pour peindre dès 2 ans sans catastrophe sur la table (CSG `0,000000 mm³`, 0 % support) : **palette fleur 6 godets** + mélange central, **gobelet pyramidal anti-bascule avec couvercle entonnoir anti-éclaboussures**, et **2 gros rouleaux/tampons cylindriques monoblocs** à poignée champignon (Pois & Anneaux, zéro petite pièce détachable).
+Tout pour peindre dès 2 ans sans catastrophe sur la table (CSG `0,000000 mm³`, 0 % support) : **palette fleur 6 godets** + mélange central, **gobelet pyramidal anti-bascule avec couvercle entonnoir anti-éclaboussures**, et **2 gros rouleaux/tampons cylindriques monoblocs** à 2 poignées symétriques (Pois & Anneaux, zéro petite pièce détachable).
 
 ## Aperçu CAO 3D
 
 ![Aperçu CAO 3D #75](./images/preview_02.jpg)
+
+
+<!-- VIDEO_MD_START -->
+## 🎬 Démonstration pratique en vidéo
+
+- ▶️ **[Voir la vidéo d'utilisation pratique (0.64 Mo, MP4 H.264)](./videos/VIDEO_PRATIQUE_75_PALETTE_ROULEAUX.mp4)** *(également lisible directement dans [`CATALOGUE.html`](./CATALOGUE.html))*
+<!-- VIDEO_MD_END -->
 
 ## Fichiers `.3mf` prêts à trancher (Anycubic Kobra S1 — PLA / PETG / PLA Silk, 0 Popup)
 
