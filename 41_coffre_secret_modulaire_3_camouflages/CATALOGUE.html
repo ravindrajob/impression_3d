@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>#41 — Coffre Secret Modulaire — 3 Camouflages (Sous-Meuble, Placo, Prise Legrand &amp; Verrou Aimant) | Catalogue 3D</title>
+  <style>
+    :root { --bg:#0b0e14; --surface:#121722; --card:#181f2e; --border:#273145; --accent:#f59e0b; --cyan:#38bdf8; --text:#f1f5f9; --muted:#94a3b8; --ok:#4ade80; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:'Segoe UI',system-ui,sans-serif; background:radial-gradient(circle at top right,#162033 0%,var(--bg) 55%); color:var(--text); line-height:1.55; padding:26px 18px 60px; }
+    .wrap { max-width:1180px; margin:0 auto; }
+    header { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-end; gap:16px; border-bottom:1px solid var(--border); padding-bottom:20px; margin-bottom:24px; }
+    .eyebrow { color:var(--accent); font-weight:700; font-size:.78rem; letter-spacing:.1em; text-transform:uppercase; }
+    h1 { font-size:clamp(1.45rem,2.7vw,2.15rem); font-weight:800; margin-top:4px; }
+    .subtitle { color:var(--muted); max-width:740px; margin-top:6px; font-size:.94rem; }
+    .badges { display:flex; flex-wrap:wrap; gap:8px; }
+    .badge { background:var(--card); border:1px solid var(--border); padding:6px 12px; border-radius:999px; font-size:.8rem; font-weight:600; color:var(--cyan); }
+    .badge.ok { border-color:rgba(74,222,128,.4); color:var(--ok); }
+    .hero { position:relative; border-radius:18px; overflow:hidden; border:1px solid var(--border); background:#0d1117; margin-bottom:26px; cursor:zoom-in; max-height:520px; display:flex; align-items:center; justify-content:center; }
+    .hero img { width:100%; max-height:520px; object-fit:cover; display:block; }
+    .zoom-hint { position:absolute; bottom:12px; right:14px; background:rgba(11,14,20,.78); color:#e2e8f0; padding:5px 11px; border-radius:999px; font-size:.76rem; border:1px solid var(--border); }
+    .sec { margin-top:26px; }
+    .sec-head { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; margin-bottom:14px; }
+    .sec h2 { font-size:1.12rem; font-weight:700; }
+    .mat-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(290px,1fr)); gap:14px; }
+    .mat-card { display:flex; flex-direction:column; gap:8px; text-decoration:none; color:inherit; background:var(--card); border:1px solid var(--border); border-radius:14px; padding:16px 18px; transition:.18s; }
+    .mat-card:hover { transform:translateY(-2px); border-color:var(--cyan); }
+    .mat-card.rec { border-color:var(--accent); background:linear-gradient(180deg,rgba(245,158,11,.10) 0%,var(--card) 55%); box-shadow:0 0 0 1px rgba(245,158,11,.25); }
+    .mat-top { display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap; }
+    .mat-title { font-weight:800; font-size:1.02rem; }
+    .rec-badge { background:rgba(245,158,11,.2); color:var(--accent); border:1px solid rgba(245,158,11,.45); padding:2px 8px; border-radius:999px; font-size:.7rem; font-weight:800; }
+    .alt-badge { background:rgba(56,189,248,.12); color:var(--cyan); padding:2px 8px; border-radius:999px; font-size:.7rem; font-weight:600; }
+    .mat-preset { font-family:ui-monospace,Consolas,monospace; font-size:.74rem; color:var(--cyan); }
+    .mat-specs { display:flex; flex-wrap:wrap; gap:10px; font-size:.8rem; color:var(--muted); }
+    .mat-desc { font-size:.84rem; color:#cbd5e1; flex:1; }
+    .mat-cta { margin-top:4px; font-size:.82rem; font-weight:700; color:var(--ok); font-family:ui-monospace,Consolas,monospace; }
+    .table-wrap { background:var(--surface); border:1px solid var(--border); border-radius:14px; overflow-x:auto; }
+    table { width:100%; border-collapse:collapse; font-size:.88rem; }
+    th,td { padding:10px 14px; text-align:left; border-bottom:1px solid var(--border); }
+    th { background:var(--card); color:var(--muted); font-size:.75rem; text-transform:uppercase; }
+    tr:last-child td { border-bottom:none; }
+    a.stl { color:var(--cyan); text-decoration:none; font-family:ui-monospace,Consolas,monospace; font-weight:600; font-size:.83rem; }
+    a.stl:hover { text-decoration:underline; }
+    .pill { display:inline-block; padding:2px 8px; border-radius:6px; font-size:.73rem; font-weight:700; background:rgba(74,222,128,.12); color:var(--ok); }
+    .pill.opt { background:rgba(245,158,11,.18); color:var(--accent); }
+    .gal-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:14px; }
+    .gal-item { background:var(--card); border:1px solid var(--border); border-radius:12px; overflow:hidden; cursor:zoom-in; transition:.15s; }
+    .gal-item:hover { border-color:var(--cyan); }
+    .gal-item img { width:100%; height:200px; object-fit:cover; background:#0d1117; display:block; }
+    .gal-cap { padding:8px 12px; font-size:.78rem; color:var(--muted); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+    footer { margin-top:40px; padding-top:16px; border-top:1px solid var(--border); display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; font-size:.82rem; color:var(--muted); }
+    footer a { color:var(--cyan); text-decoration:none; }
+    #lightbox { display:none; position:fixed; inset:0; background:rgba(5,7,10,.94); z-index:999; align-items:center; justify-content:center; padding:24px; cursor:zoom-out; }
+    #lightbox.open { display:flex; }
+    #lightbox img { max-width:95vw; max-height:92vh; border-radius:12px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <div class="eyebrow">Maison, Bureau &amp; EDC · Projet #41</div>
+        <h1>Coffre Secret Modulaire — 3 Camouflages (Sous-Meuble, Placo, Prise Legrand &amp; Verrou Aimant)</h1>
+        <p class="subtitle">Écosystème complet de coffres dissimulés imprimables sans support : versions S/L sous-meuble à verrou magnétique invisible, version murale Placo BA13, façade fausse prise double Legrand et plinthe basculante.</p>
+      </div>
+      <div class="badges">
+        <a class="badge" style="text-decoration:none" href="../CATALOGUE_3D.html">⬅ Catalogue 3D Global</a>
+        <a class="badge" style="text-decoration:none" href="README.md">📘 README</a>
+        <span class="badge ok">36 STL · 3 .3MF</span>
+      </div>
+    </header>
+    <div class="hero" onclick="openLb('images/preview_01.jpg')"><img src="images/preview_01.jpg" alt="Coffre Secret Modulaire — 3 Camouflages (Sous-Meuble, Placo, Prise Legrand &amp; Verrou Aimant)" /><span class="zoom-hint">🔍 Cliquer pour agrandir</span></div>
+    
+    <section class="sec">
+      <div class="sec-head">
+        <h2>🚀 Fichiers <code>.3MF</code> Prêts à Trancher — Anycubic Kobra S1 (3 Matériaux Usine · 0 Popup)</h2>
+        <span class="pill">Arachne · 1re couche 0,40 mm · EF 0,18 mm · 0 % Support</span>
+      </div>
+      <div class="mat-grid">
+        
+        <a class="mat-card" href="3mf/41_KOBRA_S1_PLA.3mf">
+          <div class="mat-top"><span class="mat-title">🟦 PLA Rapide & Net</span><span class="alt-badge">Profil Usine · 0 Popup</span></div>
+          <div class="mat-preset">Anycubic PLA @Anycubic Kobra S1 0.4 nozzle</div>
+          <div class="mat-specs"><span>🌡 210 °C / 55 °C</span><span>⚡ 150 / 220 mm/s</span><span>📦 102 Ko</span></div>
+          <p class="mat-desc">Rendu mat/satiné ultra-net, zéro warping, gravures et emboîtements précis en intérieur (imprime 2× plus vite).</p>
+          <div class="mat-cta">⬇ Ouvrir 41_KOBRA_S1_PLA.3mf</div>
+        </a>
+        
+        <a class="mat-card rec" href="3mf/41_KOBRA_S1_PETG.3mf">
+          <div class="mat-top"><span class="mat-title">🟧 PETG Technique & Chocs</span><span class="rec-badge">⭐ RECOMMANDÉ POUR CE PROJET</span></div>
+          <div class="mat-preset">Anycubic PETG @Anycubic Kobra S1 0.4 nozzle</div>
+          <div class="mat-specs"><span>🌡 230 °C / 75 °C</span><span>⚡ 100 / 160 mm/s</span><span>📦 102 Ko</span></div>
+          <p class="mat-desc">Résistance thermique (< 80 °C), mécanique et aux chocs idéale pour boîtiers électroniques, clips souples, rack ou extérieur.</p>
+          <div class="mat-cta">⬇ Ouvrir 41_KOBRA_S1_PETG.3mf</div>
+        </a>
+        
+        <a class="mat-card" href="3mf/41_KOBRA_S1_PLA_SILK.3mf">
+          <div class="mat-top"><span class="mat-title">✨ PLA Silk Effet Miroir</span><span class="alt-badge">Profil Usine · 0 Popup</span></div>
+          <div class="mat-preset">Anycubic PLA Silk @Anycubic Kobra S1 0.4 nozzle</div>
+          <div class="mat-specs"><span>🌡 230 °C / 55 °C</span><span>⚡ 50 / 120 mm/s</span><span>📦 102 Ko</span></div>
+          <p class="mat-desc">Paroi externe ralentie à 50 mm/s (230 °C) pour un effet miroir soyeux uniforme sans bandes mates sur les pièces déco/vitrine.</p>
+          <div class="mat-cta">⬇ Ouvrir 41_KOBRA_S1_PLA_SILK.3mf</div>
+        </a>
+      </div>
+    </section>
+    
+    
+    <section class="sec">
+      <div class="sec-head"><h2>📦 Fichiers STL du projet (36)</h2><span class="pill">Manifold · Z = 0,000 mm</span></div>
+      <div class="table-wrap"><table><thead><tr><th>Fichier STL</th><th>Dimensions (L × P × H)</th><th>Masse est.</th><th>Triangles</th></tr></thead><tbody><tr><td><a class="stl" href="stl/00_PLATEAU_1_COFFRE_S_COMPLET_KOBRA_S1.stl">00_PLATEAU_1_COFFRE_S_COMPLET_KOBRA_S1.stl</a></td><td><code>223.5 × 166.9 × 172.0 mm</code></td><td>~359 g</td><td>15,604</td></tr><tr><td><a class="stl" href="stl/00_PLATEAU_2_COFFRE_L_BOITIER_ET_VERROUS_KOBRA_S1.stl">00_PLATEAU_2_COFFRE_L_BOITIER_ET_VERROUS_KOBRA_S1.stl</a></td><td><code>207.5 × 140.8 × 242.0 mm</code></td><td>~454 g</td><td>7,400</td></tr><tr><td><a class="stl" href="stl/00_PLATEAU_3_COFFRE_L_TIROIR_ET_CAMOUFLAGE_KOBRA_S1.stl">00_PLATEAU_3_COFFRE_L_TIROIR_ET_CAMOUFLAGE_KOBRA_S1.stl</a></td><td><code>228.0 × 236.9 × 60.8 mm</code></td><td>~225 g</td><td>11,116</td></tr><tr><td><a class="stl" href="stl/00_PLATEAU_4_PACK_CAMOUFLAGES_S_KOBRA_S1.stl">00_PLATEAU_4_PACK_CAMOUFLAGES_S_KOBRA_S1.stl</a></td><td><code>242.0 × 216.0 × 22.0 mm</code></td><td>~122 g</td><td>4,800</td></tr><tr><td><a class="stl" href="stl/00_PLATEAU_5_MUR_PLACO_BA13_M48_COMPLET_KOBRA_S1.stl">00_PLATEAU_5_MUR_PLACO_BA13_M48_COMPLET_KOBRA_S1.stl</a></td><td><code>232.3 × 210.0 × 198.8 mm</code></td><td>~344 g</td><td>5,082</td></tr><tr><td><a class="stl" href="stl/00_PLATEAU_6_PACK_INTER_MINI38_PLINTHE_KOBRA_S1.stl">00_PLATEAU_6_PACK_INTER_MINI38_PLINTHE_KOBRA_S1.stl</a></td><td><code>235.5 × 234.3 × 164.6 mm</code></td><td>~252 g</td><td>10,086</td></tr><tr><td><a class="stl" href="stl/00_PLATEAU_7_PACK_PORTE_LEGRAND_SERRURE_KOBRA_S1.stl">00_PLATEAU_7_PACK_PORTE_LEGRAND_SERRURE_KOBRA_S1.stl</a></td><td><code>141.8 × 218.6 × 31.5 mm</code></td><td>~138 g</td><td>8,104</td></tr><tr><td><a class="stl" href="stl/A_01_BOITIER_COFFRE_S_SOUS_MEUBLE.stl">A_01_BOITIER_COFFRE_S_SOUS_MEUBLE.stl</a></td><td><code>126.0 × 50.0 × 172.0 mm</code></td><td>~244 g</td><td>2,804</td></tr><tr><td><a class="stl" href="stl/A_02_TIROIR_SECRET_S_PASSEPORT_BILLETS.stl">A_02_TIROIR_SECRET_S_PASSEPORT_BILLETS.stl</a></td><td><code>116.5 × 166.9 × 38.8 mm</code></td><td>~103 g</td><td>8,836</td></tr><tr><td><a class="stl" href="stl/B_01_BOITIER_COFFRE_L_SOUS_MEUBLE.stl">B_01_BOITIER_COFFRE_L_SOUS_MEUBLE.stl</a></td><td><code>148.0 × 72.0 × 242.0 mm</code></td><td>~432 g</td><td>2,596</td></tr><tr><td><a class="stl" href="stl/B_02_TIROIR_SECRET_L_TORCHE_ARGENT.stl">B_02_TIROIR_SECRET_L_TORCHE_ARGENT.stl</a></td><td><code>138.5 × 236.9 × 60.8 mm</code></td><td>~209 g</td><td>8,724</td></tr><tr><td><a class="stl" href="stl/B_03_CLOISON_AMOVIBLE_TIROIR_L.stl">B_03_CLOISON_AMOVIBLE_TIROIR_L.stl</a></td><td><code>105.3 × 56.8 × 2.2 mm</code></td><td>~10 g</td><td>840</td></tr><tr><td><a class="stl" href="stl/C_01_VERROU_MAGNETIQUE_INVISIBLE_20X3.stl">C_01_VERROU_MAGNETIQUE_INVISIBLE_20X3.stl</a></td><td><code>32.8 × 32.6 × 24.0 mm</code></td><td>~4 g</td><td>988</td></tr><tr><td><a class="stl" href="stl/C_02_VERROU_GESTE_SECRET_SANS_OUTIL.stl">C_02_VERROU_GESTE_SECRET_SANS_OUTIL.stl</a></td><td><code>37.5 × 31.7 × 23.6 mm</code></td><td>~6 g</td><td>1,060</td></tr><tr><td><a class="stl" href="stl/C_03_CLE_MAGNETIQUE_PORTE_CLES_20X3.stl">C_03_CLE_MAGNETIQUE_PORTE_CLES_20X3.stl</a></td><td><code>36.5 × 28.0 × 6.4 mm</code></td><td>~2 g</td><td>1,916</td></tr><tr><td><a class="stl" href="stl/D_01_BAC_LEURRE_DOUBLE_FOND_S.stl">D_01_BAC_LEURRE_DOUBLE_FOND_S.stl</a></td><td><code>130.4 × 176.4 × 22.0 mm</code></td><td>~90 g</td><td>1,300</td></tr><tr><td><a class="stl" href="stl/D_02_BAC_LEURRE_DOUBLE_FOND_L.stl">D_02_BAC_LEURRE_DOUBLE_FOND_L.stl</a></td><td><code>152.4 × 246.4 × 22.0 mm</code></td><td>~132 g</td><td>1,092</td></tr><tr><td><a class="stl" href="stl/E_01_FACADE_FAUSSE_BOITE_ELEC_S.stl">E_01_FACADE_FAUSSE_BOITE_ELEC_S.stl</a></td><td><code>132.0 × 56.0 × 5.4 mm</code></td><td>~10 g</td><td>2,392</td></tr><tr><td><a class="stl" href="stl/E_02_FACADE_FAUSSE_BOITE_ELEC_L.stl">E_02_FACADE_FAUSSE_BOITE_ELEC_L.stl</a></td><td><code>154.0 × 78.0 × 5.4 mm</code></td><td>~16 g</td><td>2,392</td></tr><tr><td><a class="stl" href="stl/E_03_CADRE_ENCASTREMENT_MUR_PLACO_S.stl">E_03_CADRE_ENCASTREMENT_MUR_PLACO_S.stl</a></td><td><code>150.0 × 74.0 × 14.0 mm</code></td><td>~21 g</td><td>1,108</td></tr><tr><td><a class="stl" href="stl/E_04_CADRE_ENCASTREMENT_MUR_PLACO_L.stl">E_04_CADRE_ENCASTREMENT_MUR_PLACO_L.stl</a></td><td><code>172.0 × 96.0 × 14.0 mm</code></td><td>~26 g</td><td>900</td></tr><tr><td><a class="stl" href="stl/F_01_BOITIER_MURAL_M48_BASCULANT.stl">F_01_BOITIER_MURAL_M48_BASCULANT.stl</a></td><td><code>183.6 × 210.0 × 45.0 mm</code></td><td>~214 g</td><td>2,396</td></tr><tr><td><a class="stl" href="stl/F_02_PORTE_PORTE_PLACO_BA13_BASCULANTE.stl">F_02_PORTE_PORTE_PLACO_BA13_BASCULANTE.stl</a></td><td><code>157.7 × 41.0 × 198.8 mm</code></td><td>~130 g</td><td>2,686</td></tr><tr><td><a class="stl" href="stl/G_01_PORTE_CARRELAGE_SDB_150_200.stl">G_01_PORTE_CARRELAGE_SDB_150_200.stl</a></td><td><code>153.8 × 37.8 × 153.8 mm</code></td><td>~109 g</td><td>1,116</td></tr><tr><td><a class="stl" href="stl/G_02_JOINT_TPU_SDB.stl">G_02_JOINT_TPU_SDB.stl</a></td><td><code>150.3 × 150.3 × 2.8 mm</code></td><td>~3 g</td><td>96</td></tr><tr><td><a class="stl" href="stl/H_01_CORPS_BOITE_67MM_ENTRAXE_60.stl">H_01_CORPS_BOITE_67MM_ENTRAXE_60.stl</a></td><td><code>72.0 × 72.0 × 39.5 mm</code></td><td>~32 g</td><td>1,432</td></tr><tr><td><a class="stl" href="stl/H_02_TIROIR_BASCULANT_INTERRUPTEUR.stl">H_02_TIROIR_BASCULANT_INTERRUPTEUR.stl</a></td><td><code>64.0 × 37.0 × 64.0 mm</code></td><td>~22 g</td><td>2,148</td></tr><tr><td><a class="stl" href="stl/I_01_BOITIER_MINI_VERTICAL_38MM.stl">I_01_BOITIER_MINI_VERTICAL_38MM.stl</a></td><td><code>115.0 × 175.0 × 38.0 mm</code></td><td>~97 g</td><td>2,124</td></tr><tr><td><a class="stl" href="stl/I_02_POCHE_MINI_BASCULANTE_38MM.stl">I_02_POCHE_MINI_BASCULANTE_38MM.stl</a></td><td><code>112.7 × 26.2 × 164.6 mm</code></td><td>~71 g</td><td>2,430</td></tr><tr><td><a class="stl" href="stl/J_01_FACADE_GRILLE_VMC_150X150.stl">J_01_FACADE_GRILLE_VMC_150X150.stl</a></td><td><code>156.0 × 156.0 × 13.5 mm</code></td><td>~73 g</td><td>1,228</td></tr><tr><td><a class="stl" href="stl/K_01_CHARNIERE_PLINTHE_BASCULANTE_22MM.stl">K_01_CHARNIERE_PLINTHE_BASCULANTE_22MM.stl</a></td><td><code>95.5 × 86.2 × 16.0 mm</code></td><td>~30 g</td><td>1,952</td></tr><tr><td><a class="stl" href="stl/L_01A_COFFRE_ARREGUI_LEGRAND_PLACO_DIRECT_145MM.stl">L_01A_COFFRE_ARREGUI_LEGRAND_PLACO_DIRECT_145MM.stl</a></td><td><code>151.4 × 80.4 × 145.0 mm</code></td><td>~168 g</td><td>3,856</td></tr><tr><td><a class="stl" href="stl/L_01B_COFFRE_ARREGUI_LEGRAND_GRAND_VOLUME_145MM.stl">L_01B_COFFRE_ARREGUI_LEGRAND_GRAND_VOLUME_145MM.stl</a></td><td><code>198.0 × 106.0 × 145.0 mm</code></td><td>~242 g</td><td>7,960</td></tr><tr><td><a class="stl" href="stl/L_02_PORTE_COFFRE_ARREGUI_SERRURE_19MM.stl">L_02_PORTE_COFFRE_ARREGUI_SERRURE_19MM.stl</a></td><td><code>141.7 × 70.4 × 8.5 mm</code></td><td>~35 g</td><td>3,444</td></tr><tr><td><a class="stl" href="stl/L_03_BOITIER_ENCASTRABLE_2_POSTES_LEGRAND.stl">L_03_BOITIER_ENCASTRABLE_2_POSTES_LEGRAND.stl</a></td><td><code>141.6 × 70.6 × 31.5 mm</code></td><td>~95 g</td><td>2,284</td></tr><tr><td><a class="stl" href="stl/L_04_KIT_SERRURE_19MM_CLES_ET_GOUPILLE_PETG.stl">L_04_KIT_SERRURE_19MM_CLES_ET_GOUPILLE_PETG.stl</a></td><td><code>91.5 × 83.0 × 18.8 mm</code></td><td>~7 g</td><td>2,376</td></tr></tbody></table></div>
+    </section>
+    <section class="sec"><div class="sec-head"><h2>🖼️ Galerie CAO & Visuels</h2></div><div class="gal-grid"><div class="gal-item" onclick="openLb('images/preview_02.jpg')"><img src="images/preview_02.jpg" alt="preview_02" loading="lazy" /><div class="gal-cap">preview 02</div></div></div></section>
+    <footer>
+      <span>Anycubic Kobra S1 · Profils Usine PLA / PETG / PLA Silk (0 Popup · 0 % Support)</span>
+      <span><a href="https://blog.ravindra-job.fr">blog.ravindra-job.fr</a> · <a href="../CATALOGUE_3D.html">Tous les 75 projets</a></span>
+    </footer>
+  </div>
+  <div id="lightbox" onclick="this.classList.remove('open')"><img id="lbImg" src="" alt="" /></div>
+  <script>function openLb(s){document.getElementById('lbImg').src=s;document.getElementById('lightbox').classList.add('open');}</script>
+</body>
+</html>

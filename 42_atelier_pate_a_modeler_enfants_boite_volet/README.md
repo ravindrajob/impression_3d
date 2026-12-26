@@ -71,3 +71,15 @@ Kit créatif complet kid-safe bords arrondis (0 % support) : 12 emporte-pièces,
 - **Supports :** **Aucun (`0 %`)** — toutes les pièces reposent à plat sur `Z = 0,000 mm`.
 
 <p align="center"><a href="https://blog.ravindra-job.fr">blog.ravindra-job.fr</a> · <a href="../README.md">Catalogue complet</a></p>
+
+<!-- 3MF_PACK_KOBRA_S1_START -->
+## 🚀 Fichiers `.3mf` prêts à trancher — Anycubic Kobra S1 (3 matériaux usine · 0 Popup · 0 % Support)
+
+> **Catalogue visuel interactif** : [`CATALOGUE.html`](./CATALOGUE.html) · **Matériau recommandé** : **PLA**
+
+| Matériau | Profil Usine (0 Popup) | Fichier `.3mf` |
+| :--- | :--- | :--- |
+| 🟦 **PLA** ⭐ | `Anycubic PLA @Anycubic Kobra S1 0.4 nozzle` (`210/55 °C` · `150/220 mm/s`) | [`42_KOBRA_S1_PLA.3mf`](./3mf/42_KOBRA_S1_PLA.3mf) (`477 Ko`) |
+| 🟧 **PETG**  | `Anycubic PETG @Anycubic Kobra S1 0.4 nozzle` (`230/75 °C` · `100/160 mm/s`) | [`42_KOBRA_S1_PETG.3mf`](./3mf/42_KOBRA_S1_PETG.3mf) (`477 Ko`) |
+| ✨ **PLA Silk**  | `Anycubic PLA Silk @Anycubic Kobra S1 0.4 nozzle` (`230/55 °C` · `50 mm/s` miroir) | [`42_KOBRA_S1_PLA_SILK.3mf`](./3mf/42_KOBRA_S1_PLA_SILK.3mf) (`477 Ko`) |
+<!-- 3MF_PACK_KOBRA_S1_END -->

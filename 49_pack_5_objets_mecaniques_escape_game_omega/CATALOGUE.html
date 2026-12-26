@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>#49 — Pack 5 Objets Mécaniques Escape Game (Sans Électronique — Opération Omega) | Catalogue 3D</title>
+  <style>
+    :root { --bg:#0b0e14; --surface:#121722; --card:#181f2e; --border:#273145; --accent:#f59e0b; --cyan:#38bdf8; --text:#f1f5f9; --muted:#94a3b8; --ok:#4ade80; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:'Segoe UI',system-ui,sans-serif; background:radial-gradient(circle at top right,#162033 0%,var(--bg) 55%); color:var(--text); line-height:1.55; padding:26px 18px 60px; }
+    .wrap { max-width:1180px; margin:0 auto; }
+    header { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-end; gap:16px; border-bottom:1px solid var(--border); padding-bottom:20px; margin-bottom:24px; }
+    .eyebrow { color:var(--accent); font-weight:700; font-size:.78rem; letter-spacing:.1em; text-transform:uppercase; }
+    h1 { font-size:clamp(1.45rem,2.7vw,2.15rem); font-weight:800; margin-top:4px; }
+    .subtitle { color:var(--muted); max-width:740px; margin-top:6px; font-size:.94rem; }
+    .badges { display:flex; flex-wrap:wrap; gap:8px; }
+    .badge { background:var(--card); border:1px solid var(--border); padding:6px 12px; border-radius:999px; font-size:.8rem; font-weight:600; color:var(--cyan); }
+    .badge.ok { border-color:rgba(74,222,128,.4); color:var(--ok); }
+    .hero { position:relative; border-radius:18px; overflow:hidden; border:1px solid var(--border); background:#0d1117; margin-bottom:26px; cursor:zoom-in; max-height:520px; display:flex; align-items:center; justify-content:center; }
+    .hero img { width:100%; max-height:520px; object-fit:cover; display:block; }
+    .zoom-hint { position:absolute; bottom:12px; right:14px; background:rgba(11,14,20,.78); color:#e2e8f0; padding:5px 11px; border-radius:999px; font-size:.76rem; border:1px solid var(--border); }
+    .sec { margin-top:26px; }
+    .sec-head { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; margin-bottom:14px; }
+    .sec h2 { font-size:1.12rem; font-weight:700; }
+    .mat-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(290px,1fr)); gap:14px; }
+    .mat-card { display:flex; flex-direction:column; gap:8px; text-decoration:none; color:inherit; background:var(--card); border:1px solid var(--border); border-radius:14px; padding:16px 18px; transition:.18s; }
+    .mat-card:hover { transform:translateY(-2px); border-color:var(--cyan); }
+    .mat-card.rec { border-color:var(--accent); background:linear-gradient(180deg,rgba(245,158,11,.10) 0%,var(--card) 55%); box-shadow:0 0 0 1px rgba(245,158,11,.25); }
+    .mat-top { display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap; }
+    .mat-title { font-weight:800; font-size:1.02rem; }
+    .rec-badge { background:rgba(245,158,11,.2); color:var(--accent); border:1px solid rgba(245,158,11,.45); padding:2px 8px; border-radius:999px; font-size:.7rem; font-weight:800; }
+    .alt-badge { background:rgba(56,189,248,.12); color:var(--cyan); padding:2px 8px; border-radius:999px; font-size:.7rem; font-weight:600; }
+    .mat-preset { font-family:ui-monospace,Consolas,monospace; font-size:.74rem; color:var(--cyan); }
+    .mat-specs { display:flex; flex-wrap:wrap; gap:10px; font-size:.8rem; color:var(--muted); }
+    .mat-desc { font-size:.84rem; color:#cbd5e1; flex:1; }
+    .mat-cta { margin-top:4px; font-size:.82rem; font-weight:700; color:var(--ok); font-family:ui-monospace,Consolas,monospace; }
+    .table-wrap { background:var(--surface); border:1px solid var(--border); border-radius:14px; overflow-x:auto; }
+    table { width:100%; border-collapse:collapse; font-size:.88rem; }
+    th,td { padding:10px 14px; text-align:left; border-bottom:1px solid var(--border); }
+    th { background:var(--card); color:var(--muted); font-size:.75rem; text-transform:uppercase; }
+    tr:last-child td { border-bottom:none; }
+    a.stl { color:var(--cyan); text-decoration:none; font-family:ui-monospace,Consolas,monospace; font-weight:600; font-size:.83rem; }
+    a.stl:hover { text-decoration:underline; }
+    .pill { display:inline-block; padding:2px 8px; border-radius:6px; font-size:.73rem; font-weight:700; background:rgba(74,222,128,.12); color:var(--ok); }
+    .pill.opt { background:rgba(245,158,11,.18); color:var(--accent); }
+    .gal-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:14px; }
+    .gal-item { background:var(--card); border:1px solid var(--border); border-radius:12px; overflow:hidden; cursor:zoom-in; transition:.15s; }
+    .gal-item:hover { border-color:var(--cyan); }
+    .gal-item img { width:100%; height:200px; object-fit:cover; background:#0d1117; display:block; }
+    .gal-cap { padding:8px 12px; font-size:.78rem; color:var(--muted); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+    footer { margin-top:40px; padding-top:16px; border-top:1px solid var(--border); display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; font-size:.82rem; color:var(--muted); }
+    footer a { color:var(--cyan); text-decoration:none; }
+    #lightbox { display:none; position:fixed; inset:0; background:rgba(5,7,10,.94); z-index:999; align-items:center; justify-content:center; padding:24px; cursor:zoom-out; }
+    #lightbox.open { display:flex; }
+    #lightbox img { max-width:95vw; max-height:92vh; border-radius:12px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <div class="eyebrow">Jeux, Enfants &amp; Escape · Projet #49</div>
+        <h1>Pack 5 Objets Mécaniques Escape Game (Sans Électronique — Opération Omega)</h1>
+        <p class="subtitle">5 casse-têtes et accessoires purement mécaniques imprimables sans support pour animer un Escape Game maison sans aucun composant électronique.</p>
+      </div>
+      <div class="badges">
+        <a class="badge" style="text-decoration:none" href="../CATALOGUE_3D.html">⬅ Catalogue 3D Global</a>
+        <a class="badge" style="text-decoration:none" href="README.md">📘 README</a>
+        <span class="badge ok">20 STL · 3 .3MF</span>
+      </div>
+    </header>
+    <div class="hero" onclick="openLb('images/preview_01.jpg')"><img src="images/preview_01.jpg" alt="Pack 5 Objets Mécaniques Escape Game (Sans Électronique — Opération Omega)" /><span class="zoom-hint">🔍 Cliquer pour agrandir</span></div>
+    
+    <section class="sec">
+      <div class="sec-head">
+        <h2>🚀 Fichiers <code>.3MF</code> Prêts à Trancher — Anycubic Kobra S1 (3 Matériaux Usine · 0 Popup)</h2>
+        <span class="pill">Arachne · 1re couche 0,40 mm · EF 0,18 mm · 0 % Support</span>
+      </div>
+      <div class="mat-grid">
+        
+        <a class="mat-card" href="3mf/49_KOBRA_S1_PLA.3mf">
+          <div class="mat-top"><span class="mat-title">🟦 PLA Rapide & Net</span><span class="alt-badge">Profil Usine · 0 Popup</span></div>
+          <div class="mat-preset">Anycubic PLA @Anycubic Kobra S1 0.4 nozzle</div>
+          <div class="mat-specs"><span>🌡 210 °C / 55 °C</span><span>⚡ 150 / 220 mm/s</span><span>📦 213 Ko</span></div>
+          <p class="mat-desc">Rendu mat/satiné ultra-net, zéro warping, gravures et emboîtements précis en intérieur (imprime 2× plus vite).</p>
+          <div class="mat-cta">⬇ Ouvrir 49_KOBRA_S1_PLA.3mf</div>
+        </a>
+        
+        <a class="mat-card rec" href="3mf/49_KOBRA_S1_PETG.3mf">
+          <div class="mat-top"><span class="mat-title">🟧 PETG Technique & Chocs</span><span class="rec-badge">⭐ RECOMMANDÉ POUR CE PROJET</span></div>
+          <div class="mat-preset">Anycubic PETG @Anycubic Kobra S1 0.4 nozzle</div>
+          <div class="mat-specs"><span>🌡 230 °C / 75 °C</span><span>⚡ 100 / 160 mm/s</span><span>📦 213 Ko</span></div>
+          <p class="mat-desc">Résistance thermique (< 80 °C), mécanique et aux chocs idéale pour boîtiers électroniques, clips souples, rack ou extérieur.</p>
+          <div class="mat-cta">⬇ Ouvrir 49_KOBRA_S1_PETG.3mf</div>
+        </a>
+        
+        <a class="mat-card" href="3mf/49_KOBRA_S1_PLA_SILK.3mf">
+          <div class="mat-top"><span class="mat-title">✨ PLA Silk Effet Miroir</span><span class="alt-badge">Profil Usine · 0 Popup</span></div>
+          <div class="mat-preset">Anycubic PLA Silk @Anycubic Kobra S1 0.4 nozzle</div>
+          <div class="mat-specs"><span>🌡 230 °C / 55 °C</span><span>⚡ 50 / 120 mm/s</span><span>📦 213 Ko</span></div>
+          <p class="mat-desc">Paroi externe ralentie à 50 mm/s (230 °C) pour un effet miroir soyeux uniforme sans bandes mates sur les pièces déco/vitrine.</p>
+          <div class="mat-cta">⬇ Ouvrir 49_KOBRA_S1_PLA_SILK.3mf</div>
+        </a>
+      </div>
+    </section>
+    
+    
+    <section class="sec">
+      <div class="sec-head"><h2>📦 Fichiers STL du projet (20)</h2><span class="pill">Manifold · Z = 0,000 mm</span></div>
+      <div class="table-wrap"><table><thead><tr><th>Fichier STL</th><th>Dimensions (L × P × H)</th><th>Masse est.</th><th>Triangles</th></tr></thead><tbody><tr><td><a class="stl" href="stl/01_PLATEAU_COMPLET_OBJ1_DECODEUR_CESAR_OMEGA.stl">01_PLATEAU_COMPLET_OBJ1_DECODEUR_CESAR_OMEGA.stl</a></td><td><code>169.7 × 108.2 × 14.8 mm</code></td><td>~41 g</td><td>30,136</td></tr><tr><td><a class="stl" href="stl/02_PLATEAU_COMPLET_OBJ2_CAPSULE_LABYRINTHE_OMEGA.stl">02_PLATEAU_COMPLET_OBJ2_CAPSULE_LABYRINTHE_OMEGA.stl</a></td><td><code>119.8 × 51.4 × 94.0 mm</code></td><td>~104 g</td><td>154,464</td></tr><tr><td><a class="stl" href="stl/03_PLATEAU_COMPLET_OBJ3_GRILLE_CARDAN_SCANNER_OMEGA.stl">03_PLATEAU_COMPLET_OBJ3_GRILLE_CARDAN_SCANNER_OMEGA.stl</a></td><td><code>205.4 × 98.0 × 8.6 mm</code></td><td>~55 g</td><td>6,228</td></tr><tr><td><a class="stl" href="stl/04_PLATEAU_COMPLET_OBJ4_COFFRET_TRILOCK_3_CLES_OMEGA.stl">04_PLATEAU_COMPLET_OBJ4_COFFRET_TRILOCK_3_CLES_OMEGA.stl</a></td><td><code>212.3 × 122.4 × 76.0 mm</code></td><td>~179 g</td><td>6,466</td></tr><tr><td><a class="stl" href="stl/05_PLATEAU_COMPLET_OBJ5_CADENAS_3_CADRANS_OMEGA.stl">05_PLATEAU_COMPLET_OBJ5_CADENAS_3_CADRANS_OMEGA.stl</a></td><td><code>226.0 × 124.5 × 20.2 mm</code></td><td>~58 g</td><td>20,060</td></tr><tr><td><a class="stl" href="stl/A_01_DECODEUR_BASE_FIXE.stl">A_01_DECODEUR_BASE_FIXE.stl</a></td><td><code>93.0 × 98.3 × 14.8 mm</code></td><td>~30 g</td><td>15,130</td></tr><tr><td><a class="stl" href="stl/A_02_DECODEUR_DISQUE_INTERNE.stl">A_02_DECODEUR_DISQUE_INTERNE.stl</a></td><td><code>66.4 × 66.4 × 5.0 mm</code></td><td>~8 g</td><td>9,804</td></tr><tr><td><a class="stl" href="stl/A_03_DECODEUR_ECROU_CAPTIF.stl">A_03_DECODEUR_ECROU_CAPTIF.stl</a></td><td><code>30.0 × 30.0 × 9.8 mm</code></td><td>~3 g</td><td>5,202</td></tr><tr><td><a class="stl" href="stl/B_01_CAPSULE_TUBE_LABYRINTHE.stl">B_01_CAPSULE_TUBE_LABYRINTHE.stl</a></td><td><code>51.4 × 51.4 × 94.0 mm</code></td><td>~52 g</td><td>87,264</td></tr><tr><td><a class="stl" href="stl/B_02_CAPSULE_FOURREAU_BLINDE.stl">B_02_CAPSULE_FOURREAU_BLINDE.stl</a></td><td><code>52.2 × 51.3 × 84.0 mm</code></td><td>~52 g</td><td>67,200</td></tr><tr><td><a class="stl" href="stl/C_01_SCANNER_BOITIER_CARDAN.stl">C_01_SCANNER_BOITIER_CARDAN.stl</a></td><td><code>112.0 × 98.0 × 8.6 mm</code></td><td>~40 g</td><td>4,652</td></tr><tr><td><a class="stl" href="stl/C_02_GRILLE_CARDAN_4_POSITIONS.stl">C_02_GRILLE_CARDAN_4_POSITIONS.stl</a></td><td><code>82.8 × 82.8 × 3.0 mm</code></td><td>~15 g</td><td>1,576</td></tr><tr><td><a class="stl" href="stl/D_01_COFFRET_BLINDE_TRILOCK.stl">D_01_COFFRET_BLINDE_TRILOCK.stl</a></td><td><code>104.0 × 44.0 × 76.0 mm</code></td><td>~113 g</td><td>4,322</td></tr><tr><td><a class="stl" href="stl/D_02_TIROIR_SECRET_TRILOCK.stl">D_02_TIROIR_SECRET_TRILOCK.stl</a></td><td><code>92.7 × 81.5 × 29.3 mm</code></td><td>~56 g</td><td>164</td></tr><tr><td><a class="stl" href="stl/D_03_LES_3_CLES_CODEES_CARRE_TRI_HEX.stl">D_03_LES_3_CLES_CODEES_CARRE_TRI_HEX.stl</a></td><td><code>71.0 × 19.0 × 24.0 mm</code></td><td>~7 g</td><td>1,896</td></tr><tr><td><a class="stl" href="stl/D_04_BARRETTE_3_LOQUETS_RESSORT.stl">D_04_BARRETTE_3_LOQUETS_RESSORT.stl</a></td><td><code>86.7 × 23.2 × 8.2 mm</code></td><td>~3 g</td><td>84</td></tr><tr><td><a class="stl" href="stl/E_01_CADENAS_CORPS_BASE.stl">E_01_CADENAS_CORPS_BASE.stl</a></td><td><code>112.0 × 52.0 × 20.2 mm</code></td><td>~36 g</td><td>2,272</td></tr><tr><td><a class="stl" href="stl/E_02_CADENAS_CAPOT_COULISSANT.stl">E_02_CADENAS_CAPOT_COULISSANT.stl</a></td><td><code>104.0 × 40.4 × 2.8 mm</code></td><td>~9 g</td><td>1,972</td></tr><tr><td><a class="stl" href="stl/E_03_CADENAS_3_ROUES_CODEES.stl">E_03_CADENAS_3_ROUES_CODEES.stl</a></td><td><code>98.2 × 30.2 × 8.0 mm</code></td><td>~7 g</td><td>15,480</td></tr><tr><td><a class="stl" href="stl/E_04_CADENAS_ANSE_VERROU.stl">E_04_CADENAS_ANSE_VERROU.stl</a></td><td><code>75.2 × 52.9 × 8.4 mm</code></td><td>~6 g</td><td>336</td></tr></tbody></table></div>
+    </section>
+    <section class="sec"><div class="sec-head"><h2>🖼️ Galerie CAO & Visuels</h2></div><div class="gal-grid"><div class="gal-item" onclick="openLb('images/preview_02.jpg')"><img src="images/preview_02.jpg" alt="preview_02" loading="lazy" /><div class="gal-cap">preview 02</div></div></div></section>
+    <footer>
+      <span>Anycubic Kobra S1 · Profils Usine PLA / PETG / PLA Silk (0 Popup · 0 % Support)</span>
+      <span><a href="https://blog.ravindra-job.fr">blog.ravindra-job.fr</a> · <a href="../CATALOGUE_3D.html">Tous les 75 projets</a></span>
+    </footer>
+  </div>
+  <div id="lightbox" onclick="this.classList.remove('open')"><img id="lbImg" src="" alt="" /></div>
+  <script>function openLb(s){document.getElementById('lbImg').src=s;document.getElementById('lightbox').classList.add('open');}</script>
+</body>
+</html>

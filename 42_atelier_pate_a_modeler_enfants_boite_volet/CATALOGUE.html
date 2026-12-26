@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>#42 — Atelier Pâte à Modeler Enfants (12 Emporte-Pièces, 4 Tampons, 3 Rouleaux &amp; Boîte à Volet Roulant) | Catalogue 3D</title>
+  <style>
+    :root { --bg:#0b0e14; --surface:#121722; --card:#181f2e; --border:#273145; --accent:#f59e0b; --cyan:#38bdf8; --text:#f1f5f9; --muted:#94a3b8; --ok:#4ade80; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:'Segoe UI',system-ui,sans-serif; background:radial-gradient(circle at top right,#162033 0%,var(--bg) 55%); color:var(--text); line-height:1.55; padding:26px 18px 60px; }
+    .wrap { max-width:1180px; margin:0 auto; }
+    header { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-end; gap:16px; border-bottom:1px solid var(--border); padding-bottom:20px; margin-bottom:24px; }
+    .eyebrow { color:var(--accent); font-weight:700; font-size:.78rem; letter-spacing:.1em; text-transform:uppercase; }
+    h1 { font-size:clamp(1.45rem,2.7vw,2.15rem); font-weight:800; margin-top:4px; }
+    .subtitle { color:var(--muted); max-width:740px; margin-top:6px; font-size:.94rem; }
+    .badges { display:flex; flex-wrap:wrap; gap:8px; }
+    .badge { background:var(--card); border:1px solid var(--border); padding:6px 12px; border-radius:999px; font-size:.8rem; font-weight:600; color:var(--cyan); }
+    .badge.ok { border-color:rgba(74,222,128,.4); color:var(--ok); }
+    .hero { position:relative; border-radius:18px; overflow:hidden; border:1px solid var(--border); background:#0d1117; margin-bottom:26px; cursor:zoom-in; max-height:520px; display:flex; align-items:center; justify-content:center; }
+    .hero img { width:100%; max-height:520px; object-fit:cover; display:block; }
+    .zoom-hint { position:absolute; bottom:12px; right:14px; background:rgba(11,14,20,.78); color:#e2e8f0; padding:5px 11px; border-radius:999px; font-size:.76rem; border:1px solid var(--border); }
+    .sec { margin-top:26px; }
+    .sec-head { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; margin-bottom:14px; }
+    .sec h2 { font-size:1.12rem; font-weight:700; }
+    .mat-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(290px,1fr)); gap:14px; }
+    .mat-card { display:flex; flex-direction:column; gap:8px; text-decoration:none; color:inherit; background:var(--card); border:1px solid var(--border); border-radius:14px; padding:16px 18px; transition:.18s; }
+    .mat-card:hover { transform:translateY(-2px); border-color:var(--cyan); }
+    .mat-card.rec { border-color:var(--accent); background:linear-gradient(180deg,rgba(245,158,11,.10) 0%,var(--card) 55%); box-shadow:0 0 0 1px rgba(245,158,11,.25); }
+    .mat-top { display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap; }
+    .mat-title { font-weight:800; font-size:1.02rem; }
+    .rec-badge { background:rgba(245,158,11,.2); color:var(--accent); border:1px solid rgba(245,158,11,.45); padding:2px 8px; border-radius:999px; font-size:.7rem; font-weight:800; }
+    .alt-badge { background:rgba(56,189,248,.12); color:var(--cyan); padding:2px 8px; border-radius:999px; font-size:.7rem; font-weight:600; }
+    .mat-preset { font-family:ui-monospace,Consolas,monospace; font-size:.74rem; color:var(--cyan); }
+    .mat-specs { display:flex; flex-wrap:wrap; gap:10px; font-size:.8rem; color:var(--muted); }
+    .mat-desc { font-size:.84rem; color:#cbd5e1; flex:1; }
+    .mat-cta { margin-top:4px; font-size:.82rem; font-weight:700; color:var(--ok); font-family:ui-monospace,Consolas,monospace; }
+    .table-wrap { background:var(--surface); border:1px solid var(--border); border-radius:14px; overflow-x:auto; }
+    table { width:100%; border-collapse:collapse; font-size:.88rem; }
+    th,td { padding:10px 14px; text-align:left; border-bottom:1px solid var(--border); }
+    th { background:var(--card); color:var(--muted); font-size:.75rem; text-transform:uppercase; }
+    tr:last-child td { border-bottom:none; }
+    a.stl { color:var(--cyan); text-decoration:none; font-family:ui-monospace,Consolas,monospace; font-weight:600; font-size:.83rem; }
+    a.stl:hover { text-decoration:underline; }
+    .pill { display:inline-block; padding:2px 8px; border-radius:6px; font-size:.73rem; font-weight:700; background:rgba(74,222,128,.12); color:var(--ok); }
+    .pill.opt { background:rgba(245,158,11,.18); color:var(--accent); }
+    .gal-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:14px; }
+    .gal-item { background:var(--card); border:1px solid var(--border); border-radius:12px; overflow:hidden; cursor:zoom-in; transition:.15s; }
+    .gal-item:hover { border-color:var(--cyan); }
+    .gal-item img { width:100%; height:200px; object-fit:cover; background:#0d1117; display:block; }
+    .gal-cap { padding:8px 12px; font-size:.78rem; color:var(--muted); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+    footer { margin-top:40px; padding-top:16px; border-top:1px solid var(--border); display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; font-size:.82rem; color:var(--muted); }
+    footer a { color:var(--cyan); text-decoration:none; }
+    #lightbox { display:none; position:fixed; inset:0; background:rgba(5,7,10,.94); z-index:999; align-items:center; justify-content:center; padding:24px; cursor:zoom-out; }
+    #lightbox.open { display:flex; }
+    #lightbox img { max-width:95vw; max-height:92vh; border-radius:12px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <div class="eyebrow">Jeux, Enfants &amp; Escape · Projet #42</div>
+        <h1>Atelier Pâte à Modeler Enfants (12 Emporte-Pièces, 4 Tampons, 3 Rouleaux &amp; Boîte à Volet Roulant)</h1>
+        <p class="subtitle">Kit créatif complet kid-safe bords arrondis (0 % support) : 12 emporte-pièces, 4 tampons, 3 rouleaux texturés, spatules et boîte de rangement avec couvercle à volet roulant articulé Print-in-Place PLA/PETG.</p>
+      </div>
+      <div class="badges">
+        <a class="badge" style="text-decoration:none" href="../CATALOGUE_3D.html">⬅ Catalogue 3D Global</a>
+        <a class="badge" style="text-decoration:none" href="README.md">📘 README</a>
+        <span class="badge ok">37 STL · 3 .3MF</span>
+      </div>
+    </header>
+    <div class="hero" onclick="openLb('images/preview_01.jpg')"><img src="images/preview_01.jpg" alt="Atelier Pâte à Modeler Enfants (12 Emporte-Pièces, 4 Tampons, 3 Rouleaux &amp; Boîte à Volet Roulant)" /><span class="zoom-hint">🔍 Cliquer pour agrandir</span></div>
+    
+    <section class="sec">
+      <div class="sec-head">
+        <h2>🚀 Fichiers <code>.3MF</code> Prêts à Trancher — Anycubic Kobra S1 (3 Matériaux Usine · 0 Popup)</h2>
+        <span class="pill">Arachne · 1re couche 0,40 mm · EF 0,18 mm · 0 % Support</span>
+      </div>
+      <div class="mat-grid">
+        
+        <a class="mat-card rec" href="3mf/42_KOBRA_S1_PLA.3mf">
+          <div class="mat-top"><span class="mat-title">🟦 PLA Rapide & Net</span><span class="rec-badge">⭐ RECOMMANDÉ POUR CE PROJET</span></div>
+          <div class="mat-preset">Anycubic PLA @Anycubic Kobra S1 0.4 nozzle</div>
+          <div class="mat-specs"><span>🌡 210 °C / 55 °C</span><span>⚡ 150 / 220 mm/s</span><span>📦 477 Ko</span></div>
+          <p class="mat-desc">Rendu mat/satiné ultra-net, zéro warping, gravures et emboîtements précis en intérieur (imprime 2× plus vite).</p>
+          <div class="mat-cta">⬇ Ouvrir 42_KOBRA_S1_PLA.3mf</div>
+        </a>
+        
+        <a class="mat-card" href="3mf/42_KOBRA_S1_PETG.3mf">
+          <div class="mat-top"><span class="mat-title">🟧 PETG Technique & Chocs</span><span class="alt-badge">Profil Usine · 0 Popup</span></div>
+          <div class="mat-preset">Anycubic PETG @Anycubic Kobra S1 0.4 nozzle</div>
+          <div class="mat-specs"><span>🌡 230 °C / 75 °C</span><span>⚡ 100 / 160 mm/s</span><span>📦 477 Ko</span></div>
+          <p class="mat-desc">Résistance thermique (< 80 °C), mécanique et aux chocs idéale pour boîtiers électroniques, clips souples, rack ou extérieur.</p>
+          <div class="mat-cta">⬇ Ouvrir 42_KOBRA_S1_PETG.3mf</div>
+        </a>
+        
+        <a class="mat-card" href="3mf/42_KOBRA_S1_PLA_SILK.3mf">
+          <div class="mat-top"><span class="mat-title">✨ PLA Silk Effet Miroir</span><span class="alt-badge">Profil Usine · 0 Popup</span></div>
+          <div class="mat-preset">Anycubic PLA Silk @Anycubic Kobra S1 0.4 nozzle</div>
+          <div class="mat-specs"><span>🌡 230 °C / 55 °C</span><span>⚡ 50 / 120 mm/s</span><span>📦 477 Ko</span></div>
+          <p class="mat-desc">Paroi externe ralentie à 50 mm/s (230 °C) pour un effet miroir soyeux uniforme sans bandes mates sur les pièces déco/vitrine.</p>
+          <div class="mat-cta">⬇ Ouvrir 42_KOBRA_S1_PLA_SILK.3mf</div>
+        </a>
+      </div>
+    </section>
+    
+    
+    <section class="sec">
+      <div class="sec-head"><h2>📦 Fichiers STL du projet (37)</h2><span class="pill">Manifold · Z = 0,000 mm</span></div>
+      <div class="table-wrap"><table><thead><tr><th>Fichier STL</th><th>Dimensions (L × P × H)</th><th>Masse est.</th><th>Triangles</th></tr></thead><tbody><tr><td><a class="stl" href="stl/00_PLATEAU_1_FORMES_CLASSIQUES_6_PIECES_KOBRA_S1.stl">00_PLATEAU_1_FORMES_CLASSIQUES_6_PIECES_KOBRA_S1.stl</a></td><td><code>219.2 × 143.9 × 16.0 mm</code></td><td>~41 g</td><td>42,688</td></tr><tr><td><a class="stl" href="stl/00_PLATEAU_2_FORMES_MAGIQUES_6_PIECES_KOBRA_S1.stl">00_PLATEAU_2_FORMES_MAGIQUES_6_PIECES_KOBRA_S1.stl</a></td><td><code>225.6 × 146.4 × 16.0 mm</code></td><td>~43 g</td><td>67,454</td></tr><tr><td><a class="stl" href="stl/00_PLATEAU_3_ATELIER_OUTILS_ET_TAMPONS_KOBRA_S1.stl">00_PLATEAU_3_ATELIER_OUTILS_ET_TAMPONS_KOBRA_S1.stl</a></td><td><code>204.0 × 156.0 × 198.0 mm</code></td><td>~300 g</td><td>35,292</td></tr><tr><td><a class="stl" href="stl/00_PLATEAU_4_PACK_DEMARRAGE_EXPRESS_KOBRA_S1.stl">00_PLATEAU_4_PACK_DEMARRAGE_EXPRESS_KOBRA_S1.stl</a></td><td><code>217.7 × 230.4 × 27.8 mm</code></td><td>~76 g</td><td>34,552</td></tr><tr><td><a class="stl" href="stl/00_PLATEAU_5_SELECTION_DUO_1_FORMES_TAMPONS_OUTILS_KOBRA_S1.stl">00_PLATEAU_5_SELECTION_DUO_1_FORMES_TAMPONS_OUTILS_KOBRA_S1.stl</a></td><td><code>222.7 × 225.6 × 27.8 mm</code></td><td>~76 g</td><td>46,102</td></tr><tr><td><a class="stl" href="stl/00_PLATEAU_6_SELECTION_DUO_2_FORMES_TAMPONS_OUTILS_KOBRA_S1.stl">00_PLATEAU_6_SELECTION_DUO_2_FORMES_TAMPONS_OUTILS_KOBRA_S1.stl</a></td><td><code>217.7 × 222.2 × 27.8 mm</code></td><td>~76 g</td><td>34,552</td></tr><tr><td><a class="stl" href="stl/00_PLATEAU_7_SELECTION_DUO_3_LES_3_ROULEAUX_KOBRA_S1.stl">00_PLATEAU_7_SELECTION_DUO_3_LES_3_ROULEAUX_KOBRA_S1.stl</a></td><td><code>148.0 × 121.0 × 198.0 mm</code></td><td>~344 g</td><td>22,684</td></tr><tr><td><a class="stl" href="stl/A_01_EMPORTE_PIECE_COEUR.stl">A_01_EMPORTE_PIECE_COEUR.stl</a></td><td><code>63.2 × 58.0 × 16.0 mm</code></td><td>~7 g</td><td>8,708</td></tr><tr><td><a class="stl" href="stl/A_02_EMPORTE_PIECE_ETOILE_5_BRANCHES.stl">A_02_EMPORTE_PIECE_ETOILE_5_BRANCHES.stl</a></td><td><code>58.2 × 56.1 × 16.0 mm</code></td><td>~7 g</td><td>8,640</td></tr><tr><td><a class="stl" href="stl/A_03_EMPORTE_PIECE_ROND_CERCLE.stl">A_03_EMPORTE_PIECE_ROND_CERCLE.stl</a></td><td><code>60.2 × 60.2 × 16.0 mm</code></td><td>~6 g</td><td>6,400</td></tr><tr><td><a class="stl" href="stl/A_04_EMPORTE_PIECE_CARRE.stl">A_04_EMPORTE_PIECE_CARRE.stl</a></td><td><code>59.2 × 59.2 × 16.0 mm</code></td><td>~8 g</td><td>2,800</td></tr><tr><td><a class="stl" href="stl/A_05_EMPORTE_PIECE_TRIANGLE.stl">A_05_EMPORTE_PIECE_TRIANGLE.stl</a></td><td><code>65.7 × 59.7 × 16.0 mm</code></td><td>~7 g</td><td>2,700</td></tr><tr><td><a class="stl" href="stl/A_06_EMPORTE_PIECE_FLEUR_6_PETALES.stl">A_06_EMPORTE_PIECE_FLEUR_6_PETALES.stl</a></td><td><code>63.2 × 59.0 × 16.0 mm</code></td><td>~7 g</td><td>13,440</td></tr><tr><td><a class="stl" href="stl/B_01_EMPORTE_PIECE_NUAGE.stl">B_01_EMPORTE_PIECE_NUAGE.stl</a></td><td><code>67.2 × 46.5 × 16.0 mm</code></td><td>~6 g</td><td>9,402</td></tr><tr><td><a class="stl" href="stl/B_02_EMPORTE_PIECE_LUNE_CROISSANT.stl">B_02_EMPORTE_PIECE_LUNE_CROISSANT.stl</a></td><td><code>53.2 × 62.2 × 16.0 mm</code></td><td>~7 g</td><td>10,264</td></tr><tr><td><a class="stl" href="stl/B_03_EMPORTE_PIECE_COURONNE.stl">B_03_EMPORTE_PIECE_COURONNE.stl</a></td><td><code>66.4 × 50.1 × 16.0 mm</code></td><td>~8 g</td><td>12,384</td></tr><tr><td><a class="stl" href="stl/B_04_EMPORTE_PIECE_PAPILLON.stl">B_04_EMPORTE_PIECE_PAPILLON.stl</a></td><td><code>68.8 × 55.2 × 16.0 mm</code></td><td>~8 g</td><td>17,596</td></tr><tr><td><a class="stl" href="stl/B_05_EMPORTE_PIECE_FUSEE_SPATIALE.stl">B_05_EMPORTE_PIECE_FUSEE_SPATIALE.stl</a></td><td><code>60.0 × 62.7 × 16.0 mm</code></td><td>~7 g</td><td>8,752</td></tr><tr><td><a class="stl" href="stl/B_06_EMPORTE_PIECE_MAISON.stl">B_06_EMPORTE_PIECE_MAISON.stl</a></td><td><code>61.6 × 57.3 × 16.0 mm</code></td><td>~7 g</td><td>9,056</td></tr><tr><td><a class="stl" href="stl/C_01_TAMPON_SMILEY_SOURIRE.stl">C_01_TAMPON_SMILEY_SOURIRE.stl</a></td><td><code>38.0 × 38.0 × 27.8 mm</code></td><td>~13 g</td><td>3,232</td></tr><tr><td><a class="stl" href="stl/C_02_TAMPON_COEUR_DOUBLE.stl">C_02_TAMPON_COEUR_DOUBLE.stl</a></td><td><code>38.0 × 38.0 × 27.8 mm</code></td><td>~13 g</td><td>4,560</td></tr><tr><td><a class="stl" href="stl/C_03_TAMPON_PATTE_ANIMAUX.stl">C_03_TAMPON_PATTE_ANIMAUX.stl</a></td><td><code>38.0 × 38.0 × 27.8 mm</code></td><td>~13 g</td><td>3,428</td></tr><tr><td><a class="stl" href="stl/C_04_TAMPON_SOLEIL_RAYONS.stl">C_04_TAMPON_SOLEIL_RAYONS.stl</a></td><td><code>38.0 × 38.0 × 27.8 mm</code></td><td>~13 g</td><td>4,392</td></tr><tr><td><a class="stl" href="stl/D_01_ROULEAU_A_PATISSERIE_ENFANT_6MM.stl">D_01_ROULEAU_A_PATISSERIE_ENFANT_6MM.stl</a></td><td><code>44.0 × 44.0 × 198.0 mm</code></td><td>~119 g</td><td>4,348</td></tr><tr><td><a class="stl" href="stl/D_02_ROULEAU_TEXTURES_COEURS_ETOILES.stl">D_02_ROULEAU_TEXTURES_COEURS_ETOILES.stl</a></td><td><code>38.0 × 38.0 × 163.0 mm</code></td><td>~106 g</td><td>13,988</td></tr><tr><td><a class="stl" href="stl/D_03_COUTEAU_DOUX_ET_SPATULE_DEMOULEUR.stl">D_03_COUTEAU_DOUX_ET_SPATULE_DEMOULEUR.stl</a></td><td><code>140.0 × 84.7 × 7.0 mm</code></td><td>~23 g</td><td>1,344</td></tr><tr><td><a class="stl" href="stl/D_04_BOITE_RANGEMENT_EMPORTE_PIECES.stl">D_04_BOITE_RANGEMENT_EMPORTE_PIECES.stl</a></td><td><code>220.0 × 165.0 × 38.0 mm</code></td><td>~189 g</td><td>7,380</td></tr><tr><td><a class="stl" href="stl/D_05_BOITE_DUO_ETAGE_1_BAC_BAS_ROULEAUX_OUTILS_TAMPONS.stl">D_05_BOITE_DUO_ETAGE_1_BAC_BAS_ROULEAUX_OUTILS_TAMPONS.stl</a></td><td><code>238.4 × 242.0 × 51.8 mm</code></td><td>~229 g</td><td>12,568</td></tr><tr><td><a class="stl" href="stl/D_06_BOITE_DUO_ETAGE_2_PLATEAU_HAUT_8_EMPORTE_PIECES.stl">D_06_BOITE_DUO_ETAGE_2_PLATEAU_HAUT_8_EMPORTE_PIECES.stl</a></td><td><code>238.4 × 228.4 × 23.2 mm</code></td><td>~157 g</td><td>11,808</td></tr><tr><td><a class="stl" href="stl/D_07_BOITE_DUO_COUVERCLE_EMBOITABLE_ATELIER.stl">D_07_BOITE_DUO_COUVERCLE_EMBOITABLE_ATELIER.stl</a></td><td><code>238.4 × 234.8 × 5.5 mm</code></td><td>~94 g</td><td>4,996</td></tr><tr><td><a class="stl" href="stl/D_08_KIT_FERMOIRS_CLIC_CLAC_ET_POIGNEE_MALLETTE.stl">D_08_KIT_FERMOIRS_CLIC_CLAC_ET_POIGNEE_MALLETTE.stl</a></td><td><code>115.0 × 145.8 × 15.2 mm</code></td><td>~31 g</td><td>4,640</td></tr><tr><td><a class="stl" href="stl/D_09_VOLET_PLATEAU_1_FLANCS_RAILS_ET_CAPOT_HAUT.stl">D_09_VOLET_PLATEAU_1_FLANCS_RAILS_ET_CAPOT_HAUT.stl</a></td><td><code>242.0 × 238.0 × 25.0 mm</code></td><td>~192 g</td><td>3,252</td></tr><tr><td><a class="stl" href="stl/D_10_VOLET_PLATEAU_2_CAISSON_BAS_11_OUTILS_PICTOS.stl">D_10_VOLET_PLATEAU_2_CAISSON_BAS_11_OUTILS_PICTOS.stl</a></td><td><code>229.4 × 232.8 × 73.2 mm</code></td><td>~226 g</td><td>10,928</td></tr><tr><td><a class="stl" href="stl/D_11_VOLET_PLATEAU_3_PLATEAU_HAUT_CAPOT_BAS_PINS.stl">D_11_VOLET_PLATEAU_3_PLATEAU_HAUT_CAPOT_BAS_PINS.stl</a></td><td><code>240.2 × 243.1 × 22.0 mm</code></td><td>~154 g</td><td>14,276</td></tr><tr><td><a class="stl" href="stl/D_12_VOLET_PLATEAU_4_RIDEAU_ARTICULE_PETG.stl">D_12_VOLET_PLATEAU_4_RIDEAU_ARTICULE_PETG.stl</a></td><td><code>237.2 × 231.8 × 13.2 mm</code></td><td>~108 g</td><td>3,072</td></tr><tr><td><a class="stl" href="stl/D_13_VOLET_PLATEAU_4_RIDEAU_ARTICULE_PLA_PRINT_IN_PLACE.stl">D_13_VOLET_PLATEAU_4_RIDEAU_ARTICULE_PLA_PRINT_IN_PLACE.stl</a></td><td><code>237.2 × 229.8 × 13.2 mm</code></td><td>~186 g</td><td>82,548</td></tr><tr><td><a class="stl" href="stl/D_14_VOLET_RIDEAU_PLA_GLISSE_LIBRE_V2.stl">D_14_VOLET_RIDEAU_PLA_GLISSE_LIBRE_V2.stl</a></td><td><code>235.4 × 229.8 × 13.2 mm</code></td><td>~182 g</td><td>83,692</td></tr></tbody></table></div>
+    </section>
+    <section class="sec"><div class="sec-head"><h2>🖼️ Galerie CAO & Visuels</h2></div><div class="gal-grid"><div class="gal-item" onclick="openLb('images/preview_02.jpg')"><img src="images/preview_02.jpg" alt="preview_02" loading="lazy" /><div class="gal-cap">preview 02</div></div></div></section>
+    <footer>
+      <span>Anycubic Kobra S1 · Profils Usine PLA / PETG / PLA Silk (0 Popup · 0 % Support)</span>
+      <span><a href="https://blog.ravindra-job.fr">blog.ravindra-job.fr</a> · <a href="../CATALOGUE_3D.html">Tous les 75 projets</a></span>
+    </footer>
+  </div>
+  <div id="lightbox" onclick="this.classList.remove('open')"><img id="lbImg" src="" alt="" /></div>
+  <script>function openLb(s){document.getElementById('lbImg').src=s;document.getElementById('lightbox').classList.add('open');}</script>
+</body>
+</html>

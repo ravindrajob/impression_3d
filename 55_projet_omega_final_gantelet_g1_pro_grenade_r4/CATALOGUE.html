@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>#55 — Pack Final Opération Omega V3 (Gantelet G1-PRO Squelette/Boucliers, Grenade R4 Ananas, Scanner S1 &amp; Carte) | Catalogue 3D</title>
+  <style>
+    :root { --bg:#0b0e14; --surface:#121722; --card:#181f2e; --border:#273145; --accent:#f59e0b; --cyan:#38bdf8; --text:#f1f5f9; --muted:#94a3b8; --ok:#4ade80; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:'Segoe UI',system-ui,sans-serif; background:radial-gradient(circle at top right,#162033 0%,var(--bg) 55%); color:var(--text); line-height:1.55; padding:26px 18px 60px; }
+    .wrap { max-width:1180px; margin:0 auto; }
+    header { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-end; gap:16px; border-bottom:1px solid var(--border); padding-bottom:20px; margin-bottom:24px; }
+    .eyebrow { color:var(--accent); font-weight:700; font-size:.78rem; letter-spacing:.1em; text-transform:uppercase; }
+    h1 { font-size:clamp(1.45rem,2.7vw,2.15rem); font-weight:800; margin-top:4px; }
+    .subtitle { color:var(--muted); max-width:740px; margin-top:6px; font-size:.94rem; }
+    .badges { display:flex; flex-wrap:wrap; gap:8px; }
+    .badge { background:var(--card); border:1px solid var(--border); padding:6px 12px; border-radius:999px; font-size:.8rem; font-weight:600; color:var(--cyan); }
+    .badge.ok { border-color:rgba(74,222,128,.4); color:var(--ok); }
+    .hero { position:relative; border-radius:18px; overflow:hidden; border:1px solid var(--border); background:#0d1117; margin-bottom:26px; cursor:zoom-in; max-height:520px; display:flex; align-items:center; justify-content:center; }
+    .hero img { width:100%; max-height:520px; object-fit:cover; display:block; }
+    .zoom-hint { position:absolute; bottom:12px; right:14px; background:rgba(11,14,20,.78); color:#e2e8f0; padding:5px 11px; border-radius:999px; font-size:.76rem; border:1px solid var(--border); }
+    .sec { margin-top:26px; }
+    .sec-head { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; margin-bottom:14px; }
+    .sec h2 { font-size:1.12rem; font-weight:700; }
+    .mat-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(290px,1fr)); gap:14px; }
+    .mat-card { display:flex; flex-direction:column; gap:8px; text-decoration:none; color:inherit; background:var(--card); border:1px solid var(--border); border-radius:14px; padding:16px 18px; transition:.18s; }
+    .mat-card:hover { transform:translateY(-2px); border-color:var(--cyan); }
+    .mat-card.rec { border-color:var(--accent); background:linear-gradient(180deg,rgba(245,158,11,.10) 0%,var(--card) 55%); box-shadow:0 0 0 1px rgba(245,158,11,.25); }
+    .mat-top { display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap; }
+    .mat-title { font-weight:800; font-size:1.02rem; }
+    .rec-badge { background:rgba(245,158,11,.2); color:var(--accent); border:1px solid rgba(245,158,11,.45); padding:2px 8px; border-radius:999px; font-size:.7rem; font-weight:800; }
+    .alt-badge { background:rgba(56,189,248,.12); color:var(--cyan); padding:2px 8px; border-radius:999px; font-size:.7rem; font-weight:600; }
+    .mat-preset { font-family:ui-monospace,Consolas,monospace; font-size:.74rem; color:var(--cyan); }
+    .mat-specs { display:flex; flex-wrap:wrap; gap:10px; font-size:.8rem; color:var(--muted); }
+    .mat-desc { font-size:.84rem; color:#cbd5e1; flex:1; }
+    .mat-cta { margin-top:4px; font-size:.82rem; font-weight:700; color:var(--ok); font-family:ui-monospace,Consolas,monospace; }
+    .table-wrap { background:var(--surface); border:1px solid var(--border); border-radius:14px; overflow-x:auto; }
+    table { width:100%; border-collapse:collapse; font-size:.88rem; }
+    th,td { padding:10px 14px; text-align:left; border-bottom:1px solid var(--border); }
+    th { background:var(--card); color:var(--muted); font-size:.75rem; text-transform:uppercase; }
+    tr:last-child td { border-bottom:none; }
+    a.stl { color:var(--cyan); text-decoration:none; font-family:ui-monospace,Consolas,monospace; font-weight:600; font-size:.83rem; }
+    a.stl:hover { text-decoration:underline; }
+    .pill { display:inline-block; padding:2px 8px; border-radius:6px; font-size:.73rem; font-weight:700; background:rgba(74,222,128,.12); color:var(--ok); }
+    .pill.opt { background:rgba(245,158,11,.18); color:var(--accent); }
+    .gal-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:14px; }
+    .gal-item { background:var(--card); border:1px solid var(--border); border-radius:12px; overflow:hidden; cursor:zoom-in; transition:.15s; }
+    .gal-item:hover { border-color:var(--cyan); }
+    .gal-item img { width:100%; height:200px; object-fit:cover; background:#0d1117; display:block; }
+    .gal-cap { padding:8px 12px; font-size:.78rem; color:var(--muted); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+    footer { margin-top:40px; padding-top:16px; border-top:1px solid var(--border); display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; font-size:.82rem; color:var(--muted); }
+    footer a { color:var(--cyan); text-decoration:none; }
+    #lightbox { display:none; position:fixed; inset:0; background:rgba(5,7,10,.94); z-index:999; align-items:center; justify-content:center; padding:24px; cursor:zoom-out; }
+    #lightbox.open { display:flex; }
+    #lightbox img { max-width:95vw; max-height:92vh; border-radius:12px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <div class="eyebrow">Jeux, Enfants &amp; Escape · Projet #55</div>
+        <h1>Pack Final Opération Omega V3 (Gantelet G1-PRO Squelette/Boucliers, Grenade R4 Ananas, Scanner S1 &amp; Carte)</h1>
+        <p class="subtitle">Édition finale complète de l&#x27;écosystème Opération Omega : Gantelet G1-PRO V3 (chassis + boucliers or/anthracite), Grenade R4 à corolle lumineuse, Scanner S1, écusson et carte bicolore.</p>
+      </div>
+      <div class="badges">
+        <a class="badge" style="text-decoration:none" href="../CATALOGUE_3D.html">⬅ Catalogue 3D Global</a>
+        <a class="badge" style="text-decoration:none" href="README.md">📘 README</a>
+        <span class="badge ok">46 STL · 3 .3MF</span>
+      </div>
+    </header>
+    <div class="hero" onclick="openLb('images/preview_01.jpg')"><img src="images/preview_01.jpg" alt="Pack Final Opération Omega V3 (Gantelet G1-PRO Squelette/Boucliers, Grenade R4 Ananas, Scanner S1 &amp; Carte)" /><span class="zoom-hint">🔍 Cliquer pour agrandir</span></div>
+    
+    <section class="sec">
+      <div class="sec-head">
+        <h2>🚀 Fichiers <code>.3MF</code> Prêts à Trancher — Anycubic Kobra S1 (3 Matériaux Usine · 0 Popup)</h2>
+        <span class="pill">Arachne · 1re couche 0,40 mm · EF 0,18 mm · 0 % Support</span>
+      </div>
+      <div class="mat-grid">
+        
+        <a class="mat-card" href="3mf/55_KOBRA_S1_PLA.3mf">
+          <div class="mat-top"><span class="mat-title">🟦 PLA Rapide & Net</span><span class="alt-badge">Profil Usine · 0 Popup</span></div>
+          <div class="mat-preset">Anycubic PLA @Anycubic Kobra S1 0.4 nozzle</div>
+          <div class="mat-specs"><span>🌡 210 °C / 55 °C</span><span>⚡ 150 / 220 mm/s</span><span>📦 189 Ko</span></div>
+          <p class="mat-desc">Rendu mat/satiné ultra-net, zéro warping, gravures et emboîtements précis en intérieur (imprime 2× plus vite).</p>
+          <div class="mat-cta">⬇ Ouvrir 55_KOBRA_S1_PLA.3mf</div>
+        </a>
+        
+        <a class="mat-card" href="3mf/55_KOBRA_S1_PETG.3mf">
+          <div class="mat-top"><span class="mat-title">🟧 PETG Technique & Chocs</span><span class="alt-badge">Profil Usine · 0 Popup</span></div>
+          <div class="mat-preset">Anycubic PETG @Anycubic Kobra S1 0.4 nozzle</div>
+          <div class="mat-specs"><span>🌡 230 °C / 75 °C</span><span>⚡ 100 / 160 mm/s</span><span>📦 189 Ko</span></div>
+          <p class="mat-desc">Résistance thermique (< 80 °C), mécanique et aux chocs idéale pour boîtiers électroniques, clips souples, rack ou extérieur.</p>
+          <div class="mat-cta">⬇ Ouvrir 55_KOBRA_S1_PETG.3mf</div>
+        </a>
+        
+        <a class="mat-card rec" href="3mf/55_KOBRA_S1_PLA_SILK.3mf">
+          <div class="mat-top"><span class="mat-title">✨ PLA Silk Effet Miroir</span><span class="rec-badge">⭐ RECOMMANDÉ POUR CE PROJET</span></div>
+          <div class="mat-preset">Anycubic PLA Silk @Anycubic Kobra S1 0.4 nozzle</div>
+          <div class="mat-specs"><span>🌡 230 °C / 55 °C</span><span>⚡ 50 / 120 mm/s</span><span>📦 189 Ko</span></div>
+          <p class="mat-desc">Paroi externe ralentie à 50 mm/s (230 °C) pour un effet miroir soyeux uniforme sans bandes mates sur les pièces déco/vitrine.</p>
+          <div class="mat-cta">⬇ Ouvrir 55_KOBRA_S1_PLA_SILK.3mf</div>
+        </a>
+      </div>
+    </section>
+    
+    
+    <section class="sec">
+      <div class="sec-head"><h2>📦 Fichiers STL du projet (46)</h2><span class="pill">Manifold · Z = 0,000 mm</span></div>
+      <div class="table-wrap"><table><thead><tr><th>Fichier STL</th><th>Dimensions (L × P × H)</th><th>Masse est.</th><th>Triangles</th></tr></thead><tbody><tr><td><a class="stl" href="stl/00_PLATEAU_1_ANTHRACITE_KOBRA_S1.stl">00_PLATEAU_1_ANTHRACITE_KOBRA_S1.stl</a></td><td><code>174.6 × 144.0 × 38.0 mm</code></td><td>~193 g</td><td>17,840</td></tr><tr><td><a class="stl" href="stl/00_PLATEAU_2_OR_SATINE_KOBRA_S1.stl">00_PLATEAU_2_OR_SATINE_KOBRA_S1.stl</a></td><td><code>115.5 × 129.6 × 11.0 mm</code></td><td>~15 g</td><td>4,732</td></tr><tr><td><a class="stl" href="stl/01_CARTE_OMEGA_BASE_ANTHRACITE.stl">01_CARTE_OMEGA_BASE_ANTHRACITE.stl</a></td><td><code>85.6 × 54.0 × 3.0 mm</code></td><td>~10 g</td><td>5,348</td></tr><tr><td><a class="stl" href="stl/01_COQUE_ANANAS_RAINURES_ANTHRACITE.stl">01_COQUE_ANANAS_RAINURES_ANTHRACITE.stl</a></td><td><code>73.6 × 74.1 × 112.0 mm</code></td><td>~80 g</td><td>6,768</td></tr><tr><td><a class="stl" href="stl/01_COQUE_SUPERIEURE_ANTHRACITE.stl">01_COQUE_SUPERIEURE_ANTHRACITE.stl</a></td><td><code>77.9 × 144.0 × 18.6 mm</code></td><td>~34 g</td><td>3,336</td></tr><tr><td><a class="stl" href="stl/01_COURONNE_CHARNIERE_COROLLE_ANTHRACITE.stl">01_COURONNE_CHARNIERE_COROLLE_ANTHRACITE.stl</a></td><td><code>87.2 × 87.2 × 15.0 mm</code></td><td>~13 g</td><td>2,772</td></tr><tr><td><a class="stl" href="stl/01_SQUELETTE_LEGO_G1_GRIS.stl">01_SQUELETTE_LEGO_G1_GRIS.stl</a></td><td><code>87.0 × 50.2 × 170.2 mm</code></td><td>~116 g</td><td>8,352</td></tr><tr><td><a class="stl" href="stl/01_SQUELETTE_LEGO_R2_GRIS.stl">01_SQUELETTE_LEGO_R2_GRIS.stl</a></td><td><code>65.6 × 66.4 × 113.5 mm</code></td><td>~56 g</td><td>5,826</td></tr><tr><td><a class="stl" href="stl/01_SQUELETTE_LEGO_S1_GRIS.stl">01_SQUELETTE_LEGO_S1_GRIS.stl</a></td><td><code>176.0 × 128.0 × 25.0 mm</code></td><td>~128 g</td><td>5,240</td></tr><tr><td><a class="stl" href="stl/02_BOUCLIER_AVANT_S1_ANTHRACITE.stl">02_BOUCLIER_AVANT_S1_ANTHRACITE.stl</a></td><td><code>176.0 × 128.0 × 5.5 mm</code></td><td>~61 g</td><td>2,136</td></tr><tr><td><a class="stl" href="stl/02_BOUCLIER_CAPOT_G1_ANTHRACITE.stl">02_BOUCLIER_CAPOT_G1_ANTHRACITE.stl</a></td><td><code>154.3 × 103.3 × 4.2 mm</code></td><td>~13 g</td><td>2,808</td></tr><tr><td><a class="stl" href="stl/02_CARTE_OMEGA_INSERTS_OR.stl">02_CARTE_OMEGA_INSERTS_OR.stl</a></td><td><code>85.6 × 62.0 × 1.1 mm</code></td><td>~1 g</td><td>2,056</td></tr><tr><td><a class="stl" href="stl/02_CHASSIS_BASE_BERCEAUX_ANTHRACITE.stl">02_CHASSIS_BASE_BERCEAUX_ANTHRACITE.stl</a></td><td><code>89.2 × 144.0 × 38.0 mm</code></td><td>~98 g</td><td>14,504</td></tr><tr><td><a class="stl" href="stl/02_MK2_BOUCLIER_CAPOT_ANTHRACITE.stl">02_MK2_BOUCLIER_CAPOT_ANTHRACITE.stl</a></td><td><code>154.3 × 103.3 × 6.9 mm</code></td><td>~22 g</td><td>8,944</td></tr><tr><td><a class="stl" href="stl/02_PETALE_ANANAS_COROLLE_UNITAIRE.stl">02_PETALE_ANANAS_COROLLE_UNITAIRE.stl</a></td><td><code>18.8 × 46.9 × 106.1 mm</code></td><td>~22 g</td><td>804</td></tr><tr><td><a class="stl" href="stl/02_PLATEAU_4_PETALES_COROLLE_ANTHRACITE.stl">02_PLATEAU_4_PETALES_COROLLE_ANTHRACITE.stl</a></td><td><code>126.8 × 46.9 × 106.1 mm</code></td><td>~87 g</td><td>3,216</td></tr><tr><td><a class="stl" href="stl/02_TUBE_DIFFUSEUR_5_ETAGES_R2_BLANC.stl">02_TUBE_DIFFUSEUR_5_ETAGES_R2_BLANC.stl</a></td><td><code>58.8 × 58.8 × 80.2 mm</code></td><td>~16 g</td><td>512</td></tr><tr><td><a class="stl" href="stl/02_TUBE_DIFFUSEUR_PLASMA_BLANC.stl">02_TUBE_DIFFUSEUR_PLASMA_BLANC.stl</a></td><td><code>60.9 × 60.9 × 91.0 mm</code></td><td>~16 g</td><td>480</td></tr><tr><td><a class="stl" href="stl/03_BAGUE_VERROU_COROLLE_OR_SATINE.stl">03_BAGUE_VERROU_COROLLE_OR_SATINE.stl</a></td><td><code>87.2 × 79.1 × 20.0 mm</code></td><td>~40 g</td><td>2,496</td></tr><tr><td><a class="stl" href="stl/03_BOUCLIER_ARRIERE_S1_ANTHRACITE.stl">03_BOUCLIER_ARRIERE_S1_ANTHRACITE.stl</a></td><td><code>176.0 × 128.0 × 3.0 mm</code></td><td>~33 g</td><td>3,108</td></tr><tr><td><a class="stl" href="stl/03_DEMI_BOUCLIERS_ANANAS_R2_ANTHRACITE.stl">03_DEMI_BOUCLIERS_ANANAS_R2_ANTHRACITE.stl</a></td><td><code>75.2 × 87.0 × 94.0 mm</code></td><td>~78 g</td><td>7,220</td></tr><tr><td><a class="stl" href="stl/03_LOGO_OMEGA_ECUSSON_80MM_OR.stl">03_LOGO_OMEGA_ECUSSON_80MM_OR.stl</a></td><td><code>73.9 × 76.8 × 4.0 mm</code></td><td>~8 g</td><td>1,064</td></tr><tr><td><a class="stl" href="stl/03_MK2_PLAQUES_FLANCS_ARR_ANTHRACITE.stl">03_MK2_PLAQUES_FLANCS_ARR_ANTHRACITE.stl</a></td><td><code>135.2 × 115.8 × 6.4 mm</code></td><td>~17 g</td><td>8,854</td></tr><tr><td><a class="stl" href="stl/03_NOYAU_ELECTRONIQUE_ET_BASE_ANTHRACITE.stl">03_NOYAU_ELECTRONIQUE_ET_BASE_ANTHRACITE.stl</a></td><td><code>68.8 × 68.8 × 117.0 mm</code></td><td>~144 g</td><td>4,916</td></tr><tr><td><a class="stl" href="stl/03_PLAQUES_FLANCS_G1_ANTHRACITE.stl">03_PLAQUES_FLANCS_G1_ANTHRACITE.stl</a></td><td><code>153.9 × 129.0 × 77.3 mm</code></td><td>~18 g</td><td>8,604</td></tr><tr><td><a class="stl" href="stl/03_TRAPPE_18650_COULISSANTE_OR.stl">03_TRAPPE_18650_COULISSANTE_OR.stl</a></td><td><code>17.5 × 84.0 × 4.0 mm</code></td><td>~3 g</td><td>2,704</td></tr><tr><td><a class="stl" href="stl/04_BAGUE_COL_MOLETEE_OR_SATINE.stl">04_BAGUE_COL_MOLETEE_OR_SATINE.stl</a></td><td><code>77.5 × 69.5 × 23.8 mm</code></td><td>~43 g</td><td>2,740</td></tr><tr><td><a class="stl" href="stl/04_COIFFE_CONIQUE_ET_LOGO_R2_OR.stl">04_COIFFE_CONIQUE_ET_LOGO_R2_OR.stl</a></td><td><code>68.5 × 51.6 × 21.6 mm</code></td><td>~14 g</td><td>2,384</td></tr><tr><td><a class="stl" href="stl/04_KIT_OR_PLASTRON_MOLETTE_BOUCLIER.stl">04_KIT_OR_PLASTRON_MOLETTE_BOUCLIER.stl</a></td><td><code>86.2 × 129.6 × 11.0 mm</code></td><td>~12 g</td><td>2,028</td></tr><tr><td><a class="stl" href="stl/04_MK2_KIT_OR_HERO.stl">04_MK2_KIT_OR_HERO.stl</a></td><td><code>127.0 × 150.2 × 10.6 mm</code></td><td>~8 g</td><td>3,448</td></tr><tr><td><a class="stl" href="stl/04_PLAQUES_BOUCLIERS_G1_OR.stl">04_PLAQUES_BOUCLIERS_G1_OR.stl</a></td><td><code>77.2 × 84.9 × 150.2 mm</code></td><td>~8 g</td><td>2,520</td></tr><tr><td><a class="stl" href="stl/04_PLAQUES_COINS_ET_CADRES_S1_OR.stl">04_PLAQUES_COINS_ET_CADRES_S1_OR.stl</a></td><td><code>95.2 × 60.4 × 11.2 mm</code></td><td>~8 g</td><td>1,840</td></tr><tr><td><a class="stl" href="stl/04_V96_OR_COMPLET_A_PLAT_ET_DECO.stl">04_V96_OR_COMPLET_A_PLAT_ET_DECO.stl</a></td><td><code>140.9 × 150.2 × 11.5 mm</code></td><td>~9 g</td><td>3,674</td></tr><tr><td><a class="stl" href="stl/05_DIFFUSEURS_ET_TOUCHES_G1_BLANC.stl">05_DIFFUSEURS_ET_TOUCHES_G1_BLANC.stl</a></td><td><code>54.4 × 52.5 × 7.2 mm</code></td><td>~3 g</td><td>1,296</td></tr><tr><td><a class="stl" href="stl/05_DIFFUSEURS_TORCHE_ET_LED_S1_BLANC.stl">05_DIFFUSEURS_TORCHE_ET_LED_S1_BLANC.stl</a></td><td><code>50.4 × 65.2 × 3.4 mm</code></td><td>~3 g</td><td>276</td></tr><tr><td><a class="stl" href="stl/05_DIFFUSEUR_8LED_ET_BOUTONS_BLANC.stl">05_DIFFUSEUR_8LED_ET_BOUTONS_BLANC.stl</a></td><td><code>28.6 × 60.1 × 9.7 mm</code></td><td>~2 g</td><td>628</td></tr><tr><td><a class="stl" href="stl/05_GOUPILLE_ANNEAU_CAPTIF_R2_ROUGE.stl">05_GOUPILLE_ANNEAU_CAPTIF_R2_ROUGE.stl</a></td><td><code>45.0 × 28.0 × 3.4 mm</code></td><td>~1 g</td><td>356</td></tr><tr><td><a class="stl" href="stl/05_GOUPILLE_TACTIQUE_CAPTIVE_ROUGE.stl">05_GOUPILLE_TACTIQUE_CAPTIVE_ROUGE.stl</a></td><td><code>60.0 × 32.0 × 4.6 mm</code></td><td>~2 g</td><td>376</td></tr><tr><td><a class="stl" href="stl/05_MK2_DIFFUSEUR_ET_TOUCHES_BLANC.stl">05_MK2_DIFFUSEUR_ET_TOUCHES_BLANC.stl</a></td><td><code>46.8 × 52.5 × 8.0 mm</code></td><td>~2 g</td><td>988</td></tr><tr><td><a class="stl" href="stl/06_MK2_SEMELLE_ERGO_P05.stl">06_MK2_SEMELLE_ERGO_P05.stl</a></td><td><code>67.3 × 24.0 × 77.3 mm</code></td><td>~8 g</td><td>2,320</td></tr><tr><td><a class="stl" href="stl/06_TRAPPE_18650_S1_ANTHRACITE.stl">06_TRAPPE_18650_S1_ANTHRACITE.stl</a></td><td><code>81.3 × 26.3 × 3.9 mm</code></td><td>~3 g</td><td>204</td></tr><tr><td><a class="stl" href="stl/06b_MK22_SEMELLE_P05_PONTS_EXTERNES.stl">06b_MK22_SEMELLE_P05_PONTS_EXTERNES.stl</a></td><td><code>67.3 × 24.0 × 77.3 mm</code></td><td>~10 g</td><td>2,408</td></tr><tr><td><a class="stl" href="stl/07_MK22_ACCESSOIRES_PACK.stl">07_MK22_ACCESSOIRES_PACK.stl</a></td><td><code>76.3 × 60.5 × 6.6 mm</code></td><td>~4 g</td><td>2,448</td></tr><tr><td><a class="stl" href="stl/PROTO_TEST_2_BOUTONS_6x6_20MIN.stl">PROTO_TEST_2_BOUTONS_6x6_20MIN.stl</a></td><td><code>104.2 × 34.0 × 9.7 mm</code></td><td>~9 g</td><td>2,304</td></tr><tr><td><a class="stl" href="stl/STL__00_PLATEAU_1_ANTHRACITE_KOBRA_S1.stl">STL__00_PLATEAU_1_ANTHRACITE_KOBRA_S1.stl</a></td><td><code>159.2 × 74.1 × 117.0 mm</code></td><td>~224 g</td><td>11,684</td></tr><tr><td><a class="stl" href="stl/TEST_TOLERANCE_15MIN_KOBRA_S1.stl">TEST_TOLERANCE_15MIN_KOBRA_S1.stl</a></td><td><code>103.5 × 32.0 × 6.0 mm</code></td><td>~12 g</td><td>8,536</td></tr></tbody></table></div>
+    </section>
+    <section class="sec"><div class="sec-head"><h2>🖼️ Galerie CAO & Visuels</h2></div><div class="gal-grid"><div class="gal-item" onclick="openLb('images/preview_02.jpg')"><img src="images/preview_02.jpg" alt="preview_02" loading="lazy" /><div class="gal-cap">preview 02</div></div></div></section>
+    <footer>
+      <span>Anycubic Kobra S1 · Profils Usine PLA / PETG / PLA Silk (0 Popup · 0 % Support)</span>
+      <span><a href="https://blog.ravindra-job.fr">blog.ravindra-job.fr</a> · <a href="../CATALOGUE_3D.html">Tous les 75 projets</a></span>
+    </footer>
+  </div>
+  <div id="lightbox" onclick="this.classList.remove('open')"><img id="lbImg" src="" alt="" /></div>
+  <script>function openLb(s){document.getElementById('lbImg').src=s;document.getElementById('lightbox').classList.add('open');}</script>
+</body>
+</html>

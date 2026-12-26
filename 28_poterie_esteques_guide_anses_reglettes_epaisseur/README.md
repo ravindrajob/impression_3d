@@ -50,3 +50,15 @@ Aucun matériel requis — imprimer 2× le lot de réglettes pour obtenir les pa
 ---
 
 <p align="center"><sub><a href="https://blog.ravindra-job.fr">blog.ravindra-job.fr</a> · Licence <a href="../LICENSE">CC BY-SA 4.0 & MIT</a></sub></p>
+
+<!-- 3MF_PACK_KOBRA_S1_START -->
+## 🚀 Fichiers `.3mf` prêts à trancher — Anycubic Kobra S1 (3 matériaux usine · 0 Popup · 0 % Support)
+
+> **Catalogue visuel interactif** : [`CATALOGUE.html`](./CATALOGUE.html) · **Matériau recommandé** : **PLA**
+
+| Matériau | Profil Usine (0 Popup) | Fichier `.3mf` |
+| :--- | :--- | :--- |
+| 🟦 **PLA** ⭐ | `Anycubic PLA @Anycubic Kobra S1 0.4 nozzle` (`210/55 °C` · `150/220 mm/s`) | [`28_KOBRA_S1_PLA.3mf`](./3mf/28_KOBRA_S1_PLA.3mf) (`55 Ko`) |
+| 🟧 **PETG**  | `Anycubic PETG @Anycubic Kobra S1 0.4 nozzle` (`230/75 °C` · `100/160 mm/s`) | [`28_KOBRA_S1_PETG.3mf`](./3mf/28_KOBRA_S1_PETG.3mf) (`55 Ko`) |
+| ✨ **PLA Silk**  | `Anycubic PLA Silk @Anycubic Kobra S1 0.4 nozzle` (`230/55 °C` · `50 mm/s` miroir) | [`28_KOBRA_S1_PLA_SILK.3mf`](./3mf/28_KOBRA_S1_PLA_SILK.3mf) (`55 Ko`) |
+<!-- 3MF_PACK_KOBRA_S1_END -->

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>#05 — Opération Omega V3 PRO — Simulateur Spatial Escape Game Enfants (3 Éditions) | Catalogue 3D</title>
+  <style>
+    :root { --bg:#0b0e14; --surface:#121722; --card:#181f2e; --border:#273145; --accent:#f59e0b; --cyan:#38bdf8; --text:#f1f5f9; --muted:#94a3b8; --ok:#4ade80; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:'Segoe UI',system-ui,sans-serif; background:radial-gradient(circle at top right,#162033 0%,var(--bg) 55%); color:var(--text); line-height:1.55; padding:26px 18px 60px; }
+    .wrap { max-width:1180px; margin:0 auto; }
+    header { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-end; gap:16px; border-bottom:1px solid var(--border); padding-bottom:20px; margin-bottom:24px; }
+    .eyebrow { color:var(--accent); font-weight:700; font-size:.78rem; letter-spacing:.1em; text-transform:uppercase; }
+    h1 { font-size:clamp(1.45rem,2.7vw,2.15rem); font-weight:800; margin-top:4px; }
+    .subtitle { color:var(--muted); max-width:740px; margin-top:6px; font-size:.94rem; }
+    .badges { display:flex; flex-wrap:wrap; gap:8px; }
+    .badge { background:var(--card); border:1px solid var(--border); padding:6px 12px; border-radius:999px; font-size:.8rem; font-weight:600; color:var(--cyan); }
+    .badge.ok { border-color:rgba(74,222,128,.4); color:var(--ok); }
+    .hero { position:relative; border-radius:18px; overflow:hidden; border:1px solid var(--border); background:#0d1117; margin-bottom:26px; cursor:zoom-in; max-height:520px; display:flex; align-items:center; justify-content:center; }
+    .hero img { width:100%; max-height:520px; object-fit:cover; display:block; }
+    .zoom-hint { position:absolute; bottom:12px; right:14px; background:rgba(11,14,20,.78); color:#e2e8f0; padding:5px 11px; border-radius:999px; font-size:.76rem; border:1px solid var(--border); }
+    .sec { margin-top:26px; }
+    .sec-head { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; margin-bottom:14px; }
+    .sec h2 { font-size:1.12rem; font-weight:700; }
+    .mat-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(290px,1fr)); gap:14px; }
+    .mat-card { display:flex; flex-direction:column; gap:8px; text-decoration:none; color:inherit; background:var(--card); border:1px solid var(--border); border-radius:14px; padding:16px 18px; transition:.18s; }
+    .mat-card:hover { transform:translateY(-2px); border-color:var(--cyan); }
+    .mat-card.rec { border-color:var(--accent); background:linear-gradient(180deg,rgba(245,158,11,.10) 0%,var(--card) 55%); box-shadow:0 0 0 1px rgba(245,158,11,.25); }
+    .mat-top { display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap; }
+    .mat-title { font-weight:800; font-size:1.02rem; }
+    .rec-badge { background:rgba(245,158,11,.2); color:var(--accent); border:1px solid rgba(245,158,11,.45); padding:2px 8px; border-radius:999px; font-size:.7rem; font-weight:800; }
+    .alt-badge { background:rgba(56,189,248,.12); color:var(--cyan); padding:2px 8px; border-radius:999px; font-size:.7rem; font-weight:600; }
+    .mat-preset { font-family:ui-monospace,Consolas,monospace; font-size:.74rem; color:var(--cyan); }
+    .mat-specs { display:flex; flex-wrap:wrap; gap:10px; font-size:.8rem; color:var(--muted); }
+    .mat-desc { font-size:.84rem; color:#cbd5e1; flex:1; }
+    .mat-cta { margin-top:4px; font-size:.82rem; font-weight:700; color:var(--ok); font-family:ui-monospace,Consolas,monospace; }
+    .table-wrap { background:var(--surface); border:1px solid var(--border); border-radius:14px; overflow-x:auto; }
+    table { width:100%; border-collapse:collapse; font-size:.88rem; }
+    th,td { padding:10px 14px; text-align:left; border-bottom:1px solid var(--border); }
+    th { background:var(--card); color:var(--muted); font-size:.75rem; text-transform:uppercase; }
+    tr:last-child td { border-bottom:none; }
+    a.stl { color:var(--cyan); text-decoration:none; font-family:ui-monospace,Consolas,monospace; font-weight:600; font-size:.83rem; }
+    a.stl:hover { text-decoration:underline; }
+    .pill { display:inline-block; padding:2px 8px; border-radius:6px; font-size:.73rem; font-weight:700; background:rgba(74,222,128,.12); color:var(--ok); }
+    .pill.opt { background:rgba(245,158,11,.18); color:var(--accent); }
+    .gal-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:14px; }
+    .gal-item { background:var(--card); border:1px solid var(--border); border-radius:12px; overflow:hidden; cursor:zoom-in; transition:.15s; }
+    .gal-item:hover { border-color:var(--cyan); }
+    .gal-item img { width:100%; height:200px; object-fit:cover; background:#0d1117; display:block; }
+    .gal-cap { padding:8px 12px; font-size:.78rem; color:var(--muted); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+    footer { margin-top:40px; padding-top:16px; border-top:1px solid var(--border); display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; font-size:.82rem; color:var(--muted); }
+    footer a { color:var(--cyan); text-decoration:none; }
+    #lightbox { display:none; position:fixed; inset:0; background:rgba(5,7,10,.94); z-index:999; align-items:center; justify-content:center; padding:24px; cursor:zoom-out; }
+    #lightbox.open { display:flex; }
+    #lightbox img { max-width:95vw; max-height:92vh; border-radius:12px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <div class="eyebrow">Jeux, Enfants &amp; Escape · Projet #05</div>
+        <h1>Opération Omega V3 PRO — Simulateur Spatial Escape Game Enfants (3 Éditions)</h1>
+        <p class="subtitle">Boîtiers de jeu pédagogique / Escape Game spatial pour enfants basé sur Wemos D1 Mini / ESP8266, écran OLED, buzzer, LEDs et interrupteurs à bascule. Décliné en 3 éditions complètes (Valisette Tactique, Noyau Plasma, Chronopack) avec adaptateurs hybrides OLED &amp; switch.</p>
+      </div>
+      <div class="badges">
+        <a class="badge" style="text-decoration:none" href="../CATALOGUE_3D.html">⬅ Catalogue 3D Global</a>
+        <a class="badge" style="text-decoration:none" href="README.md">📘 README</a>
+        <span class="badge ok">18 STL · 3 .3MF</span>
+      </div>
+    </header>
+    <div class="hero" onclick="openLb('images/preview_01.jpg')"><img src="images/preview_01.jpg" alt="Opération Omega V3 PRO — Simulateur Spatial Escape Game Enfants (3 Éditions)" /><span class="zoom-hint">🔍 Cliquer pour agrandir</span></div>
+    
+    <section class="sec">
+      <div class="sec-head">
+        <h2>🚀 Fichiers <code>.3MF</code> Prêts à Trancher — Anycubic Kobra S1 (3 Matériaux Usine · 0 Popup)</h2>
+        <span class="pill">Arachne · 1re couche 0,40 mm · EF 0,18 mm · 0 % Support</span>
+      </div>
+      <div class="mat-grid">
+        
+        <a class="mat-card" href="3mf/05_KOBRA_S1_PLA.3mf">
+          <div class="mat-top"><span class="mat-title">🟦 PLA Rapide & Net</span><span class="alt-badge">Profil Usine · 0 Popup</span></div>
+          <div class="mat-preset">Anycubic PLA @Anycubic Kobra S1 0.4 nozzle</div>
+          <div class="mat-specs"><span>🌡 210 °C / 55 °C</span><span>⚡ 150 / 220 mm/s</span><span>📦 98 Ko</span></div>
+          <p class="mat-desc">Rendu mat/satiné ultra-net, zéro warping, gravures et emboîtements précis en intérieur (imprime 2× plus vite).</p>
+          <div class="mat-cta">⬇ Ouvrir 05_KOBRA_S1_PLA.3mf</div>
+        </a>
+        
+        <a class="mat-card" href="3mf/05_KOBRA_S1_PETG.3mf">
+          <div class="mat-top"><span class="mat-title">🟧 PETG Technique & Chocs</span><span class="alt-badge">Profil Usine · 0 Popup</span></div>
+          <div class="mat-preset">Anycubic PETG @Anycubic Kobra S1 0.4 nozzle</div>
+          <div class="mat-specs"><span>🌡 230 °C / 75 °C</span><span>⚡ 100 / 160 mm/s</span><span>📦 97 Ko</span></div>
+          <p class="mat-desc">Résistance thermique (< 80 °C), mécanique et aux chocs idéale pour boîtiers électroniques, clips souples, rack ou extérieur.</p>
+          <div class="mat-cta">⬇ Ouvrir 05_KOBRA_S1_PETG.3mf</div>
+        </a>
+        
+        <a class="mat-card rec" href="3mf/05_KOBRA_S1_PLA_SILK.3mf">
+          <div class="mat-top"><span class="mat-title">✨ PLA Silk Effet Miroir</span><span class="rec-badge">⭐ RECOMMANDÉ POUR CE PROJET</span></div>
+          <div class="mat-preset">Anycubic PLA Silk @Anycubic Kobra S1 0.4 nozzle</div>
+          <div class="mat-specs"><span>🌡 230 °C / 55 °C</span><span>⚡ 50 / 120 mm/s</span><span>📦 97 Ko</span></div>
+          <p class="mat-desc">Paroi externe ralentie à 50 mm/s (230 °C) pour un effet miroir soyeux uniforme sans bandes mates sur les pièces déco/vitrine.</p>
+          <div class="mat-cta">⬇ Ouvrir 05_KOBRA_S1_PLA_SILK.3mf</div>
+        </a>
+      </div>
+    </section>
+    
+    
+    <section class="sec">
+      <div class="sec-head"><h2>📦 Fichiers STL du projet (18)</h2><span class="pill">Manifold · Z = 0,000 mm</span></div>
+      <div class="table-wrap"><table><thead><tr><th>Fichier STL</th><th>Dimensions (L × P × H)</th><th>Masse est.</th><th>Triangles</th></tr></thead><tbody><tr><td><a class="stl" href="stl/00_ADAPTATEURS_HYBRIDES_OLED_SWITCH.stl">00_ADAPTATEURS_HYBRIDES_OLED_SWITCH.stl</a></td><td><code>125.8 × 88.4 × 8.0 mm</code></td><td>~8 g</td><td>9,284</td></tr><tr><td><a class="stl" href="stl/A1_VALISETTE_COQUE_BASSE.stl">A1_VALISETTE_COQUE_BASSE.stl</a></td><td><code>217.2 × 186.4 × 51.2 mm</code></td><td>~251 g</td><td>7,688</td></tr><tr><td><a class="stl" href="stl/A2_VALISETTE_COUVERCLE_TACTIQUE.stl">A2_VALISETTE_COUVERCLE_TACTIQUE.stl</a></td><td><code>217.2 × 177.4 × 29.2 mm</code></td><td>~157 g</td><td>11,492</td></tr><tr><td><a class="stl" href="stl/A3_VALISETTE_PLATINE_CONSOLE_MODULAIRE.stl">A3_VALISETTE_PLATINE_CONSOLE_MODULAIRE.stl</a></td><td><code>194.0 × 136.0 × 23.0 mm</code></td><td>~133 g</td><td>12,572</td></tr><tr><td><a class="stl" href="stl/A5_VALISETTE_ACCENTS_ORANGE_LOQUETS_CELLULES.stl">A5_VALISETTE_ACCENTS_ORANGE_LOQUETS_CELLULES.stl</a></td><td><code>83.0 × 61.4 × 46.2 mm</code></td><td>~24 g</td><td>6,388</td></tr><tr><td><a class="stl" href="stl/B0_PLATEAU_1_NOYAU_CORPS_ET_POD.stl">B0_PLATEAU_1_NOYAU_CORPS_ET_POD.stl</a></td><td><code>203.0 × 110.7 × 158.0 mm</code></td><td>~716 g</td><td>11,928</td></tr><tr><td><a class="stl" href="stl/B0_PLATEAU_2_NOYAU_BERCEAU_BOUCHON_TRAINEAU.stl">B0_PLATEAU_2_NOYAU_BERCEAU_BOUCHON_TRAINEAU.stl</a></td><td><code>239.0 × 236.7 × 44.0 mm</code></td><td>~329 g</td><td>6,046</td></tr><tr><td><a class="stl" href="stl/B1_NOYAU_CORPS_REACTEUR_OCTOGONAL.stl">B1_NOYAU_CORPS_REACTEUR_OCTOGONAL.stl</a></td><td><code>106.7 × 110.7 × 158.0 mm</code></td><td>~346 g</td><td>6,406</td></tr><tr><td><a class="stl" href="stl/B2_NOYAU_POD_COMMANDE_INCLINE.stl">B2_NOYAU_POD_COMMANDE_INCLINE.stl</a></td><td><code>68.0 × 96.0 × 35.5 mm</code></td><td>~47 g</td><td>5,522</td></tr><tr><td><a class="stl" href="stl/B3_NOYAU_BERCEAU_SOCLE_SCIFI.stl">B3_NOYAU_BERCEAU_SOCLE_SCIFI.stl</a></td><td><code>178.0 × 120.2 × 44.0 mm</code></td><td>~219 g</td><td>4,722</td></tr><tr><td><a class="stl" href="stl/B4_NOYAU_BOUCHON_BAIONNETTE_ARRIERE.stl">B4_NOYAU_BOUCHON_BAIONNETTE_ARRIERE.stl</a></td><td><code>103.5 × 103.5 × 24.0 mm</code></td><td>~75 g</td><td>624</td></tr><tr><td><a class="stl" href="stl/B5_NOYAU_TRAINEAU_ELECTRONIQUE.stl">B5_NOYAU_TRAINEAU_ELECTRONIQUE.stl</a></td><td><code>62.0 × 133.2 × 26.0 mm</code></td><td>~35 g</td><td>700</td></tr><tr><td><a class="stl" href="stl/B6_NOYAU_ANNEAUX_PLASMA_CYAN_X2.stl">B6_NOYAU_ANNEAUX_PLASMA_CYAN_X2.stl</a></td><td><code>205.0 × 95.3 × 7.0 mm</code></td><td>~13 g</td><td>552</td></tr><tr><td><a class="stl" href="stl/C1_CHRONOPACK_CORPS_3_CYLINDRES_ORANGE.stl">C1_CHRONOPACK_CORPS_3_CYLINDRES_ORANGE.stl</a></td><td><code>132.4 × 55.0 × 172.0 mm</code></td><td>~215 g</td><td>5,034</td></tr><tr><td><a class="stl" href="stl/C2_CHRONOPACK_CONSOLE_MINUTEUR_NOIR.stl">C2_CHRONOPACK_CONSOLE_MINUTEUR_NOIR.stl</a></td><td><code>138.0 × 120.0 × 39.5 mm</code></td><td>~126 g</td><td>10,176</td></tr><tr><td><a class="stl" href="stl/C3_CHRONOPACK_CAPOT_ARRIERE_SNAP.stl">C3_CHRONOPACK_CAPOT_ARRIERE_SNAP.stl</a></td><td><code>130.0 × 45.0 × 17.0 mm</code></td><td>~20 g</td><td>2,132</td></tr><tr><td><a class="stl" href="stl/C4_CHRONOPACK_TRAINEAU_BATTERIE.stl">C4_CHRONOPACK_TRAINEAU_BATTERIE.stl</a></td><td><code>106.0 × 148.0 × 23.0 mm</code></td><td>~53 g</td><td>728</td></tr><tr><td><a class="stl" href="stl/C5_CHRONOPACK_SANGLES_TACTIQUES_NOIRES_X2.stl">C5_CHRONOPACK_SANGLES_TACTIQUES_NOIRES_X2.stl</a></td><td><code>150.0 × 109.3 × 18.0 mm</code></td><td>~18 g</td><td>1,352</td></tr></tbody></table></div>
+    </section>
+    <section class="sec"><div class="sec-head"><h2>🖼️ Galerie CAO & Visuels</h2></div><div class="gal-grid"><div class="gal-item" onclick="openLb('images/cao_3d.jpg')"><img src="images/cao_3d.jpg" alt="cao_3d" loading="lazy" /><div class="gal-cap">cao 3d</div></div></div></section>
+    <footer>
+      <span>Anycubic Kobra S1 · Profils Usine PLA / PETG / PLA Silk (0 Popup · 0 % Support)</span>
+      <span><a href="https://blog.ravindra-job.fr">blog.ravindra-job.fr</a> · <a href="../CATALOGUE_3D.html">Tous les 75 projets</a></span>
+    </footer>
+  </div>
+  <div id="lightbox" onclick="this.classList.remove('open')"><img id="lbImg" src="" alt="" /></div>
+  <script>function openLb(s){document.getElementById('lbImg').src=s;document.getElementById('lightbox').classList.add('open');}</script>
+</body>
+</html>

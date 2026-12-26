@@ -1,293 +1,339 @@
 CATALOGUE COMPLET IMPRESSION 3D OPEN-SOURCE — blog.ravindra-job.fr
-Projets : 67 | STL Manifold : 661 | .3MF pré-réglés Kobra S1 + ACE Pro : 14
-==========================================================================================
+Projets : 75 | STL Manifold : 694 | .3MF pré-réglés Kobra S1 (PLA/PETG/PLA Silk) : 251
+==============================================================================================
 
-[01] Rack 1U Domotique Opto-Motion (ESP32-S3 PoE, Radar HLK-LD2450, 8× Opto 24V) (Homelab & Domotique 19″) — 13 STL
+[01] Rack 1U Domotique Opto-Motion (ESP32-S3 PoE, Radar HLK-LD2450, 8× Opto 24V) (Homelab & Domotique 19″) — 13 STL · 3 3MF (Rec: PETG)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/01_rack_1u_domotique_opto_motion
      Blog: https://blog.ravindra-job.fr/iot/projet-rack-1u-homelab-impression-3d/
      Blog: https://blog.ravindra-job.fr/iot/esp32-rj45-poe-monitoring-rack-homelab/
 
-[02] Ventilation Baie RackMatic 12U (Bi-Noctua 200 mm, Toit 120 mm, Hub Mini560) (Homelab & Domotique 19″) — 14 STL
+[02] Ventilation Baie RackMatic 12U (Bi-Noctua 200 mm, Toit 120 mm, Hub Mini560) (Homelab & Domotique 19″) — 14 STL · 3 3MF (Rec: PETG)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/02_ventilation_baie_rackmatic_12u
      Blog: https://blog.ravindra-job.fr/iot/ventilateur-rack-homelab-impression-3d-openscad/
      Blog: https://blog.ravindra-job.fr/iot/baie-maison/
 
-[03] Boîtier PIR-8 Stealth V3 (12V–24V 8A & Adaptateur HC-SR501) Aimanté + Cale 30° (Homelab & Domotique 19″) — 6 STL
+[03] Boîtier PIR-8 Stealth V3 (12V–24V 8A & Adaptateur HC-SR501) Aimanté + Cale 30° (Homelab & Domotique 19″) — 6 STL · 3 3MF (Rec: PETG)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/03_boitier_pir_24v_stealth
      Blog: https://blog.ravindra-job.fr/iot/pir_diy/
      Blog: https://blog.ravindra-job.fr/iot/hs-motion-telegram/
 
-[04] Serre Tipi Parkside / Lidl — Irrigation Gravitaire 3 Voies ICTA 20 (Jardin, Serre & Autonomie) — 8 STL
+[04] Serre Tipi Parkside / Lidl — Irrigation Gravitaire 3 Voies ICTA 20 (Jardin, Serre & Autonomie) — 8 STL · 3 3MF (Rec: PETG)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/04_serre_tipi_parkside_irrigation
      Blog: https://blog.ravindra-job.fr/iot/projet-serre-connectee-autonome-homelab/
      Blog: https://blog.ravindra-job.fr/iot/souverainete-botanique-serre-antigel-karipoule-eau-pluie-zigbee/
 
-[05] Opération Omega V3 PRO — Simulateur Spatial Escape Game Enfants (3 Éditions) (DIY Électronique & Escape Game) — 18 STL
+[05] Opération Omega V3 PRO — Simulateur Spatial Escape Game Enfants (3 Éditions) (DIY Électronique & Escape Game) — 18 STL · 3 3MF (Rec: PLA_SILK)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/05_operation_omega_escape_game_enfants
      Blog: https://blog.ravindra-job.fr/iot/operation-omega-simulateur-spatial-larp-enfants-filtre-rouge-3d-audio/
 
-[06] Distributeur Frigo Compotes Universel Nid d'Abeille (Chaînable + Étiquettes Clipsables + .3mf) (Maison & Rangement 3D) — 2 STL + 1 .3mf
+[06] Distributeur Frigo Compotes Universel Nid d'Abeille (Chaînable + Étiquettes Clipsables + .3mf) (Maison & Rangement 3D) — 2 STL · 4 3MF (Rec: PETG)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/06_distributeur_frigo_compotes_universel_nid_abeille
 
-[07] Collections de Tampons Poterie — Chouette Maître Potier (5×) & Libellule V1–V4 (8×) (Poterie & Céramique 3D) — 15 STL
+[07] Collections de Tampons Poterie — Chouette Maître Potier (5×) & Libellule V1–V4 (8×) (Poterie & Céramique 3D) — 15 STL · 3 3MF (Rec: PLA)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/07_tampons_poterie_chouette_libellule
      Blog: https://blog.ravindra-job.fr/iot/tampon-potier-3d-openscad-prompt-ia/
 
-[08] Oyas d'Arrosage Terre Cuite — 4 Déclinaisons Goutte (S / M / L / Bivalve) (Poterie & Céramique 3D) — 7 STL
+[08] Oyas d'Arrosage Terre Cuite — 4 Déclinaisons Goutte (S / M / L / Bivalve) (Poterie & Céramique 3D) — 7 STL · 3 3MF (Rec: PLA)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/08_oyas_poterie_arrosage
      Blog: https://blog.ravindra-job.fr/iot/poterie-oyas-impression-3d-arrosage/
 
-[09] Station Météo Solaire Dual-Edition (ESP32-C3 + 18650 + Abri Stevenson) (Jardin, Serre & Autonomie) — 10 STL
+[09] Station Météo Solaire Dual-Edition (ESP32-C3 + 18650 + Abri Stevenson) (Jardin, Serre & Autonomie) — 10 STL · 3 3MF (Rec: PETG)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/09_station_meteo_solaire_serre_tipi
      Blog: https://blog.ravindra-job.fr/iot/projet-serre-connectee-autonome-homelab/
      Blog: https://blog.ravindra-job.fr/iot/souverainete-botanique-serre-antigel-karipoule-eau-pluie-zigbee/
      Blog: https://blog.ravindra-job.fr/iot/panel-solar-2-mqtt/
 
-[10] Outils de Poterie — Mandrins Anti-Succion, Emporte-Pièces & Guide Biseau Théière (Poterie & Céramique 3D) — 9 STL
+[10] Outils de Poterie — Mandrins Anti-Succion, Emporte-Pièces & Guide Biseau Théière (Poterie & Céramique 3D) — 9 STL · 3 3MF (Rec: PLA)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/10_outils_poterie_mandrins_emporte_pieces
      Blog: https://blog.ravindra-job.fr/iot/poterie-oyas-impression-3d-arrosage/
      Blog: https://blog.ravindra-job.fr/iot/tampon-potier-3d-openscad-prompt-ia/
 
-[11] Moules Modulaires Démontables de Poterie (Noyau Étoilé + 8 Pétales) (Poterie & Céramique 3D) — 8 STL
+[11] Moules Modulaires Démontables de Poterie (Noyau Étoilé + 8 Pétales) (Poterie & Céramique 3D) — 8 STL · 3 3MF (Rec: PLA)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/11_moules_modulaires_demontables_poterie
+     Blog: None
      Blog: https://blog.ravindra-job.fr/iot/tampon-potier-3d-openscad-prompt-ia/
 
-[12] Mandrin Auto-Centrant 3 Mors (Spirale d'Archimède) + Tournette 360° de Potier (Poterie & Céramique 3D) — 7 STL
+[12] Mandrin Auto-Centrant 3 Mors (Spirale d'Archimède) + Tournette 360° de Potier (Poterie & Céramique 3D) — 7 STL · 3 3MF (Rec: PLA)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/12_mandrin_autocentrant_spirale_poterie
+     Blog: None
      Blog: https://blog.ravindra-job.fr/iot/tampon-potier-3d-openscad-prompt-ia/
 
-[13] Collection Ultime : 56 Cartes EDC Portefeuille Format CB (ISO ID-1) + Étui 6 Cartes + 14 Plateaux (EDC & Cartes Portefeuille) — 71 STL
+[13] Collection Ultime : 56 Cartes EDC Portefeuille Format CB (ISO ID-1) + Étui 6 Cartes + 14 Plateaux (EDC & Cartes Portefeuille) — 71 STL · 3 3MF (Rec: PLA)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/13_cartes_edc_portefeuille_collection
      Blog: https://blog.ravindra-job.fr/edc/cartes-outils-survie-portefeuille-peche-crochetage-stl/
      Blog: https://blog.ravindra-job.fr/edc/cartes-edc-3d-01-survie-peche-bivouac/
      Blog: https://blog.ravindra-job.fr/edc/cartes-edc-3d-02-secours-hygiene-peigne-quotidien/
      Blog: https://blog.ravindra-job.fr/edc/cartes-edc-3d-03-outillage-tournevis-cruci-torx-velo/
      Blog: https://blog.ravindra-job.fr/edc/cartes-edc-3d-04-tech-homelab-radio-electronique-crochetage/
+     Blog: None
 
-[14] Atelier Soudure de Poche — Boîtier Coulissant Pinecil V2 & Miniware TS101 (EDC & Électronique Terrain) — 4 STL
+[14] Atelier Soudure de Poche — Boîtier Coulissant Pinecil V2 & Miniware TS101 (EDC & Électronique Terrain) — 4 STL · 3 3MF (Rec: PETG)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/14_atelier_soudure_poche_pinecil_v2_ts101
      Blog: https://blog.ravindra-job.fr/edc/fer-a-souder-usb-c-pd-pinecil-v2-ts101-depannage-terrain/
 
-[15] Caddy / Étui Rigide EDC-XS (Knipex Cobra XS + RovyVon A8 + Fisher + Prybar) (EDC & Électronique Terrain) — 3 STL
+[15] Caddy / Étui Rigide EDC-XS (Knipex Cobra XS + RovyVon A8 + Fisher + Prybar) (EDC & Électronique Terrain) — 3 STL · 3 3MF (Rec: PETG)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/15_caddy_edc_xs_knipex_rovyvon_fisher
      Blog: https://blog.ravindra-job.fr/edc/edc-xs/
      Blog: https://blog.ravindra-job.fr/edc/knipex-cobra-xs-87-00-100-pince-multiprise-edc/
      Blog: https://blog.ravindra-job.fr/edc/micro-lampe-porte-cles-usb-c-rovyvon-aurora-a8-uv-rouge/
 
-[16] Coffre & Capsule Étanche Survie Numérique (2× YubiKey + Ventoy + OTG + MicroSD) (EDC & Cybersécurité) — 4 STL
+[16] Coffre & Capsule Étanche Survie Numérique (2× YubiKey + Ventoy + OTG + MicroSD) (EDC & Cybersécurité) — 4 STL · 3 3MF (Rec: PETG)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/16_coffre_etanche_survie_numerique_yubikey
      Blog: https://blog.ravindra-job.fr/edc/kit-urgence-numerique-09-cles-yubikey-2fa-secours-hors-ligne/
      Blog: https://blog.ravindra-job.fr/edc/usb-survie-ventoy/
      Blog: https://blog.ravindra-job.fr/edc/adaptateur-usb-c-otg-lecteur-microsd-sabot-multi-sim-edc/
 
-[17] Kit Sécurité & Diagnostic Voiture (ResQMe Pare-Soleil / Console + Dock OBD2 ELM327) (Automobile & Sécurité) — 4 STL
+[17] Kit Sécurité & Diagnostic Voiture (ResQMe Pare-Soleil / Console + Dock OBD2 ELM327) (Automobile & Sécurité) — 4 STL · 3 3MF (Rec: PETG)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/17_kit_securite_voiture_resqme_obd2
      Blog: https://blog.ravindra-job.fr/edc/resqme-porte-cles-securite-voiture-brise-vitre-coupe-ceinture/
      Blog: https://blog.ravindra-job.fr/edc/elm37-voiture/
      Blog: https://blog.ravindra-job.fr/edc/kit-urgence-numerique-08-depannage-auto-booster-lifepo4-obd2/
 
-[18] Pack Radio & Cyber-EDC (Quansheng UV-K5/K6 + Bjorn e-Ink + Meshtastic Heltec V3) (Radio LoRa & Cyber-EDC) — 5 STL
+[18] Pack Radio & Cyber-EDC (Quansheng UV-K5/K6 + Bjorn e-Ink + Meshtastic Heltec V3) (Radio LoRa & Cyber-EDC) — 5 STL · 3 3MF (Rec: PETG)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/18_pack_radio_cyber_quansheng_bjorn_meshtastic
      Blog: https://blog.ravindra-job.fr/edc/quansheng-uv-k5-firmware-custom-f4hwn-open-source-radio/
      Blog: https://blog.ravindra-job.fr/edc/bjorn-scanner-reseau-eink/
      Blog: https://blog.ravindra-job.fr/edc/meshtastic-lora/
      Blog: https://blog.ravindra-job.fr/edc/meshtastic-rnode-reticulum-lora/
 
-[19] Pack Homelab & Domotique (SLZB-MR4U/06 + Tiroirs RPi 4/5 Empilables + Boîtier Gazpar) (Homelab & Domotique 19″) — 4 STL
+[19] Pack Homelab & Domotique (SLZB-MR4U/06 + Tiroirs RPi 4/5 Empilables + Boîtier Gazpar) (Homelab & Domotique 19″) — 4 STL · 3 3MF (Rec: PETG)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/19_homelab_slzb_mr4u_tiroir_rpi_gazpar
      Blog: https://blog.ravindra-job.fr/iot/coordinateur-zigbee-poe-reappairage-vs-migration/
      Blog: https://blog.ravindra-job.fr/iot/matter-wifi-vs-thread-otbr-slzb-mr4u/
      Blog: https://blog.ravindra-job.fr/iot/tiroire-rpi/
      Blog: https://blog.ravindra-job.fr/iot/gazpar_hs/
 
-[20] Gestion de Câbles Sous-Bureau — Système Modulaire Tech-Hex Ventilé (Losanges 45°) (Bureau & Cable Management) — 7 STL
+[20] Gestion de Câbles Sous-Bureau — Système Modulaire Tech-Hex Ventilé (Losanges 45°) (Bureau & Cable Management) — 7 STL · 3 3MF (Rec: PETG)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/20_gestion_cables_sous_bureau_tech_hex
+     Blog: None
      Blog: https://blog.ravindra-job.fr/iot/baie-maison/
 
-[21] Gouttière Sous-Bureau Minimaliste Style FlexiSpot CMP051L (80 × 12 × 10 cm) (Bureau & Cable Management) — 5 STL
+[21] Gouttière Sous-Bureau Minimaliste Style FlexiSpot CMP051L (80 × 12 × 10 cm) (Bureau & Cable Management) — 5 STL · 3 3MF (Rec: PETG)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/21_gouttiere_bureau_style_cmp051l_80cm
+     Blog: None
      Blog: https://blog.ravindra-job.fr/iot/baie-maison/
 
-[22] Dock de Bureau Modulaire USB-C GaN + Vide-Poche EDC + Support Smartphone 62° (Bureau & Cable Management) — 4 STL
+[22] Dock de Bureau Modulaire USB-C GaN + Vide-Poche EDC + Support Smartphone 62° (Bureau & Cable Management) — 4 STL · 3 3MF (Rec: PETG)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/22_station_charge_bureau_usb_c_gan_et_edc_dock
+     Blog: None
      Blog: https://blog.ravindra-job.fr/edc/edc-xs/
 
-[23] Kit Établi Électronique & Dépannage PCB (Étau PCB + Peigne Dupont + Coffret MicroSD + Boîtier FT2232H) (Atelier, Élec & Bricolage) — 5 STL
+[23] Kit Établi Électronique & Dépannage PCB (Étau PCB + Peigne Dupont + Coffret MicroSD + Boîtier FT2232H) (Atelier, Élec & Bricolage) — 5 STL · 3 3MF (Rec: PETG)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/23_kit_etabli_electronique_pcb_dupont_microsd
      Blog: https://blog.ravindra-job.fr/edc/bus-pirate-5-tigard-retro-ingenierie/
      Blog: https://blog.ravindra-job.fr/edc/hacker-hardware-2026/
      Blog: https://blog.ravindra-job.fr/edc/edc-it/
 
-[24] Atelier Élec & Bricolage (Distributeur Wago 221 + Rail DIN 35 mm + Bloc 32 Embouts + Jauge M2–M10) (Atelier, Élec & Bricolage) — 5 STL
+[24] Atelier Élec & Bricolage (Distributeur Wago 221 + Rail DIN 35 mm + Bloc 32 Embouts + Jauge M2–M10) (Atelier, Élec & Bricolage) — 5 STL · 3 3MF (Rec: PETG)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/24_atelier_elec_wago_221_rail_din_embouts_jauge_vis
+     Blog: None
      Blog: https://blog.ravindra-job.fr/edc/edc-bricolage/
      Blog: https://blog.ravindra-job.fr/edc/tournevis-precision-edc-wera-tool-check-plus-victorinox-cybertool/
 
-[25] Pack Cyber-Field, SDR & Radio RF (Mallette Flipper/Cardputer/TinySA + Station HackRF 20° + Râtelier RF + Cage Faraday) (Radio LoRa & Cyber-EDC) — 5 STL
+[25] Pack Cyber-Field, SDR & Radio RF (Mallette Flipper/Cardputer/TinySA + Station HackRF 20° + Râtelier RF + Cage Faraday) (Radio LoRa & Cyber-EDC) — 5 STL · 3 3MF (Rec: PETG)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/25_cyber_field_sdr_hackrf_tinysa_cardputer_faraday
+     Blog: None
      Blog: https://blog.ravindra-job.fr/edc/hacker-hardware-2026/
      Blog: https://blog.ravindra-job.fr/edc/meshtastic-lora/
 
-[26] Pack Survie & EDC 72h (Capsule Mini-Bic + Piles FIFO + Boîte IFAK + Kit Sawyer + Tournevis 6 Embouts + Paracorde) (EDC & Survie 72h) — 6 STL
+[26] Pack Survie & EDC 72h (Capsule Mini-Bic + Piles FIFO + Boîte IFAK + Kit Sawyer + Tournevis 6 Embouts + Paracorde) (EDC & Survie 72h) — 6 STL · 3 3MF (Rec: PETG)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/26_survie_edc_72h_bic_ifak_sawyer_paracorde
+     Blog: None
      Blog: https://blog.ravindra-job.fr/edc/edc-xl/
      Blog: https://blog.ravindra-job.fr/edc/briquet-capsule-etanche-joint-torique-peanut-lighter-titane/
 
-[27] Pack Homelab 19″ & Domotique Extérieure (Étagère 1U NUC/Switch + Peigne 24 RJ45 + Dock FNIRSI FNB58 + Mini-Stevenson Zigbee) (Homelab & Domotique 19″) — 4 STL
+[27] Pack Homelab 19″ & Domotique Extérieure (Étagère 1U NUC/Switch + Peigne 24 RJ45 + Dock FNIRSI FNB58 + Mini-Stevenson Zigbee) (Homelab & Domotique 19″) — 4 STL · 3 3MF (Rec: PETG)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/27_homelab_baie_19p_etagere_1u_peigne_fnirsi_stevenson
+     Blog: None
      Blog: https://blog.ravindra-job.fr/iot/baie-maison/
      Blog: https://blog.ravindra-job.fr/iot/baie-sous-sol/
 
-[28] Pack Atelier Poterie Précision (8 Estèques + Râtelier + Guide Pose d'Anses 360° + Réglettes 3–8 mm) (Poterie & Céramique 3D) — 3 STL
+[28] Pack Atelier Poterie Précision (8 Estèques + Râtelier + Guide Pose d'Anses 360° + Réglettes 3–8 mm) (Poterie & Céramique 3D) — 3 STL · 3 3MF (Rec: PLA)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/28_poterie_esteques_guide_anses_reglettes_epaisseur
+     Blog: None
      Blog: https://blog.ravindra-job.fr/iot/tampon-potier-3d-openscad-prompt-ia/
 
-[29] Cryptex Mécanique 5 Anneaux à Code Personnalisable (Escape Game / Opération Omega — 0 % Support) (DIY Électronique & Escape Game) — 3 STL
+[29] Cryptex Mécanique 5 Anneaux à Code Personnalisable (Escape Game / Opération Omega — 0 % Support) (DIY Électronique & Escape Game) — 3 STL · 3 3MF (Rec: PLA_SILK)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/29_cryptex_mecanique_5_anneaux_escape_game_omega
+     Blog: None
      Blog: https://blog.ravindra-job.fr/iot/operation-omega-simulateur-spatial-larp-enfants-filtre-rouge-3d-audio/
 
-[30] Système Gridfinity « Atelier Soudure & Électronique » (Grille 4×3 + Bacs Wago 221, Visserie M2–M3 & Pinecil V2/TS101) (Atelier, Élec & Bricolage) — 4 STL
+[30] Système Gridfinity « Atelier Soudure & Électronique » (Grille 4×3 + Bacs Wago 221, Visserie M2–M3 & Pinecil V2/TS101) (Atelier, Élec & Bricolage) — 4 STL · 3 3MF (Rec: PETG)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/30_gridfinity_atelier_soudure_electronique_wago_pinecil
+     Blog: None
      Blog: https://blog.ravindra-job.fr/edc/fer-a-souder-usb-c-pd-pinecil-v2-ts101-depannage-terrain/
 
-[31] Kit Atelier Locksport 100 % Fiable (Pinning Tray CB + Support Cylindre Européen + 3 Plug Followers + 4 Manches Crochets) (Atelier, Élec & Bricolage) — 3 STL
+[31] Kit Atelier Locksport 100 % Fiable (Pinning Tray CB + Support Cylindre Européen + 3 Plug Followers + 4 Manches Crochets) (Atelier, Élec & Bricolage) — 3 STL · 3 3MF (Rec: PETG)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/31_atelier_locksport_pinning_tray_etau_cylindre_manches
+     Blog: None
      Blog: https://blog.ravindra-job.fr/edc/cartes-outils-survie-portefeuille-peche-crochetage-stl/
 
-[32] Boîtiers Électronique DIY & ESPHome (Relais, Capteurs & Modules) (Homelab & Domotique 19″) — 11 STL
+[32] Boîtiers Électronique DIY & ESPHome (Relais, Capteurs & Modules) (Homelab & Domotique 19″) — 11 STL · 3 3MF (Rec: PETG)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/32_boitiers_electronique_diy_esphome
 
-[33] Radar Portable mmWave 24 GHz (ESP32-S3 + HLK-LD2450 + Écran) (DIY Électronique & Capteurs) — 4 STL
+[33] Radar Portable mmWave 24 GHz (ESP32-S3 + HLK-LD2450 + Écran) (DIY Électronique & Capteurs) — 4 STL · 3 3MF (Rec: PETG)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/33_radar_portable_esp32_s3_ld2450
      Blog: https://blog.ravindra-job.fr/iot/radar-portable-esp32-s3-ld2450/
 
-[34] Pack Capteur LiDAR Roborock & mmWave Wi-Fi (DIY Électronique & Capteurs) — 6 STL
+[34] Pack Capteur LiDAR Roborock & mmWave Wi-Fi (DIY Électronique & Capteurs) — 6 STL · 3 3MF (Rec: PETG)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/34_pack_lidar_roborock_mmwave_wifi
      Blog: https://blog.ravindra-job.fr/iot/pack-capteur-lidar-roborock-mmwave-wifi/
 
-[35] Chasseur BLE Anti-Tracker RSSI à Bargraphe LED (ESP32) (Radio LoRa & Cyber-EDC) — 5 STL
+[35] Chasseur BLE Anti-Tracker RSSI à Bargraphe LED (ESP32) (Radio LoRa & Cyber-EDC) — 5 STL · 3 3MF (Rec: PETG)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/35_chasseur_ble_rssi_bargraphe_esp32
      Blog: https://blog.ravindra-job.fr/iot/chasseur-ble-anti-tracker-rssi-esp32/
 
-[36] Console Radar Alien (Arduino GIGA R1 + Display Shield) (DIY Électronique & Capteurs) — 5 STL
+[36] Console Radar Alien (Arduino GIGA R1 + Display Shield) (DIY Électronique & Capteurs) — 5 STL · 3 3MF (Rec: PETG)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/36_console_radar_alien_giga_r1_display
      Blog: https://blog.ravindra-job.fr/iot/console-radar-alien-arduino-giga-display/
 
-[37] Scanner Balise Opération Omega (Escape Game Enfants · ESP32) (DIY Électronique & Escape Game) — 6 STL
+[37] Scanner Balise Opération Omega (Escape Game Enfants · ESP32) (DIY Électronique & Escape Game) — 6 STL · 3 3MF (Rec: PETG)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/37_scanner_balise_omega_escape_game_enfants
      Blog: https://blog.ravindra-job.fr/iot/scanner-balise-omega-escape-game-enfants-esp32/
 
-[38] Station LiDAR LDS02RR — 3 Formats (OLED, TFT & PIR) (DIY Électronique & Capteurs) — 4 STL
+[38] Station LiDAR LDS02RR — 3 Formats (OLED, TFT & PIR) (DIY Électronique & Capteurs) — 4 STL · 3 3MF (Rec: PETG)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/38_station_lidar_lds02rr_3_formats
      Blog: https://blog.ravindra-job.fr/iot/station-lidar-lds02rr-3-formats-oled-tft-pir-3d/
 
-[39] Lampe Torche Modulaire Vissable M42 (OLED, 18650/LiPo, KCD11 & 15+ Embouts) (EDC & Électronique Terrain) — 41 STL
+[39] Lampe Torche Modulaire Vissable M42 (OLED, 18650/LiPo, KCD11 & 15+ Embouts) (EDC & Électronique Terrain) — 41 STL · 3 3MF (Rec: PETG)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/39_lampe_torche_modulaire_oled_lipo_kcd11
      Blog: https://blog.ravindra-job.fr/iot/lampe-torche-modulaire-vissable-oled-lipo-kcd11/
 
-[40] Station Plante Timelapse Photo (ESP32-S3-CAM + Support Articulé) (Jardin, Serre & Autonomie) — 6 STL
+[40] Station Plante Timelapse Photo (ESP32-S3-CAM + Support Articulé) (Jardin, Serre & Autonomie) — 6 STL · 3 3MF (Rec: PETG)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/40_station_plante_timelapse_esp32_s3_cam
      Blog: https://blog.ravindra-job.fr/iot/station-plante-timelapse-photo-esp32-s3-cam-impression-3d/
 
-[41] Coffre Secret Modulaire — 3 Camouflages (Sous-Meuble, Placo, Prise Legrand & Verrou Aimant) (Maison & Rangement 3D) — 36 STL
+[41] Coffre Secret Modulaire — 3 Camouflages (Sous-Meuble, Placo, Prise Legrand & Verrou Aimant) (Maison & Rangement 3D) — 36 STL · 3 3MF (Rec: PETG)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/41_coffre_secret_modulaire_3_camouflages
      Blog: https://blog.ravindra-job.fr/iot/coffre-secret-modulaire-3-camouflages-aimant-geste/
 
-[42] Atelier Pâte à Modeler Enfants (12 Emporte-Pièces, 4 Tampons, 3 Rouleaux & Boîte à Volet Roulant) (Jeux, Enfants & Famille) — 37 STL
+[42] Atelier Pâte à Modeler Enfants (12 Emporte-Pièces, 4 Tampons, 3 Rouleaux & Boîte à Volet Roulant) (Jeux, Enfants & Famille) — 37 STL · 3 3MF (Rec: PLA)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/42_atelier_pate_a_modeler_enfants_boite_volet
      Blog: https://blog.ravindra-job.fr/iot/emporte-pieces-atelier-pate-a-modeler-enfants-impression-3d/
 
-[43] Console de Désactivation Réacteur — Valisette Tactique MK-II (Opération Omega) (DIY Électronique & Escape Game) — 7 STL
+[43] Console de Désactivation Réacteur — Valisette Tactique MK-II (Opération Omega) (DIY Électronique & Escape Game) — 7 STL · 3 3MF (Rec: PLA)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/43_console_desactivation_reacteur_omega_escape_game
      Blog: https://blog.ravindra-job.fr/iot/operation-omega-simulateur-spatial-larp-enfants-filtre-rouge-3d-audio/
 
-[44] Pack Exploration Duo — Tricorder Radar MAX7219 & Kit Éclaireuse (Opération Omega) (DIY Électronique & Escape Game) — 7 STL
+[44] Pack Exploration Duo — Tricorder Radar MAX7219 & Kit Éclaireuse (Opération Omega) (DIY Électronique & Escape Game) — 7 STL · 3 3MF (Rec: PLA)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/44_pack_exploration_duo_radar_max7219_omega
      Blog: https://blog.ravindra-job.fr/iot/operation-omega-simulateur-spatial-larp-enfants-filtre-rouge-3d-audio/
 
-[45] Rouleaux de Poterie Modulaires (Quadrillage, Damier & Textures Argile) (Poterie & Céramique 3D) — 16 STL
+[45] Rouleaux de Poterie Modulaires (Quadrillage, Damier & Textures Argile) (Poterie & Céramique 3D) — 16 STL · 3 3MF (Rec: PLA)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/45_rouleaux_poterie_quadrillage_damier_modulaire
      Blog: https://blog.ravindra-job.fr/iot/tampon-potier-3d-openscad-prompt-ia/
 
-[46] Cercles de Poterie & Anneaux de Tournassage / Pieds (XS à XL) (Poterie & Céramique 3D) — 7 STL
+[46] Cercles de Poterie & Anneaux de Tournassage / Pieds (XS à XL) (Poterie & Céramique 3D) — 7 STL · 3 3MF (Rec: PLA)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/46_cercles_poterie_anneaux_de_pied_xs_a_xl
      Blog: https://blog.ravindra-job.fr/iot/tampon-potier-3d-openscad-prompt-ia/
 
-[47] Bloqueurs d'Aiguilles à Tricoter « Chouette & Hibou » à Serrage Mandrin (Maison & Rangement 3D) — 11 STL
+[47] Bloqueurs d'Aiguilles à Tricoter « Chouette & Hibou » à Serrage Mandrin (Maison & Rangement 3D) — 11 STL · 3 3MF (Rec: PLA_SILK)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/47_bloqueurs_aiguilles_tricot_chouette_mandrin
 
-[48] Capsule / Grenade Sci-Fi Modulaire à Éclatement Lumineux (Opération Omega) (DIY Électronique & Escape Game) — 11 STL
+[48] Capsule / Grenade Sci-Fi Modulaire à Éclatement Lumineux (Opération Omega) (DIY Électronique & Escape Game) — 11 STL · 3 3MF (Rec: PETG)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/48_grenade_futuriste_omega_eclatement_modulaire
      Blog: https://blog.ravindra-job.fr/iot/operation-omega-simulateur-spatial-larp-enfants-filtre-rouge-3d-audio/
 
-[49] Pack 5 Objets Mécaniques Escape Game (Sans Électronique — Opération Omega) (DIY Électronique & Escape Game) — 20 STL
+[49] Pack 5 Objets Mécaniques Escape Game (Sans Électronique — Opération Omega) (DIY Électronique & Escape Game) — 20 STL · 3 3MF (Rec: PETG)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/49_pack_5_objets_mecaniques_escape_game_omega
      Blog: https://blog.ravindra-job.fr/iot/operation-omega-simulateur-spatial-larp-enfants-filtre-rouge-3d-audio/
 
-[52] Gantelet Tactique Poignet (Radar OLED + Décodeur UV + 18650 — Opération Omega) (DIY Électronique & Escape Game) — 7 STL
+[52] Gantelet Tactique Poignet (Radar OLED + Décodeur UV + 18650 — Opération Omega) (DIY Électronique & Escape Game) — 7 STL · 3 3MF (Rec: PETG)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/52_gantelet_tactique_radar_decodeur_uv_18650_omega
      Blog: https://blog.ravindra-job.fr/iot/gantelet-tactique-g1-omega-pro-v3-esp32-c3/
 
-[53] Sabre Lumineux NeoPixel « Cristal Kyber Hyperion » (18650 & Chambre Cristal) (DIY Électronique & Escape Game) — 12 STL
+[53] Sabre Lumineux NeoPixel « Cristal Kyber Hyperion » (18650 & Chambre Cristal) (DIY Électronique & Escape Game) — 12 STL · 3 3MF (Rec: PLA_SILK)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/53_sabre_neopixel_cristal_kyber_hyperion_18650
      Blog: https://blog.ravindra-job.fr/iot/operation-omega-simulateur-spatial-larp-enfants-filtre-rouge-3d-audio/
 
-[55] Pack Final Opération Omega V3 (Gantelet G1-PRO Squelette/Boucliers, Grenade R4 Ananas, Scanner S1 & Carte) (DIY Électronique & Escape Game) — 46 STL
+[55] Pack Final Opération Omega V3 (Gantelet G1-PRO Squelette/Boucliers, Grenade R4 Ananas, Scanner S1 & Carte) (DIY Électronique & Escape Game) — 46 STL · 3 3MF (Rec: PLA_SILK)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/55_projet_omega_final_gantelet_g1_pro_grenade_r4
      Blog: https://blog.ravindra-job.fr/iot/gantelet-tactique-g1-omega-pro-v3-esp32-c3/
      Blog: https://blog.ravindra-job.fr/iot/operation-omega-simulateur-spatial-larp-enfants-filtre-rouge-3d-audio/
 
-[56] Kit Poterie Coupelle Florale & Botanique (Moules, Estèques & Empreintes) (Poterie & Céramique 3D) — 12 STL
+[56] Kit Poterie Coupelle Florale & Botanique (Moules, Estèques & Empreintes) (Poterie & Céramique 3D) — 12 STL · 3 3MF (Rec: PLA)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/56_kit_poterie_coupelle_florale_botanique
      Blog: https://blog.ravindra-job.fr/iot/tampon-potier-3d-openscad-prompt-ia/
 
-[57] Pod Domotique Carrefour d'Étage (ESP32-C6 + Radar LD2450 + Double ToF VL53L1X) (Homelab & Domotique 19″) — 8 STL
+[57] Pod Domotique Carrefour d'Étage (ESP32-C6 + Radar LD2450 + Double ToF VL53L1X) (Homelab & Domotique 19″) — 8 STL · 3 3MF (Rec: PETG)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/57_pod_carrefour_etage_esp32c6_ld2450_tof
      Blog: https://blog.ravindra-job.fr/iot/radar-mmwave-ld2450-esphome/
 
-[58] Générateur Sans Pile V2 Solaire & V3 Expédition (Dynamo BLDC + Supercondensateurs + LoRa) (EDC & Survie 72h) — 7 STL
+[58] Générateur Sans Pile V2 Solaire & V3 Expédition (Dynamo BLDC + Supercondensateurs + LoRa) (EDC & Survie 72h) — 7 STL · 3 3MF (Rec: PETG)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/58_generateur_sans_pile_v2_v3_solaire_lora
      Blog: https://blog.ravindra-job.fr/edc/generateur-manivelle-sans-pile-dynamo-led-radio-usb/
 
-[59] Boîtier Rail DIN 35 mm / Rack 1U pour ESP32-S3-ETH PoE + 8× Optocoupleurs PC817 (Homelab & Domotique 19″) — 4 STL
+[59] Boîtier Rail DIN 35 mm / Rack 1U pour ESP32-S3-ETH PoE + 8× Optocoupleurs PC817 (Homelab & Domotique 19″) — 4 STL · 3 3MF (Rec: PETG)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/59_boitier_rack_1u_din_esp32_s3_eth_pc817
      Blog: https://blog.ravindra-job.fr/iot/esp32-rj45-poe-monitoring-rack-homelab/
 
-[60] Banc & Socle Universel LiDAR Xiaomi LDS02RR (ESP32-S3 + Tiroir MOSFET PWM) (DIY Électronique & Capteurs) — 3 STL
+[60] Banc & Socle Universel LiDAR Xiaomi LDS02RR (ESP32-S3 + Tiroir MOSFET PWM) (DIY Électronique & Capteurs) — 3 STL · 3 3MF (Rec: PETG)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/60_socle_universel_lidar_lds02rr_esp32_mosfet
      Blog: https://blog.ravindra-job.fr/iot/recycler-lidar-xiaomi-lds02rr-esp32/
 
-[61] Boîtier Flipper Zero DIY (ESP32-S3 + CC1101 + IR 5 mm + 18650 — Firmware Bruce) (Radio LoRa & Cyber-EDC) — 4 STL
+[61] Boîtier Flipper Zero DIY (ESP32-S3 + CC1101 + IR 5 mm + 18650 — Firmware Bruce) (Radio LoRa & Cyber-EDC) — 4 STL · 3 3MF (Rec: PETG)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/61_flipper_zero_diy_esp32_s3_bruce
      Blog: https://blog.ravindra-job.fr/edc/flipper-zero-diy-esp32-s3-cc1101-bruce/
 
-[62] Passerelle PAC Mitsubishi Ecodan CN105 Aimantée (ESP32 + ESPHome) (Homelab & Domotique 19″) — 3 STL
+[62] Passerelle PAC Mitsubishi Ecodan CN105 Aimantée (ESP32 + ESPHome) (Homelab & Domotique 19″) — 3 STL · 3 3MF (Rec: PETG)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/62_passerelle_pac_ecodan_cn105_aimantee
      Blog: https://blog.ravindra-job.fr/iot/pac-mitsubishi-ecodan-cn105-esphome-home-assistant/
 
-[63] Cloche Optique Compteur d'Eau Ø 88 mm (ESP32-CAM + AI-on-the-Edge + Antenne SMA) (Homelab & Domotique 19″) — 3 STL
+[63] Cloche Optique Compteur d'Eau Ø 88 mm (ESP32-CAM + AI-on-the-Edge + Antenne SMA) (Homelab & Domotique 19″) — 3 STL · 3 3MF (Rec: PETG)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/63_compteur_eau_optique_esp32_cam_ai_edge
 
-[64] Passerelle Sub-GHz 433/868 MHz (ESP32-C3 + CC1101 SMA + OLED 0,42″) (Radio LoRa & Cyber-EDC) — 3 STL
+[64] Passerelle Sub-GHz 433/868 MHz (ESP32-C3 + CC1101 SMA + OLED 0,42″) (Radio LoRa & Cyber-EDC) — 3 STL · 3 3MF (Rec: PETG)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/64_passerelle_subghz_cc1101_oled_433_868
      Blog: https://blog.ravindra-job.fr/iot/cc1101-remplacer-fs1000a-433-868-esp32/
 
-[65] Boîtier Clé FIDO2 / Passkey DIY (Waveshare RP2350-One USB-A + Touches Flex) (EDC & Cybersécurité) — 3 STL
+[65] Boîtier Clé FIDO2 / Passkey DIY (Waveshare RP2350-One USB-A + Touches Flex) (EDC & Cybersécurité) — 3 STL · 3 3MF (Rec: PETG)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/65_cle_fido2_passkey_waveshare_rp2350_usba
      Blog: https://blog.ravindra-job.fr/cloud/passkey-fido2-yubikey-vs-rp2350-diy/
 
-[66] Boîtier Banc de Test PWM 4-en-1 (XY-LPWM + MOSFET AOD4184 + Mini360) (Atelier, Élec & Bricolage) — 3 STL
+[66] Boîtier Banc de Test PWM 4-en-1 (XY-LPWM + MOSFET AOD4184 + Mini360) (Atelier, Élec & Bricolage) — 3 STL · 3 3MF (Rec: PETG)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/66_boitier_banc_test_pwm_xylpwm_aod4184
      Blog: https://blog.ravindra-job.fr/iot/xy-lpwm-banc-test-pwm-4-en-1/
 
-[67] Jeu Complet de Dames Chinoises (Plateau Étoile 121 Trous 1 Pièce + 60 Pions Ø 9,20 mm + .3mf) (Jeux, Enfants & Famille) — 9 STL + 2 .3mf
+[67] Jeu Complet de Dames Chinoises (Plateau Étoile 121 Trous 1 Pièce + 60 Pions Ø 9,20 mm + .3mf) (Jeux, Enfants & Famille) — 9 STL · 5 3MF (Rec: PLA)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/67_jeu_complet_dames_chinoises_121_trous_et_pions
 
-[68] Rangements Tuiles Magnétiques Enfants — 5 Concepts dont Tour V3 Poignée Centrale de Voyage (+ .3mf) (Jeux, Enfants & Famille) — 20 STL + 3 .3mf
+[68] Rangements Tuiles Magnétiques Enfants — Tour V4 Empilable + Poignée Rétractable & 5 Concepts (Jeux, Enfants & Famille) — 21 STL · 6 3MF (Rec: PLA)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/68_rangement_tuiles_magnetiques_tour_voyage_et_concepts
 
-[69] Projecteur Orientable 0°–90° & Tunnel Cathédrale « Vitrail » pour Tuiles Magnétiques (+ .3mf) (Jeux, Enfants & Famille) — 4 STL + 4 .3mf
+[69] Projecteur Orientable 0°–90° & Tunnel Cathédrale « Vitrail » pour Tuiles Magnétiques (+ .3mf) (Jeux, Enfants & Famille) — 4 STL · 7 3MF (Rec: PLA_SILK)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/69_projecteur_et_tunnel_vitrail_tuiles_magnetiques
 
-[70] Organiseur Électronique Gridfinity 4×3 + Poches Tags NFC NTAG215 Ø 25 mm (+ .3mf) (Atelier, Élec & Bricolage) — 4 STL + 4 .3mf
+[70] Organiseur Électronique Gridfinity 4×3 PRO V2 (Symboles Gravés + Onglets 45° + NFC) (Atelier, Élec & Bricolage) — 4 STL · 7 3MF (Rec: PLA)
      URL : https://github.com/ravindrajob/impression_3d/tree/main/70_organiseur_electronique_gridfinity_4x3_nfc
+
+[71] Tour à Tiroirs Modulaire Labo Électronique (H39/H51) + 32 Étiquettes 2 Couleurs (Atelier, Élec & Bricolage) — 14 STL · 10 3MF (Rec: PLA)
+     URL : https://github.com/ravindrajob/impression_3d/tree/main/71_tour_tiroirs_labo_electronique_etiquettes_2c
+     Blog: https://blog.ravindra-job.fr
+
+[72] Clavier d'Alarme Zero-Trust (ESP32-S3 + NFC PN532 + PIN + Biométrie + Home Assistant Alarmo) (Homelab & Domotique 19″) — 0 STL · 0 3MF (Rec: PETG)
+     URL : https://github.com/ravindrajob/impression_3d/tree/main/72_clavier_alarme_zero_trust_nfc_pin_ha
+     Blog: https://blog.ravindra-job.fr
+
+[73] Atelier Coloriage Anti-Bascule & Pochoirs Géants (2–3 ans) (Jeux, Enfants & Famille (2–3 ans)) — 3 STL · 5 3MF (Rec: PLA)
+     URL : https://github.com/ravindrajob/impression_3d/tree/main/73_atelier_coloriage_2_3_ans_pochoirs_porte_feutres
+     Blog: https://blog.ravindra-job.fr
+
+[74] Poignées Gros-Poing, Plaques Frottage Magique & Gros Tampons (2–3 ans) (Jeux, Enfants & Famille (2–3 ans)) — 3 STL · 5 3MF (Rec: PLA)
+     URL : https://github.com/ravindrajob/impression_3d/tree/main/74_poignees_crayons_frottage_tampons_2_3_ans
+     Blog: https://blog.ravindra-job.fr
+
+[75] Atelier Peinture Anti-Renversement — Palette Fleur, Gobelet Entonnoir & Rouleaux (2–3 ans) (Jeux, Enfants & Famille (2–3 ans)) — 4 STL · 4 3MF (Rec: PLA)
+     URL : https://github.com/ravindrajob/impression_3d/tree/main/75_palette_peinture_gobelet_anti_renversement_2_3_ans
+     Blog: https://blog.ravindra-job.fr
+
+[76] Circuit de Traçage Montessori Pré-Écriture & Stylet Jumbo (2–3 ans) (Jeux, Enfants & Famille (2–3 ans)) — 2 STL · 4 3MF (Rec: PLA)
+     URL : https://github.com/ravindrajob/impression_3d/tree/main/76_circuit_tracage_montessori_pre_ecriture_2_3_ans
+     Blog: https://blog.ravindra-job.fr
+
+[77] Tour d'Encastrement Montessori 4 Formes Géantes (2–3 ans) (Jeux, Enfants & Famille (2–3 ans)) — 2 STL · 4 3MF (Rec: PLA)
+     URL : https://github.com/ravindrajob/impression_3d/tree/main/77_tour_encastrement_montessori_4_formes_2_3_ans
+     Blog: https://blog.ravindra-job.fr
+
+[78] Mini-Établi Boulons & Écrous Géants Montessori + Clé Jouet (2–3 ans) (Jeux, Enfants & Famille (2–3 ans)) — 4 STL · 4 3MF (Rec: PLA)
+     URL : https://github.com/ravindrajob/impression_3d/tree/main/78_etabli_boulons_ecrous_geants_montessori_2_3_ans
+     Blog: https://blog.ravindra-job.fr
