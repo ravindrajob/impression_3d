@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Projet #81 — 81 — Boîtier 3-en-1 Détecteur Coupure EDF 230 V (Auto-Healer Homelab)</title>
+  <title>Projet #81 — Guide Technique — Projet #81 V2 : Détecteur Coupure EDF 3-en-1 (`PCB 50×40` + Isolation Galvanique)</title>
   <style>
     :root { --bg:#0b0e14; --surface:#121722; --card:#181f2e; --border:#273145; --accent:#f59e0b; --cyan:#38bdf8; --text:#f1f5f9; --muted:#94a3b8; --ok:#4ade80; }
     * { box-sizing:border-box; margin:0; padding:0; }
@@ -63,8 +63,8 @@
     <header>
       <div>
         <div class="eyebrow">Homelab, Réseau &amp; Élec · Projet #81</div>
-        <h1>81 — Boîtier 3-en-1 Détecteur Coupure EDF 230 V (Auto-Healer Homelab)</h1>
-        <p class="subtitle">Boîtier compact à séparation galvanique physique (128 × 86 × 31 mm, 4× pattes M4 mur/baie) compatible avec les 3 montages DIY de l&#x27;article Alerte coupure EDF à 3 € : 4 montages précis + reprise auto (zéro 230 V nu dans l</p>
+        <h1>Guide Technique — Projet #81 V2 : Détecteur Coupure EDF 3-en-1 (`PCB 50×40` + Isolation Galvanique)</h1>
+        <p class="subtitle">1. Entrée -X : câble USB dénudé (+5 V ROUGE + GND_EDF NOIR) issu d&#x27;un chargeur USB CE sur prise non ondulée → bornier vert KF301 2 points soudé sur le PCB.</p>
       </div>
       <div class="badges">
         <a class="badge" style="text-decoration:none" href="../CATALOGUE_3D.html">⬅ Catalogue 3D Global</a>
@@ -74,7 +74,7 @@
     </header>
     
     <div class="hero" onclick="openLb('images/preview_01.jpg')">
-      <img src="images/preview_01.jpg" alt="81 — Boîtier 3-en-1 Détecteur Coupure EDF 230 V (Auto-Healer Homelab)" />
+      <img src="images/preview_01.jpg" alt="Guide Technique — Projet #81 V2 : Détecteur Coupure EDF 3-en-1 (`PCB 50×40` + Isolation Galvanique)" />
       <div class="hero-cap"><strong>Photo Studio — Projet #81</strong><span>Signature QR + blog.ravindra-job.fr · Cliquer pour agrandir</span></div>
     </div>
     
@@ -85,7 +85,7 @@
         <a class="mat-card" href="3mf/81_KOBRA_S1_PLA.3mf">
           <div class="mat-top"><span class="mat-title">🟦 Version PLA</span><span class="alt-badge">Profil Usine · 0 Popup</span></div>
           <div class="mat-preset">Anycubic PLA @Kobra S1 0.4</div>
-          <div class="mat-specs"><span>🌡 210°C / 55°C</span><span>⚡ 150/220 mm/s</span><span>📦 190 Ko</span></div>
+          <div class="mat-specs"><span>🌡 210°C / 55°C</span><span>⚡ 150/220 mm/s</span><span>📦 199 Ko</span></div>
           <p class="mat-desc">Rapide, net, zéro warping — idéal bureau, rangements et jeux.</p>
           <div class="mat-cta">⬇ Ouvrir 81_KOBRA_S1_PLA.3mf</div>
         </a>
@@ -93,7 +93,7 @@
         <a class="mat-card rec" href="3mf/81_KOBRA_S1_PETG.3mf">
           <div class="mat-top"><span class="mat-title">🟧 Version PETG</span><span class="rec-badge">⭐ RECOMMANDÉ POUR CE PROJET</span></div>
           <div class="mat-preset">Anycubic PETG @Kobra S1 0.4</div>
-          <div class="mat-specs"><span>🌡 230°C / 75°C</span><span>⚡ 100/160 mm/s</span><span>📦 190 Ko</span></div>
+          <div class="mat-specs"><span>🌡 230°C / 75°C</span><span>⚡ 100/160 mm/s</span><span>📦 199 Ko</span></div>
           <p class="mat-desc">Chocs, chaleur (<80 °C), clips souples et boîtiers électroniques.</p>
           <div class="mat-cta">⬇ Ouvrir 81_KOBRA_S1_PETG.3mf</div>
         </a>
@@ -101,7 +101,7 @@
         <a class="mat-card" href="3mf/81_KOBRA_S1_PLA_SILK.3mf">
           <div class="mat-top"><span class="mat-title">✨ Version PLA Silk</span><span class="alt-badge">Profil Usine · 0 Popup</span></div>
           <div class="mat-preset">Anycubic PLA Silk @Kobra S1 0.4</div>
-          <div class="mat-specs"><span>🌡 230°C / 55°C</span><span>⚡ 50 mm/s Miroir</span><span>📦 190 Ko</span></div>
+          <div class="mat-specs"><span>🌡 230°C / 55°C</span><span>⚡ 50 mm/s Miroir</span><span>📦 199 Ko</span></div>
           <p class="mat-desc">Paroi externe ralentie constante pour un fini soyeux ultra-brillant.</p>
           <div class="mat-cta">⬇ Ouvrir 81_KOBRA_S1_PLA_SILK.3mf</div>
         </a>
@@ -113,7 +113,7 @@
     <h2><span class="dot"></span>Galerie Studio &amp; Vues CAO 3D</h2><div class="gal-grid"><div class="gal-item" onclick="openLb('images/preview_02.jpg')"><img src="images/preview_02.jpg" alt="CAO_01_BOITIER_DETECTEUR_EDF" loading="lazy"/><div class="gal-cap">CAO_01_BOITIER_DETECTEUR_EDF.png</div></div></div>
     <footer>
       <span>Anycubic Kobra S1 · Profils Usine PLA / PETG / PLA Silk (0 Popup · 0 % Support)</span>
-      <span><a href="https://blog.ravindra-job.fr">blog.ravindra-job.fr</a> · <a href="../CATALOGUE_3D.html">Tous les 78 projets</a></span>
+      <span><a href="https://blog.ravindra-job.fr">blog.ravindra-job.fr</a> · <a href="../CATALOGUE_3D.html">Tous les 79 projets</a></span>
     </footer>
   </div>
   <div id="lightbox" onclick="this.classList.remove('open')"><img id="lbImg" src="" alt="" /></div>
