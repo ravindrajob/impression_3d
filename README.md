@@ -6,9 +6,9 @@
 
 <p align="center">
   <a href="https://blog.ravindra-job.fr"><img src="https://img.shields.io/badge/Blog-blog.ravindra--job.fr-1d4ed8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Blog"/></a>
-  <img src="https://img.shields.io/badge/Projets-81-0ea5e9?style=for-the-badge" alt="Projets"/>
-  <img src="https://img.shields.io/badge/STL-719_Manifold-10b981?style=for-the-badge" alt="STL"/>
-  <img src="https://img.shields.io/badge/3MF-270_PLA%2FPETG%2FSilk-f59e0b?style=for-the-badge" alt="3MF"/>
+  <img src="https://img.shields.io/badge/Projets-82-0ea5e9?style=for-the-badge" alt="Projets"/>
+  <img src="https://img.shields.io/badge/STL-725_Manifold-10b981?style=for-the-badge" alt="STL"/>
+  <img src="https://img.shields.io/badge/3MF-273_PLA%2FPETG%2FSilk-f59e0b?style=for-the-badge" alt="3MF"/>
   <img src="https://img.shields.io/badge/Supports-0%25-22c55e?style=for-the-badge" alt="0% Support"/>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/Licence-CC_BY--SA_4.0_%2B_MIT-6366f1?style=for-the-badge" alt="Licence"/></a>
 </p>
@@ -17,11 +17,11 @@
 
 > **Blog :** [blog.ravindra-job.fr](https://blog.ravindra-job.fr) · **Catalogue Visuel Interactif :** [`CATALOGUE_3D.html`](./CATALOGUE_3D.html) · **Compatibilité FDM :** toute imprimante 3D FDM (`≤ 250 × 250 mm`, buse `0,4 mm`, `0 % support`, maillages manifold `Z = 0,000 mm`) · **Bonus Kobra S1 :** chaque projet possède 3 fichiers `.3mf` usine sans popup (**PLA**, **PETG**, **PLA Silk** — Arachne, 1re couche `0,40 mm`, pied d'éléphant `0,18 mm`).
 
-Ce dépôt regroupe mes **81 projets** (**719 fichiers `.stl`** + **270 fichiers `.3mf` pré-réglés**) prêts à imprimer partagés en accompagnement des articles sur **[blog.ravindra-job.fr](https://blog.ravindra-job.fr)** : boîtiers IoT/ESP32/RF/Homelab 19″, cartes EDC format CB, poterie, atelier électronique Gridfinity/tiroirs, jeux enfants 2–3 ans (coloriage & Montessori) et rangements malins.
+Ce dépôt regroupe mes **82 projets** (**725 fichiers `.stl`** + **273 fichiers `.3mf` pré-réglés**) prêts à imprimer partagés en accompagnement des articles sur **[blog.ravindra-job.fr](https://blog.ravindra-job.fr)** : boîtiers IoT/ESP32/RF/Homelab 19″, cartes EDC format CB, poterie, atelier électronique Gridfinity/tiroirs, jeux enfants 2–3 ans (coloriage & Montessori) et rangements malins.
 
 ---
 
-## 📚 Catalogue complet des 81 projets
+## 📚 Catalogue complet des 82 projets
 
 | # | Aperçu | Projet | Catégorie | STL / 3MF | Article(s) sur le blog |
 | :---: | :---: | :--- | :--- | :---: | :--- |
@@ -106,6 +106,7 @@ Ce dépôt regroupe mes **81 projets** (**719 fichiers `.stl`** + **270 fichiers
 | **82** | <a href="./82_boitier_mini_ups_18650_lx2bups_15w_hex_aero/README.md"><img src="./assets/thumbs/82.jpg" width="136" alt="Projet 82"/></a> | **[Boîtier Mini-UPS 18650 Ventilé « Hex-Aero Vitrine » V2 (LX-2BUPS 15 W · 2× USB-C · 470 µF)](./82_boitier_mini_ups_18650_lx2bups_15w_hex_aero/README.md)** | Homelab & Domotique 19″ | `3` + `3 3MF` | [LX-2BUPS : un mini-UPS 18650 pour ESP32 et Raspberry Pi](https://blog.ravindra-job.fr/iot/mini-ups-18650-type-c-15w-onduleur-diy/) |
 | **83** | <a href="./83_spirographe_geant_enfants_feutres_crayons/README.md"><img src="./assets/thumbs/83.jpg" width="136" alt="Projet 83"/></a> | **[Spirographe Géant Enfants — Feutres & Crayons de Couleur (Cadre Z=48 · 4 Roues EN-71 · Crémaillère · Socle)](./83_spirographe_geant_enfants_feutres_crayons/README.md)** | Jeux, Enfants & Éveil 2–3 ans | `4` + `3 3MF` | *(Collection coloriage & éveil 2–3 ans+)* |
 | **84** | <a href="./84_atelier_plaques_frottage_magique_12_motifs/README.md"><img src="./assets/thumbs/84.jpg" width="136" alt="Projet 84"/></a> | **[Atelier Plaques de Frottage Magique — 12 Motifs Double-Relief & Cadre Bloque-Feuille (Dinos · Espace · Animaux · Contes)](./84_atelier_plaques_frottage_magique_12_motifs/README.md)** | Jeux, Enfants & Éveil 2–6 ans | `6` + `3 3MF` | *(Collection coloriage & éveil enfants)* |
+| **85** | <a href="./85_collection_pots_feutres_crayons_montessori_2_4_ans/README.md"><img src="./assets/thumbs/85.jpg" width="136" alt="Projet 85"/></a> | **[Collection Pots à Feutres & Crayons Montessori 2–4 ans (Arc-en-Ciel · Gradins · Incliné · Fleur · Puzzle)](./85_collection_pots_feutres_crayons_montessori_2_4_ans/README.md)** | Jeux, Enfants & Éveil 2–4 ans | `6` + `3 3MF` | *(Collection coloriage & éveil enfants)* |
 
 ---
 
@@ -136,7 +137,7 @@ Ce dépôt regroupe mes **81 projets** (**719 fichiers `.stl`** + **270 fichiers
 
 ## 📄 Catalogues
 
-- 🌐 Catalogue visuel HTML (81 projets) : [`CATALOGUE_3D.html`](./CATALOGUE_3D.html)
+- 🌐 Catalogue visuel HTML (82 projets) : [`CATALOGUE_3D.html`](./CATALOGUE_3D.html)
 - 📄 Catalogue texte : [`CATALOGUE_COMPLET_STL.txt`](./CATALOGUE_COMPLET_STL.txt)
 - 📊 Catalogue JSON : [`CATALOGUE_COMPLET_STL.json`](./CATALOGUE_COMPLET_STL.json)
 
