@@ -17,11 +17,11 @@
 
 > **Blog :** [blog.ravindra-job.fr](https://blog.ravindra-job.fr) · **Catalogue Visuel Interactif :** [`CATALOGUE_3D.html`](./CATALOGUE_3D.html) · **Compatibilité FDM :** toute imprimante 3D FDM (`≤ 250 × 250 mm`, buse `0,4 mm`, `0 % support`, maillages manifold `Z = 0,000 mm`) · **Bonus Kobra S1 :** chaque projet possède 3 fichiers `.3mf` usine sans popup (**PLA**, **PETG**, **PLA Silk** — Arachne, 1re couche `0,40 mm`, pied d'éléphant `0,18 mm`).
 
-Ce dépôt regroupe mes **82 projets** (**725 fichiers `.stl`** + **273 fichiers `.3mf` pré-réglés**) prêts à imprimer partagés en accompagnement des articles sur **[blog.ravindra-job.fr](https://blog.ravindra-job.fr)** : boîtiers IoT/ESP32/RF/Homelab 19″, cartes EDC format CB, poterie, atelier électronique Gridfinity/tiroirs, jeux enfants 2–3 ans (coloriage & Montessori) et rangements malins.
+Ce dépôt regroupe mes **83 projets** (**725 fichiers `.stl`** + **273 fichiers `.3mf` pré-réglés**) prêts à imprimer partagés en accompagnement des articles sur **[blog.ravindra-job.fr](https://blog.ravindra-job.fr)** : boîtiers IoT/ESP32/RF/Homelab 19″, cartes EDC format CB, poterie, atelier électronique Gridfinity/tiroirs, jeux enfants 2–3 ans (coloriage & Montessori) et rangements malins.
 
 ---
 
-## 📚 Catalogue complet des 82 projets
+## 📚 Catalogue complet des 83 projets
 
 | # | Aperçu | Projet | Catégorie | STL / 3MF | Article(s) sur le blog |
 | :---: | :---: | :--- | :--- | :---: | :--- |
@@ -107,6 +107,7 @@ Ce dépôt regroupe mes **82 projets** (**725 fichiers `.stl`** + **273 fichiers
 | **83** | <a href="./83_spirographe_geant_enfants_feutres_crayons/README.md"><img src="./assets/thumbs/83.jpg" width="136" alt="Projet 83"/></a> | **[Spirographe Géant Enfants — Feutres & Crayons de Couleur (Cadre Z=48 · 4 Roues EN-71 · Crémaillère · Socle)](./83_spirographe_geant_enfants_feutres_crayons/README.md)** | Jeux, Enfants & Éveil 2–3 ans | `4` + `3 3MF` | *(Collection coloriage & éveil 2–3 ans+)* |
 | **84** | <a href="./84_atelier_plaques_frottage_magique_12_motifs/README.md"><img src="./assets/thumbs/84.jpg" width="136" alt="Projet 84"/></a> | **[Atelier Plaques de Frottage Magique — 12 Motifs Double-Relief & Cadre Bloque-Feuille (Dinos · Espace · Animaux · Contes)](./84_atelier_plaques_frottage_magique_12_motifs/README.md)** | Jeux, Enfants & Éveil 2–6 ans | `6` + `3 3MF` | *(Collection coloriage & éveil enfants)* |
 | **85** | <a href="./85_collection_pots_feutres_crayons_montessori_2_4_ans/README.md"><img src="./assets/thumbs/85.jpg" width="136" alt="Projet 85"/></a> | **[Collection Pots à Feutres & Crayons Montessori 2–4 ans (Arc-en-Ciel · Gradins · Incliné · Fleur · Puzzle)](./85_collection_pots_feutres_crayons_montessori_2_4_ans/README.md)** | Jeux, Enfants & Éveil 2–4 ans | `6` + `3 3MF` | *(Collection coloriage & éveil enfants)* |
+| **86** | <a href="./86_mega_pack_100_pochoirs_enfants_2_4_ans/README.md"><img src="./assets/thumbs/86.jpg" width="136" alt="Projet 86"/></a> | **[Méga Pack de 100 Pochoirs Enfants (2–4 ans · 10 Thèmes × 10 Motifs · Cadre 86A + Coffret Classeur 86B)](./86_mega_pack_100_pochoirs_enfants_2_4_ans/README.md)** | Jeux, Enfants & Coloriage | `12` (`100` pochoirs) + `3 3MF` | *(Pack coloriage durable 2–4 ans · 0 % support)* |
 
 ---
 
@@ -137,7 +138,7 @@ Ce dépôt regroupe mes **82 projets** (**725 fichiers `.stl`** + **273 fichiers
 
 ## 📄 Catalogues
 
-- 🌐 Catalogue visuel HTML (82 projets) : [`CATALOGUE_3D.html`](./CATALOGUE_3D.html)
+- 🌐 Catalogue visuel HTML (83 projets) : [`CATALOGUE_3D.html`](./CATALOGUE_3D.html)
 - 📄 Catalogue texte : [`CATALOGUE_COMPLET_STL.txt`](./CATALOGUE_COMPLET_STL.txt)
 - 📊 Catalogue JSON : [`CATALOGUE_COMPLET_STL.json`](./CATALOGUE_COMPLET_STL.json)
 

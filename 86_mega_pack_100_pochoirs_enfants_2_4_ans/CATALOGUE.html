@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projet #86 — Méga Pack de 100 Pochoirs Enfants (2–4 ans · 10 Thèmes)</title>
+  <style>
+    :root { --bg:#0b0e14; --surface:#121722; --card:#181f2e; --border:#273145; --accent:#f59e0b; --cyan:#38bdf8; --text:#f1f5f9; --muted:#94a3b8; --ok:#4ade80; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:'Segoe UI',system-ui,sans-serif; background:radial-gradient(circle at top right,#162033 0%,var(--bg) 55%); color:var(--text); line-height:1.55; padding:26px 18px 60px; }
+    .wrap { max-width:1180px; margin:0 auto; }
+    header { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-end; gap:16px; border-bottom:1px solid var(--border); padding-bottom:20px; margin-bottom:24px; }
+    .eyebrow { color:var(--accent); font-weight:700; font-size:.78rem; letter-spacing:.1em; text-transform:uppercase; }
+    h1 { font-size:clamp(1.45rem,2.7vw,2.15rem); font-weight:800; margin-top:4px; }
+    .subtitle { color:var(--muted); max-width:740px; margin-top:6px; font-size:.94rem; }
+    .badges { display:flex; flex-wrap:wrap; gap:8px; }
+    .badge { background:var(--card); border:1px solid var(--border); padding:6px 12px; border-radius:999px; font-size:.8rem; font-weight:600; color:var(--cyan); }
+    .badge.ok { border-color:rgba(74,222,128,.4); color:var(--ok); }
+    .hero { position:relative; border-radius:18px; overflow:hidden; border:1px solid var(--border); background:#0d1117; margin-bottom:26px; cursor:zoom-in; max-height:520px; display:flex; align-items:center; justify-content:center; }
+    .hero img { width:100%; max-height:520px; object-fit:cover; display:block; }
+    .zoom-hint { position:absolute; bottom:12px; right:14px; background:rgba(11,14,20,.78); color:#e2e8f0; padding:5px 11px; border-radius:999px; font-size:.76rem; border:1px solid var(--border); }
+    .sec { margin-top:26px; }
+    .sec-head { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; margin-bottom:14px; }
+    .sec h2 { font-size:1.12rem; font-weight:700; }
+    .mat-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(290px,1fr)); gap:14px; }
+    .mat-card { display:flex; flex-direction:column; gap:8px; text-decoration:none; color:inherit; background:var(--card); border:1px solid var(--border); border-radius:14px; padding:16px 18px; transition:.18s; }
+    .mat-card:hover { transform:translateY(-2px); border-color:var(--cyan); }
+    .mat-card.rec { border-color:var(--accent); background:linear-gradient(180deg,rgba(245,158,11,.10) 0%,var(--card) 55%); box-shadow:0 0 0 1px rgba(245,158,11,.25); }
+    .mat-top { display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap; }
+    .mat-title { font-weight:800; font-size:1.02rem; }
+    .rec-badge { background:rgba(245,158,11,.2); color:var(--accent); border:1px solid rgba(245,158,11,.45); padding:2px 8px; border-radius:999px; font-size:.7rem; font-weight:800; }
+    .alt-badge { background:rgba(56,189,248,.12); color:var(--cyan); padding:2px 8px; border-radius:999px; font-size:.7rem; font-weight:600; }
+    .mat-preset { font-family:ui-monospace,Consolas,monospace; font-size:.74rem; color:var(--cyan); }
+    .mat-specs { display:flex; flex-wrap:wrap; gap:10px; font-size:.8rem; color:var(--muted); }
+    .mat-desc { font-size:.84rem; color:#cbd5e1; flex:1; }
+    .mat-cta { margin-top:4px; font-size:.82rem; font-weight:700; color:var(--ok); font-family:ui-monospace,Consolas,monospace; }
+    .table-wrap { background:var(--surface); border:1px solid var(--border); border-radius:14px; overflow-x:auto; }
+    table { width:100%; border-collapse:collapse; font-size:.88rem; }
+    th,td { padding:10px 14px; text-align:left; border-bottom:1px solid var(--border); }
+    th { background:var(--card); color:var(--muted); font-size:.75rem; text-transform:uppercase; }
+    tr:last-child td { border-bottom:none; }
+    a.stl { color:var(--cyan); text-decoration:none; font-family:ui-monospace,Consolas,monospace; font-weight:600; font-size:.83rem; }
+    a.stl:hover { text-decoration:underline; }
+    .pill { display:inline-block; padding:2px 8px; border-radius:6px; font-size:.73rem; font-weight:700; background:rgba(74,222,128,.12); color:var(--ok); }
+    .pill.opt { background:rgba(245,158,11,.18); color:var(--accent); }
+    .gal-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:14px; }
+    .gal-item { background:var(--card); border:1px solid var(--border); border-radius:12px; overflow:hidden; cursor:zoom-in; transition:.15s; }
+    .gal-item:hover { border-color:var(--cyan); }
+    .gal-item img { width:100%; height:200px; object-fit:cover; background:#0d1117; display:block; }
+    .gal-cap { padding:8px 12px; font-size:.78rem; color:var(--muted); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+    footer { margin-top:40px; padding-top:16px; border-top:1px solid var(--border); display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; font-size:.82rem; color:var(--muted); }
+    footer a { color:var(--cyan); text-decoration:none; }
+    #lightbox { display:none; position:fixed; inset:0; background:rgba(5,7,10,.94); z-index:999; align-items:center; justify-content:center; padding:24px; cursor:zoom-out; }
+    #lightbox.open { display:flex; }
+    #lightbox img { max-width:95vw; max-height:92vh; border-radius:12px; }
+      .video-card{background:var(--card);border:1px solid var(--border);border-radius:18px;overflow:hidden;margin-bottom:24px;box-shadow:0 16px 40px rgba(0,0,0,.35)}.video-card video{width:100%;max-height:540px;background:#070a0f;display:block}.video-cap{padding:12px 18px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:.85rem;color:var(--muted)}.video-cap strong{color:var(--text)}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <div class="eyebrow">Jeux, Enfants &amp; Escape · Projet #86</div>
+        <h1>Méga Pack de 100 Pochoirs Enfants (2–4 ans · 10 Thèmes × 10 Motifs)</h1>
+        <p class="subtitle">100 pochoirs rigides 74 × 55 × 2,0 mm (100 % monoblocs, 0 îlot flottant, 0,00 mm² surplomb) + Cadre Bloque-Feuille réversible 86A + Coffret Classeur 100 pochoirs 86B à 10 onglets T1–T10.</p>
+      </div>
+      <div class="badges">
+        <a class="badge" style="text-decoration:none" href="../CATALOGUE_3D.html">⬅ Catalogue 3D Global</a>
+        <a class="badge" style="text-decoration:none" href="README.md">📘 README</a>
+        <span class="badge ok">12 STL (100 Pochoirs) · 3 .3MF</span>
+      </div>
+    </header>
+    <div class="hero" onclick="openLb('images/preview_01.jpg')"><img src="images/preview_01.jpg" alt="Méga Pack 100 Pochoirs Enfants #86" /><span class="zoom-hint">🔍 Cliquer pour agrandir</span></div>
+    <!-- VIDEO_PRATIQUE_START -->
+    <section class="sec">
+      <div class="sec-head"><h2>🎬 Démonstration Pratique en Vidéo</h2><span class="pill">MP4 H.264 · 1.09 Mo</span></div>
+      <div class="video-card">
+        <video controls autoplay loop muted playsinline preload="metadata" poster="images/preview_01.jpg">
+          <source src="videos/VIDEO_PRATIQUE_86_100_POCHOIRS_ENFANTS.mp4" type="video/mp4" />
+          Votre navigateur ne lit pas les vidéos MP4. <a href="videos/VIDEO_PRATIQUE_86_100_POCHOIRS_ENFANTS.mp4">Télécharger la vidéo</a>.
+        </video>
+        <div class="video-cap">
+          <strong>Démonstration en situation — Projet #86 (100 Pochoirs 2–4 ans)</strong>
+          <span><a class="stl" href="videos/VIDEO_PRATIQUE_86_100_POCHOIRS_ENFANTS.mp4" download>⬇ Télécharger VIDEO_PRATIQUE_86_100_POCHOIRS_ENFANTS.mp4</a></span>
+        </div>
+      </div>
+    </section>
+    <!-- VIDEO_PRATIQUE_END -->
+    <section class="sec">
+      <div class="sec-head">
+        <h2>🚀 Fichiers <code>.3MF</code> Prêts à Trancher — Anycubic Kobra S1 (Cadre 86A + Coffret 86B · 0 Popup)</h2>
+        <span class="pill">Arachne · 1re couche 0,40 mm · EF 0,18 mm · 0 % Support</span>
+      </div>
+      <div class="mat-grid">
+        <a class="mat-card rec" href="3mf/86_KOBRA_S1_PLA.3mf">
+          <div class="mat-top"><span class="mat-title">🟦 PLA Rapide &amp; Net</span><span class="rec-badge">⭐ RECOMMANDÉ POUR CE PROJET</span></div>
+          <div class="mat-preset">Anycubic PLA @Anycubic Kobra S1 0.4 nozzle</div>
+          <div class="mat-specs"><span>🌡 210 °C / 55 °C</span><span>⚡ 150 / 220 mm/s</span><span>📦 75 Ko</span></div>
+          <p class="mat-desc">Bords propres, zéro warping et couleurs vives faciles à trier par thème.</p>
+          <div class="mat-cta">⬇ Ouvrir 86_KOBRA_S1_PLA.3mf</div>
+        </a>
+        <a class="mat-card" href="3mf/86_KOBRA_S1_PETG.3mf">
+          <div class="mat-top"><span class="mat-title">🟧 PETG Technique &amp; Chocs</span><span class="alt-badge">Profil Usine · 0 Popup</span></div>
+          <div class="mat-preset">Anycubic PETG @Anycubic Kobra S1 0.4 nozzle</div>
+          <div class="mat-specs"><span>🌡 230 °C / 75 °C</span><span>⚡ 100 / 160 mm/s</span><span>📦 75 Ko</span></div>
+          <p class="mat-desc">Souplesse accrue et lavage à l'eau tiède facilité après feutres ou peinture.</p>
+          <div class="mat-cta">⬇ Ouvrir 86_KOBRA_S1_PETG.3mf</div>
+        </a>
+        <a class="mat-card" href="3mf/86_KOBRA_S1_PLA_SILK.3mf">
+          <div class="mat-top"><span class="mat-title">✨ PLA Silk Effet Miroir</span><span class="alt-badge">Profil Usine · 0 Popup</span></div>
+          <div class="mat-preset">Anycubic PLA Silk @Anycubic Kobra S1 0.4 nozzle</div>
+          <div class="mat-specs"><span>🌡 230 °C / 55 °C</span><span>⚡ 50 / 120 mm/s</span><span>📦 75 Ko</span></div>
+          <p class="mat-desc">Finition brillante décorative pour coffret cadeau.</p>
+          <div class="mat-cta">⬇ Ouvrir 86_KOBRA_S1_PLA_SILK.3mf</div>
+        </a>
+      </div>
+    </section>
+    <section class="sec">
+      <div class="sec-head"><h2>📦 Fichiers STL du projet (12 · 100 Pochoirs + 10 Onglets + Cadre + Coffret)</h2><span class="pill">Manifold · Z = 0,000 mm · 0,00 mm² surplomb</span></div>
+      <div class="table-wrap"><table><thead><tr><th>Fichier STL</th><th>Dimensions (L × P × H)</th><th>Masse est.</th><th>Triangles</th></tr></thead><tbody><tr><td><a class="stl" href="stl/86A_cadre_bloque_feuille_pochoir.stl">86A_cadre_bloque_feuille_pochoir.stl</a></td><td><code>138.0 × 92.0 × 5.6 mm</code></td><td>~30 g</td><td>4,478</td></tr><tr><td><a class="stl" href="stl/86B_coffret_classeur_100_pochoirs.stl">86B_coffret_classeur_100_pochoirs.stl</a></td><td><code>162.6 × 137.8 × 54.0 mm</code></td><td>~151 g</td><td>3,452</td></tr><tr><td><a class="stl" href="stl/86_T01_formes_geometrie_x10_plus_onglet.stl">86_T01_formes_geometrie_x10_plus_onglet.stl</a></td><td><code>232.0 × 235.5 × 2.2 mm</code></td><td>~51 g</td><td>9,550</td></tr><tr><td><a class="stl" href="stl/86_T02_animaux_ferme_x10_plus_onglet.stl">86_T02_animaux_ferme_x10_plus_onglet.stl</a></td><td><code>232.0 × 235.5 × 2.2 mm</code></td><td>~54 g</td><td>21,080</td></tr><tr><td><a class="stl" href="stl/86_T03_animaux_sauvages_ocean_x10_plus_onglet.stl">86_T03_animaux_sauvages_ocean_x10_plus_onglet.stl</a></td><td><code>232.0 × 235.5 × 2.2 mm</code></td><td>~54 g</td><td>23,264</td></tr><tr><td><a class="stl" href="stl/86_T04_dinosaures_creatures_x10_plus_onglet.stl">86_T04_dinosaures_creatures_x10_plus_onglet.stl</a></td><td><code>232.0 × 235.5 × 2.2 mm</code></td><td>~56 g</td><td>19,842</td></tr><tr><td><a class="stl" href="stl/86_T05_vehicules_engins_x10_plus_onglet.stl">86_T05_vehicules_engins_x10_plus_onglet.stl</a></td><td><code>232.0 × 235.5 × 2.2 mm</code></td><td>~49 g</td><td>16,312</td></tr><tr><td><a class="stl" href="stl/86_T06_nature_meteo_jardin_x10_plus_onglet.stl">86_T06_nature_meteo_jardin_x10_plus_onglet.stl</a></td><td><code>232.0 × 235.5 × 2.2 mm</code></td><td>~54 g</td><td>18,180</td></tr><tr><td><a class="stl" href="stl/86_T07_fruits_gourmandises_x10_plus_onglet.stl">86_T07_fruits_gourmandises_x10_plus_onglet.stl</a></td><td><code>232.0 × 235.5 × 2.2 mm</code></td><td>~56 g</td><td>16,076</td></tr><tr><td><a class="stl" href="stl/86_T08_maison_contes_fetes_x10_plus_onglet.stl">86_T08_maison_contes_fetes_x10_plus_onglet.stl</a></td><td><code>232.0 × 235.5 × 2.2 mm</code></td><td>~54 g</td><td>15,018</td></tr><tr><td><a class="stl" href="stl/86_T09_chiffres_0_a_9_x10_plus_onglet.stl">86_T09_chiffres_0_a_9_x10_plus_onglet.stl</a></td><td><code>232.0 × 235.5 × 2.2 mm</code></td><td>~60 g</td><td>14,364</td></tr><tr><td><a class="stl" href="stl/86_T10_graphisme_montessori_x10_plus_onglet.stl">86_T10_graphisme_montessori_x10_plus_onglet.stl</a></td><td><code>232.0 × 235.5 × 2.2 mm</code></td><td>~56 g</td><td>18,896</td></tr></tbody></table></div>
+    </section>
+    <section class="sec"><div class="sec-head"><h2>🖼️ Planche des 100 Pochoirs &amp; Galerie CAO 3D</h2></div><div class="gal-grid">
+      <div class="gal-item" onclick="openLb('images/preview_02.jpg')"><img src="images/preview_02.jpg" alt="Planche des 100 pochoirs #86" loading="lazy" /><div class="gal-cap">Index complet des 100 pochoirs (10 thèmes × 10 motifs)</div></div>
+      <div class="gal-item" onclick="openLb('images/preview_03.jpg')"><img src="images/preview_03.jpg" alt="Aperçu CAO #86" loading="lazy" /><div class="gal-cap">Aperçu 3D : Cadre 86A + Coffret Classeur 86B + Onglets T1–T10</div></div>
+    </div></section>
+    <footer>
+      <span>Anycubic Kobra S1 · Profils Usine PLA / PETG / PLA Silk (0 Popup · 0 % Support)</span>
+      <span><a href="https://blog.ravindra-job.fr">blog.ravindra-job.fr</a> · <a href="../CATALOGUE_3D.html">Tous les 83 projets</a></span>
+    </footer>
+  </div>
+  <div id="lightbox" onclick="this.classList.remove('open')"><img id="lbImg" src="" alt="" /></div>
+  <script>function openLb(s){document.getElementById('lbImg').src=s;document.getElementById('lightbox').classList.add('open');}</script>
+</body>
+</html>
