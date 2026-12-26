@@ -3,34 +3,37 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>#68 — Rangements Tuiles Magnétiques Enfants — Tour V4 Empilable + Poignée Rétractable &amp; 5 Concepts | Catalogue 3D</title>
+  <title>Projet #68 — Rangements 3D Costauds pour Tuiles Magnétiques (Magna-Tiles / Connetix / PicassoTiles)</title>
   <style>
     :root { --bg:#0b0e14; --surface:#121722; --card:#181f2e; --border:#273145; --accent:#f59e0b; --cyan:#38bdf8; --text:#f1f5f9; --muted:#94a3b8; --ok:#4ade80; }
     * { box-sizing:border-box; margin:0; padding:0; }
-    body { font-family:'Segoe UI',system-ui,sans-serif; background:radial-gradient(circle at top right,#162033 0%,var(--bg) 55%); color:var(--text); line-height:1.55; padding:26px 18px 60px; }
+    body { font-family:'Segoe UI',system-ui,sans-serif; background:radial-gradient(circle at top left,#182235 0%,var(--bg) 55%); color:var(--text); line-height:1.55; padding:28px 18px 64px; }
     .wrap { max-width:1180px; margin:0 auto; }
     header { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-end; gap:16px; border-bottom:1px solid var(--border); padding-bottom:20px; margin-bottom:24px; }
-    .eyebrow { color:var(--accent); font-weight:700; font-size:.78rem; letter-spacing:.1em; text-transform:uppercase; }
-    h1 { font-size:clamp(1.45rem,2.7vw,2.15rem); font-weight:800; margin-top:4px; }
-    .subtitle { color:var(--muted); max-width:740px; margin-top:6px; font-size:.94rem; }
+    .eyebrow { color:var(--accent); font-size:.82rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; margin-bottom:6px; }
+    h1 { font-size:clamp(1.45rem,2.8vw,2.15rem); font-weight:800; }
+    .subtitle { color:var(--muted); max-width:780px; margin-top:8px; font-size:.95rem; }
     .badges { display:flex; flex-wrap:wrap; gap:8px; }
-    .badge { background:var(--card); border:1px solid var(--border); padding:6px 12px; border-radius:999px; font-size:.8rem; font-weight:600; color:var(--cyan); }
-    .badge.ok { border-color:rgba(74,222,128,.4); color:var(--ok); }
-    .hero { position:relative; border-radius:18px; overflow:hidden; border:1px solid var(--border); background:#0d1117; margin-bottom:26px; cursor:zoom-in; max-height:520px; display:flex; align-items:center; justify-content:center; }
-    .hero img { width:100%; max-height:520px; object-fit:cover; display:block; }
-    .zoom-hint { position:absolute; bottom:12px; right:14px; background:rgba(11,14,20,.78); color:#e2e8f0; padding:5px 11px; border-radius:999px; font-size:.76rem; border:1px solid var(--border); }
-    .sec { margin-top:26px; }
-    .sec-head { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; margin-bottom:14px; }
-    .sec h2 { font-size:1.12rem; font-weight:700; }
-    .mat-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(290px,1fr)); gap:14px; }
-    .mat-card { display:flex; flex-direction:column; gap:8px; text-decoration:none; color:inherit; background:var(--card); border:1px solid var(--border); border-radius:14px; padding:16px 18px; transition:.18s; }
-    .mat-card:hover { transform:translateY(-2px); border-color:var(--cyan); }
-    .mat-card.rec { border-color:var(--accent); background:linear-gradient(180deg,rgba(245,158,11,.10) 0%,var(--card) 55%); box-shadow:0 0 0 1px rgba(245,158,11,.25); }
+    .badge { background:var(--card); border:1px solid var(--border); color:var(--text); padding:7px 13px; border-radius:999px; font-size:.8rem; font-weight:600; transition:.15s; }
+    .badge:hover { border-color:var(--cyan); color:var(--cyan); }
+    .badge.ok { border-color:rgba(74,222,128,.45); color:var(--ok); }
+    .hero { background:var(--card); border:1px solid var(--border); border-radius:18px; overflow:hidden; margin-bottom:24px; cursor:zoom-in; box-shadow:0 16px 40px rgba(0,0,0,.35); }
+    .hero img { width:100%; max-height:540px; object-fit:contain; background:#0d1117; display:block; }
+    .hero-cap { padding:12px 18px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; font-size:.85rem; color:var(--muted); }
+    .hero-cap strong { color:var(--text); }
+    h2 { font-size:1.22rem; margin:30px 0 12px; display:flex; align-items:center; gap:10px; }
+    h2 .dot { width:10px; height:10px; border-radius:50%; background:var(--accent); display:inline-block; }
+    .section-note { color:var(--muted); font-size:.9rem; margin-bottom:14px; }
+    .section-note strong { color:var(--text); }
+    .mat-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:14px; margin-bottom:10px; }
+    .mat-card { display:flex; flex-direction:column; gap:8px; background:var(--card); border:1px solid var(--border); border-radius:14px; padding:16px 18px; text-decoration:none; color:var(--text); transition:.18s; }
+    .mat-card:hover { transform:translateY(-2px); border-color:var(--cyan); box-shadow:0 10px 26px rgba(0,0,0,.3); }
+    .mat-card.rec { border-color:rgba(245,158,11,.7); background:linear-gradient(180deg,rgba(245,158,11,.10),var(--card) 55%); }
     .mat-top { display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap; }
-    .mat-title { font-weight:800; font-size:1.02rem; }
-    .rec-badge { background:rgba(245,158,11,.2); color:var(--accent); border:1px solid rgba(245,158,11,.45); padding:2px 8px; border-radius:999px; font-size:.7rem; font-weight:800; }
-    .alt-badge { background:rgba(56,189,248,.12); color:var(--cyan); padding:2px 8px; border-radius:999px; font-size:.7rem; font-weight:600; }
-    .mat-preset { font-family:ui-monospace,Consolas,monospace; font-size:.74rem; color:var(--cyan); }
+    .mat-title { font-weight:800; font-size:1.05rem; }
+    .rec-badge { font-size:.7rem; font-weight:800; padding:3px 8px; border-radius:999px; background:rgba(245,158,11,.2); color:var(--accent); border:1px solid rgba(245,158,11,.45); }
+    .alt-badge { font-size:.7rem; font-weight:600; padding:3px 8px; border-radius:999px; background:rgba(148,163,184,.12); color:var(--muted); }
+    .mat-preset { font-family:ui-monospace,Consolas,monospace; font-size:.78rem; color:var(--cyan); }
     .mat-specs { display:flex; flex-wrap:wrap; gap:10px; font-size:.8rem; color:var(--muted); }
     .mat-desc { font-size:.84rem; color:#cbd5e1; flex:1; }
     .mat-cta { margin-top:4px; font-size:.82rem; font-weight:700; color:var(--ok); font-family:ui-monospace,Consolas,monospace; }
@@ -60,60 +63,56 @@
     <header>
       <div>
         <div class="eyebrow">Jeux, Enfants &amp; Escape · Projet #68</div>
-        <h1>Rangements Tuiles Magnétiques Enfants — Tour V4 Empilable + Poignée Rétractable &amp; 5 Concepts</h1>
-        <p class="subtitle">5 systèmes complets compatibles Magna-Tiles / Connetix 75×75 mm (0 % support) : Tour V3 monobloc avec poignée centrale diamant 45°, pictos 3D tactiles, modules latéraux chaînables (plaques 150, voiture, 2× carrés) + Caddy Montessori, Pods, Valise et Plateau Boîte à Formes.</p>
+        <h1>Rangements 3D Costauds pour Tuiles Magnétiques (Magna-Tiles / Connetix / PicassoTiles)</h1>
+        <p class="subtitle">1. Caddy Pro (#1) — Pictos bicolores sans purge inutile : dans Anycubic Slicer Next, importe 01B_caddy_pictos.stl et ajoute un changement de filament (Pause / Couleur ACE Pro) à la couche Z = 1,40 mm (juste au début du r</p>
       </div>
       <div class="badges">
         <a class="badge" style="text-decoration:none" href="../CATALOGUE_3D.html">⬅ Catalogue 3D Global</a>
-        <a class="badge" style="text-decoration:none" href="README.md">📘 README</a>
-        <span class="badge ok">21 STL · 6 .3MF</span>
+        <a class="badge" style="text-decoration:none" href="README.md">📖 GUIDE.md</a>
+        <span class="badge ok">24 STL · 7 .3MF · 0 % Support</span>
       </div>
     </header>
-    <div class="hero" onclick="openLb('images/preview_01.jpg')"><img src="images/preview_01.jpg" alt="Rangements Tuiles Magnétiques Enfants — Tour V4 Empilable + Poignée Rétractable &amp; 5 Concepts" /><span class="zoom-hint">🔍 Cliquer pour agrandir</span></div>
     
-    <section class="sec">
-      <div class="sec-head">
-        <h2>🚀 Fichiers <code>.3MF</code> Prêts à Trancher — Anycubic Kobra S1 (3 Matériaux Usine · 0 Popup)</h2>
-        <span class="pill">Arachne · 1re couche 0,40 mm · EF 0,18 mm · 0 % Support</span>
-      </div>
-      <div class="mat-grid">
-        
+    <div class="hero" onclick="openLb('images/preview_01.jpg')">
+      <img src="images/preview_01.jpg" alt="Rangements 3D Costauds pour Tuiles Magnétiques (Magna-Tiles / Connetix / PicassoTiles)" />
+      <div class="hero-cap"><strong>Photo Studio — Projet #68</strong><span>Signature QR + blog.ravindra-job.fr · Cliquer pour agrandir</span></div>
+    </div>
+    
+    <h2><span class="dot"></span>Fichiers `.3MF` Kobra S1 Prêts à Trancher (3 Matériaux · 0 % Support · 0 Popup)</h2>
+    <p class="section-note">Plateau 1-clic <strong>240.4 × 241.8 × 82.8 mm</strong> (1 pièce(s), ~997 g) · <strong>Arachne</strong> · 1re couche 0,40 mm · Pied d'éléphant 0,18 mm · 3 parois · 15 % Gyroïde. <strong>Conseil :</strong> Rendu mat/satiné ultra-net, zéro warping, gravures et emboîtements précis en intérieur (imprime 2× plus vite).</p>
+    <div class="mat-grid">
+      
         <a class="mat-card rec" href="3mf/68_KOBRA_S1_PLA.3mf">
-          <div class="mat-top"><span class="mat-title">🟦 PLA Rapide & Net</span><span class="rec-badge">⭐ RECOMMANDÉ POUR CE PROJET</span></div>
-          <div class="mat-preset">Anycubic PLA @Anycubic Kobra S1 0.4 nozzle</div>
-          <div class="mat-specs"><span>🌡 210 °C / 55 °C</span><span>⚡ 150 / 220 mm/s</span><span>📦 184 Ko</span></div>
-          <p class="mat-desc">Rendu mat/satiné ultra-net, zéro warping, gravures et emboîtements précis en intérieur (imprime 2× plus vite).</p>
+          <div class="mat-top"><span class="mat-title">🟦 Version PLA</span><span class="rec-badge">⭐ RECOMMANDÉ POUR CE PROJET</span></div>
+          <div class="mat-preset">Anycubic PLA @Kobra S1 0.4</div>
+          <div class="mat-specs"><span>🌡 210°C / 55°C</span><span>⚡ 150/220 mm/s</span><span>📦 78 Ko</span></div>
+          <p class="mat-desc">Rapide, net, zéro warping — idéal bureau, rangements et jeux.</p>
           <div class="mat-cta">⬇ Ouvrir 68_KOBRA_S1_PLA.3mf</div>
         </a>
-        
+      
         <a class="mat-card" href="3mf/68_KOBRA_S1_PETG.3mf">
-          <div class="mat-top"><span class="mat-title">🟧 PETG Technique & Chocs</span><span class="alt-badge">Profil Usine · 0 Popup</span></div>
-          <div class="mat-preset">Anycubic PETG @Anycubic Kobra S1 0.4 nozzle</div>
-          <div class="mat-specs"><span>🌡 230 °C / 75 °C</span><span>⚡ 100 / 160 mm/s</span><span>📦 184 Ko</span></div>
-          <p class="mat-desc">Résistance thermique (< 80 °C), mécanique et aux chocs idéale pour boîtiers électroniques, clips souples, rack ou extérieur.</p>
+          <div class="mat-top"><span class="mat-title">🟧 Version PETG</span><span class="alt-badge">Profil Usine · 0 Popup</span></div>
+          <div class="mat-preset">Anycubic PETG @Kobra S1 0.4</div>
+          <div class="mat-specs"><span>🌡 230°C / 75°C</span><span>⚡ 100/160 mm/s</span><span>📦 78 Ko</span></div>
+          <p class="mat-desc">Chocs, chaleur (<80 °C), clips souples et boîtiers électroniques.</p>
           <div class="mat-cta">⬇ Ouvrir 68_KOBRA_S1_PETG.3mf</div>
         </a>
-        
+      
         <a class="mat-card" href="3mf/68_KOBRA_S1_PLA_SILK.3mf">
-          <div class="mat-top"><span class="mat-title">✨ PLA Silk Effet Miroir</span><span class="alt-badge">Profil Usine · 0 Popup</span></div>
-          <div class="mat-preset">Anycubic PLA Silk @Anycubic Kobra S1 0.4 nozzle</div>
-          <div class="mat-specs"><span>🌡 230 °C / 55 °C</span><span>⚡ 50 / 120 mm/s</span><span>📦 184 Ko</span></div>
-          <p class="mat-desc">Paroi externe ralentie à 50 mm/s (230 °C) pour un effet miroir soyeux uniforme sans bandes mates sur les pièces déco/vitrine.</p>
+          <div class="mat-top"><span class="mat-title">✨ Version PLA Silk</span><span class="alt-badge">Profil Usine · 0 Popup</span></div>
+          <div class="mat-preset">Anycubic PLA Silk @Kobra S1 0.4</div>
+          <div class="mat-specs"><span>🌡 230°C / 55°C</span><span>⚡ 50 mm/s Miroir</span><span>📦 78 Ko</span></div>
+          <p class="mat-desc">Paroi externe ralentie constante pour un fini soyeux ultra-brillant.</p>
           <div class="mat-cta">⬇ Ouvrir 68_KOBRA_S1_PLA_SILK.3mf</div>
         </a>
-      </div>
-    </section>
+    </div>
     
-    <section class="sec">
-      <div class="sec-head"><h2>🎯 Plateaux <code>.3MF</code> Dédiés / ACE Pro</h2></div>
-      <div class="table-wrap"><table><thead><tr><th>Fichier .3MF</th><th>Taille</th><th>Type</th></tr></thead><tbody><tr><td><a class="stl" href="stl/04A_tour_voyage_poignee.3mf">04A_tour_voyage_poignee.3mf</a></td><td><code>188 Ko</code></td><td><span class="pill opt">Plateau Dédié / Spécialisé</span></td></tr><tr><td><a class="stl" href="stl/04C_tour_rack_plaques150.3mf">04C_tour_rack_plaques150.3mf</a></td><td><code>71 Ko</code></td><td><span class="pill opt">Plateau Dédié / Spécialisé</span></td></tr><tr><td><a class="stl" href="stl/04D_tour_dock_voiture.3mf">04D_tour_dock_voiture.3mf</a></td><td><code>79 Ko</code></td><td><span class="pill opt">Plateau Dédié / Spécialisé</span></td></tr></tbody></table></div>
-    </section>
+    <h2><span class="dot"></span>Plateaux `.3MF` Spécialisés (Multi-couleurs ACE Pro / QR Incrusté)</h2>
+    <div class="table-wrap"><table><thead><tr><th>Fichier `.3MF`</th><th>Profil</th><th>Taille</th></tr></thead><tbody><tr><td><a class="stl" href="stl/04A_tour_voyage_poignee.3mf">04A_tour_voyage_poignee.3mf</a></td><td><span class="pill opt">⚡ .3MF Spécialisé Kobra S1 / ACE Pro</span></td><td>188 Ko</td></tr><tr><td><a class="stl" href="stl/04C_tour_rack_plaques150.3mf">04C_tour_rack_plaques150.3mf</a></td><td><span class="pill opt">⚡ .3MF Spécialisé Kobra S1 / ACE Pro</span></td><td>71 Ko</td></tr><tr><td><a class="stl" href="stl/04D_tour_dock_voiture.3mf">04D_tour_dock_voiture.3mf</a></td><td><span class="pill opt">⚡ .3MF Spécialisé Kobra S1 / ACE Pro</span></td><td>79 Ko</td></tr><tr><td><a class="stl" href="stl/06A_unibloc_archi_v5_PLA.3mf">06A_unibloc_archi_v5_PLA.3mf</a></td><td><span class="pill opt">⚡ .3MF Spécialisé Kobra S1 / ACE Pro</span></td><td>81 Ko</td></tr></tbody></table></div>
     
-    <section class="sec">
-      <div class="sec-head"><h2>📦 Fichiers STL du projet (21)</h2><span class="pill">Manifold · Z = 0,000 mm</span></div>
-      <div class="table-wrap"><table><thead><tr><th>Fichier STL</th><th>Dimensions (L × P × H)</th><th>Masse est.</th><th>Triangles</th></tr></thead><tbody><tr><td><a class="stl" href="stl/01A_caddy_pro.stl">01A_caddy_pro.stl</a></td><td><code>240.0 × 178.0 × 122.0 mm</code></td><td>~509 g</td><td>1,490</td></tr><tr><td><a class="stl" href="stl/01B_caddy_pictos.stl">01B_caddy_pictos.stl</a></td><td><code>134.0 × 18.0 × 2.6 mm</code></td><td>~3 g</td><td>1,414</td></tr><tr><td><a class="stl" href="stl/02A_pod_carres.stl">02A_pod_carres.stl</a></td><td><code>95.6 × 124.0 × 70.0 mm</code></td><td>~101 g</td><td>636</td></tr><tr><td><a class="stl" href="stl/02B_pod_tri_petits.stl">02B_pod_tri_petits.stl</a></td><td><code>95.6 × 124.0 × 58.0 mm</code></td><td>~91 g</td><td>668</td></tr><tr><td><a class="stl" href="stl/02C_pod_tri_grands.stl">02C_pod_tri_grands.stl</a></td><td><code>95.6 × 124.0 × 112.0 mm</code></td><td>~129 g</td><td>636</td></tr><tr><td><a class="stl" href="stl/02D_pod_voiture.stl">02D_pod_voiture.stl</a></td><td><code>95.6 × 162.0 × 58.0 mm</code></td><td>~112 g</td><td>636</td></tr><tr><td><a class="stl" href="stl/02E_pod_levres.stl">02E_pod_levres.stl</a></td><td><code>136.0 × 36.7 × 10.0 mm</code></td><td>~11 g</td><td>624</td></tr><tr><td><a class="stl" href="stl/03A_playbox_base.stl">03A_playbox_base.stl</a></td><td><code>234.0 × 208.5 × 86.0 mm</code></td><td>~461 g</td><td>1,408</td></tr><tr><td><a class="stl" href="stl/03B_playbox_couvercle.stl">03B_playbox_couvercle.stl</a></td><td><code>242.5 × 194.5 × 15.0 mm</code></td><td>~155 g</td><td>628</td></tr><tr><td><a class="stl" href="stl/03C_playbox_loquets.stl">03C_playbox_loquets.stl</a></td><td><code>87.0 × 52.3 × 20.0 mm</code></td><td>~18 g</td><td>288</td></tr><tr><td><a class="stl" href="stl/04A_PLATEAU_COMPLET_TOUR_V4_PLA.stl">04A_PLATEAU_COMPLET_TOUR_V4_PLA.stl</a></td><td><code>228.5 × 230.4 × 80.0 mm</code></td><td>~259 g</td><td>18,766</td></tr><tr><td><a class="stl" href="stl/04A_tour_voyage_poignee.stl">04A_tour_voyage_poignee.stl</a></td><td><code>228.5 × 168.7 × 80.0 mm</code></td><td>~251 g</td><td>16,702</td></tr><tr><td><a class="stl" href="stl/04B_tour_rehausse_etage.stl">04B_tour_rehausse_etage.stl</a></td><td><code>223.7 × 167.3 × 75.0 mm</code></td><td>~174 g</td><td>8,490</td></tr><tr><td><a class="stl" href="stl/04C_tour_rack_plaques150.stl">04C_tour_rack_plaques150.stl</a></td><td><code>78.3 × 168.7 × 56.0 mm</code></td><td>~61 g</td><td>6,752</td></tr><tr><td><a class="stl" href="stl/04D_tour_dock_voiture.stl">04D_tour_dock_voiture.stl</a></td><td><code>92.8 × 168.7 × 52.0 mm</code></td><td>~62 g</td><td>7,604</td></tr><tr><td><a class="stl" href="stl/04E_tour_chapeau.stl">04E_tour_chapeau.stl</a></td><td><code>225.9 × 169.5 × 10.5 mm</code></td><td>~62 g</td><td>3,876</td></tr><tr><td><a class="stl" href="stl/04F_connecteur_double_h.stl">04F_connecteur_double_h.stl</a></td><td><code>32.0 × 12.4 × 38.8 mm</code></td><td>~5 g</td><td>40</td></tr><tr><td><a class="stl" href="stl/04G_tour_pod_2carres.stl">04G_tour_pod_2carres.stl</a></td><td><code>92.3 × 168.7 × 75.0 mm</code></td><td>~97 g</td><td>4,260</td></tr><tr><td><a class="stl" href="stl/04H_poignee_retractable_et_cle.stl">04H_poignee_retractable_et_cle.stl</a></td><td><code>118.0 × 54.0 × 7.4 mm</code></td><td>~8 g</td><td>2,064</td></tr><tr><td><a class="stl" href="stl/05A_plateau_boite_formes.stl">05A_plateau_boite_formes.stl</a></td><td><code>242.2 × 208.8 × 70.0 mm</code></td><td>~212 g</td><td>7,278</td></tr><tr><td><a class="stl" href="stl/05B_plateau_plaque_pictos.stl">05B_plateau_plaque_pictos.stl</a></td><td><code>60.0 × 39.0 × 2.6 mm</code></td><td>~2 g</td><td>544</td></tr></tbody></table></div>
-    </section>
-    <section class="sec"><div class="sec-head"><h2>🖼️ Galerie CAO & Visuels</h2></div><div class="gal-grid"><div class="gal-item" onclick="openLb('images/preview_02.jpg')"><img src="images/preview_02.jpg" alt="preview_02" loading="lazy" /><div class="gal-cap">preview 02</div></div><div class="gal-item" onclick="openLb('images/preview_v4_empilable_retractable.png')"><img src="images/preview_v4_empilable_retractable.png" alt="preview_v4_empilable_retractable" loading="lazy" /><div class="gal-cap">preview v4 empilable retractable</div></div></div></section>
+    <h2><span class="dot"></span>Tous les fichiers `.STL` individuels (24 pièces)</h2>
+    <div class="table-wrap"><table><thead><tr><th>Fichier STL</th><th>Dimensions (X × Y × Z)</th><th>Masse est.</th><th>Validation</th></tr></thead><tbody><tr><td><a class="stl" href="stl/01A_caddy_pro.stl">01A_caddy_pro.stl</a></td><td>240.0 × 178.0 × 122.0 mm</td><td>~509 g</td><td><span class="pill">STL Z=0 · 0 % Support</span></td></tr><tr><td><a class="stl" href="stl/01B_caddy_pictos.stl">01B_caddy_pictos.stl</a></td><td>134.0 × 18.0 × 2.6 mm</td><td>~3 g</td><td><span class="pill">STL Z=0 · 0 % Support</span></td></tr><tr><td><a class="stl" href="stl/02A_pod_carres.stl">02A_pod_carres.stl</a></td><td>95.6 × 124.0 × 70.0 mm</td><td>~101 g</td><td><span class="pill">STL Z=0 · 0 % Support</span></td></tr><tr><td><a class="stl" href="stl/02B_pod_tri_petits.stl">02B_pod_tri_petits.stl</a></td><td>95.6 × 124.0 × 58.0 mm</td><td>~91 g</td><td><span class="pill">STL Z=0 · 0 % Support</span></td></tr><tr><td><a class="stl" href="stl/02C_pod_tri_grands.stl">02C_pod_tri_grands.stl</a></td><td>95.6 × 124.0 × 112.0 mm</td><td>~129 g</td><td><span class="pill">STL Z=0 · 0 % Support</span></td></tr><tr><td><a class="stl" href="stl/02D_pod_voiture.stl">02D_pod_voiture.stl</a></td><td>95.6 × 162.0 × 58.0 mm</td><td>~112 g</td><td><span class="pill">STL Z=0 · 0 % Support</span></td></tr><tr><td><a class="stl" href="stl/02E_pod_levres.stl">02E_pod_levres.stl</a></td><td>136.0 × 36.7 × 10.0 mm</td><td>~11 g</td><td><span class="pill">STL Z=0 · 0 % Support</span></td></tr><tr><td><a class="stl" href="stl/03A_playbox_base.stl">03A_playbox_base.stl</a></td><td>234.0 × 208.5 × 86.0 mm</td><td>~461 g</td><td><span class="pill">STL Z=0 · 0 % Support</span></td></tr><tr><td><a class="stl" href="stl/03B_playbox_couvercle.stl">03B_playbox_couvercle.stl</a></td><td>242.5 × 194.5 × 15.0 mm</td><td>~155 g</td><td><span class="pill">STL Z=0 · 0 % Support</span></td></tr><tr><td><a class="stl" href="stl/03C_playbox_loquets.stl">03C_playbox_loquets.stl</a></td><td>87.0 × 52.3 × 20.0 mm</td><td>~18 g</td><td><span class="pill">STL Z=0 · 0 % Support</span></td></tr><tr><td><a class="stl" href="stl/04A_PLATEAU_COMPLET_TOUR_V4_PLA.stl">04A_PLATEAU_COMPLET_TOUR_V4_PLA.stl</a></td><td>228.5 × 230.4 × 80.0 mm</td><td>~259 g</td><td><span class="pill">STL Z=0 · 0 % Support</span></td></tr><tr><td><a class="stl" href="stl/04A_tour_voyage_poignee.stl">04A_tour_voyage_poignee.stl</a></td><td>228.5 × 168.7 × 80.0 mm</td><td>~251 g</td><td><span class="pill">STL Z=0 · 0 % Support</span></td></tr><tr><td><a class="stl" href="stl/04B_tour_rehausse_etage.stl">04B_tour_rehausse_etage.stl</a></td><td>223.7 × 167.3 × 75.0 mm</td><td>~174 g</td><td><span class="pill">STL Z=0 · 0 % Support</span></td></tr><tr><td><a class="stl" href="stl/04C_tour_rack_plaques150.stl">04C_tour_rack_plaques150.stl</a></td><td>78.3 × 168.7 × 56.0 mm</td><td>~61 g</td><td><span class="pill">STL Z=0 · 0 % Support</span></td></tr><tr><td><a class="stl" href="stl/04D_tour_dock_voiture.stl">04D_tour_dock_voiture.stl</a></td><td>92.8 × 168.7 × 52.0 mm</td><td>~62 g</td><td><span class="pill">STL Z=0 · 0 % Support</span></td></tr><tr><td><a class="stl" href="stl/04E_tour_chapeau.stl">04E_tour_chapeau.stl</a></td><td>225.9 × 169.5 × 10.5 mm</td><td>~62 g</td><td><span class="pill">STL Z=0 · 0 % Support</span></td></tr><tr><td><a class="stl" href="stl/04F_connecteur_double_h.stl">04F_connecteur_double_h.stl</a></td><td>32.0 × 12.4 × 38.8 mm</td><td>~5 g</td><td><span class="pill">STL Z=0 · 0 % Support</span></td></tr><tr><td><a class="stl" href="stl/04G_tour_pod_2carres.stl">04G_tour_pod_2carres.stl</a></td><td>92.3 × 168.7 × 75.0 mm</td><td>~97 g</td><td><span class="pill">STL Z=0 · 0 % Support</span></td></tr><tr><td><a class="stl" href="stl/04H_poignee_retractable_et_cle.stl">04H_poignee_retractable_et_cle.stl</a></td><td>118.0 × 54.0 × 7.4 mm</td><td>~8 g</td><td><span class="pill">STL Z=0 · 0 % Support</span></td></tr><tr><td><a class="stl" href="stl/05A_plateau_boite_formes.stl">05A_plateau_boite_formes.stl</a></td><td>242.2 × 208.8 × 70.0 mm</td><td>~212 g</td><td><span class="pill">STL Z=0 · 0 % Support</span></td></tr><tr><td><a class="stl" href="stl/05B_plateau_plaque_pictos.stl">05B_plateau_plaque_pictos.stl</a></td><td>60.0 × 39.0 × 2.6 mm</td><td>~2 g</td><td><span class="pill">STL Z=0 · 0 % Support</span></td></tr><tr><td><a class="stl" href="stl/00_PLATEAU_COMPLET_UNIBLOC_V5_CLIC_SLIDE.stl">00_PLATEAU_COMPLET_UNIBLOC_V5_CLIC_SLIDE.stl</a></td><td>240.4 × 241.8 × 82.8 mm</td><td>~1046 g</td><td><span class="pill">STL Z=0 · 0 % Support</span></td></tr><tr><td><a class="stl" href="stl/06A_unibloc_archi_v5.stl">06A_unibloc_archi_v5.stl</a></td><td>240.4 × 170.0 × 82.8 mm</td><td>~1036 g</td><td><span class="pill">STL Z=0 · 0 % Support</span></td></tr><tr><td><a class="stl" href="stl/06B_poignee_clic_slide_v5.stl">06B_poignee_clic_slide_v5.stl</a></td><td>64.3 × 77.5 × 8.0 mm</td><td>~10 g</td><td><span class="pill">STL Z=0 · 0 % Support</span></td></tr></tbody></table></div>
+    <h2><span class="dot"></span>Galerie Studio &amp; Vues CAO 3D</h2><div class="gal-grid"><div class="gal-item" onclick="openLb('DOCS_ET_SOURCES/APERCU_3D_TOUR_ET_PLATEAU_FORMES_PLEINS.png')"><div class="gal-cap">APERCU_3D_TOUR_ET_PLATEAU_FORMES_PLEINS.png</div></div><div class="gal-item" onclick="openLb('DOCS_ET_SOURCES/APERCU_3D_TOUR_ET_PLATEAU_VIDES_ECLATE.png')"><div class="gal-cap">APERCU_3D_TOUR_ET_PLATEAU_VIDES_ECLATE.png</div></div><div class="gal-item" onclick="openLb('DOCS_ET_SOURCES/APERCU_3D_TOUR_V2_HONEYCOMB.png')"><div class="gal-cap">APERCU_3D_TOUR_V2_HONEYCOMB.png</div></div><div class="gal-item" onclick="openLb('DOCS_ET_SOURCES/APERCU_3D_TOUR_V3_POIGNEE_VOYAGE.png')"><div class="gal-cap">APERCU_3D_TOUR_V3_POIGNEE_VOYAGE.png</div></div><div class="gal-item" onclick="openLb('DOCS_ET_SOURCES/APERCU_3D_TOUR_V4_EMPILABLE_RETRACTABLE.png')"><div class="gal-cap">APERCU_3D_TOUR_V4_EMPILABLE_RETRACTABLE.png</div></div><div class="gal-item" onclick="openLb('images/preview_v5_unibloc_clic_slide.jpg')"><img src="images/preview_v5_unibloc_clic_slide.jpg" alt="APERCU_3D_UNIBLOC_V5_CLIC_SLIDE" loading="lazy"/><div class="gal-cap">APERCU_3D_UNIBLOC_V5_CLIC_SLIDE.png</div></div><div class="gal-item" onclick="openLb('DOCS_ET_SOURCES/APERCU_3D_VRAIS_STL_3_CONCEPTS.png')"><div class="gal-cap">APERCU_3D_VRAIS_STL_3_CONCEPTS.png</div></div><div class="gal-item" onclick="openLb('DOCS_ET_SOURCES/DETAIL_MECANIQUE_VRAIS_STL.png')"><div class="gal-cap">DETAIL_MECANIQUE_VRAIS_STL.png</div></div></div>
     <footer>
       <span>Anycubic Kobra S1 · Profils Usine PLA / PETG / PLA Silk (0 Popup · 0 % Support)</span>
       <span><a href="https://blog.ravindra-job.fr">blog.ravindra-job.fr</a> · <a href="../CATALOGUE_3D.html">Tous les 75 projets</a></span>
