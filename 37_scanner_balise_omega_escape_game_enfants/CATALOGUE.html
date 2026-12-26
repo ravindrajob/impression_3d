@@ -3,34 +3,37 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>#37 — Scanner Balise Opération Omega (Escape Game Enfants · ESP32) | Catalogue 3D</title>
+  <title>Projet #37 — Scanner de Balise Spatiale « Opération ΩMEGA MK-II » (Prop Cinéma Sci-Fi · Bi-Couleur Sans AMS)</title>
   <style>
     :root { --bg:#0b0e14; --surface:#121722; --card:#181f2e; --border:#273145; --accent:#f59e0b; --cyan:#38bdf8; --text:#f1f5f9; --muted:#94a3b8; --ok:#4ade80; }
     * { box-sizing:border-box; margin:0; padding:0; }
-    body { font-family:'Segoe UI',system-ui,sans-serif; background:radial-gradient(circle at top right,#162033 0%,var(--bg) 55%); color:var(--text); line-height:1.55; padding:26px 18px 60px; }
+    body { font-family:'Segoe UI',system-ui,sans-serif; background:radial-gradient(circle at top left,#182235 0%,var(--bg) 55%); color:var(--text); line-height:1.55; padding:28px 18px 64px; }
     .wrap { max-width:1180px; margin:0 auto; }
     header { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-end; gap:16px; border-bottom:1px solid var(--border); padding-bottom:20px; margin-bottom:24px; }
-    .eyebrow { color:var(--accent); font-weight:700; font-size:.78rem; letter-spacing:.1em; text-transform:uppercase; }
-    h1 { font-size:clamp(1.45rem,2.7vw,2.15rem); font-weight:800; margin-top:4px; }
-    .subtitle { color:var(--muted); max-width:740px; margin-top:6px; font-size:.94rem; }
+    .eyebrow { color:var(--accent); font-size:.82rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; margin-bottom:6px; }
+    h1 { font-size:clamp(1.45rem,2.8vw,2.15rem); font-weight:800; }
+    .subtitle { color:var(--muted); max-width:780px; margin-top:8px; font-size:.95rem; }
     .badges { display:flex; flex-wrap:wrap; gap:8px; }
-    .badge { background:var(--card); border:1px solid var(--border); padding:6px 12px; border-radius:999px; font-size:.8rem; font-weight:600; color:var(--cyan); }
-    .badge.ok { border-color:rgba(74,222,128,.4); color:var(--ok); }
-    .hero { position:relative; border-radius:18px; overflow:hidden; border:1px solid var(--border); background:#0d1117; margin-bottom:26px; cursor:zoom-in; max-height:520px; display:flex; align-items:center; justify-content:center; }
-    .hero img { width:100%; max-height:520px; object-fit:cover; display:block; }
-    .zoom-hint { position:absolute; bottom:12px; right:14px; background:rgba(11,14,20,.78); color:#e2e8f0; padding:5px 11px; border-radius:999px; font-size:.76rem; border:1px solid var(--border); }
-    .sec { margin-top:26px; }
-    .sec-head { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; margin-bottom:14px; }
-    .sec h2 { font-size:1.12rem; font-weight:700; }
-    .mat-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(290px,1fr)); gap:14px; }
-    .mat-card { display:flex; flex-direction:column; gap:8px; text-decoration:none; color:inherit; background:var(--card); border:1px solid var(--border); border-radius:14px; padding:16px 18px; transition:.18s; }
-    .mat-card:hover { transform:translateY(-2px); border-color:var(--cyan); }
-    .mat-card.rec { border-color:var(--accent); background:linear-gradient(180deg,rgba(245,158,11,.10) 0%,var(--card) 55%); box-shadow:0 0 0 1px rgba(245,158,11,.25); }
+    .badge { background:var(--card); border:1px solid var(--border); color:var(--text); padding:7px 13px; border-radius:999px; font-size:.8rem; font-weight:600; transition:.15s; }
+    .badge:hover { border-color:var(--cyan); color:var(--cyan); }
+    .badge.ok { border-color:rgba(74,222,128,.45); color:var(--ok); }
+    .hero { background:var(--card); border:1px solid var(--border); border-radius:18px; overflow:hidden; margin-bottom:24px; cursor:zoom-in; box-shadow:0 16px 40px rgba(0,0,0,.35); }
+    .hero img { width:100%; max-height:540px; object-fit:contain; background:#0d1117; display:block; }
+    .hero-cap { padding:12px 18px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; font-size:.85rem; color:var(--muted); }
+    .hero-cap strong { color:var(--text); }
+    h2 { font-size:1.22rem; margin:30px 0 12px; display:flex; align-items:center; gap:10px; }
+    h2 .dot { width:10px; height:10px; border-radius:50%; background:var(--accent); display:inline-block; }
+    .section-note { color:var(--muted); font-size:.9rem; margin-bottom:14px; }
+    .section-note strong { color:var(--text); }
+    .mat-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:14px; margin-bottom:10px; }
+    .mat-card { display:flex; flex-direction:column; gap:8px; background:var(--card); border:1px solid var(--border); border-radius:14px; padding:16px 18px; text-decoration:none; color:var(--text); transition:.18s; }
+    .mat-card:hover { transform:translateY(-2px); border-color:var(--cyan); box-shadow:0 10px 26px rgba(0,0,0,.3); }
+    .mat-card.rec { border-color:rgba(245,158,11,.7); background:linear-gradient(180deg,rgba(245,158,11,.10),var(--card) 55%); }
     .mat-top { display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap; }
-    .mat-title { font-weight:800; font-size:1.02rem; }
-    .rec-badge { background:rgba(245,158,11,.2); color:var(--accent); border:1px solid rgba(245,158,11,.45); padding:2px 8px; border-radius:999px; font-size:.7rem; font-weight:800; }
-    .alt-badge { background:rgba(56,189,248,.12); color:var(--cyan); padding:2px 8px; border-radius:999px; font-size:.7rem; font-weight:600; }
-    .mat-preset { font-family:ui-monospace,Consolas,monospace; font-size:.74rem; color:var(--cyan); }
+    .mat-title { font-weight:800; font-size:1.05rem; }
+    .rec-badge { font-size:.7rem; font-weight:800; padding:3px 8px; border-radius:999px; background:rgba(245,158,11,.2); color:var(--accent); border:1px solid rgba(245,158,11,.45); }
+    .alt-badge { font-size:.7rem; font-weight:600; padding:3px 8px; border-radius:999px; background:rgba(148,163,184,.12); color:var(--muted); }
+    .mat-preset { font-family:ui-monospace,Consolas,monospace; font-size:.78rem; color:var(--cyan); }
     .mat-specs { display:flex; flex-wrap:wrap; gap:10px; font-size:.8rem; color:var(--muted); }
     .mat-desc { font-size:.84rem; color:#cbd5e1; flex:1; }
     .mat-cta { margin-top:4px; font-size:.82rem; font-weight:700; color:var(--ok); font-family:ui-monospace,Consolas,monospace; }
@@ -60,56 +63,54 @@
     <header>
       <div>
         <div class="eyebrow">Jeux, Enfants &amp; Escape · Projet #37</div>
-        <h1>Scanner Balise Opération Omega (Escape Game Enfants · ESP32)</h1>
-        <p class="subtitle">Boîtier de terrain robuste pour enfants avec poignée ergonomique et fenêtre écran/LEDs, conçu pour la chasse aux balises BLE/Wi-Fi de l&#x27;Escape Game Opération Omega.</p>
+        <h1>Scanner de Balise Spatiale « Opération ΩMEGA MK-II » (Prop Cinéma Sci-Fi · Bi-Couleur Sans AMS)</h1>
+        <p class="subtitle">Déclinaison MK-II « Prop Cinéma » (façon Tricorder / Détecteur PKE / Motion Tracker) de l&#x27;Escape Game familial (8–12 ans) Opération ΩMEGA (zéro smartphone dans les mains des enfants, 100 % autonome sur batterie) — 100 % </p>
       </div>
       <div class="badges">
         <a class="badge" style="text-decoration:none" href="../CATALOGUE_3D.html">⬅ Catalogue 3D Global</a>
-        <a class="badge" style="text-decoration:none" href="README.md">📘 README</a>
-        <span class="badge ok">6 STL · 3 .3MF</span>
+        <a class="badge" style="text-decoration:none" href="README.md">📖 GUIDE.md</a>
+        <span class="badge ok">6 STL · 3 .3MF · 0 % Support</span>
       </div>
     </header>
-    <div class="hero" onclick="openLb('images/preview_01.jpg')"><img src="images/preview_01.jpg" alt="Scanner Balise Opération Omega (Escape Game Enfants · ESP32)" /><span class="zoom-hint">🔍 Cliquer pour agrandir</span></div>
     
-    <section class="sec">
-      <div class="sec-head">
-        <h2>🚀 Fichiers <code>.3MF</code> Prêts à Trancher — Anycubic Kobra S1 (3 Matériaux Usine · 0 Popup)</h2>
-        <span class="pill">Arachne · 1re couche 0,40 mm · EF 0,18 mm · 0 % Support</span>
-      </div>
-      <div class="mat-grid">
-        
+    <div class="hero" onclick="openLb('images/preview_01.jpg')">
+      <img src="images/preview_01.jpg" alt="Scanner de Balise Spatiale « Opération ΩMEGA MK-II » (Prop Cinéma Sci-Fi · Bi-Couleur Sans AMS)" />
+      <div class="hero-cap"><strong>Photo Studio — Projet #37</strong><span>Signature QR + blog.ravindra-job.fr · Cliquer pour agrandir</span></div>
+    </div>
+    
+    <h2><span class="dot"></span>Fichiers `.3MF` Kobra S1 Prêts à Trancher (3 Matériaux · 0 % Support · 0 Popup)</h2>
+    <p class="section-note">Plateau 1-clic <strong>218.7 × 145.0 × 18.2 mm</strong> (1 pièce(s), ~66 g) · <strong>Arachne</strong> · 1re couche 0,40 mm · Pied d'éléphant 0,18 mm · 3 parois · 15 % Gyroïde. <strong>Conseil :</strong> Résistance thermique (< 80 °C), mécanique et aux chocs idéale pour boîtiers électroniques, clips souples, rack ou extérieur.</p>
+    <div class="mat-grid">
+      
         <a class="mat-card" href="3mf/37_KOBRA_S1_PLA.3mf">
-          <div class="mat-top"><span class="mat-title">🟦 PLA Rapide & Net</span><span class="alt-badge">Profil Usine · 0 Popup</span></div>
-          <div class="mat-preset">Anycubic PLA @Anycubic Kobra S1 0.4 nozzle</div>
-          <div class="mat-specs"><span>🌡 210 °C / 55 °C</span><span>⚡ 150 / 220 mm/s</span><span>📦 402 Ko</span></div>
-          <p class="mat-desc">Rendu mat/satiné ultra-net, zéro warping, gravures et emboîtements précis en intérieur (imprime 2× plus vite).</p>
+          <div class="mat-top"><span class="mat-title">🟦 Version PLA</span><span class="alt-badge">Profil Usine · 0 Popup</span></div>
+          <div class="mat-preset">Anycubic PLA @Kobra S1 0.4</div>
+          <div class="mat-specs"><span>🌡 210°C / 55°C</span><span>⚡ 150/220 mm/s</span><span>📦 241 Ko</span></div>
+          <p class="mat-desc">Rapide, net, zéro warping — idéal bureau, rangements et jeux.</p>
           <div class="mat-cta">⬇ Ouvrir 37_KOBRA_S1_PLA.3mf</div>
         </a>
-        
+      
         <a class="mat-card rec" href="3mf/37_KOBRA_S1_PETG.3mf">
-          <div class="mat-top"><span class="mat-title">🟧 PETG Technique & Chocs</span><span class="rec-badge">⭐ RECOMMANDÉ POUR CE PROJET</span></div>
-          <div class="mat-preset">Anycubic PETG @Anycubic Kobra S1 0.4 nozzle</div>
-          <div class="mat-specs"><span>🌡 230 °C / 75 °C</span><span>⚡ 100 / 160 mm/s</span><span>📦 402 Ko</span></div>
-          <p class="mat-desc">Résistance thermique (< 80 °C), mécanique et aux chocs idéale pour boîtiers électroniques, clips souples, rack ou extérieur.</p>
+          <div class="mat-top"><span class="mat-title">🟧 Version PETG</span><span class="rec-badge">⭐ RECOMMANDÉ POUR CE PROJET</span></div>
+          <div class="mat-preset">Anycubic PETG @Kobra S1 0.4</div>
+          <div class="mat-specs"><span>🌡 230°C / 75°C</span><span>⚡ 100/160 mm/s</span><span>📦 241 Ko</span></div>
+          <p class="mat-desc">Chocs, chaleur (<80 °C), clips souples et boîtiers électroniques.</p>
           <div class="mat-cta">⬇ Ouvrir 37_KOBRA_S1_PETG.3mf</div>
         </a>
-        
+      
         <a class="mat-card" href="3mf/37_KOBRA_S1_PLA_SILK.3mf">
-          <div class="mat-top"><span class="mat-title">✨ PLA Silk Effet Miroir</span><span class="alt-badge">Profil Usine · 0 Popup</span></div>
-          <div class="mat-preset">Anycubic PLA Silk @Anycubic Kobra S1 0.4 nozzle</div>
-          <div class="mat-specs"><span>🌡 230 °C / 55 °C</span><span>⚡ 50 / 120 mm/s</span><span>📦 402 Ko</span></div>
-          <p class="mat-desc">Paroi externe ralentie à 50 mm/s (230 °C) pour un effet miroir soyeux uniforme sans bandes mates sur les pièces déco/vitrine.</p>
+          <div class="mat-top"><span class="mat-title">✨ Version PLA Silk</span><span class="alt-badge">Profil Usine · 0 Popup</span></div>
+          <div class="mat-preset">Anycubic PLA Silk @Kobra S1 0.4</div>
+          <div class="mat-specs"><span>🌡 230°C / 55°C</span><span>⚡ 50 mm/s Miroir</span><span>📦 241 Ko</span></div>
+          <p class="mat-desc">Paroi externe ralentie constante pour un fini soyeux ultra-brillant.</p>
           <div class="mat-cta">⬇ Ouvrir 37_KOBRA_S1_PLA_SILK.3mf</div>
         </a>
-      </div>
-    </section>
+    </div>
     
     
-    <section class="sec">
-      <div class="sec-head"><h2>📦 Fichiers STL du projet (6)</h2><span class="pill">Manifold · Z = 0,000 mm</span></div>
-      <div class="table-wrap"><table><thead><tr><th>Fichier STL</th><th>Dimensions (L × P × H)</th><th>Masse est.</th><th>Triangles</th></tr></thead><tbody><tr><td><a class="stl" href="stl/00_PLATEAU_COMPLET_SCANNER_OMEGA_KOBRA_S1.stl">00_PLATEAU_COMPLET_SCANNER_OMEGA_KOBRA_S1.stl</a></td><td><code>219.0 × 132.0 × 18.3 mm</code></td><td>~62 g</td><td>39,160</td></tr><tr><td><a class="stl" href="stl/01_COQUE_AVANT_SCANNER_OMEGA.stl">01_COQUE_AVANT_SCANNER_OMEGA.stl</a></td><td><code>68.0 × 132.0 × 11.5 mm</code></td><td>~21 g</td><td>10,120</td></tr><tr><td><a class="stl" href="stl/02_COQUE_ARRIERE_INTER_ROUGE_14x10_ET_SMA.stl">02_COQUE_ARRIERE_INTER_ROUGE_14x10_ET_SMA.stl</a></td><td><code>70.4 × 132.0 × 18.3 mm</code></td><td>~33 g</td><td>18,912</td></tr><tr><td><a class="stl" href="stl/03_PLASTRON_OMEGA_BICOLORE_SANS_AMS.stl">03_PLASTRON_OMEGA_BICOLORE_SANS_AMS.stl</a></td><td><code>44.0 × 80.0 × 4.5 mm</code></td><td>~6 g</td><td>7,500</td></tr><tr><td><a class="stl" href="stl/04_DIFFUSEUR_8_LED_RACK1U_PAS_7MM_BLANC.stl">04_DIFFUSEUR_8_LED_RACK1U_PAS_7MM_BLANC.stl</a></td><td><code>9.4 × 57.9 × 2.9 mm</code></td><td>~1 g</td><td>2,156</td></tr><tr><td><a class="stl" href="stl/05_COLLERETTE_PARE_CHOCS_ANTENNE_SMA.stl">05_COLLERETTE_PARE_CHOCS_ANTENNE_SMA.stl</a></td><td><code>18.0 × 15.6 × 9.0 mm</code></td><td>~1 g</td><td>472</td></tr></tbody></table></div>
-    </section>
-    <section class="sec"><div class="sec-head"><h2>🖼️ Galerie CAO & Visuels</h2></div><div class="gal-grid"><div class="gal-item" onclick="openLb('images/preview_02.jpg')"><img src="images/preview_02.jpg" alt="preview_02" loading="lazy" /><div class="gal-cap">preview 02</div></div></div></section>
+    <h2><span class="dot"></span>Tous les fichiers `.STL` individuels (6 pièces)</h2>
+    <div class="table-wrap"><table><thead><tr><th>Fichier STL</th><th>Dimensions (X × Y × Z)</th><th>Masse est.</th><th>Validation</th></tr></thead><tbody><tr><td><a class="stl" href="stl/00_PLATEAU_COMPLET_SCANNER_OMEGA_KOBRA_S1.stl">00_PLATEAU_COMPLET_SCANNER_OMEGA_KOBRA_S1.stl</a></td><td>218.7 × 145.0 × 18.2 mm</td><td>~69 g</td><td><span class="pill">STL Z=0 · 0 % Support</span></td></tr><tr><td><a class="stl" href="stl/01_COQUE_AVANT_SCANNER_OMEGA.stl">01_COQUE_AVANT_SCANNER_OMEGA.stl</a></td><td>74.9 × 145.0 × 11.5 mm</td><td>~22 g</td><td><span class="pill">STL Z=0 · 0 % Support</span></td></tr><tr><td><a class="stl" href="stl/02_COQUE_ARRIERE_INTER_ROUGE_14x10_ET_SMA.stl">02_COQUE_ARRIERE_INTER_ROUGE_14x10_ET_SMA.stl</a></td><td>74.9 × 145.0 × 18.2 mm</td><td>~37 g</td><td><span class="pill">STL Z=0 · 0 % Support</span></td></tr><tr><td><a class="stl" href="stl/03_PLASTRON_OMEGA_BICOLORE_SANS_AMS.stl">03_PLASTRON_OMEGA_BICOLORE_SANS_AMS.stl</a></td><td>51.0 × 78.0 × 5.5 mm</td><td>~8 g</td><td><span class="pill">STL Z=0 · 0 % Support</span></td></tr><tr><td><a class="stl" href="stl/04_DIFFUSEUR_8_LED_RACK1U_PAS_7MM_BLANC.stl">04_DIFFUSEUR_8_LED_RACK1U_PAS_7MM_BLANC.stl</a></td><td>24.9 × 56.4 × 2.5 mm</td><td>~1 g</td><td><span class="pill">STL Z=0 · 0 % Support</span></td></tr><tr><td><a class="stl" href="stl/05_COLLERETTE_PARE_CHOCS_ANTENNE_SMA.stl">05_COLLERETTE_PARE_CHOCS_ANTENNE_SMA.stl</a></td><td>29.5 × 17.4 × 7.2 mm</td><td>~1 g</td><td><span class="pill">STL Z=0 · 0 % Support</span></td></tr></tbody></table></div>
+    <h2><span class="dot"></span>Galerie Studio &amp; Vues CAO 3D</h2><div class="gal-grid"><div class="gal-item" onclick="openLb('images/preview_02.jpg')"><img src="images/preview_02.jpg" alt="CAO_01_VUE_ENSEMBLE" loading="lazy"/><div class="gal-cap">CAO_01_VUE_ENSEMBLE.png</div></div><div class="gal-item" onclick="openLb('DOCS_ET_SOURCES/CAO_02_PLATEAU_DETAIL.png')"><div class="gal-cap">CAO_02_PLATEAU_DETAIL.png</div></div><div class="gal-item" onclick="openLb('DOCS_ET_SOURCES/PHOTO_02_MONTAGE_SOUDURES_ASSEMBLE.jpg')"><div class="gal-cap">PHOTO_02_MONTAGE_SOUDURES_ASSEMBLE.jpg</div></div></div>
     <footer>
       <span>Anycubic Kobra S1 · Profils Usine PLA / PETG / PLA Silk (0 Popup · 0 % Support)</span>
       <span><a href="https://blog.ravindra-job.fr">blog.ravindra-job.fr</a> · <a href="../CATALOGUE_3D.html">Tous les 75 projets</a></span>
