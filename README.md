@@ -92,6 +92,13 @@ Ce dépôt regroupe mes **67 projets** (**661 fichiers `.stl`** + **14 fichiers 
 | **68** | **[Rangements Tuiles Magnétiques Enfants — 5 Concepts dont Tour V3 Poignée Centrale de Voyage (+ .3mf)](./68_rangement_tuiles_magnetiques_tour_voyage_et_concepts/README.md)** | Jeux, Enfants & Famille | `20` + `3 3MF` | [blog.ravindra-job.fr](https://blog.ravindra-job.fr) |
 | **69** | **[Projecteur Orientable 0°–90° & Tunnel Cathédrale « Vitrail » pour Tuiles Magnétiques (+ .3mf)](./69_projecteur_et_tunnel_vitrail_tuiles_magnetiques/README.md)** | Jeux, Enfants & Famille | `4` + `4 3MF` | [blog.ravindra-job.fr](https://blog.ravindra-job.fr) |
 | **70** | **[Organiseur Électronique Gridfinity 4×3 + Poches Tags NFC NTAG215 Ø 25 mm (+ .3mf)](./70_organiseur_electronique_gridfinity_4x3_nfc/README.md)** | Atelier, Élec & Bricolage | `4` + `4 3MF` | [blog.ravindra-job.fr](https://blog.ravindra-job.fr) |
+| **71** | **[Tour à Tiroirs Modulaire Labo Électronique (H39/H51) + 32 Étiquettes 2 Couleurs (+ .3mf)](./71_tour_tiroirs_labo_electronique_etiquettes_2c/README.md)** | Atelier, Élec & Bricolage | `6` + `3 3MF` | [blog.ravindra-job.fr](https://blog.ravindra-job.fr) |
+| **73** | **[Atelier Coloriage Anti-Bascule & Pochoirs Géants (2–3 ans)](./73_atelier_coloriage_2_3_ans_pochoirs_porte_feutres/README.md)** | Jeux, Enfants & Famille (2–3 ans) | `3` + `5 3MF` | [blog.ravindra-job.fr](https://blog.ravindra-job.fr) |
+| **74** | **[Poignées Gros-Poing, Plaques Frottage Magique & Gros Tampons (2–3 ans)](./74_poignees_crayons_frottage_tampons_2_3_ans/README.md)** | Jeux, Enfants & Famille (2–3 ans) | `3` + `5 3MF` | [blog.ravindra-job.fr](https://blog.ravindra-job.fr) |
+| **75** | **[Atelier Peinture Anti-Renversement — Palette Fleur, Gobelet Entonnoir & Rouleaux (2–3 ans)](./75_palette_peinture_gobelet_anti_renversement_2_3_ans/README.md)** | Jeux, Enfants & Famille (2–3 ans) | `4` + `4 3MF` | [blog.ravindra-job.fr](https://blog.ravindra-job.fr) |
+| **76** | **[Circuit de Traçage Montessori Pré-Écriture & Stylet Jumbo (2–3 ans)](./76_circuit_tracage_montessori_pre_ecriture_2_3_ans/README.md)** | Jeux, Enfants & Famille (2–3 ans) | `2` + `4 3MF` | [blog.ravindra-job.fr](https://blog.ravindra-job.fr) |
+| **77** | **[Tour d'Encastrement Montessori 4 Formes Géantes (2–3 ans)](./77_tour_encastrement_montessori_4_formes_2_3_ans/README.md)** | Jeux, Enfants & Famille (2–3 ans) | `2` + `4 3MF` | [blog.ravindra-job.fr](https://blog.ravindra-job.fr) |
+| **78** | **[Mini-Établi Boulons & Écrous Géants Montessori + Clé Jouet (2–3 ans)](./78_etabli_boulons_ecrous_geants_montessori_2_3_ans/README.md)** | Jeux, Enfants & Famille (2–3 ans) | `4` + `4 3MF` | [blog.ravindra-job.fr](https://blog.ravindra-job.fr) |
 
 ---
 
