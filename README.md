@@ -6,9 +6,9 @@
 
 <p align="center">
   <a href="https://blog.ravindra-job.fr"><img src="https://img.shields.io/badge/Blog-blog.ravindra--job.fr-1d4ed8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Blog"/></a>
-  <img src="https://img.shields.io/badge/Projets-78-0ea5e9?style=for-the-badge" alt="Projets"/>
-  <img src="https://img.shields.io/badge/STL-706_Manifold-10b981?style=for-the-badge" alt="STL"/>
-  <img src="https://img.shields.io/badge/3MF-261_PLA%2FPETG%2FSilk-f59e0b?style=for-the-badge" alt="3MF"/>
+  <img src="https://img.shields.io/badge/Projets-79-0ea5e9?style=for-the-badge" alt="Projets"/>
+  <img src="https://img.shields.io/badge/STL-709_Manifold-10b981?style=for-the-badge" alt="STL"/>
+  <img src="https://img.shields.io/badge/3MF-264_PLA%2FPETG%2FSilk-f59e0b?style=for-the-badge" alt="3MF"/>
   <img src="https://img.shields.io/badge/Supports-0%25-22c55e?style=for-the-badge" alt="0% Support"/>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/Licence-CC_BY--SA_4.0_%2B_MIT-6366f1?style=for-the-badge" alt="Licence"/></a>
 </p>
@@ -17,11 +17,11 @@
 
 > **Blog :** [blog.ravindra-job.fr](https://blog.ravindra-job.fr) · **Catalogue Visuel Interactif :** [`CATALOGUE_3D.html`](./CATALOGUE_3D.html) · **Compatibilité FDM :** toute imprimante 3D FDM (`≤ 250 × 250 mm`, buse `0,4 mm`, `0 % support`, maillages manifold `Z = 0,000 mm`) · **Bonus Kobra S1 :** chaque projet possède 3 fichiers `.3mf` usine sans popup (**PLA**, **PETG**, **PLA Silk** — Arachne, 1re couche `0,40 mm`, pied d'éléphant `0,18 mm`).
 
-Ce dépôt regroupe mes **78 projets** (**706 fichiers `.stl`** + **261 fichiers `.3mf` pré-réglés**) prêts à imprimer partagés en accompagnement des articles sur **[blog.ravindra-job.fr](https://blog.ravindra-job.fr)** : boîtiers IoT/ESP32/RF/Homelab 19″, cartes EDC format CB, poterie, atelier électronique Gridfinity/tiroirs, jeux enfants 2–3 ans (coloriage & Montessori) et rangements malins.
+Ce dépôt regroupe mes **79 projets** (**709 fichiers `.stl`** + **264 fichiers `.3mf` pré-réglés**) prêts à imprimer partagés en accompagnement des articles sur **[blog.ravindra-job.fr](https://blog.ravindra-job.fr)** : boîtiers IoT/ESP32/RF/Homelab 19″, cartes EDC format CB, poterie, atelier électronique Gridfinity/tiroirs, jeux enfants 2–3 ans (coloriage & Montessori) et rangements malins.
 
 ---
 
-## 📚 Catalogue complet des 78 projets
+## 📚 Catalogue complet des 79 projets
 
 | # | Aperçu | Projet | Catégorie | STL / 3MF | Article(s) sur le blog |
 | :---: | :---: | :--- | :--- | :---: | :--- |
@@ -103,6 +103,7 @@ Ce dépôt regroupe mes **78 projets** (**706 fichiers `.stl`** + **261 fichiers
 | **79** | <a href="./79_boitier_portail_came_zigbee_thread_diy/README.md"><img src="./assets/thumbs/79.jpg" width="136" alt="Projet 79"/></a> | **[Boîtier Extérieur Portail CAME Zigbee/Thread (ESP32-C6 · 24 V~ · 2-7 · ILS · Goulottes fils)](./79_boitier_portail_came_zigbee_thread_diy/README.md)** | Homelab & Domotique 19″ | `3` + `3 3MF` | [Domotiser son portail CAME en Thread/Zigbee](https://blog.ravindra-job.fr/iot/domotiser-portail-came-zigbee-thread-diy/) |
 | **80** | <a href="./80_boitier_controleur_wled_esp32_sn74ahct125n/README.md"><img src="./assets/thumbs/80.jpg" width="136" alt="Projet 80"/></a> | **[Boîtier Contrôleur WLED Pro (ESP32 + SN74AHCT125N + R1 330 Ω + C1 1000 µF + Fuse 10 A)](./80_boitier_controleur_wled_esp32_sn74ahct125n/README.md)** | Homelab & Domotique 19″ | `3` + `3 3MF` | [WLED sur ESP32 : WS2812B et SK6812 RGBW](https://blog.ravindra-job.fr/iot/wled-rubans-led-esp32-home-assistant/) |
 | **81** | <a href="./81_boitier_detecteur_coupure_edf_230v_3_en_1/README.md"><img src="./assets/thumbs/81.jpg" width="136" alt="Projet 81"/></a> | **[Boîtier 3-en-1 Détecteur Coupure EDF 230 V (Cloison Galvanique · Relais 5 V / PC817 · ESP32-C3 / Aqara)](./81_boitier_detecteur_coupure_edf_230v_3_en_1/README.md)** | Homelab & Domotique 19″ | `3` + `3 3MF` | [Alerte coupure EDF à 3 € : 4 montages + reprise auto](https://blog.ravindra-job.fr/cloud/auto-healer-post-coupure-electrique-230v-docker-nfs-zigbee-aqara/) |
+| **82** | <a href="./82_boitier_mini_ups_18650_lx2bups_15w_hex_aero/README.md"><img src="./assets/thumbs/82.jpg" width="136" alt="Projet 82"/></a> | **[Boîtier Mini-UPS 18650 Ventilé « Hex-Aero Vitrine » (LX-2BUPS 15 W · 30 Alvéoles 47° · 470 µF)](./82_boitier_mini_ups_18650_lx2bups_15w_hex_aero/README.md)** | Homelab & Domotique 19″ | `3` + `3 3MF` | [LX-2BUPS : mini-UPS 18650 pour ESP32 et Raspberry Pi](https://blog.ravindra-job.fr/iot/mini-ups-18650-type-c-15w-onduleur-diy/) |
 
 ---
 
@@ -133,7 +134,7 @@ Ce dépôt regroupe mes **78 projets** (**706 fichiers `.stl`** + **261 fichiers
 
 ## 📄 Catalogues
 
-- 🌐 Catalogue visuel HTML (78 projets) : [`CATALOGUE_3D.html`](./CATALOGUE_3D.html)
+- 🌐 Catalogue visuel HTML (79 projets) : [`CATALOGUE_3D.html`](./CATALOGUE_3D.html)
 - 📄 Catalogue texte : [`CATALOGUE_COMPLET_STL.txt`](./CATALOGUE_COMPLET_STL.txt)
 - 📊 Catalogue JSON : [`CATALOGUE_COMPLET_STL.json`](./CATALOGUE_COMPLET_STL.json)
 
