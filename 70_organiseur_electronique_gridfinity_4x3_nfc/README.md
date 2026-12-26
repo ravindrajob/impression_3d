@@ -1,20 +1,23 @@
-# 70. Organiseur Électronique Gridfinity 4×3 + Poches Tags NFC NTAG215 Ø 25 mm (+ .3mf)
+# 70. Organiseur Électronique Gridfinity 4×3 PRO — Symboles Gravés + Poches NFC NTAG215 (+ .3mf PLA)
 
-> **Catégorie :** Atelier, Élec & Bricolage · **Fichiers STL :** 4 · **Fichiers `.3mf` pré-réglés (Kobra S1 + ACE Pro) :** 4 · **Supports :** `0 %` · **[⬅️ Retour au catalogue](../README.md)**
+> **Catégorie :** Atelier, Élec & Bricolage · **Fichiers STL :** 4 · **Fichiers `.3mf` pré-réglés (Kobra S1 · PLA Usine) :** 4 · **Supports :** `0 %` · **[⬅️ Retour au catalogue](../README.md)**
 
 <p align="center">
-  <img src="./images/preview_01.jpg" alt="Organiseur Électronique Gridfinity 4×3 + Poches Tags NFC NTAG215 Ø 25 mm (+ .3mf)" width="760"/>
+  <img src="./images/preview_pro_symboles_graves.png" alt="Organiseur Électronique Gridfinity 4×3 PRO — Symboles schématiques gravés au fond et devant chaque alvéole" width="820"/>
 </p>
 
-## 🎯 Présentation
+## 🎯 Présentation (Édition PRO V2)
 
-Baseplate Gridfinity 4×3 et 3 bacs dédiés labo électronique (6 cases courbées passifs/LEDs, 4 baies PCB ESP32/CC1101/OLED, 3 cases Wago 221 & inserts M2/M3) avec poches frontales affleurantes pour pastilles NFC NTAG215 Ø 25 mm + .3mf ACE Pro.
+Baseplate Gridfinity 4×3 et 3 bacs labo électronique **entièrement gravés** (`0 %` support) :
+- **Symboles schématiques électroniques gravés au fond (`0,80 mm`)** de chaque alvéole : Résistance, Condensateur, LED, Diode, Bouton, Puce IC, ESP32+WiFi, Antenne RF CC1101, Écran OLED, Module PCB, Câbles DuPont, Bornier Wago 221 et Inserts laiton M2 & M3.
+- **Bandeaux d'étiquetage PRO à `45°` gravés devant chaque alvéole** : `RES · CAP · LED · DIO · BTN · IC`, `ESP · RF · OLED · MOD · CABLES - DUPONT`, `WAGO · M2 · M3`.
+- **Poches frontales affleurantes NFC NTAG215 `Ø 25,8 mm`** avec icône `((•))` gravée au fond + repères frontaux (`RC/LED`, `MCU/RF`, `221/M2/3`).
 
 ---
 
-## ⚡ Fichiers `.3MF` pré-réglés Kobra S1 + ACE Pro (4 fichiers)
+## ⚡ Fichiers `.3MF` pré-réglés Kobra S1 — PLA Usine (4 fichiers)
 
-Prêts à trancher directement dans **Anycubic Slicer Next** (générateur **Arachne**, 1re couche `0,40 mm`, compensation pied d'éléphant `0,18 mm`, `0 %` support, incrustation 2 couleurs **QR Code `blog.ravindra-job.fr` + signature `RAVINDRA`** intégrée) :
+Prêts à trancher directement dans **Anycubic Slicer Next** (profil d'usine **`Anycubic PLA @Anycubic Kobra S1 0.4 nozzle`** = **0 popup**, générateur **Arachne**, 1re couche `0,40 mm`, compensation pied d'éléphant `0,18 mm`, `0 %` support, **QR Code `25×25 mm` + `BLOG.RAVINDRA-JOB.FR`** sous les pieds) :
 
 - [`70A_grille_gridfinity_4x3.3mf`](./stl/70A_grille_gridfinity_4x3.3mf)
 - [`70B_bac_composants_6cases_2x2.3mf`](./stl/70B_bac_composants_6cases_2x2.3mf)
@@ -25,21 +28,21 @@ Prêts à trancher directement dans **Anycubic Slicer Next** (générateur **Ara
 
 ## 📦 Fichiers `.STL` (4 pièces)
 
-| Fichier `.STL` | Dimensions (`X × Y × Z`) | Masse est. |
+| Fichier `.STL` | Dimensions (`X × Y × Z`) | Masse est. (PLA) |
 | :--- | :---: | :---: |
-| [`70A_grille_gridfinity_4x3.stl`](./stl/70A_grille_gridfinity_4x3.stl) | `168.0 × 126.0 × 5.2 mm` | ~13.2 g |
-| [`70B_bac_composants_6cases_2x2.stl`](./stl/70B_bac_composants_6cases_2x2.stl) | `83.5 × 83.5 × 38.0 mm` | ~67.3 g |
-| [`70C_bac_modules_esp32_2x2.stl`](./stl/70C_bac_modules_esp32_2x2.stl) | `83.5 × 83.5 × 42.0 mm` | ~71.6 g |
-| [`70D_bac_wago_inserts_2x1.stl`](./stl/70D_bac_wago_inserts_2x1.stl) | `83.5 × 41.5 × 36.0 mm` | ~34.1 g |
+| [`70A_grille_gridfinity_4x3.stl`](./stl/70A_grille_gridfinity_4x3.stl) | `168.0 × 126.0 × 5.2 mm` | ~15 g |
+| [`70B_bac_composants_6cases_2x2.stl`](./stl/70B_bac_composants_6cases_2x2.stl) | `83.5 × 83.5 × 38.0 mm` | ~77 g |
+| [`70C_bac_modules_esp32_2x2.stl`](./stl/70C_bac_modules_esp32_2x2.stl) | `83.5 × 83.5 × 42.0 mm` | ~81 g |
+| [`70D_bac_wago_inserts_2x1.stl`](./stl/70D_bac_wago_inserts_2x1.stl) | `83.5 × 41.5 × 36.0 mm` | ~39 g |
 
 ---
 
 ## ⚙️ Réglages Slicer recommandés (FDM · buse `0,4 mm`)
 
-- **Matériau :** PETG ou PLA+
-- **Hauteur de couche :** `0,20 mm` (`0,12–0,16 mm` pour figurines / filetages / tampons)
+- **Matériau :** **PLA** (profil d'usine `Anycubic PLA` dans les `.3mf` — gravures schématiques ultra-nettes, zéro bavure !)
+- **Hauteur de couche :** `0,20 mm`
 - **Générateur de parois :** **Arachne** · **1re couche :** largeur `0,40 mm`, compensation pied d'éléphant `0,18 mm`
-- **Parois / Remplissage :** `3` périmètres · `15–20 %` Gyroïde
+- **Parois / Remplissage :** `3` périmètres · `15 %` Gyroïde
 - **Supports :** **Aucun (`0 %`)** — toutes les pièces reposent à plat sur `Z = 0,000 mm`.
 
 <p align="center"><a href="https://blog.ravindra-job.fr">blog.ravindra-job.fr</a> · <a href="../README.md">Catalogue complet</a></p>
