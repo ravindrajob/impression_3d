@@ -1,31 +1,31 @@
-# 68. Rangements Tuiles Magnétiques Enfants — Unibloc Archi V5 « Clic-Slide » & 6 Concepts (PLA .3mf)
+# 68. Rangements Tuiles Magnétiques Enfants — Unibloc V6 All-In-One (61+ Pièces + Garage 2 Voitures · Clic-Slide)
 
-> **Catégorie :** Jeux, Enfants & Famille · **Fichiers STL :** 24 · **Supports :** `0 %` · **CSG :** `0,000000 mm³` · **[⬅️ Retour au catalogue](../README.md)**
+> **Catégorie :** Jeux, Enfants & Famille · **Fichiers STL :** 24 · **Supports :** `0 %` (audit porte-à-faux strict `86,7 mm²`!) · **CSG :** `0,000000 mm³` · **[⬅️ Retour au catalogue](../README.md)**
 
 <p align="center">
-  <img src="./images/preview_01.jpg" alt="Unibloc Archi V5 avec Poignée Télescopique Clic-Slide (PLA 1 couleur · 0 % support)" width="820"/>
+  <img src="./images/preview_01.jpg" alt="Unibloc V6 All-In-One avec Garage 2 Voitures, nid d'abeille 3 rangées et Poignée Clic-Slide (PLA 1 couleur · 0 % support)" width="820"/>
 </p>
 
-## 🎯 ★ Nouveauté V5 : « Unibloc Archi + Poignée Clic-Slide » (Zéro clé · Zéro support)
+## 🎯 ★ Nouveauté V6 : « Unibloc All-In-One 61+ Pièces (AVEC GARAGE 2 VOITURES!) + Clic-Slide »
 
-- **Monolithe architectural Hex-Aero Éco (`240,4 × 170,0 × 90,0 mm`, `R = 3 mm`, `-63,7 %` de volume CAO) :** calibré pour un coffret complet **Lovchil 61 pièces (`7,0–7,5 cm`)**, Magna-Tiles & Connetix (`13–14` tuiles/puits = jusqu'à `68` tuiles plates dans 1 seul bloc, dont le Grand Triangle `75×145 mm`) !
-- **69 alvéoles nid d'abeille arrondies `Hex-Aero 46°` (`0 %` support) + voûtes `45°` invisibles par-dessous :** évidement total des zones mortes triangulaires + fonds ajourés « emporte-pièce » tout en gardant un **toit plat 100 % unibloc**.
-- **Poignée-U télescopique « Clic-Slide » (2 pièces seulement · ZÉRO clé · ZÉRO vis · ZÉRO colle) :** imprimée à plat (fibres PLA continues `> 25 kg`), ses **2 bras élastiques intégrés** (`strain PLA 0,94 % < 1,2 %`) se clipsent en 1 geste par le haut (butée mécanique `45,3 mm³`). Fermée = **100 % à fleur (`Z = 90,0 mm`)** ; tirée = **`+47,3 mm`** de course !
-- **Empilage 100 % à fleur (`0,0 mm` de décalage externe) :** 4 cônes `45°` cachés sur colonnes pleines (`221 × 103 mm`) + 3 pictos minimalistes propres (`CSG 0,000 mm³`) + QR Code `22×22 mm` & `BLOG.RAVINDRA-JOB.FR` gravé dessous.
+- **100 % d'un coffret complet Lovchil 61 pièces (`7,0–7,5 cm`), Magna-Tiles & Connetix dans UN SEUL monolithe (`240,0 × 232,0 × 84,0 mm`, `9 mm` loin de la ligne de purge Kobra S1 !)** : `26` carrés/fenêtres/portes + `13` équilatéraux + `13` grands triangles `75×145` + `13` triangles rectangles + **★ GARAGE DRIVE-IN `78×166×81,4 mm` pour les `2×` voitures/wagons rouges à roues** + bac bonus !
+- **Zéro porte-à-faux / Zéro voûte flottante (audit strict `86,7 mm²` uniquement sur les 2 ponts `8,8 mm` de la poignée !)** : **143 alvéoles nid d'abeille `Hex-Aero 47°` sur 3 rangées** + fonds ajourés « emporte-pièce » + 0 zone morte fermée.
+- **Poignée-U télescopique « Clic-Slide » (`06B`, `10 g`, 12 min · ZÉRO clé · ZÉRO vis · ZÉRO colle) :** imprimée à plat (fibres PLA continues `> 25 kg`), ses **2 bras élastiques intégrés** (`strain PLA 0,94 % < 1,2 %`) se clipsent en 1 geste par le haut (butée `45,7 mm³`). Fermée = **100 % à fleur (`Z = 84,0 mm`)** ; tirée = **`+41,3 mm`** !
+- **Empilage 100 % à fleur (`0,0 mm` de décalage externe) :** 4 cônes `45°` aux 4 angles + QR Code `22×22 mm` & `BLOG.RAVINDRA-JOB.FR` gravé dessous.
 - **Inclut aussi tous les concepts V1–V4 :** Tour V4 + modules latéraux chaînables, Caddy Montessori, Pods, Valise PlayBox et Plateau Boîte à Formes.
 
 ## 📐 Vues CAO 3D & Coupe Mécanique « Clic-Slide »
 
 <p align="center">
-  <img src="./images/preview_v5_unibloc_clic_slide.jpg" alt="Vues CAO 4 panneaux et coupe mécanique Clic-Slide V5" width="820"/>
+  <img src="./images/preview_v5_unibloc_clic_slide.jpg" alt="Vues CAO 4 panneaux V6 All-In-One + Garage 2 Voitures + Coupe Clic-Slide" width="820"/>
 </p>
 
 ---
 
 ## ⚡ Plateaux `.3MF` dédiés Kobra S1 — PLA 1 Couleur (0 Popup · 0 Purge · 0 % Support)
 
-- [`06A_unibloc_archi_v5_PLA.3mf`](./stl/06A_unibloc_archi_v5_PLA.3mf) — **★ RECOMMANDÉ Monolithe Hex-Aero Éco V5.1 centré** (`240,4 × 170,0 × 90,0 mm`, **40 mm loin de la ligne de purge !**)
-- [`06B_poignee_clic_slide_v5_PLA.3mf`](./stl/06B_poignee_clic_slide_v5_PLA.3mf) — **★ Poignée Clic-Slide V5.1 à plat** (`11 g` PLA · 12 min · fibres continues `> 25 kg`)
+- [`06A_unibloc_archi_v5_PLA.3mf`](./stl/06A_unibloc_archi_v5_PLA.3mf) — **★ RECOMMANDÉ Monolithe V6 All-In-One 61+ pcs + Garage 2 Voitures** (`240,0 × 232,0 × 84,0 mm`, centré **`9 mm` loin de la ligne de purge !**)
+- [`06B_poignee_clic_slide_v5_PLA.3mf`](./stl/06B_poignee_clic_slide_v5_PLA.3mf) — **★ Poignée Clic-Slide V6 à plat** (`10 g` PLA · 12 min · fibres continues `> 25 kg`)
 - [`04A_tour_voyage_poignee.3mf`](./stl/04A_tour_voyage_poignee.3mf) — Tour V4 Empilable + Poignée rétractable à clé
 - [`04C_tour_rack_plaques150.3mf`](./stl/04C_tour_rack_plaques150.3mf) — Rack Plaques `150 × 150 mm` chaînable
 - [`04D_tour_dock_voiture.3mf`](./stl/04D_tour_dock_voiture.3mf) — Dock Voiture / 2× wagons rouges Lovchil
@@ -36,7 +36,7 @@
 
 | Fichier `.STL` | Dimensions (`X × Y × Z`) | Masse est. |
 | :--- | :---: | :---: |
-| [`00_PLATEAU_COMPLET_UNIBLOC_V5_CLIC_SLIDE.stl`](./stl/00_PLATEAU_COMPLET_UNIBLOC_V5_CLIC_SLIDE.stl) | `240.4 × 239.3 × 92.8 mm` | ~516 g |
+| [`00_PLATEAU_COMPLET_UNIBLOC_V5_CLIC_SLIDE.stl`](./stl/00_PLATEAU_COMPLET_UNIBLOC_V5_CLIC_SLIDE.stl) | `240.0 × 232.0 × 86.8 mm` | ~551 g |
 | [`01A_caddy_pro.stl`](./stl/01A_caddy_pro.stl) | `240.0 × 178.0 × 122.0 mm` | ~436 g |
 | [`01B_caddy_pictos.stl`](./stl/01B_caddy_pictos.stl) | `134.0 × 18.0 × 2.6 mm` | ~4 g |
 | [`02A_pod_carres.stl`](./stl/02A_pod_carres.stl) | `95.6 × 124.0 × 70.0 mm` | ~102 g |
@@ -58,8 +58,8 @@
 | [`04H_poignee_retractable_et_cle.stl`](./stl/04H_poignee_retractable_et_cle.stl) | `118.0 × 54.0 × 7.4 mm` | ~8 g |
 | [`05A_plateau_boite_formes.stl`](./stl/05A_plateau_boite_formes.stl) | `242.2 × 208.8 × 70.0 mm` | ~295 g |
 | [`05B_plateau_plaque_pictos.stl`](./stl/05B_plateau_plaque_pictos.stl) | `60.0 × 39.0 × 2.6 mm` | ~3 g |
-| [`06A_unibloc_archi_v5.stl`](./stl/06A_unibloc_archi_v5.stl) | `240.4 × 170.0 × 92.8 mm` | ~504 g |
-| [`06B_poignee_clic_slide_v5.stl`](./stl/06B_poignee_clic_slide_v5.stl) | `64.3 × 87.5 × 8.0 mm` | ~12 g |
+| [`06A_unibloc_archi_v5.stl`](./stl/06A_unibloc_archi_v5.stl) | `240.0 × 232.0 × 86.8 mm` | ~551 g |
+| [`06B_poignee_clic_slide_v5.stl`](./stl/06B_poignee_clic_slide_v5.stl) | `64.3 × 81.5 × 8.0 mm` | ~12 g |
 
 ---
 
@@ -79,7 +79,7 @@
 
 | Matériau | Profil Usine (0 Popup) | Fichier `.3mf` |
 | :--- | :--- | :--- |
-| 🟦 **PLA** ⭐ | `Anycubic PLA @Anycubic Kobra S1 0.4 nozzle` (`210/55 °C` · `150/220 mm/s`) | [`68_KOBRA_S1_PLA.3mf`](./3mf/68_KOBRA_S1_PLA.3mf) (`141 Ko`) |
-| 🟧 **PETG**  | `Anycubic PETG @Anycubic Kobra S1 0.4 nozzle` (`230/75 °C` · `100/160 mm/s`) | [`68_KOBRA_S1_PETG.3mf`](./3mf/68_KOBRA_S1_PETG.3mf) (`141 Ko`) |
-| ✨ **PLA Silk**  | `Anycubic PLA Silk @Anycubic Kobra S1 0.4 nozzle` (`230/55 °C` · `50 mm/s` miroir) | [`68_KOBRA_S1_PLA_SILK.3mf`](./3mf/68_KOBRA_S1_PLA_SILK.3mf) (`141 Ko`) |
+| 🟦 **PLA** ⭐ | `Anycubic PLA @Anycubic Kobra S1 0.4 nozzle` (`210/55 °C` · `150/220 mm/s`) | [`68_KOBRA_S1_PLA.3mf`](./3mf/68_KOBRA_S1_PLA.3mf) (`101 Ko`) |
+| 🟧 **PETG**  | `Anycubic PETG @Anycubic Kobra S1 0.4 nozzle` (`230/75 °C` · `100/160 mm/s`) | [`68_KOBRA_S1_PETG.3mf`](./3mf/68_KOBRA_S1_PETG.3mf) (`101 Ko`) |
+| ✨ **PLA Silk**  | `Anycubic PLA Silk @Anycubic Kobra S1 0.4 nozzle` (`230/55 °C` · `50 mm/s` miroir) | [`68_KOBRA_S1_PLA_SILK.3mf`](./3mf/68_KOBRA_S1_PLA_SILK.3mf) (`101 Ko`) |
 <!-- 3MF_PACK_KOBRA_S1_END -->
