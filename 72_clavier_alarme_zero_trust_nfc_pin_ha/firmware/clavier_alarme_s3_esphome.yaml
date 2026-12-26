@@ -1,0 +1,464 @@
+# ==============================================================================
+# PROJET #72 — CLAVIER D'ALARME ZERO-TRUST (ESP32-S3 N16R8 · ESPHome)
+# ==============================================================================
+# RÈGLE D'OR SÉCURITÉ :
+#   AUCUN code PIN, AUCUN UID de badge autorisé n'est stocké dans ce firmware !
+#   L'ESP32 agit comme un terminal chiffré (Noise Curve25519 + ChaCha20-Poly1305) :
+#   toute vérification (2FA Badge+PIN, Super-PIN, Duress PIN, Anti-bruteforce)
+#   est effectuée côté Home Assistant / Alarmo dans le rack serveur sécurisé.
+# ==============================================================================
+
+substitutions:
+  device_name: "clavier-alarme-entree"
+  friendly_name: "Clavier Alarme Entrée"
+
+esphome:
+  name: ${device_name}
+  friendly_name: ${friendly_name}
+  on_boot:
+    priority: -100
+    then:
+      - script.execute: show_status_led
+
+esp32:
+  board: esp32-s3-devkitc-1
+  variant: esp32s3
+  framework:
+    type: esp-idf
+
+logger:
+  level: INFO
+  # En production, passer à WARN pour ne jamais logger de touches sur l'UART0 !
+
+wifi:
+  ssid: !secret wifi_iot_ssid
+  password: !secret wifi_iot_password
+  fast_connect: true
+  # Pas de captive_portal ni d'AP de secours ouvert sur un organe de sécurité !
+
+# Chiffrement bout-en-bout par appareil (Curve25519 + ChaCha20-Poly1305)
+api:
+  encryption:
+    key: !secret api_key_clavier_alarme
+  reboot_timeout: 0s  # Ne jamais rebooter en boucle si le Wi-Fi est brouillé (garde le tamper/état actif!)
+  services:
+    # Service appelé par Home Assistant pour piloter le retour visuel & sonore du clavier
+    - service: feedback
+      variables:
+        status: string    # "ok" | "denied" | "locked" | "armed_away" | "armed_night" | "countdown" | "duress_ok"
+        message: string   # Court texte affiché 5 s sur l'OLED (ex: "DESARME", "BLOQUE 5 MIN")
+      then:
+        - lambda: |-
+            id(oled_msg) = message;
+            id(msg_until_ms) = millis() + 5000;
+            id(last_pin_len) = 0;
+        - if:
+            condition:
+              lambda: 'return status == "ok" || status == "duress_ok";'
+            then:
+              # Pour duress_ok (code contrainte), le retour local est IDENTIQUE à "ok" pour protéger l'utilisateur !
+              - rtttl.play: "ok:d=16,o=6,b=180:c,e,g"
+              - light.turn_on: { id: led_bar, brightness: 40%, red: 0%, green: 100%, blue: 15% }
+              - delay: 2s
+              - script.execute: show_status_led
+        - if:
+            condition:
+              lambda: 'return status == "denied";'
+            then:
+              - rtttl.play: "err:d=8,o=4,b=160:c,p,c"
+              - light.turn_on: { id: led_bar, brightness: 40%, red: 100%, green: 0%, blue: 0% }
+              - delay: 1.5s
+              - script.execute: show_status_led
+        - if:
+            condition:
+              lambda: 'return status == "locked";'
+            then:
+              - rtttl.play: "lock:d=4,o=4,b=140:e,c,a3"
+              - light.turn_on: { id: led_bar, brightness: 40%, red: 100%, green: 15%, blue: 0%, effect: "Pulse" }
+        - if:
+            condition:
+              lambda: 'return status == "countdown";'
+            then:
+              - rtttl.play: "tick:d=32,o=6,b=140:a"
+              - light.turn_on: { id: led_bar, brightness: 35%, red: 100%, green: 55%, blue: 0%, effect: "Pulse" }
+
+ota:
+  - platform: esphome
+    password: !secret ota_clavier_alarme
+
+# ==============================================================================
+# ÉTAT INTERNE VOLATIL (EFFACÉ IMMÉDIATEMENT APRÈS CHAQUE ENVOI !)
+# ==============================================================================
+globals:
+  - id: last_rfid_uid
+    type: std::string
+    restore_value: no
+    initial_value: '""'
+  - id: rfid_expire_ms
+    type: uint32_t
+    restore_value: no
+    initial_value: '0'
+  - id: stealth_unlocked_until_ms
+    type: uint32_t
+    restore_value: no
+    initial_value: '0'
+  - id: requested_action
+    type: std::string
+    restore_value: no
+    initial_value: '"disarm"'   # "disarm" | "arm_away" | "arm_night"
+  - id: last_pin_len
+    type: int
+    restore_value: no
+    initial_value: '0'
+  - id: oled_msg
+    type: std::string
+    restore_value: no
+    initial_value: '""'
+  - id: msg_until_ms
+    type: uint32_t
+    restore_value: no
+    initial_value: '0'
+
+# ==============================================================================
+# SYNCHRONISATION TEMPS RÉEL DE L'ALARME HOME ASSISTANT (ALARMO)
+# ==============================================================================
+text_sensor:
+  - platform: homeassistant
+    id: ha_alarm_state
+    entity_id: alarm_control_panel.maison
+    on_value:
+      then:
+        - script.execute: show_status_led
+
+# Permet d'activer/désactiver la touche secrète TTP223 depuis Home Assistant
+switch:
+  - platform: template
+    id: require_stealth_wake
+    name: "Exiger Touche Secrète TTP223"
+    optimistic: true
+    restore_mode: RESTORE_DEFAULT_ON
+
+# ==============================================================================
+# 1. CLAVIER MATRICIEL PCB 4×4 (8 GPIOs PROPRES · ZERO STRAPPING PIN)
+# ==============================================================================
+matrix_keypad:
+  id: keypad_4x4
+  rows:
+    - pin: GPIO4
+    - pin: GPIO5
+    - pin: GPIO6
+    - pin: GPIO7
+  columns:
+    - pin: GPIO15
+    - pin: GPIO16
+    - pin: GPIO17
+    - pin: GPIO18
+  keys: "123A456B789C*0#D"
+  has_diodes: false
+
+# Touches de mode dédiées : A = Armer Absent · B = Armer Nuit · C = Effacer · D = Statut
+binary_sensor:
+  - platform: matrix_keypad
+    keypad_id: keypad_4x4
+    key: "A"
+    id: key_arm_away
+    on_press:
+      - lambda: |-
+          id(requested_action) = "arm_away";
+          id(oled_msg) = "MODE: ARMER ABSENT";
+          id(msg_until_ms) = millis() + 4000;
+      - rtttl.play: "a:d=32,o=6,b=180:e"
+
+  - platform: matrix_keypad
+    keypad_id: keypad_4x4
+    key: "B"
+    id: key_arm_night
+    on_press:
+      - lambda: |-
+          id(requested_action) = "arm_night";
+          id(oled_msg) = "MODE: ARMER NUIT";
+          id(msg_until_ms) = millis() + 4000;
+      - rtttl.play: "b:d=32,o=6,b=180:g"
+
+  - platform: matrix_keypad
+    keypad_id: keypad_4x4
+    key: "C"
+    id: key_cancel
+    on_press:
+      - lambda: |-
+          id(requested_action) = "disarm";
+          id(last_rfid_uid).clear();
+          id(rfid_expire_ms) = 0;
+          id(last_pin_len) = 0;
+          id(oled_msg) = "ANNULE";
+          id(msg_until_ms) = millis() + 2000;
+      - rtttl.play: "c:d=32,o=5,b=180:c"
+      - script.execute: show_status_led
+
+  # ----------------------------------------------------------------------------
+  # 2. ANTI-ARRACHEMENT MURAL FAIL-SAFE (KW11-3Z COM+NO -> FERMÉ AU MUR, OUVERT = ALARME!)
+  # ----------------------------------------------------------------------------
+  - platform: gpio
+    id: tamper_switch
+    name: "Sabotage Arrachement Boîtier"
+    device_class: tamper
+    pin:
+      number: GPIO21
+      mode:
+        input: true
+        pullup: true
+      inverted: false   # Levier appuyé au mur (COM-NO fermé) -> LOW (OK) ; arrachement ou fil coupé -> HIGH (SABOTAGE!)
+    filters:
+      - delayed_on: 80ms
+    on_press:
+      - homeassistant.event:
+          event: esphome.alarme_clavier_tamper
+          data:
+            device: ${device_name}
+      - rtttl.play: "tamper:d=8,o=6,b=200:c,g,c,g,c,g"
+      - light.turn_on: { id: led_bar, brightness: 40%, red: 100%, green: 0%, blue: 0%, effect: "Pulse" }
+
+  # ----------------------------------------------------------------------------
+  # 3. TOUCHE SECRÈTE CAPACITIVE CACHÉE TTP223 (À TRAVERS 1,6 MM DE PLASTIQUE!)
+  # ----------------------------------------------------------------------------
+  - platform: gpio
+    id: ttp223_secret_wake
+    name: "Touche Secrète Réveil"
+    internal: true
+    pin:
+      number: GPIO39
+      mode:
+        input: true
+    filters:
+      - delayed_on: 600ms   # Appui volontaire 0,6 s pour éviter tout faux réveil !
+    on_press:
+      - lambda: |-
+          id(stealth_unlocked_until_ms) = millis() + 30000;  // Fenêtre active 30 s
+          id(oled_msg) = "CLAVIER ACTIF (30s)";
+          id(msg_until_ms) = millis() + 2500;
+      - rtttl.play: "wake:d=32,o=6,b=200:c,g"
+      - light.turn_on: { id: led_bar, brightness: 30%, red: 0%, green: 60%, blue: 100% }
+
+  # ----------------------------------------------------------------------------
+  # 4. DÉTECTION COUPURE SECTEUR 5V (EN AMONT DE L'UPS 18650!)
+  # ----------------------------------------------------------------------------
+  - platform: gpio
+    id: mains_power_present
+    name: "Alimentation Secteur 5V"
+    device_class: power
+    pin:
+      number: GPIO2
+      mode:
+        input: true
+        pulldown: true
+    filters:
+      - delayed_off: 1500ms
+    on_release:
+      - homeassistant.event:
+          event: esphome.alarme_clavier_coupure_secteur
+          data:
+            device: ${device_name}
+
+key_collector:
+  - id: pin_collector
+    source_id: keypad_4x4
+    min_length: 4
+    max_length: 10
+    allowed_keys: "0123456789"
+    end_keys: "#"
+    back_keys: "*"
+    clear_keys: "C"
+    timeout: 15s
+    on_progress:
+      - lambda: |-
+          id(last_pin_len) = x.length();
+      - rtttl.play: "k:d=64,o=6,b=200:e"
+    on_timeout:
+      - lambda: |-
+          id(last_pin_len) = 0;
+          id(requested_action) = "disarm";
+          id(oled_msg) = "DELAI EXPIRE";
+          id(msg_until_ms) = millis() + 2000;
+    on_result:
+      - lambda: |-
+          bool stealth_ok = (!id(require_stealth_wake).state) || (millis() < id(stealth_unlocked_until_ms));
+          std::string uid_now = (millis() < id(rfid_expire_ms)) ? id(last_rfid_uid) : "";
+          id(api_send_pin_attempt).execute(x, uid_now, id(requested_action), stealth_ok);
+          // Effacement immédiat de la RAM locale (Zero-Knowledge!)
+          id(last_rfid_uid).clear();
+          id(rfid_expire_ms) = 0;
+          id(requested_action) = "disarm";
+          id(last_pin_len) = 0;
+
+script:
+  - id: api_send_pin_attempt
+    parameters:
+      pin_code: string
+      rfid_uid: string
+      action_mode: string
+      stealth_ok: bool
+    then:
+      - if:
+          condition:
+            lambda: 'return !stealth_ok;'
+          then:
+            # Touche secrète non validée : refus discret sans même solliciter l'alarme !
+            - rtttl.play: "nope:d=16,o=4,b=160:c"
+            - lambda: |-
+                id(oled_msg) = "VERROUILLE";
+                id(msg_until_ms) = millis() + 2000;
+          else:
+            - homeassistant.event:
+                event: esphome.alarme_clavier_submit
+                data:
+                  device: ${device_name}
+                  pin: !lambda 'return pin_code;'
+                  rfid_uid: !lambda 'return rfid_uid;'
+                  action: !lambda 'return action_mode;'
+                  stealth_ok: !lambda 'return stealth_ok ? "true" : "false";'
+
+  - id: show_status_led
+    then:
+      - lambda: |-
+          auto st = id(ha_alarm_state).state;
+          auto call = id(led_bar).turn_on();
+          call.set_effect("None");
+          call.set_brightness(0.30f);
+          if (st == "disarmed") {
+            call.set_rgb(0.0f, 0.9f, 0.15f);   // Vert = Désarmé
+          } else if (st == "armed_away" || st == "triggered") {
+            call.set_rgb(1.0f, 0.0f, 0.0f);    // Rouge = Armé Absent / Déclenché
+          } else if (st == "armed_night" || st == "armed_home") {
+            call.set_rgb(0.15f, 0.35f, 1.0f);  // Bleu = Armé Nuit
+          } else if (st == "pending" || st == "arming") {
+            call.set_rgb(1.0f, 0.50f, 0.0f);   // Orange = Délai entrée/sortie
+            call.set_effect("Pulse");
+          } else {
+            call.set_rgb(0.4f, 0.4f, 0.4f);    // Gris = Hors ligne
+          }
+          call.perform();
+
+# ==============================================================================
+# 5. LECTEUR NFC/RFID 13,56 MHz MFRC522 MINI (SPI 3,3 V STRICT!)
+# ==============================================================================
+spi:
+  clk_pin: GPIO12
+  miso_pin: GPIO13
+  mosi_pin: GPIO11
+
+rc522_spi:
+  cs_pin: GPIO10
+  reset_pin: GPIO14
+  update_interval: 350ms
+  on_tag:
+    then:
+      - lambda: |-
+          id(last_rfid_uid) = x;
+          id(rfid_expire_ms) = millis() + 15000;            // Badge valable 15 s pour saisir le PIN (2FA!)
+          id(stealth_unlocked_until_ms) = millis() + 30000; // Un badge lu réveille aussi le clavier
+          id(oled_msg) = "BADGE LU -> PIN #";
+          id(msg_until_ms) = millis() + 15000;
+      - rtttl.play: "tag:d=32,o=6,b=180:g,c7"
+      - light.turn_on: { id: led_bar, brightness: 35%, red: 0%, green: 85%, blue: 100% }
+      - homeassistant.event:
+          event: esphome.alarme_clavier_badge_scan
+          data:
+            device: ${device_name}
+            rfid_uid: !lambda 'return x;'
+
+# ==============================================================================
+# 6. ÉCRAN OLED 0,91" (128×32 I2C) + BARRE WS2812B + BUZZER RTTTL + BATTERIE
+# ==============================================================================
+i2c:
+  sda: GPIO8
+  scl: GPIO9
+  scan: true
+  frequency: 400kHz
+
+font:
+  - file: "gfonts://Roboto Mono"
+    id: font_small
+    size: 11
+  - file: "gfonts://Roboto Mono"
+    id: font_big
+    size: 16
+
+display:
+  - platform: ssd1306_i2c
+    model: "SSD1306 128x32"
+    address: 0x3C
+    update_interval: 250ms
+    lambda: |-
+      if (millis() < id(msg_until_ms) && !id(oled_msg).empty()) {
+        it.printf(0, 8, id(font_small), "%s", id(oled_msg).c_str());
+        return;
+      }
+      if (id(last_pin_len) > 0) {
+        std::string stars(id(last_pin_len), '*');
+        it.printf(0, 0, id(font_small), "CODE (%s):", id(requested_action).c_str());
+        it.printf(0, 14, id(font_big), "%s_", stars.c_str());
+        return;
+      }
+      // Veille discrète : affiche l'état alarme + icône secteur/batterie
+      auto st = id(ha_alarm_state).state;
+      it.printf(0, 0, id(font_small), "ALARME: %s", st.empty() ? "SYNC..." : st.c_str());
+      it.printf(0, 18, id(font_small), "BAT %.2fV  %s",
+                id(vbat_18650).state,
+                id(mains_power_present).state ? "230V OK" : "! SECTEUR !");
+
+light:
+  - platform: esp32_rmt_led_strip
+    id: led_bar
+    name: "Barre LED Statut Alarme"
+    rgb_order: GRB
+    pin: GPIO40
+    num_leds: 8
+    chipset: WS2812
+    effects:
+      - pulse:
+          name: "Pulse"
+          transition_length: 400ms
+          update_interval: 500ms
+
+output:
+  - platform: ledc
+    pin: GPIO41
+    id: buzzer_pwm
+
+rtttl:
+  output: buzzer_pwm
+
+sensor:
+  - platform: adc
+    pin: GPIO1
+    id: vbat_18650
+    name: "Tension Batterie UPS 18650"
+    attenuation: 12db
+    update_interval: 30s
+    filters:
+      - multiply: 2.0  # Pont diviseur 100 kΩ + 100 kΩ
+
+# ==============================================================================
+# 7. PORT RÉSERVÉ VRAIE BIOMÉTRIE GROW R503 (VAGUE 2 — DÉCOMMENTER LORS DE L'AJOUT!)
+# ==============================================================================
+# uart:
+#   id: uart_r503
+#   tx_pin: GPIO47
+#   rx_pin: GPIO48
+#   baud_rate: 57600
+#
+# fingerprint_grow:
+#   uart_id: uart_r503
+#   sensing_pin: GPIO42
+#   on_finger_scan_matched:
+#     - homeassistant.event:
+#         event: esphome.alarme_clavier_biometrie_ok
+#         data:
+#           device: ${device_name}
+#           finger_id: !lambda 'return to_string(finger_id);'
+#           confidence: !lambda 'return to_string(confidence);'
+#   on_finger_scan_unmatched:
+#     - homeassistant.event:
+#         event: esphome.alarme_clavier_biometrie_fail
+#         data:
+#           device: ${device_name}

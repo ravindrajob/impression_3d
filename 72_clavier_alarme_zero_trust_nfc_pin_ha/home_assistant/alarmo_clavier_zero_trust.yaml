@@ -1,0 +1,161 @@
+# ==============================================================================
+# PROJET #72 — AUTOMATISATIONS HOME ASSISTANT + ALARMO (ZERO-TRUST)
+# ==============================================================================
+# À placer dans un package Home Assistant (`packages/clavier_alarme.yaml`)
+# Définir dans `secrets.yaml` :
+#   clavier_pin_2fa: "4829"                # PIN 4–6 chiffres exigé AVEC un badge NFC
+#   clavier_super_pin: "84920173"          # Super-PIN long 8 chiffres (secours SANS tel ni badge!)
+#   clavier_duress_pin: "4820"             # Code Contrainte Silencieux (désarme localement + alerte critique!)
+#   clavier_badge_uids: "04-A1-2B-3C,..."  # Liste des UIDs NFC autorisés (séparés par virgules)
+#   alarmo_code_maitre: "123456"           # Code maître Alarmo côté serveur
+# ==============================================================================
+
+input_number:
+  clavier_alarme_echecs:
+    name: "Clavier Alarme — Échecs consécutifs"
+    min: 0
+    max: 10
+    step: 1
+    initial: 0
+
+input_datetime:
+  clavier_alarme_lock_until:
+    name: "Clavier Alarme — Verrouillé jusqu'à"
+    has_date: true
+    has_time: true
+
+automation:
+  # ----------------------------------------------------------------------------
+  # 1. VALIDATION ZERO-TRUST (2FA BADGE+PIN · SUPER-PIN · CODE CONTRAINTE · ANTI-BRUTEFORCE)
+  # ----------------------------------------------------------------------------
+  - id: clavier_alarme_zero_trust_validate
+    alias: "Alarme Clavier — Validation Zero-Trust (2FA / Super-PIN / Duress)"
+    mode: single
+    trigger:
+      - platform: event
+        event_type: esphome.alarme_clavier_submit
+    variables:
+      pin_in: "{{ trigger.event.data.pin | string }}"
+      uid_in: "{{ trigger.event.data.rfid_uid | default('') | upper }}"
+      action_in: "{{ trigger.event.data.action | default('disarm') }}"
+      pin_2fa: !secret clavier_pin_2fa
+      super_pin: !secret clavier_super_pin
+      duress_pin: !secret clavier_duress_pin
+      allowed_uids: !secret clavier_badge_uids
+      is_locked: >
+        {{ now().timestamp() < state_attr('input_datetime.clavier_alarme_lock_until', 'timestamp') | float(0) }}
+      badge_valid: >
+        {{ uid_in != '' and uid_in in ((allowed_uids | string).split(',') | map('trim') | map('upper') | list) }}
+      is_duress: "{{ pin_in == (duress_pin | string) }}"
+      is_authorized: "{{ (badge_valid and pin_in == (pin_2fa | string)) or (pin_in == (super_pin | string)) }}"
+    action:
+      - choose:
+          # A) CLAVIER VERROUILLÉ SUITE À 3 ÉCHECS (ANTI-BRUTEFORCE)
+          - conditions: "{{ is_locked }}"
+            sequence:
+              - action: esphome.clavier_alarme_entree_feedback
+                data: { status: "locked", message: "BLOQUE 5 MIN" }
+
+          # B) CODE CONTRAINTE SILENCIEUX (DURESS PIN — PROTECTION PHYSIQUE!)
+          - conditions: "{{ is_duress }}"
+            sequence:
+              - action: alarm_control_panel.alarm_disarm
+                target: { entity_id: alarm_control_panel.maison }
+                data: { code: !secret alarmo_code_maitre }
+              - action: esphome.clavier_alarme_entree_feedback
+                data: { status: "duress_ok", message: "ALARME DESARMEE" }
+              - action: notify.mobile_app_telephone_principal
+                data:
+                  title: "🚨 ALERTE CONTRAINTE SILENCIEUSE (DURESS)"
+                  message: "Code contrainte saisi sur le clavier d'entrée à {{ now().strftime('%H:%M:%S') }} ! Vérifier caméras immédiatement."
+                  data:
+                    push:
+                      sound: { name: "default", critical: 1, volume: 1.0 }
+
+          # C) ACCÈS AUTORISÉ (2FA BADGE+PIN OU SUPER-PIN 8 CHIFFRES)
+          - conditions: "{{ is_authorized }}"
+            sequence:
+              - action: input_number.set_value
+                target: { entity_id: input_number.clavier_alarme_echecs }
+                data: { value: 0 }
+              - choose:
+                  - conditions: "{{ action_in == 'arm_away' }}"
+                    sequence:
+                      - action: alarm_control_panel.alarm_arm_away
+                        target: { entity_id: alarm_control_panel.maison }
+                        data: { code: !secret alarmo_code_maitre }
+                      - action: esphome.clavier_alarme_entree_feedback
+                        data: { status: "countdown", message: "ARMEMENT ABSENT" }
+                  - conditions: "{{ action_in == 'arm_night' }}"
+                    sequence:
+                      - action: alarm_control_panel.alarm_arm_night
+                        target: { entity_id: alarm_control_panel.maison }
+                        data: { code: !secret alarmo_code_maitre }
+                      - action: esphome.clavier_alarme_entree_feedback
+                        data: { status: "ok", message: "ARME MODE NUIT" }
+                default:
+                  - action: alarm_control_panel.alarm_disarm
+                    target: { entity_id: alarm_control_panel.maison }
+                    data: { code: !secret alarmo_code_maitre }
+                  - action: esphome.clavier_alarme_entree_feedback
+                    data: { status: "ok", message: "ALARME DESARMEE" }
+                  - action: notify.mobile_app_telephone_principal
+                    data:
+                      title: "✅ Alarme désarmée au clavier"
+                      message: "Mode : {{ '2FA Badge+PIN (' ~ uid_in ~ ')' if badge_valid else 'Super-PIN Secours' }} à {{ now().strftime('%H:%M') }}."
+
+        # D) ÉCHEC : COMPTEUR ANTI-BRUTEFORCE + LOCKOUT 5 MIN AU 3e ESSAI
+        default:
+          - action: input_number.increment
+            target: { entity_id: input_number.clavier_alarme_echecs }
+          - if:
+              condition:
+                - condition: numeric_state
+                  entity_id: input_number.clavier_alarme_echecs
+                  above: 2
+              then:
+                - action: input_datetime.set_datetime
+                  target: { entity_id: input_datetime.clavier_alarme_lock_until }
+                  data: { timestamp: "{{ (now().timestamp() + 300) | int }}" }
+                - action: esphome.clavier_alarme_entree_feedback
+                  data: { status: "locked", message: "BLOQUE 5 MIN !" }
+                - action: notify.mobile_app_telephone_principal
+                  data:
+                    title: "⚠️ 3 codes erronés sur le clavier d'alarme !"
+                    message: "Clavier bloqué 5 min (badge={{ uid_in or 'aucun' }}). Vérifier la caméra d'entrée."
+              else:
+                - action: esphome.clavier_alarme_entree_feedback
+                  data: { status: "denied", message: "CODE REFUSE" }
+
+  # ----------------------------------------------------------------------------
+  # 2. SABOTAGE / ARRACHEMENT BOÎTIER (KW11-3Z NC) -> DÉCLENCHEMENT INSTANTANÉ !
+  # ----------------------------------------------------------------------------
+  - id: clavier_alarme_tamper_instant
+    alias: "Alarme Clavier — Sabotage Arrachement Instantané"
+    trigger:
+      - platform: event
+        event_type: esphome.alarme_clavier_tamper
+    action:
+      - action: alarm_control_panel.alarm_trigger
+        target: { entity_id: alarm_control_panel.maison }
+      - action: notify.mobile_app_telephone_principal
+        data:
+          title: "🚨 SABOTAGE CLAVIER ALARME !"
+          message: "Le switch anti-arrachement mural KW11-3Z s'est ouvert à {{ now().strftime('%H:%M:%S') }} !"
+          data:
+            push:
+              sound: { name: "default", critical: 1, volume: 1.0 }
+
+  # ----------------------------------------------------------------------------
+  # 3. ALERTE COUPURE SECTEUR (PASSAGE SUR UPS 18650)
+  # ----------------------------------------------------------------------------
+  - id: clavier_alarme_power_loss
+    alias: "Alarme Clavier — Coupure Secteur (Passage sur 18650)"
+    trigger:
+      - platform: event
+        event_type: esphome.alarme_clavier_coupure_secteur
+    action:
+      - action: notify.mobile_app_telephone_principal
+        data:
+          title: "⚡ Coupure secteur détectée sur clavier alarme"
+          message: "Le clavier tourne maintenant sur sa batterie UPS 18650."
