@@ -1,45 +1,52 @@
-# #86 — Méga Pack de 100 Pochoirs Enfants (2–4 ans · 10 Thèmes × 10 Motifs) + Cadre Bloque-Feuille & Coffret Classeur
+# 86. Méga Pack Éco de 150 Pochoirs Précision (2–5 ans) + Coffret Universel Empilable (`#68` V14)
 
-> **Âge recommandé** : 2–4 ans (cartes rigides `74 × 55 × 2,0 mm`, coins `R = 8 mm`, sécurité EN-71) · **Topologie** : `100/100` monoblocs (`0` îlot flottant) · **Assemblages** : `CSG 0,000 mm³` · **Supports** : `0 %` (`0,00 mm²` surplomb) · **Signature** : QR Code + `blog.ravindra-job.fr`
+> **Catégorie :** Jeux, Enfants & Escape · **Fichiers STL :** `17` · **Fichiers 3MF :** `51` (`PLA / PETG / PLA Silk`) · **Supports :** `0 %` · **CSG :** `0,000000 mm³` · **[Catalogue visuel](./CATALOGUE.html)** · **[⬅️ Retour au catalogue](../README.md)**
 
-![Photo Studio #86](./images/preview_01.jpg)
+<p align="center">
+  <img src="./images/preview_01.jpg" alt="Projet #86 V2 — 150 Pochoirs et Coffret Empilable" width="760"/>
+</p>
 
-Pack évolutif complet pour accompagner les enfants de **2 à 4 ans** aux feutres lavables gros module (`Ø 5–6 mm`) et crayons de cire :
+## Points clés (V2 Éco & Empilage Universel `#68` V14)
 
-- **100 pochoirs rigides en 10 planches thématiques prêtes pour Kobra S1 (`232 × 235,5 mm` = 10 pochoirs + 1 intercalaire `T1`–`T10`)** : Formes & Géométrie (`#01–10`), Animaux Ferme (`#11–20`), Sauvages & Océan (`#21–30`), Dinos & Magie (`#31–40`), Véhicules (`#41–50`), Nature & Météo (`#51–60`), Fruits & Goûter (`#61–70`), Contes & Fêtes (`#71–80`), Chiffres `0–9` (`#81–90`), Graphisme Pré-Écriture Montessori (`#91–100`).
-- **Cadre Bloque-Feuille réversible (`86A`)** : découpe traversante en croix maintenant tout pochoir à plat sur la feuille (`Z = 0`) en paysage ou portrait.
-- **Coffret Classeur 100 Pochoirs (`86B`)** : 2 couloirs de 50 pochoirs + 10 onglets décalés + fente arrière dédiée pour ranger `86A`.
+- **150 pochoirs haute précision (`74 × 55 × 1,40 mm`, coins `R = 8 mm`, `100 %` monoblocs, `0` îlot flottant)** : `15` thèmes × `10` motifs incluant **Alphabet complet `A–Z`**, **chiffres `0–9`**, animaux/véhicules/maison multi-zones pontés et graphisme Montessori (`-32 %` plastique vs `2,0 mm`).
+- **Coffret Classeur Universel Empilable `86B` (`240,8 × 240,0 × 68,0 mm`, `~233 g` PLA)** : même empreinte, même rebord `45°` `2,05 mm` et mêmes `4` plots/sockets coniques (`44°`) que l'Unibloc Tuiles `#68` V14 (`CSG = 0,000000 mm³` dessus/dessous). Parois `1,30 mm` + alvéoles nid d'abeille `43°` (`0,8 mm²` surplomb, `0 %` support).
+- **Rangement tout-en-un** : `3` couloirs (`150` pochoirs + `15` intercalaires évidés `T1–T15` sous le rebord, capacité `210`), baie avant-gauche pour le **Cadre Bloque-Feuille Éco `86A` (`136 × 90 × 3,8 mm`, `~28 g`)** à plat + feuilles `A6`, et `2` bacs avant-droits pour feutres lavables.
+- **51 fichiers `.3mf` usine Anycubic Kobra S1 (`PLA`, `PETG`, `PLA Silk` · `0` Popup · `0 %` Support)** : coffret `86B`, cadre `86A`, et chacune des `15` planches thématiques (`10` pochoirs + `1` onglet).
 
-## 🎬 Démonstration pratique en vidéo
+## Planche des 150 pochoirs & Preuve d'empilage `#86B` ↔ `#68` V14
 
-- ▶️ **[Voir la vidéo d'utilisation pratique (1.09 Mo, MP4 H.264)](./videos/VIDEO_PRATIQUE_86_100_POCHOIRS_ENFANTS.mp4)** *(également lisible directement dans [`CATALOGUE.html`](./CATALOGUE.html))*
+<p align="center">
+  <img src="./images/preview_02.jpg" alt="Planche des 150 pochoirs" width="760"/>
+</p>
+<p align="center">
+  <img src="./images/preview_03.jpg" alt="Vues CAO 3D et empilage sur #68 V14" width="760"/>
+</p>
 
-## Planche des 100 motifs & Aperçu CAO 3D
+## Coffret `86B` & Cadre `86A` — Fichiers `.STL` et `.3MF` Kobra S1
 
-![Planche 100 pochoirs #86](./images/preview_02.jpg)
+| Pièce | Dimensions | Masse PLA | STL | `.3MF` Usine Kobra S1 (0 Popup) |
+| :--- | :---: | :---: | :---: | :--- |
+| **86B · Coffret Universel Empilable** | `240,8 × 240,0 × 69,2 mm` | `~233 g` | [`STL`](./stl/00_86B_coffret_universel_empilable_150_pochoirs_compat_68.stl) | [`🟦 PLA`](./3mf/86_KOBRA_S1_PLA.3mf) · [`🟧 PETG`](./3mf/86_KOBRA_S1_PETG.3mf) · [`✨ Silk`](./3mf/86_KOBRA_S1_PLA_SILK.3mf) |
+| **86A · Cadre Bloque-Feuille Éco** | `136,0 × 90,0 × 4,2 mm` | `~28 g` | [`STL`](./stl/86A_cadre_bloque_feuille_eco.stl) | [`🟦 PLA`](./3mf/86A_CADRE_KOBRA_S1_PLA.3mf) · [`🟧 PETG`](./3mf/86A_CADRE_KOBRA_S1_PETG.3mf) · [`✨ Silk`](./3mf/86A_CADRE_KOBRA_S1_PLA_SILK.3mf) |
 
-![Aperçu CAO 3D #86](./images/preview_03.jpg)
+## Les 15 Planches Thématiques (`150` Pochoirs + `15` Intercalaires)
 
-## Fichiers `.3mf` prêts à trancher (Anycubic Kobra S1 — Cadre 86A + Coffret 86B, 0 Popup)
+| Code | Thème | Les 10 motifs | Fichiers `.STL` & `.3MF` (3 matériaux) |
+| :---: | :--- | :--- | :--- |
+| `T01` | **Formes & Géométrie** | 001 Cercle, 002 Carré, 003 Triangle, 004 Rectangle, 005 Ovale, 006 Losange, 007 Pentagone, 008 Hexagone, 009 Étoile, 010 Cœur | [`STL`](./stl/86_T01_formes_geometrie_x10_plus_onglet.stl) · [`PLA`](./3mf/86_T01_KOBRA_S1_PLA.3mf) · [`PETG`](./3mf/86_T01_KOBRA_S1_PETG.3mf) · [`Silk`](./3mf/86_T01_KOBRA_S1_PLA_SILK.3mf) |
+| `T02` | **Animaux de la Ferme** | 011 Chat, 012 Chien, 013 Lapin, 014 Cochon, 015 Vache, 016 Mouton, 017 Canard, 018 Poule, 019 Cheval, 020 Souris | [`STL`](./stl/86_T02_animaux_ferme_x10_plus_onglet.stl) · [`PLA`](./3mf/86_T02_KOBRA_S1_PLA.3mf) · [`PETG`](./3mf/86_T02_KOBRA_S1_PETG.3mf) · [`Silk`](./3mf/86_T02_KOBRA_S1_PLA_SILK.3mf) |
+| `T03` | **Animaux Sauvages & Safari** | 021 Éléphant, 022 Girafe, 023 Lion, 024 Ours, 025 Renard, 026 Hibou, 027 Pingouin, 028 Singe, 029 Kangourou, 030 Panda | [`STL`](./stl/86_T03_animaux_sauvages_safari_x10_plus_onglet.stl) · [`PLA`](./3mf/86_T03_KOBRA_S1_PLA.3mf) · [`PETG`](./3mf/86_T03_KOBRA_S1_PETG.3mf) · [`Silk`](./3mf/86_T03_KOBRA_S1_PLA_SILK.3mf) |
+| `T04` | **Océan & Mer** | 031 Poisson, 032 Baleine, 033 Tortue, 034 Pieuvre, 035 Crabe, 036 Dauphin, 037 Étoile mer, 038 Hippocampe, 039 Méduse, 040 Coquillage | [`STL`](./stl/86_T04_ocean_mer_x10_plus_onglet.stl) · [`PLA`](./3mf/86_T04_KOBRA_S1_PLA.3mf) · [`PETG`](./3mf/86_T04_KOBRA_S1_PETG.3mf) · [`Silk`](./3mf/86_T04_KOBRA_S1_PLA_SILK.3mf) |
+| `T05` | **Dinosaures & Magie** | 041 Diplodocus, 042 T-Rex, 043 Stégosaure, 044 Tricératops, 045 Ptérodactyle, 046 Œuf Dino, 047 Empreinte, 048 Volcan, 049 Licorne, 050 Dragon | [`STL`](./stl/86_T05_dinosaures_magie_x10_plus_onglet.stl) · [`PLA`](./3mf/86_T05_KOBRA_S1_PLA.3mf) · [`PETG`](./3mf/86_T05_KOBRA_S1_PETG.3mf) · [`Silk`](./3mf/86_T05_KOBRA_S1_PLA_SILK.3mf) |
+| `T06` | **Véhicules & Engins** | 051 Voiture, 052 Camion, 053 Bus, 054 Train, 055 Avion, 056 Hélico, 057 Voilier, 058 Tracteur, 059 Sous-marin, 060 Vélo | [`STL`](./stl/86_T06_vehicules_engins_x10_plus_onglet.stl) · [`PLA`](./3mf/86_T06_KOBRA_S1_PLA.3mf) · [`PETG`](./3mf/86_T06_KOBRA_S1_PETG.3mf) · [`Silk`](./3mf/86_T06_KOBRA_S1_PLA_SILK.3mf) |
+| `T07` | **Espace & Ciel** | 061 Fusée, 062 Saturne, 063 Lune, 064 Étoile fil., 065 OVNI, 066 Astronaute, 067 Soleil, 068 Nuage pluie, 069 Arc-en-ciel, 070 Montgolfière | [`STL`](./stl/86_T07_espace_ciel_x10_plus_onglet.stl) · [`PLA`](./3mf/86_T07_KOBRA_S1_PLA.3mf) · [`PETG`](./3mf/86_T07_KOBRA_S1_PETG.3mf) · [`Silk`](./3mf/86_T07_KOBRA_S1_PLA_SILK.3mf) |
+| `T08` | **Nature, Fleurs & Insectes** | 071 Fleur, 072 Tulipe, 073 Arbre, 074 Sapin, 075 Champignon, 076 Papillon, 077 Coccinelle, 078 Abeille, 079 Escargot, 080 Érable | [`STL`](./stl/86_T08_nature_fleurs_insectes_x10_plus_onglet.stl) · [`PLA`](./3mf/86_T08_KOBRA_S1_PLA.3mf) · [`PETG`](./3mf/86_T08_KOBRA_S1_PETG.3mf) · [`Silk`](./3mf/86_T08_KOBRA_S1_PLA_SILK.3mf) |
+| `T09` | **Fruits & Gourmandises** | 081 Pomme, 082 Poire, 083 Banane, 084 Fraise, 085 Cerises, 086 Raisin, 087 Pastèque, 088 Carotte, 089 Cupcake, 090 Glace | [`STL`](./stl/86_T09_fruits_gourmandises_x10_plus_onglet.stl) · [`PLA`](./3mf/86_T09_KOBRA_S1_PLA.3mf) · [`PETG`](./3mf/86_T09_KOBRA_S1_PETG.3mf) · [`Silk`](./3mf/86_T09_KOBRA_S1_PLA_SILK.3mf) |
+| `T10` | **Maison, Contes & Fêtes** | 091 Maison, 092 Château, 093 Couronne, 094 Baguette, 095 Ballon, 096 Cadeau, 097 Gâteau, 098 Bonhomme, 099 Citrouille, 100 Parapluie | [`STL`](./stl/86_T10_maison_contes_fetes_x10_plus_onglet.stl) · [`PLA`](./3mf/86_T10_KOBRA_S1_PLA.3mf) · [`PETG`](./3mf/86_T10_KOBRA_S1_PETG.3mf) · [`Silk`](./3mf/86_T10_KOBRA_S1_PLA_SILK.3mf) |
+| `T11` | **Chiffres 0–9 Montessori** | 101 Chiffre 0, 102 Chiffre 1, 103 Chiffre 2, 104 Chiffre 3, 105 Chiffre 4, 106 Chiffre 5, 107 Chiffre 6, 108 Chiffre 7, 109 Chiffre 8, 110 Chiffre 9 | [`STL`](./stl/86_T11_chiffres_0_a_9_x10_plus_onglet.stl) · [`PLA`](./3mf/86_T11_KOBRA_S1_PLA.3mf) · [`PETG`](./3mf/86_T11_KOBRA_S1_PETG.3mf) · [`Silk`](./3mf/86_T11_KOBRA_S1_PLA_SILK.3mf) |
+| `T12` | **Alphabet A–J Maternelle** | 111 Lettre A, 112 Lettre B, 113 Lettre C, 114 Lettre D, 115 Lettre E, 116 Lettre F, 117 Lettre G, 118 Lettre H, 119 Lettre I, 120 Lettre J | [`STL`](./stl/86_T12_alphabet_a_j_x10_plus_onglet.stl) · [`PLA`](./3mf/86_T12_KOBRA_S1_PLA.3mf) · [`PETG`](./3mf/86_T12_KOBRA_S1_PETG.3mf) · [`Silk`](./3mf/86_T12_KOBRA_S1_PLA_SILK.3mf) |
+| `T13` | **Alphabet K–T Maternelle** | 121 Lettre K, 122 Lettre L, 123 Lettre M, 124 Lettre N, 125 Lettre O, 126 Lettre P, 127 Lettre Q, 128 Lettre R, 129 Lettre S, 130 Lettre T | [`STL`](./stl/86_T13_alphabet_k_t_x10_plus_onglet.stl) · [`PLA`](./3mf/86_T13_KOBRA_S1_PLA.3mf) · [`PETG`](./3mf/86_T13_KOBRA_S1_PETG.3mf) · [`Silk`](./3mf/86_T13_KOBRA_S1_PLA_SILK.3mf) |
+| `T14` | **Alphabet U–Z & Signes** | 131 Lettre U, 132 Lettre V, 133 Lettre W, 134 Lettre X, 135 Lettre Y, 136 Lettre Z, 137 Question ?, 138 Exclam. !, 139 Plus +, 140 Égal = | [`STL`](./stl/86_T14_alphabet_u_z_signes_x10_plus_onglet.stl) · [`PLA`](./3mf/86_T14_KOBRA_S1_PLA.3mf) · [`PETG`](./3mf/86_T14_KOBRA_S1_PETG.3mf) · [`Silk`](./3mf/86_T14_KOBRA_S1_PLA_SILK.3mf) |
+| `T15` | **Graphisme & Pré-Écriture** | 141 Lignes, 142 Créneaux, 143 Zigzags, 144 Vagues, 145 Ponts, 146 Cuvettes, 147 Boucles, 148 Spirale, 149 Flèche, 150 Piste | [`STL`](./stl/86_T15_graphisme_montessori_x10_plus_onglet.stl) · [`PLA`](./3mf/86_T15_KOBRA_S1_PLA.3mf) · [`PETG`](./3mf/86_T15_KOBRA_S1_PETG.3mf) · [`Silk`](./3mf/86_T15_KOBRA_S1_PLA_SILK.3mf) |
 
-- [`86_KOBRA_S1_PLA.3mf`](./3mf/86_KOBRA_S1_PLA.3mf) (`75 Ko`)
-- [`86_KOBRA_S1_PETG.3mf`](./3mf/86_KOBRA_S1_PETG.3mf) (`75 Ko`)
-- [`86_KOBRA_S1_PLA_SILK.3mf`](./3mf/86_KOBRA_S1_PLA_SILK.3mf) (`75 Ko`)
-
-## Fichiers STL bruts (12 fichiers : Cadre, Coffret + 10 Planches Thématiques)
-
-- [`86A_cadre_bloque_feuille_pochoir.stl`](./stl/86A_cadre_bloque_feuille_pochoir.stl) (`138.0 × 92.0 × 5.6 mm`, ~30 g)
-- [`86B_coffret_classeur_100_pochoirs.stl`](./stl/86B_coffret_classeur_100_pochoirs.stl) (`162.6 × 137.8 × 54.0 mm`, ~151 g)
-- [`86_T01_formes_geometrie_x10_plus_onglet.stl`](./stl/86_T01_formes_geometrie_x10_plus_onglet.stl) (`232.0 × 235.5 × 2.2 mm`, ~51 g)
-- [`86_T02_animaux_ferme_x10_plus_onglet.stl`](./stl/86_T02_animaux_ferme_x10_plus_onglet.stl) (`232.0 × 235.5 × 2.2 mm`, ~54 g)
-- [`86_T03_animaux_sauvages_ocean_x10_plus_onglet.stl`](./stl/86_T03_animaux_sauvages_ocean_x10_plus_onglet.stl) (`232.0 × 235.5 × 2.2 mm`, ~54 g)
-- [`86_T04_dinosaures_creatures_x10_plus_onglet.stl`](./stl/86_T04_dinosaures_creatures_x10_plus_onglet.stl) (`232.0 × 235.5 × 2.2 mm`, ~56 g)
-- [`86_T05_vehicules_engins_x10_plus_onglet.stl`](./stl/86_T05_vehicules_engins_x10_plus_onglet.stl) (`232.0 × 235.5 × 2.2 mm`, ~49 g)
-- [`86_T06_nature_meteo_jardin_x10_plus_onglet.stl`](./stl/86_T06_nature_meteo_jardin_x10_plus_onglet.stl) (`232.0 × 235.5 × 2.2 mm`, ~54 g)
-- [`86_T07_fruits_gourmandises_x10_plus_onglet.stl`](./stl/86_T07_fruits_gourmandises_x10_plus_onglet.stl) (`232.0 × 235.5 × 2.2 mm`, ~56 g)
-- [`86_T08_maison_contes_fetes_x10_plus_onglet.stl`](./stl/86_T08_maison_contes_fetes_x10_plus_onglet.stl) (`232.0 × 235.5 × 2.2 mm`, ~54 g)
-- [`86_T09_chiffres_0_a_9_x10_plus_onglet.stl`](./stl/86_T09_chiffres_0_a_9_x10_plus_onglet.stl) (`232.0 × 235.5 × 2.2 mm`, ~60 g)
-- [`86_T10_graphisme_montessori_x10_plus_onglet.stl`](./stl/86_T10_graphisme_montessori_x10_plus_onglet.stl) (`232.0 × 235.5 × 2.2 mm`, ~56 g)
-
----
-*Création paramétrique — [blog.ravindra-job.fr](https://blog.ravindra-job.fr)*
+<p align="center"><a href="https://blog.ravindra-job.fr">blog.ravindra-job.fr</a> · <a href="./CATALOGUE.html">Catalogue interactif</a> · <a href="../README.md">Catalogue complet</a></p>
