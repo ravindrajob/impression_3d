@@ -7,8 +7,8 @@
 <p align="center">
   <a href="https://blog.ravindra-job.fr"><img src="https://img.shields.io/badge/Blog-blog.ravindra--job.fr-1d4ed8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Blog"/></a>
   <img src="https://img.shields.io/badge/Projets-93-0ea5e9?style=for-the-badge" alt="Projets"/>
-  <img src="https://img.shields.io/badge/STL-800_Manifold-10b981?style=for-the-badge" alt="STL"/>
-  <img src="https://img.shields.io/badge/3MF-415_PLA%2FPETG%2FSilk-f59e0b?style=for-the-badge" alt="3MF"/>
+  <img src="https://img.shields.io/badge/STL-965_Manifold-10b981?style=for-the-badge" alt="STL"/>
+  <img src="https://img.shields.io/badge/3MF-367_PLA%2FPETG%2FSilk-f59e0b?style=for-the-badge" alt="3MF"/>
   <img src="https://img.shields.io/badge/Supports-0%25-22c55e?style=for-the-badge" alt="0% Support"/>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/Licence-CC_BY--SA_4.0_%2B_MIT-6366f1?style=for-the-badge" alt="Licence"/></a>
 </p>
@@ -17,7 +17,7 @@
 
 > **Blog :** [blog.ravindra-job.fr](https://blog.ravindra-job.fr) · **Catalogue Visuel Interactif :** [`CATALOGUE_3D.html`](./CATALOGUE_3D.html) · **Compatibilité FDM :** toute imprimante 3D FDM (`≤ 250 × 250 mm`, buse `0,4 mm`, `0 % support`, maillages manifold `Z = 0,000 mm`) · **Bonus Kobra S1 :** chaque projet possède 3 fichiers `.3mf` usine sans popup (**PLA**, **PETG**, **PLA Silk** — Arachne, 1re couche `0,40 mm`, pied d'éléphant `0,18 mm`).
 
-Ce dépôt regroupe mes **93 projets** (**800 fichiers `.stl`** + **415 fichiers `.3mf` pré-réglés**) prêts à imprimer partagés en accompagnement des articles sur **[blog.ravindra-job.fr](https://blog.ravindra-job.fr)** : boîtiers IoT/ESP32/RF/Homelab 19″, cartes EDC format CB, poterie, atelier électronique Gridfinity/tiroirs, jeux enfants 2–3 ans (coloriage & Montessori) et rangements malins.
+Ce dépôt regroupe mes **93 projets** (**965 fichiers `.stl`** + **367 fichiers `.3mf` pré-réglés**) prêts à imprimer partagés en accompagnement des articles sur **[blog.ravindra-job.fr](https://blog.ravindra-job.fr)** : boîtiers IoT/ESP32/RF/Homelab 19″, cartes EDC format CB, poterie, atelier électronique Gridfinity/tiroirs, jeux enfants 2–3 ans (coloriage & Montessori) et rangements malins.
 
 ---
 
@@ -107,7 +107,7 @@ Ce dépôt regroupe mes **93 projets** (**800 fichiers `.stl`** + **415 fichiers
 | **83** | <a href="./83_spirographe_geant_enfants_feutres_crayons/README.md"><img src="./assets/thumbs/83.jpg" width="136" alt="Projet 83"/></a> | **[Spirographe Géant Enfants — Feutres & Crayons de Couleur (Cadre Z=48 · 4 Roues EN-71 · Crémaillère · Socle)](./83_spirographe_geant_enfants_feutres_crayons/README.md)** | Jeux, Enfants & Éveil 2–3 ans | `4` + `3 3MF` | *(Collection coloriage & éveil 2–3 ans+)* |
 | **84** | <a href="./84_atelier_plaques_frottage_magique_12_motifs/README.md"><img src="./assets/thumbs/84.jpg" width="136" alt="Projet 84"/></a> | **[Atelier Éco 36 Plaques de Frottage Double-Relief + Coffret Universel Empilable (#68/#86)](./84_atelier_plaques_frottage_magique_12_motifs/README.md)** | Jeux & Éveil | `12` + `33 3MF` | [blog.ravindra-job.fr](https://blog.ravindra-job.fr) |
 | **85** | <a href="./85_collection_pots_feutres_crayons_montessori_2_4_ans/README.md"><img src="./assets/thumbs/85.jpg" width="136" alt="Projet 85"/></a> | **[Collection Pots à Feutres & Crayons Montessori 2–4 ans (Arc-en-Ciel · Gradins · Incliné · Fleur · Puzzle)](./85_collection_pots_feutres_crayons_montessori_2_4_ans/README.md)** | Jeux, Enfants & Éveil 2–4 ans | `6` + `3 3MF` | *(Collection coloriage & éveil enfants)* |
-| **86** | <a href="./86_mega_pack_100_pochoirs_enfants_2_4_ans/README.md"><img src="./assets/thumbs/86.jpg" width="136" alt="Projet 86"/></a> | **[Méga Pack Éco 150 Pochoirs Précision (2–5 ans) + Coffret Universel Empilable (#68)](./86_mega_pack_100_pochoirs_enfants_2_4_ans/README.md)** | Jeux & Éveil | `17` + `51 3MF` | [blog.ravindra-job.fr](https://blog.ravindra-job.fr) |
+| **86** | <a href="./86_mega_pack_100_pochoirs_enfants_2_4_ans/README.md"><img src="./assets/thumbs/86.jpg" width="136" alt="Projet 86"/></a> | **[Méga Pack Ultra-Éco 150 Pochoirs (2–4 ans) + Coffret Empilable (#68/#84) · 3MF 17 Plateaux](./86_mega_pack_100_pochoirs_enfants_2_4_ans/README.md)** | Jeux & Éveil | `182` + `3 3MF (17×)` | [blog.ravindra-job.fr](https://blog.ravindra-job.fr) |
 | **87** | <a href="./87_boitiers_chameleon_ultra_4_styles_et_jetons_t5577/README.md"><img src="./assets/thumbs/87.jpg" width="136" alt="Projet 87"/></a> | **[Boîtiers Chameleon Ultra (4 Styles : Slim EDC, Tactique, Camouflage, Dock 25°) + 3 Jetons T5577 / NTAG215](./87_boitiers_chameleon_ultra_4_styles_et_jetons_t5577/README.md)** | Radio LoRa & Cyber-EDC | `6` + `18 3MF` | [Chameleon Ultra — Émulateur RFID/NFC](https://blog.ravindra-job.fr/edc/chameleon-ultra-emulateur-rfid/) |
 | **88** | <a href="./88_boitier_esp32_c5_wifi6_5ghz_proxy_ble/README.md"><img src="./assets/thumbs/88.jpg" width="136" alt="Projet 88"/></a> | **[Boîtier Aimanté + Socle Bureau 20° ESP32-C5-N4 Wi-Fi 6 (5 GHz) & Antenne SMA (Goulottes internes)](./88_boitier_esp32_c5_wifi6_5ghz_proxy_ble/README.md)** | Homelab & Domotique 19″ | `4` + `3 3MF` | [blog.ravindra-job.fr](https://blog.ravindra-job.fr) |
 | **89** | <a href="./89_sonde_climat_ventilee_sht41_esp32_c3_oled/README.md"><img src="./assets/thumbs/89.jpg" width="136" alt="Projet 89"/></a> | **[Sonde Climat Bi-Chambre Isolée Thermiquement (GY-SHT41 + ESP32-C3 OLED 0,42″ · Persiennes 45°)](./89_sonde_climat_ventilee_sht41_esp32_c3_oled/README.md)** | Homelab & Domotique 19″ | `3` + `3 3MF` | [blog.ravindra-job.fr](https://blog.ravindra-job.fr) |
