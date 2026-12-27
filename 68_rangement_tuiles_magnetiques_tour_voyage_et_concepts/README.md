@@ -1,31 +1,26 @@
-# 68. Rangements Tuiles Magnétiques Enfants — Unibloc V11 Dual (Dessus Fermé · Voûtes 47° · Formes 100 % Cohérentes)
+# 68. Rangements Tuiles Magnétiques Enfants — Unibloc V12 Dual (Édition Optimisée · 78 mm · Dessus Fermé · Voûtes 47°)
 
-> **Catégorie :** Jeux, Enfants & Famille · **Fichiers STL :** 26 · **Supports :** `0 %` (voûtes `47°` = `0,00 mm²` surplomb · ponts courts `≤ 11,5 mm`) · **CSG :** `0,000000 mm³` · **[⬅️ Retour au catalogue](../README.md)**
+> **Catégorie :** Jeux, Enfants & Famille · **Fichiers STL :** 26 · **Supports :** `0 %` (voûtes `47°` = `0,00 mm²` surplomb · ponts `≤ 11,5 mm`) · **CSG :** `0,000000 mm³` · **[⬅️ Retour au catalogue](../README.md)**
 
 <p align="center">
-  <img src="./images/preview_01.jpg" alt="Unibloc V11 Dual : V11-A Formes 100 % Cohérentes (bleu, rempli) et V11-B Parois 100 % Pleines (gris, vide) avec dessus fermé" width="820"/>
+  <img src="./images/preview_01.jpg" alt="Unibloc V12 Dual : V12-A Formes 100 % Cohérentes (bleu, rempli) et V12-B Parois 100 % Pleines (gris, vide)" width="820"/>
 </p>
 
-## 🎯 Unibloc V11 Dual (`240,0 × 238,0 × 86,8 mm` · 61+ Pièces + Garage 2 Voitures)
+## 🎯 Unibloc V12 Dual (`240,0 × 238,0 × 78,0 mm` · `~512 g` PLA · 72+ Pièces + Garage 2 Wagons)
 
-- **Zones mortes autour des triangles 100 % fermées en haut & évidées par le dessous en voûtes `47°`** :
-  - **Vu du dessus** : strictement les **7 vrais compartiments** (`2` carrés/fenêtres, `1` équilatéral, `1` grand isocèle, `1` triangle rectangle, `1` garage `2×` voitures empilées, `1` bac bonus), zéro trou parasite ni piège à petites pièces.
-  - **Vu du dessous** : 5 voûtes pyramidales auto-portantes `47°` (`0,00 mm²` de porte-à-faux, zéro gaspillage de filament) + **fond 100 % plein continu (`Z = 0..2,6 mm`)** sous les 7 baies + pictogrammes gravés + QR Code `22×22 mm` & `BLOG.RAVINDRA-JOB.FR`.
-- **Formes découpées 100 % cohérentes par baie (V11-A, zéro losange)** :
-  - **Carrés (`sq1`, `sq2`)** : vrais carrés droits `10,5 × 10,5 mm` (flanc gauche + cloison `sq1/sq2`).
-  - **Équilatéraux (`eq`)** : vrais triangles équilatéraux `60°` pointe en haut (flanc gauche arrière).
-  - **Garage 2× voitures (`gar`)** : 2 silhouettes de voitures/wagons empilées (fenêtres `≤ 11 mm`, pare-brise `50°`, roues octogonales `45°`).
-  - **Bac Bonus (`bon`)** : vrais rectangles horizontaux droits `11,5 × 8,0 mm` (flanc droit arrière).
-- **Variante V11-B** : parois 100 % pleines et lisses sans aucun trou latéral, mêmes voûtes `47°` dessous.
-- **Poignée Clic-Slide centrée (`06B`, `0,00 mm²` surplomb)** : logée gauche-droite dans une poutre pleine de `11,0 mm` au centre de gravité, 4 cônes d'empilage `45°`.
+- **Poignée Clic-Slide renforcée (`+61 %`)** : poutre centrale `11,8 mm` + poignée `06B` `6,8 mm` (`~8 g`) → **`2,15 mm` de paroi pleine** devant et derrière les glissières.
+- **Sécurité mains enfant (`2–4 ans`)** : chanfrein doux `0,8 mm` sur tout le bord haut, entonnoir `45°` sur les 7 baies et évasements `45°` (`5,5 mm`) en haut des 7 encoches doigts (zéro arête vive).
+- **Dessus 100 % fermé autour des triangles + 5 voûtes `47°` dessous (`0,00 mm²` porte-à-faux)** : seuls les **7 vrais compartiments** sont ouverts en haut (zéro trou parasite, zéro gaspillage de filament), avec **fond 100 % plein continu (`2,2 mm`)** + pictogrammes gravés + QR Code `22×22 mm` & `BLOG.RAVINDRA-JOB.FR`.
+- **Économie & vitesse CoreXY** : parois `1,85 mm` (4 lignes continues sans gap-fill), hauteur `78,0 mm` (utile `75,8 mm` = `2` wagons empilés + `12` tuiles/baie), 4 cônes d'empilage renforcés `Ø 6,0 mm` (`52°`).
+- **2 finitions** : **V12-A** (carrés droits, équilatéraux `60°`, **2 silhouettes de wagons épurées**, rectangles droits — zéro losange) et **V12-B** (parois 100 % pleines et lisses).
 
-## 📐 Vues CAO 3D Exactes (Garni & Dual V11-A / V11-B)
+## 📐 Vues CAO 3D Exactes (Garni & Dual V12-A / V12-B)
 
 <p align="center">
-  <img src="./images/preview_02.jpg" alt="Vue CAO 1:1 V11 Dual garni" width="820"/>
+  <img src="./images/preview_02.jpg" alt="Vue CAO 1:1 V12 Dual garni" width="820"/>
 </p>
 <p align="center">
-  <img src="./images/preview_03.jpg" alt="Vue CAO V11-A Formes Cohérentes vs V11-B Parois Pleines (vides, dessus fermé)" width="820"/>
+  <img src="./images/preview_03.jpg" alt="Vue CAO V12-A Formes Cohérentes vs V12-B Parois Pleines (vides, dessus fermé)" width="820"/>
 </p>
 
 <!-- VIDEO_MD_START -->
@@ -38,22 +33,22 @@
 
 ## ⚡ Plateaux `.3MF` dédiés Kobra S1 — PLA 1 Couleur (0 Popup · 0 % Support)
 
-- [`06A_unibloc_v8_FORMES_GEOMETRIQUES_PLA.3mf`](./stl/06A_unibloc_v8_FORMES_GEOMETRIQUES_PLA.3mf) — **V11-A Unibloc Dessus Fermé · Formes 100 % Cohérentes** (`240,0 × 238,0 × 86,8 mm`)
-- [`06A_unibloc_v8_PAROIS_PLEINES_PLA.3mf`](./stl/06A_unibloc_v8_PAROIS_PLEINES_PLA.3mf) — **V11-B Unibloc Dessus Fermé · Parois 100 % Pleines** (`240,0 × 238,0 × 86,8 mm`)
-- [`06B_poignee_clic_slide_v5_PLA.3mf`](./stl/06B_poignee_clic_slide_v5_PLA.3mf) — **Poignée Clic-Slide à plat** (`64,2 × 81,5 × 7,6 mm`, `0,00 mm²` surplomb)
+- [`06A_unibloc_v8_FORMES_GEOMETRIQUES_PLA.3mf`](./stl/06A_unibloc_v8_FORMES_GEOMETRIQUES_PLA.3mf) — **V12-A Unibloc Final · Formes 100 % Cohérentes** (`240,0 × 238,0 × 81,0 mm` · `~512 g`)
+- [`06A_unibloc_v8_PAROIS_PLEINES_PLA.3mf`](./stl/06A_unibloc_v8_PAROIS_PLEINES_PLA.3mf) — **V12-B Unibloc Final · Parois 100 % Pleines** (`240,0 × 238,0 × 81,0 mm` · `~519 g`)
+- [`06B_poignee_clic_slide_v5_PLA.3mf`](./stl/06B_poignee_clic_slide_v5_PLA.3mf) — **Poignée Clic-Slide V12 à plat** (`64,2 × 75,5 × 6,8 mm` · `~8 g` · `0,00 mm²` surplomb)
 - [`04A_tour_voyage_poignee.3mf`](./stl/04A_tour_voyage_poignee.3mf) · [`04C_tour_rack_plaques150.3mf`](./stl/04C_tour_rack_plaques150.3mf) · [`04D_tour_dock_voiture.3mf`](./stl/04D_tour_dock_voiture.3mf) — Modules Tour V4
 
 ---
 
-## 📦 Fichiers `.STL` principaux V11 (et gamme complète dans [`CATALOGUE.html`](./CATALOGUE.html))
+## 📦 Fichiers `.STL` principaux V12 (et gamme complète dans [`CATALOGUE.html`](./CATALOGUE.html))
 
 | Fichier `.STL` | Dimensions (`X × Y × Z`) | Finition |
 | :--- | :---: | :--- |
-| [`06A_unibloc_v8_FORMES_GEOMETRIQUES.stl`](./stl/06A_unibloc_v8_FORMES_GEOMETRIQUES.stl) | `240.0 × 238.0 × 86.8 mm` | **V11-A** Dessus Fermé · Voûtes `47°` · Formes Cohérentes |
-| [`06A_unibloc_v8_PAROIS_PLEINES.stl`](./stl/06A_unibloc_v8_PAROIS_PLEINES.stl) | `240.0 × 238.0 × 86.8 mm` | **V11-B** Dessus Fermé · Voûtes `47°` · Parois Pleines |
-| [`06B_poignee_clic_slide_v5.stl`](./stl/06B_poignee_clic_slide_v5.stl) | `64.2 × 81.5 × 7.6 mm` | Poignée-U télescopique **Clic-Slide** centrée (`~9 g`) |
-| [`06A_unibloc_archi_v5.stl`](./stl/06A_unibloc_archi_v5.stl) | `240.0 × 238.0 × 86.8 mm` | Alias canonique V11-A |
-| [`00_PLATEAU_COMPLET_UNIBLOC_V5_CLIC_SLIDE.stl`](./stl/00_PLATEAU_COMPLET_UNIBLOC_V5_CLIC_SLIDE.stl) | `240.0 × 238.0 × 86.8 mm` | Plateau principal V11-A |
+| [`06A_unibloc_v8_FORMES_GEOMETRIQUES.stl`](./stl/06A_unibloc_v8_FORMES_GEOMETRIQUES.stl) | `240.0 × 238.0 × 81.0 mm` | **V12-A** Final · Formes Cohérentes · `~512 g` |
+| [`06A_unibloc_v8_PAROIS_PLEINES.stl`](./stl/06A_unibloc_v8_PAROIS_PLEINES.stl) | `240.0 × 238.0 × 81.0 mm` | **V12-B** Final · Parois 100 % Pleines · `~519 g` |
+| [`06B_poignee_clic_slide_v5.stl`](./stl/06B_poignee_clic_slide_v5.stl) | `64.2 × 75.5 × 6.8 mm` | Poignée-U **Clic-Slide** V12 (`~8 g`) |
+| [`06A_unibloc_archi_v5.stl`](./stl/06A_unibloc_archi_v5.stl) | `240.0 × 238.0 × 81.0 mm` | Alias canonique V12-A |
+| [`00_PLATEAU_COMPLET_UNIBLOC_V5_CLIC_SLIDE.stl`](./stl/00_PLATEAU_COMPLET_UNIBLOC_V5_CLIC_SLIDE.stl) | `240.0 × 238.0 × 81.0 mm` | Plateau principal V12-A |
 
 ---
 
