@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projet #87 — Boîtiers Chameleon Ultra (4 Styles : Slim EDC, Tactique, Camouflage, Dock 25°) + 3 Jetons T5577 / NTAG215</title>
+  <style>
+    :root { --bg:#0b0e14; --surface:#121722; --card:#181f2e; --border:#273145; --accent:#f59e0b; --cyan:#38bdf8; --text:#f1f5f9; --muted:#94a3b8; --ok:#4ade80; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:'Segoe UI',system-ui,sans-serif; background:radial-gradient(circle at top left,#182235 0%,var(--bg) 55%); color:var(--text); line-height:1.55; padding:28px 18px 64px; }
+    .wrap { max-width:1180px; margin:0 auto; }
+    header { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-end; gap:16px; border-bottom:1px solid var(--border); padding-bottom:20px; margin-bottom:24px; }
+    .eyebrow { color:var(--accent); font-size:.82rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; margin-bottom:6px; }
+    h1 { font-size:clamp(1.45rem,2.8vw,2.15rem); font-weight:800; }
+    .subtitle { color:var(--muted); max-width:780px; margin-top:8px; font-size:.95rem; }
+    .badges { display:flex; flex-wrap:wrap; gap:8px; }
+    .badge { background:var(--card); border:1px solid var(--border); color:var(--text); padding:7px 13px; border-radius:999px; font-size:.8rem; font-weight:600; text-decoration:none; }
+    .badge.ok { border-color:rgba(74,222,128,.45); color:var(--ok); }
+    .hero { background:var(--card); border:1px solid var(--border); border-radius:18px; overflow:hidden; margin-bottom:24px; cursor:zoom-in; }
+    .hero img { width:100%; max-height:540px; object-fit:contain; background:#0d1117; display:block; }
+    .hero-cap { padding:12px 18px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; font-size:.85rem; color:var(--muted); }
+    .hero-cap strong { color:var(--text); }
+    h2 { font-size:1.22rem; margin:30px 0 12px; display:flex; align-items:center; gap:10px; }
+    h2 .dot { width:10px; height:10px; border-radius:50%; background:var(--accent); display:inline-block; }
+    .section-note { color:var(--muted); font-size:.9rem; margin-bottom:14px; }
+    .mat-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:14px; }
+    .mat-card { display:flex; flex-direction:column; gap:8px; background:var(--card); border:1px solid var(--border); border-radius:14px; padding:16px 18px; text-decoration:none; color:var(--text); }
+    .mat-card.rec { border-color:rgba(245,158,11,.7); background:linear-gradient(180deg,rgba(245,158,11,.10),var(--card) 55%); }
+    .mat-top { display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap; }
+    .mat-title { font-weight:800; font-size:1.05rem; }
+    .rec-badge { font-size:.7rem; font-weight:800; padding:3px 8px; border-radius:999px; background:rgba(245,158,11,.2); color:var(--accent); }
+    .alt-badge { font-size:.7rem; font-weight:600; padding:3px 8px; border-radius:999px; background:rgba(148,163,184,.12); color:var(--muted); }
+    .mat-preset { font-family:ui-monospace,Consolas,monospace; font-size:.78rem; color:var(--cyan); }
+    .mat-specs { display:flex; gap:10px; font-size:.8rem; color:var(--muted); }
+    .mat-desc { font-size:.84rem; color:#cbd5e1; flex:1; }
+    .mat-cta { font-size:.82rem; font-weight:700; color:var(--ok); font-family:ui-monospace,Consolas,monospace; }
+    .table-wrap { background:var(--surface); border:1px solid var(--border); border-radius:14px; overflow-x:auto; }
+    table { width:100%; border-collapse:collapse; font-size:.88rem; }
+    th,td { padding:10px 14px; text-align:left; border-bottom:1px solid var(--border); }
+    th { background:var(--card); color:var(--muted); font-size:.75rem; text-transform:uppercase; }
+    a.stl { color:var(--cyan); text-decoration:none; font-family:ui-monospace,Consolas,monospace; font-weight:600; font-size:.83rem; }
+    .pill { display:inline-block; padding:2px 8px; border-radius:6px; font-size:.73rem; font-weight:700; background:rgba(74,222,128,.12); color:var(--ok); }
+    .pill.opt { background:rgba(245,158,11,.18); color:var(--accent); }
+    .gal-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); gap:14px; }
+    .gal-item { background:var(--card); border:1px solid var(--border); border-radius:12px; overflow:hidden; cursor:zoom-in; }
+    .gal-item img { width:100%; max-height:380px; object-fit:contain; background:#0d1117; display:block; }
+    .gal-cap { padding:8px 12px; font-size:.78rem; color:var(--muted); }
+    footer { margin-top:40px; padding-top:16px; border-top:1px solid var(--border); display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; font-size:.82rem; color:var(--muted); }
+    footer a { color:var(--cyan); text-decoration:none; }
+    #lightbox { display:none; position:fixed; inset:0; background:rgba(5,7,10,.94); z-index:999; align-items:center; justify-content:center; padding:24px; cursor:zoom-out; }
+    #lightbox.open { display:flex; }
+    #lightbox img { max-width:95vw; max-height:92vh; border-radius:12px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <div class="eyebrow">Homelab, Réseau &amp; Élec · Projet #87</div>
+        <h1>Boîtiers Chameleon Ultra (4 Styles : Slim EDC, Tactique, Camouflage, Dock 25°) + 3 Jetons T5577 / NTAG215</h1>
+        <p class="subtitle">Pack complet de 4 concepts de boîtiers pour l&#x27;émulateur RFID/NFC Chameleon Ultra (125 kHz + 13,56 MHz) et 3 porte-clés/jetons pour noyer les bobines cuivre T5577 ou pastilles NTAG215 (Ø 25 mm).</p>
+      </div>
+      <div class="badges">
+        <a class="badge" href="../CATALOGUE_3D.html">⬅ Catalogue 3D Global</a>
+        <a class="badge" href="README.md">📖 README.md</a>
+        <span class="badge ok">6 STL · 18 .3MF · 0 % Support</span>
+      </div>
+    </header>
+    <div class="hero" onclick="openLb('images/preview_01.jpg')">
+      <img src="images/preview_01.jpg" alt="Boîtiers Chameleon Ultra (4 Styles : Slim EDC, Tactique, Camouflage, Dock 25°) + 3 Jetons T5577 / NTAG215" />
+      <div class="hero-cap"><strong>Photo Studio — Projet #87</strong><span>Signature QR + blog.ravindra-job.fr · Cliquer pour agrandir</span></div>
+    </div>
+    <h2><span class="dot"></span>Fichiers `.3MF` Kobra S1 Prêts à Trancher (3 Matériaux · 0 % Support · 0 Popup)</h2>
+    <p class="section-note"><strong>Conseil :</strong> Résistance thermique (< 80 °C), mécanique et aux chocs idéale pour boîtiers électroniques, clips souples, rack ou extérieur.</p>
+    <div class="mat-grid">
+      
+        <a class="mat-card" href="3mf/87_KOBRA_S1_PLA.3mf">
+          <div class="mat-top"><span class="mat-title">🟦 Version PLA</span><span class="alt-badge">Profil Usine · 0 Popup</span></div>
+          <div class="mat-preset">Anycubic PLA @Kobra S1 0.4</div>
+          <div class="mat-specs"><span>🌡 210°C / 55°C</span><span>⚡ 150/220 mm/s</span><span>📦 201 Ko</span></div>
+          <p class="mat-desc">Rapide, net, zéro warping — idéal bureau et essais.</p>
+          <div class="mat-cta">⬇ Ouvrir 87_KOBRA_S1_PLA.3mf</div>
+        </a>
+      
+        <a class="mat-card rec" href="3mf/87_KOBRA_S1_PETG.3mf">
+          <div class="mat-top"><span class="mat-title">🟧 Version PETG</span><span class="rec-badge">⭐ RECOMMANDÉ POUR CE PROJET</span></div>
+          <div class="mat-preset">Anycubic PETG @Kobra S1 0.4</div>
+          <div class="mat-specs"><span>🌡 230°C / 75°C</span><span>⚡ 100/160 mm/s</span><span>📦 201 Ko</span></div>
+          <p class="mat-desc">Chocs, chaleur (<80 °C), clips souples et boîtiers électroniques.</p>
+          <div class="mat-cta">⬇ Ouvrir 87_KOBRA_S1_PETG.3mf</div>
+        </a>
+      
+        <a class="mat-card" href="3mf/87_KOBRA_S1_PLA_SILK.3mf">
+          <div class="mat-top"><span class="mat-title">✨ Version PLA Silk</span><span class="alt-badge">Profil Usine · 0 Popup</span></div>
+          <div class="mat-preset">Anycubic PLA Silk @Kobra S1 0.4</div>
+          <div class="mat-specs"><span>🌡 230°C / 55°C</span><span>⚡ 50 mm/s Miroir</span><span>📦 201 Ko</span></div>
+          <p class="mat-desc">Paroi externe ralentie constante pour un fini soyeux uniforme.</p>
+          <div class="mat-cta">⬇ Ouvrir 87_KOBRA_S1_PLA_SILK.3mf</div>
+        </a>
+    </div>
+    
+    <h2><span class="dot"></span>Fichiers `.3MF` Individuels par Style (15 fichiers)</h2>
+    <div class="table-wrap"><table><thead><tr><th>Fichier `.3MF`</th><th>Profil</th><th>Taille</th></tr></thead><tbody><tr><td><a class="stl" href="3mf/87A_STYLE1_SLIM_EDC_KOBRA_S1_PETG.3mf">87A_STYLE1_SLIM_EDC_KOBRA_S1_PETG.3mf</a></td><td><span class="pill opt">⚡ Style individuel Kobra S1</span></td><td>44 Ko</td></tr><tr><td><a class="stl" href="3mf/87A_STYLE1_SLIM_EDC_KOBRA_S1_PLA.3mf">87A_STYLE1_SLIM_EDC_KOBRA_S1_PLA.3mf</a></td><td><span class="pill opt">⚡ Style individuel Kobra S1</span></td><td>44 Ko</td></tr><tr><td><a class="stl" href="3mf/87A_STYLE1_SLIM_EDC_KOBRA_S1_PLA_SILK.3mf">87A_STYLE1_SLIM_EDC_KOBRA_S1_PLA_SILK.3mf</a></td><td><span class="pill opt">⚡ Style individuel Kobra S1</span></td><td>44 Ko</td></tr><tr><td><a class="stl" href="3mf/87B_STYLE2_TACTIQUE_KOBRA_S1_PETG.3mf">87B_STYLE2_TACTIQUE_KOBRA_S1_PETG.3mf</a></td><td><span class="pill opt">⚡ Style individuel Kobra S1</span></td><td>63 Ko</td></tr><tr><td><a class="stl" href="3mf/87B_STYLE2_TACTIQUE_KOBRA_S1_PLA.3mf">87B_STYLE2_TACTIQUE_KOBRA_S1_PLA.3mf</a></td><td><span class="pill opt">⚡ Style individuel Kobra S1</span></td><td>64 Ko</td></tr><tr><td><a class="stl" href="3mf/87B_STYLE2_TACTIQUE_KOBRA_S1_PLA_SILK.3mf">87B_STYLE2_TACTIQUE_KOBRA_S1_PLA_SILK.3mf</a></td><td><span class="pill opt">⚡ Style individuel Kobra S1</span></td><td>63 Ko</td></tr><tr><td><a class="stl" href="3mf/87C_STYLE3_CAMOUFLAGE_KOBRA_S1_PETG.3mf">87C_STYLE3_CAMOUFLAGE_KOBRA_S1_PETG.3mf</a></td><td><span class="pill opt">⚡ Style individuel Kobra S1</span></td><td>45 Ko</td></tr><tr><td><a class="stl" href="3mf/87C_STYLE3_CAMOUFLAGE_KOBRA_S1_PLA.3mf">87C_STYLE3_CAMOUFLAGE_KOBRA_S1_PLA.3mf</a></td><td><span class="pill opt">⚡ Style individuel Kobra S1</span></td><td>45 Ko</td></tr><tr><td><a class="stl" href="3mf/87C_STYLE3_CAMOUFLAGE_KOBRA_S1_PLA_SILK.3mf">87C_STYLE3_CAMOUFLAGE_KOBRA_S1_PLA_SILK.3mf</a></td><td><span class="pill opt">⚡ Style individuel Kobra S1</span></td><td>45 Ko</td></tr><tr><td><a class="stl" href="3mf/87D_STYLE4_DOCK_25DEG_KOBRA_S1_PETG.3mf">87D_STYLE4_DOCK_25DEG_KOBRA_S1_PETG.3mf</a></td><td><span class="pill opt">⚡ Style individuel Kobra S1</span></td><td>49 Ko</td></tr><tr><td><a class="stl" href="3mf/87D_STYLE4_DOCK_25DEG_KOBRA_S1_PLA.3mf">87D_STYLE4_DOCK_25DEG_KOBRA_S1_PLA.3mf</a></td><td><span class="pill opt">⚡ Style individuel Kobra S1</span></td><td>49 Ko</td></tr><tr><td><a class="stl" href="3mf/87D_STYLE4_DOCK_25DEG_KOBRA_S1_PLA_SILK.3mf">87D_STYLE4_DOCK_25DEG_KOBRA_S1_PLA_SILK.3mf</a></td><td><span class="pill opt">⚡ Style individuel Kobra S1</span></td><td>49 Ko</td></tr><tr><td><a class="stl" href="3mf/87E_BONUS_JETONS_T5577_KOBRA_S1_PETG.3mf">87E_BONUS_JETONS_T5577_KOBRA_S1_PETG.3mf</a></td><td><span class="pill opt">⚡ Style individuel Kobra S1</span></td><td>37 Ko</td></tr><tr><td><a class="stl" href="3mf/87E_BONUS_JETONS_T5577_KOBRA_S1_PLA.3mf">87E_BONUS_JETONS_T5577_KOBRA_S1_PLA.3mf</a></td><td><span class="pill opt">⚡ Style individuel Kobra S1</span></td><td>37 Ko</td></tr><tr><td><a class="stl" href="3mf/87E_BONUS_JETONS_T5577_KOBRA_S1_PLA_SILK.3mf">87E_BONUS_JETONS_T5577_KOBRA_S1_PLA_SILK.3mf</a></td><td><span class="pill opt">⚡ Style individuel Kobra S1</span></td><td>37 Ko</td></tr></tbody></table></div>
+    <h2><span class="dot"></span>Tous les fichiers `.STL` individuels (6 pièces)</h2>
+    <div class="table-wrap"><table><thead><tr><th>Fichier STL</th><th>Dimensions (X × Y × Z)</th><th>Masse est.</th><th>Validation</th></tr></thead><tbody><tr><td><a class="stl" href="stl/00_PLATEAU_COMPLET_4_STYLES_CHAMELEON_ULTRA.stl">00_PLATEAU_COMPLET_4_STYLES_CHAMELEON_ULTRA.stl</a></td><td>209.2 × 191.0 × 36.0 mm</td><td>~115 g</td><td><span class="pill">STL Z=0 · 0 % Support</span></td></tr><tr><td><a class="stl" href="stl/01_STYLE1_SLIM_EDC_PORTE_CLES.stl">01_STYLE1_SLIM_EDC_PORTE_CLES.stl</a></td><td>118.3 × 30.8 × 8.4 mm</td><td>~6 g</td><td><span class="pill">STL Z=0 · 0 % Support</span></td></tr><tr><td><a class="stl" href="stl/02_STYLE2_BUMPER_TACTIQUE_ANTICHOC.stl">02_STYLE2_BUMPER_TACTIQUE_ANTICHOC.stl</a></td><td>128.0 × 35.6 × 9.4 mm</td><td>~11 g</td><td><span class="pill">STL Z=0 · 0 % Support</span></td></tr><tr><td><a class="stl" href="stl/03_STYLE3_CAMOUFLAGE_BADGE_DISCRET.stl">03_STYLE3_CAMOUFLAGE_BADGE_DISCRET.stl</a></td><td>115.0 × 33.4 × 8.8 mm</td><td>~8 g</td><td><span class="pill">STL Z=0 · 0 % Support</span></td></tr><tr><td><a class="stl" href="stl/04_STYLE4_DOCK_BUREAU_25DEG_KIT_COMPLET.stl">04_STYLE4_DOCK_BUREAU_25DEG_KIT_COMPLET.stl</a></td><td>98.0 × 72.0 × 36.0 mm</td><td>~81 g</td><td><span class="pill">STL Z=0 · 0 % Support</span></td></tr><tr><td><a class="stl" href="stl/05_BONUS_JETONS_T5577_NTAG215_ET_CALE_18MM.stl">05_BONUS_JETONS_T5577_NTAG215_ET_CALE_18MM.stl</a></td><td>144.2 × 67.0 × 4.0 mm</td><td>~8 g</td><td><span class="pill">STL Z=0 · 0 % Support</span></td></tr></tbody></table></div>
+    
+    <h2><span class="dot"></span>Vues CAO 3D</h2>
+    <div class="gal-grid"><div class="gal-item" onclick="openLb('images/preview_02.jpg')"><img src="images/preview_02.jpg" alt="Vues CAO 3D" loading="lazy"/><div class="gal-cap">Vues CAO 3D (Iso Avant / Arrière / Dessus / Signature Z=0)</div></div></div>
+    <footer>
+      <span>Anycubic Kobra S1 · Profils Usine PLA / PETG / PLA Silk (0 Popup · 0 % Support)</span>
+      <span><a href="https://blog.ravindra-job.fr">blog.ravindra-job.fr</a> · <a href="../CATALOGUE_3D.html">Tous les 93 projets</a></span>
+    </footer>
+  </div>
+  <div id="lightbox" onclick="this.classList.remove('open')"><img id="lbImg" src="" alt="" /></div>
+  <script>function openLb(s){document.getElementById('lbImg').src=s;document.getElementById('lightbox').classList.add('open');}</script>
+</body>
+</html>

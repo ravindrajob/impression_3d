@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Catalogue 3D Open-Source — 83 Projets (PLA · PETG · PLA Silk)</title>
+  <title>Catalogue 3D Complet — 93 Projets Kobra S1 (PLA · PETG · PLA Silk)</title>
   <style>
     :root { --bg:#0b0e14; --surface:#121722; --card:#181f2e; --border:#273145; --accent:#f59e0b; --cyan:#38bdf8; --text:#f1f5f9; --muted:#94a3b8; --ok:#4ade80; }
     * { box-sizing:border-box; margin:0; padding:0; }
@@ -19,40 +19,37 @@
     .fbtn { background:var(--card); border:1px solid var(--border); color:var(--muted); padding:8px 12px; border-radius:999px; font-size:.8rem; font-weight:600; cursor:pointer; }
     .fbtn.active, .fbtn:hover { border-color:var(--cyan); color:var(--text); background:#1e293b; }
     .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(290px,1fr)); gap:16px; }
-    .card { background:var(--card); border:1px solid var(--border); border-radius:16px; overflow:hidden; display:flex; flex-direction:column; transition:.18s; }
-    .card:hover { transform:translateY(-3px); border-color:var(--cyan); box-shadow:0 12px 28px rgba(0,0,0,.35); }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:16px; overflow:hidden; display:flex; flex-direction:column; }
     .thumb { position:relative; display:block; height:185px; background:#0d1117; overflow:hidden; }
     .thumb img { width:100%; height:100%; object-fit:cover; display:block; }
     .noimg { height:100%; display:flex; align-items:center; justify-content:center; color:var(--muted); font-weight:700; }
-    .num { position:absolute; top:10px; left:10px; background:rgba(11,14,20,.86); color:var(--accent); font-weight:800; font-size:.78rem; padding:3px 9px; border-radius:999px; border:1px solid rgba(245,158,11,.45); }
-    .rec-pill { position:absolute; top:10px; right:10px; background:rgba(11,14,20,.86); color:var(--text); font-weight:700; font-size:.74rem; padding:3px 9px; border-radius:999px; border:1px solid var(--border); }
+    .num { position:absolute; top:10px; left:10px; background:rgba(11,14,20,.86); color:var(--accent); font-weight:800; font-size:.78rem; padding:3px 9px; border-radius:999px; }
+    .rec-pill { position:absolute; top:10px; right:10px; background:rgba(11,14,20,.86); color:var(--text); font-weight:700; font-size:.74rem; padding:3px 9px; border-radius:999px; }
+    .vid-pill { position:absolute; bottom:10px; right:10px; background:rgba(11,14,20,.88); color:var(--ok); font-weight:700; font-size:.72rem; padding:3px 9px; border-radius:999px; }
     .body { padding:14px 16px 16px; display:flex; flex-direction:column; gap:8px; flex:1; }
-    .meta { font-size:.74rem; color:var(--accent); text-transform:uppercase; font-weight:700; letter-spacing:.06em; }
+    .meta { font-size:.74rem; color:var(--accent); text-transform:uppercase; font-weight:700; }
     .body h3 { font-size:1rem; line-height:1.3; }
     .body h3 a { color:var(--text); text-decoration:none; }
-    .body h3 a:hover { color:var(--cyan); }
     .body p { font-size:.82rem; color:var(--muted); flex:1; }
     .m3f-bar { display:grid; grid-template-columns:repeat(3,1fr); gap:6px; margin-top:6px; }
     .m3f-bar a { text-align:center; padding:6px 4px; border-radius:8px; background:var(--surface); border:1px solid var(--border); color:var(--cyan); text-decoration:none; font-size:.76rem; font-weight:700; }
-    .m3f-bar a:hover { border-color:var(--ok); color:var(--ok); }
-      .vid-pill{position:absolute;bottom:10px;right:10px;background:rgba(11,14,20,.88);color:var(--ok);font-weight:700;font-size:.72rem;padding:3px 9px;border-radius:999px;border:1px solid rgba(74,222,128,.5)}
   </style>
 </head>
 <body>
   <div class="wrap">
     <header>
       <div>
-        <h1>Catalogue Impression 3D Open-Source</h1>
-        <p class="sub">83 projets prêts à trancher en 3 versions usine Anycubic Kobra S1 sans popup : <strong>PLA</strong> · <strong>PETG</strong> · <strong>PLA Silk Miroir</strong> · 0 % Support · <a style="color:var(--cyan)" href="https://blog.ravindra-job.fr">blog.ravindra-job.fr</a></p>
+        <h1>Catalogue Impression 3D — Kobra S1 Studio</h1>
+        <p class="sub">Tous les projets prêts à trancher en 3 versions usine sans popup : <strong>PLA Rapide</strong> · <strong>PETG Technique</strong> · <strong>PLA Silk Miroir</strong> · 0 % Support · blog.ravindra-job.fr</p>
       </div>
       <div class="stats">
-        <span class="stat">83 Projets</span>
-        <span class="stat">260 .3MF (PLA/PETG/Silk)</span>
-        <span class="stat">710 STL</span>
+        <span class="stat">93 Projets</span>
+        <span class="stat">337 .3MF</span>
+        <span class="stat">789 STL</span>
       </div>
     </header>
     <div class="toolbar">
-      <input class="search" id="q" placeholder="Rechercher un projet (ex: coloriage, montessori, tuiles, esp32, poterie, tiroir, alarme, flipper...)" oninput="filter()" />
+      <input class="search" id="q" placeholder="Rechercher un projet (ex: chameleon, rp2350, esp32, geiger, fanttik, tuiles...)" oninput="filter()" />
       <button class="fbtn active" onclick="setCat('ALL',this)">Tous</button>
       <button class="fbtn" onclick="setCat('Homelab, Réseau &amp; Élec',this)">Homelab, Réseau &amp; Élec</button><button class="fbtn" onclick="setCat('Jeux, Enfants &amp; Escape',this)">Jeux, Enfants &amp; Escape</button><button class="fbtn" onclick="setCat('Maison, Bureau &amp; EDC',this)">Maison, Bureau &amp; EDC</button><button class="fbtn" onclick="setCat('Poteries &amp; Argile',this)">Poteries &amp; Argile</button>
       <button class="fbtn" onclick="setMat('PLA',this)">🟦 PLA</button>
@@ -60,7 +57,7 @@
       <button class="fbtn" onclick="setMat('PLA_SILK',this)">✨ PLA Silk</button>
     </div>
     <div class="grid" id="grid">
-      <article class="card" data-cat="Homelab, Réseau &amp; Élec" data-mat="PETG" data-q="01 rack 1u domotique opto-motion (esp32-s3 poe, radar hlk-ld2450, 8× opto 24v) homelab, réseau &amp; élec petg châssis modulaire 19 pouces 1u imprimable en deux demi-coques sur plateau standard (250×250 mm), conçu pour héberger un contrôleur esp32-s3 poe rj45, une carte 8 optocoupleurs 24v, un radar mmwave hlk-ld2450, un buzzer, des voyants led et des rails de fixation imprimés.">
+      <article class="card" data-cat="Homelab, Réseau &amp; Élec" data-mat="PETG" data-q="01 rack 1u domotique opto-motion (esp32-s3 poe, radar hlk-ld2450, 8× opto 24v) homelab, réseau &amp; élec petg châssis modulaire 19 pouces 1u imprimable en deux demi-coques sur plateau standard (250×250 mm), conçu pour héberger un contrôleur esp32-s3 poe rj45, une carte ">
         <a class="thumb" href="01_rack_1u_domotique_opto_motion/CATALOGUE.html"><img src="01_rack_1u_domotique_opto_motion/images/preview_01.jpg" alt="Rack 1U Domotique Opto-Motion (ESP32-S3 PoE, Radar HLK-LD2450, 8× Opto 24V)" loading="lazy"/><span class="num">#01</span><span class="rec-pill">🟧 PETG</span></a>
         <div class="body">
           <div class="meta">Homelab, Réseau &amp; Élec · 13 STL</div>
@@ -69,7 +66,7 @@
           <div class="m3f-bar"><a href="01_rack_1u_domotique_opto_motion/3mf/01_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="01_rack_1u_domotique_opto_motion/3mf/01_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="01_rack_1u_domotique_opto_motion/3mf/01_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
       </article>
-      <article class="card" data-cat="Homelab, Réseau &amp; Élec" data-mat="PETG" data-q="02 ventilation baie rackmatic 12u (bi-noctua 200 mm, toit 120 mm, hub mini560) homelab, réseau &amp; élec petg système complet de refroidissement ultra-silencieux pour baie murale 19″ 12u : plateau extracteur double ventilateur noctua nf-a20 (200 mm), châssis de toit 120 mm, grilles de protection, entretoises anti-vibration et boîtier hub d&#x27;alimentation régulé mini560 sur rail 19″.">
+      <article class="card" data-cat="Homelab, Réseau &amp; Élec" data-mat="PETG" data-q="02 ventilation baie rackmatic 12u (bi-noctua 200 mm, toit 120 mm, hub mini560) homelab, réseau &amp; élec petg système complet de refroidissement ultra-silencieux pour baie murale 19″ 12u : plateau extracteur double ventilateur noctua nf-a20 (200 mm), châssis de toit 120">
         <a class="thumb" href="02_ventilation_baie_rackmatic_12u/CATALOGUE.html"><img src="02_ventilation_baie_rackmatic_12u/images/preview_01.jpg" alt="Ventilation Baie RackMatic 12U (Bi-Noctua 200 mm, Toit 120 mm, Hub Mini560)" loading="lazy"/><span class="num">#02</span><span class="rec-pill">🟧 PETG</span></a>
         <div class="body">
           <div class="meta">Homelab, Réseau &amp; Élec · 14 STL</div>
@@ -78,16 +75,16 @@
           <div class="m3f-bar"><a href="02_ventilation_baie_rackmatic_12u/3mf/02_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="02_ventilation_baie_rackmatic_12u/3mf/02_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="02_ventilation_baie_rackmatic_12u/3mf/02_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
       </article>
-      <article class="card" data-cat="Homelab, Réseau &amp; Élec" data-mat="PETG" data-q="03 boîtier pir-8 stealth v3 (12v–24v 8a &amp; adaptateur hc-sr501) aimanté + cale 30° homelab, réseau &amp; élec petg boîtier stealth facetté à larges chanfreins 45° (98 × 68 × 29,6 mm) avec bague circulaire fresnel rapportée, gravure `pir-8 12-24v` sur le biseau inférieur, fermeture par 4 vis m3 fraisées par l&#x27;arrière (façade sans vis apparente), fixation 3-en-1 (2 aimants néodyme ø 10×2 mm pour baie 19″, mural m4 entraxe 66 mm ou cale orientable 30°) et adaptateur interne drop-in pour capteur diy hc-sr501.">
+      <article class="card" data-cat="Homelab, Réseau &amp; Élec" data-mat="PETG" data-q="03 boîtier pir-8 stealth v3 (12v–24v 8a &amp; adaptateur hc-sr501) aimanté + cale 30° homelab, réseau &amp; élec petg boîtier stealth facetté à larges chanfreins 45° (98 × 68 × 29,6 mm) avec bague circulaire fresnel rapportée, gravure pir-8 12-24v sur le biseau inférieur, ferme">
         <a class="thumb" href="03_boitier_pir_24v_stealth/CATALOGUE.html"><img src="03_boitier_pir_24v_stealth/images/preview_01.jpg" alt="Boîtier PIR-8 Stealth V3 (12V–24V 8A &amp; Adaptateur HC-SR501) Aimanté + Cale 30°" loading="lazy"/><span class="num">#03</span><span class="rec-pill">🟧 PETG</span></a>
         <div class="body">
           <div class="meta">Homelab, Réseau &amp; Élec · 6 STL</div>
           <h3><a href="03_boitier_pir_24v_stealth/CATALOGUE.html">Boîtier PIR-8 Stealth V3 (12V–24V 8A &amp; Adaptateur HC-SR501) Aimanté + Cale 30°</a></h3>
-          <p>Boîtier Stealth facetté à larges chanfreins 45° (98 × 68 × 29,6 mm) avec bague circulaire Fresnel rapportée, gravure `PIR-8 12-24V</p>
+          <p>Boîtier Stealth facetté à larges chanfreins 45° (98 × 68 × 29,6 mm) avec bague circulaire Fresnel rapportée, gravure PIR-8 12-24V </p>
           <div class="m3f-bar"><a href="03_boitier_pir_24v_stealth/3mf/03_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="03_boitier_pir_24v_stealth/3mf/03_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="03_boitier_pir_24v_stealth/3mf/03_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
       </article>
-      <article class="card" data-cat="Maison, Bureau &amp; EDC" data-mat="PETG" data-q="04 serre tipi parkside / lidl — irrigation gravitaire 3 voies icta 20 maison, bureau &amp; edc petg pièces mécaniques d&#x27;assemblage et d&#x27;arrosage gravitaire pour serre tipi à arceaux (type parkside/lidl) utilisant des gaines icta ø 20 mm : raccords en t/croix, répartiteurs 3 voies, fixations d&#x27;arceaux et embouts goutte-à-goutte.">
+      <article class="card" data-cat="Maison, Bureau &amp; EDC" data-mat="PETG" data-q="04 serre tipi parkside / lidl — irrigation gravitaire 3 voies icta 20 maison, bureau &amp; edc petg pièces mécaniques d&#x27;assemblage et d&#x27;arrosage gravitaire pour serre tipi à arceaux (type parkside/lidl) utilisant des gaines icta ø 20 mm : raccords en t/croix, ">
         <a class="thumb" href="04_serre_tipi_parkside_irrigation/CATALOGUE.html"><img src="04_serre_tipi_parkside_irrigation/images/preview_01.jpg" alt="Serre Tipi Parkside / Lidl — Irrigation Gravitaire 3 Voies ICTA 20" loading="lazy"/><span class="num">#04</span><span class="rec-pill">🟧 PETG</span></a>
         <div class="body">
           <div class="meta">Maison, Bureau &amp; EDC · 8 STL</div>
@@ -96,7 +93,7 @@
           <div class="m3f-bar"><a href="04_serre_tipi_parkside_irrigation/3mf/04_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="04_serre_tipi_parkside_irrigation/3mf/04_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="04_serre_tipi_parkside_irrigation/3mf/04_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
       </article>
-      <article class="card" data-cat="Jeux, Enfants &amp; Escape" data-mat="PLA_SILK" data-q="05 opération omega v3 pro — simulateur spatial escape game enfants (3 éditions) jeux, enfants &amp; escape pla_silk boîtiers de jeu pédagogique / escape game spatial pour enfants basé sur wemos d1 mini / esp8266, écran oled, buzzer, leds et interrupteurs à bascule. décliné en 3 éditions complètes (valisette tactique, noyau plasma, chronopack) avec adaptateurs hybrides oled &amp; switch.">
+      <article class="card" data-cat="Jeux, Enfants &amp; Escape" data-mat="PLA_SILK" data-q="05 opération omega v3 pro — simulateur spatial escape game enfants (3 éditions) jeux, enfants &amp; escape pla_silk boîtiers de jeu pédagogique / escape game spatial pour enfants basé sur wemos d1 mini / esp8266, écran oled, buzzer, leds et interrupteurs à bascule. décliné en">
         <a class="thumb" href="05_operation_omega_escape_game_enfants/CATALOGUE.html"><img src="05_operation_omega_escape_game_enfants/images/preview_01.jpg" alt="Opération Omega V3 PRO — Simulateur Spatial Escape Game Enfants (3 Éditions)" loading="lazy"/><span class="num">#05</span><span class="rec-pill">✨ PLA Silk</span></a>
         <div class="body">
           <div class="meta">Jeux, Enfants &amp; Escape · 18 STL</div>
@@ -105,7 +102,7 @@
           <div class="m3f-bar"><a href="05_operation_omega_escape_game_enfants/3mf/05_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="05_operation_omega_escape_game_enfants/3mf/05_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="05_operation_omega_escape_game_enfants/3mf/05_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
       </article>
-      <article class="card" data-cat="Maison, Bureau &amp; EDC" data-mat="PETG" data-q="06 distributeur frigo compotes universel nid d&#x27;abeille (chaînable + étiquettes clipsables + .3mf) maison, bureau &amp; edc petg distributeur réfrigérateur universel pour 10–12 gourdes de compote 90 g : parois nid d&#x27;abeille 60° (air 4 °c, 0 % support), pente gravitaire interne 4,5°, chaînage latéral par queues d&#x27;aronde, 3 plaques étiquettes vierges clipsables et signature qr 25×25 mm avec .3mf kobra s1 ace pro.">
+      <article class="card" data-cat="Maison, Bureau &amp; EDC" data-mat="PETG" data-q="06 distributeur frigo compotes universel nid d&#x27;abeille (chaînable + étiquettes clipsables + .3mf) maison, bureau &amp; edc petg distributeur réfrigérateur universel pour 10–12 gourdes de compote 90 g : parois nid d&#x27;abeille 60° (air 4 °c, 0 % support), pente gravitaire interne 4,5°, chaîn">
         <a class="thumb" href="06_distributeur_frigo_compotes_universel_nid_abeille/CATALOGUE.html"><img src="06_distributeur_frigo_compotes_universel_nid_abeille/images/preview_01.jpg" alt="Distributeur Frigo Compotes Universel Nid d&#x27;Abeille (Chaînable + Étiquettes Clipsables + .3mf)" loading="lazy"/><span class="num">#06</span><span class="rec-pill">🟧 PETG</span></a>
         <div class="body">
           <div class="meta">Maison, Bureau &amp; EDC · 2 STL</div>
@@ -114,7 +111,7 @@
           <div class="m3f-bar"><a href="06_distributeur_frigo_compotes_universel_nid_abeille/3mf/06_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="06_distributeur_frigo_compotes_universel_nid_abeille/3mf/06_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="06_distributeur_frigo_compotes_universel_nid_abeille/3mf/06_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
       </article>
-      <article class="card" data-cat="Poteries &amp; Argile" data-mat="PLA" data-q="07 collections de tampons poterie — chouette maître potier (5×) &amp; libellule v1–v4 (8×) poteries &amp; argile pla 13 tampons céramique à dépouille 14° anti-collage (collections chouette &amp; libellule v1 à v4 art nouveau / kamon / vitrail) accompagnés de leurs 2 plateaux complets 1-clic.">
+      <article class="card" data-cat="Poteries &amp; Argile" data-mat="PLA" data-q="07 collections de tampons poterie — chouette maître potier (5×) &amp; libellule v1–v4 (8×) poteries &amp; argile pla 13 tampons céramique à dépouille 14° anti-collage (collections chouette &amp; libellule v1 à v4 art nouveau / kamon / vitrail) accompagnés de leurs 2 plateaux compl">
         <a class="thumb" href="07_tampons_poterie_chouette_libellule/CATALOGUE.html"><img src="07_tampons_poterie_chouette_libellule/images/preview_01.jpg" alt="Collections de Tampons Poterie — Chouette Maître Potier (5×) &amp; Libellule V1–V4 (8×)" loading="lazy"/><span class="num">#07</span><span class="rec-pill">🟦 PLA</span><span class="vid-pill">🎬 Vidéo</span></a>
         <div class="body">
           <div class="meta">Poteries &amp; Argile · 15 STL</div>
@@ -123,7 +120,7 @@
           <div class="m3f-bar"><a href="07_tampons_poterie_chouette_libellule/3mf/07_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="07_tampons_poterie_chouette_libellule/3mf/07_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="07_tampons_poterie_chouette_libellule/3mf/07_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
       </article>
-      <article class="card" data-cat="Poteries &amp; Argile" data-mat="PLA" data-q="08 oyas d&#x27;arrosage terre cuite — 4 déclinaisons goutte (s / m / l / bivalve) poteries &amp; argile pla moules et mandrins de façonnage à la plaque pour fabriquer des oyas d&#x27;arrosage micro-poreux en terre cuite (formats s, m, l et moule bivalve), accompagnés de l&#x27;outillage de calibrage de col et de bouchon.">
+      <article class="card" data-cat="Poteries &amp; Argile" data-mat="PLA" data-q="08 oyas d&#x27;arrosage terre cuite — 4 déclinaisons goutte (s / m / l / bivalve) poteries &amp; argile pla moules et mandrins de façonnage à la plaque pour fabriquer des oyas d&#x27;arrosage micro-poreux en terre cuite (formats s, m, l et moule bivalve), accompagnés de l&#x27;">
         <a class="thumb" href="08_oyas_poterie_arrosage/CATALOGUE.html"><img src="08_oyas_poterie_arrosage/images/preview_01.jpg" alt="Oyas d&#x27;Arrosage Terre Cuite — 4 Déclinaisons Goutte (S / M / L / Bivalve)" loading="lazy"/><span class="num">#08</span><span class="rec-pill">🟦 PLA</span></a>
         <div class="body">
           <div class="meta">Poteries &amp; Argile · 7 STL</div>
@@ -132,7 +129,7 @@
           <div class="m3f-bar"><a href="08_oyas_poterie_arrosage/3mf/08_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="08_oyas_poterie_arrosage/3mf/08_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="08_oyas_poterie_arrosage/3mf/08_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
       </article>
-      <article class="card" data-cat="Homelab, Réseau &amp; Élec" data-mat="PETG" data-q="09 station météo solaire dual-edition (esp32-c3 + 18650 + abri stevenson) homelab, réseau &amp; élec petg station météo autonome solaire pour serre et jardin : abri à coupelles ventilées style stevenson, boîtier étanche pour esp32-c3 + accu li-ion 18650, support orienté de panneau solaire extérieur, capuchons de sondes d&#x27;humidité du sol et support capteur reed de porte.">
+      <article class="card" data-cat="Homelab, Réseau &amp; Élec" data-mat="PETG" data-q="09 station météo solaire dual-edition (esp32-c3 + 18650 + abri stevenson) homelab, réseau &amp; élec petg station météo autonome solaire pour serre et jardin : abri à coupelles ventilées style stevenson, boîtier étanche pour esp32-c3 + accu li-ion 18650, support ori">
         <a class="thumb" href="09_station_meteo_solaire_serre_tipi/CATALOGUE.html"><img src="09_station_meteo_solaire_serre_tipi/images/preview_01.jpg" alt="Station Météo Solaire Dual-Edition (ESP32-C3 + 18650 + Abri Stevenson)" loading="lazy"/><span class="num">#09</span><span class="rec-pill">🟧 PETG</span></a>
         <div class="body">
           <div class="meta">Homelab, Réseau &amp; Élec · 10 STL</div>
@@ -141,7 +138,7 @@
           <div class="m3f-bar"><a href="09_station_meteo_solaire_serre_tipi/3mf/09_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="09_station_meteo_solaire_serre_tipi/3mf/09_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="09_station_meteo_solaire_serre_tipi/3mf/09_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
       </article>
-      <article class="card" data-cat="Poteries &amp; Argile" data-mat="PLA" data-q="10 outils de poterie — mandrins anti-succion, emporte-pièces &amp; guide biseau théière poteries &amp; argile pla outillage spécialisé de céramiste pour le travail à la plaque : mandrins ajourés anti-effet-ventouse, emporte-pièces géométriques (hexagonal 70 mm, pentagonal théière 70 mm), réglettes d&#x27;épaisseur et guide de coupe biseautée à 45° pour assemblages à la barbotine.">
+      <article class="card" data-cat="Poteries &amp; Argile" data-mat="PLA" data-q="10 outils de poterie — mandrins anti-succion, emporte-pièces &amp; guide biseau théière poteries &amp; argile pla outillage spécialisé de céramiste pour le travail à la plaque : mandrins ajourés anti-effet-ventouse, emporte-pièces géométriques (hexagonal 70 mm, pentagonal t">
         <a class="thumb" href="10_outils_poterie_mandrins_emporte_pieces/CATALOGUE.html"><img src="10_outils_poterie_mandrins_emporte_pieces/images/preview_01.jpg" alt="Outils de Poterie — Mandrins Anti-Succion, Emporte-Pièces &amp; Guide Biseau Théière" loading="lazy"/><span class="num">#10</span><span class="rec-pill">🟦 PLA</span></a>
         <div class="body">
           <div class="meta">Poteries &amp; Argile · 9 STL</div>
@@ -150,7 +147,7 @@
           <div class="m3f-bar"><a href="10_outils_poterie_mandrins_emporte_pieces/3mf/10_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="10_outils_poterie_mandrins_emporte_pieces/3mf/10_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="10_outils_poterie_mandrins_emporte_pieces/3mf/10_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
       </article>
-      <article class="card" data-cat="Poteries &amp; Argile" data-mat="PLA" data-q="11 moules modulaires démontables de poterie (noyau étoilé + 8 pétales) poteries &amp; argile pla système mécanique ingénieux de moules internes démontables pour former des vases, tasses ou sphères fermées en argile : on retire d&#x27;abord le noyau central étoilé par le goulot, ce qui permet aux 8 pétales périphériques de se replier vers l&#x27;intérieur et de sortir sans jamais déformer la terre fraîche !">
+      <article class="card" data-cat="Poteries &amp; Argile" data-mat="PLA" data-q="11 moules modulaires démontables de poterie (noyau étoilé + 8 pétales) poteries &amp; argile pla système mécanique ingénieux de moules internes démontables pour former des vases, tasses ou sphères fermées en argile : on retire d&#x27;abord le noyau central étoil">
         <a class="thumb" href="11_moules_modulaires_demontables_poterie/CATALOGUE.html"><img src="11_moules_modulaires_demontables_poterie/images/preview_01.jpg" alt="Moules Modulaires Démontables de Poterie (Noyau Étoilé + 8 Pétales)" loading="lazy"/><span class="num">#11</span><span class="rec-pill">🟦 PLA</span></a>
         <div class="body">
           <div class="meta">Poteries &amp; Argile · 8 STL</div>
@@ -159,7 +156,7 @@
           <div class="m3f-bar"><a href="11_moules_modulaires_demontables_poterie/3mf/11_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="11_moules_modulaires_demontables_poterie/3mf/11_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="11_moules_modulaires_demontables_poterie/3mf/11_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
       </article>
-      <article class="card" data-cat="Poteries &amp; Argile" data-mat="PLA" data-q="12 mandrin auto-centrant 3 mors (spirale d&#x27;archimède) + tournette 360° de potier poteries &amp; argile pla mandrin de tournassage auto-centrant inspiré du célèbre giffin grip : une couronne à spirale d&#x27;archimède synchronise 3 mors coulissants pour centrer instantanément bols, tasses et vases, accompagné d&#x27;une tournette 360° et d&#x27;un guide de filet d&#x27;émail.">
+      <article class="card" data-cat="Poteries &amp; Argile" data-mat="PLA" data-q="12 mandrin auto-centrant 3 mors (spirale d&#x27;archimède) + tournette 360° de potier poteries &amp; argile pla mandrin de tournassage auto-centrant inspiré du célèbre giffin grip : une couronne à spirale d&#x27;archimède synchronise 3 mors coulissants pour centrer instantaném">
         <a class="thumb" href="12_mandrin_autocentrant_spirale_poterie/CATALOGUE.html"><img src="12_mandrin_autocentrant_spirale_poterie/images/preview_01.jpg" alt="Mandrin Auto-Centrant 3 Mors (Spirale d&#x27;Archimède) + Tournette 360° de Potier" loading="lazy"/><span class="num">#12</span><span class="rec-pill">🟦 PLA</span></a>
         <div class="body">
           <div class="meta">Poteries &amp; Argile · 7 STL</div>
@@ -168,7 +165,7 @@
           <div class="m3f-bar"><a href="12_mandrin_autocentrant_spirale_poterie/3mf/12_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="12_mandrin_autocentrant_spirale_poterie/3mf/12_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="12_mandrin_autocentrant_spirale_poterie/3mf/12_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
       </article>
-      <article class="card" data-cat="Maison, Bureau &amp; EDC" data-mat="PLA" data-q="13 collection ultime : 56 cartes edc portefeuille format cb (iso id-1) + étui 6 cartes + 14 plateaux maison, bureau &amp; edc pla collection complète ultime de 56 cartes outils fonctionnelles au format exact carte bancaire iso id-1 (85,6 × 54,0 mm), 1 étui rigide coulissant 6 cartes et 14 plateaux d&#x27;impression 1-clic (fdm 250×250 mm 250×250 mm, p1 à p14) : survie, pêche, bivouac, feu, peigne/miroir, sifflet bitonal, pilulier, tournevis cruci/torx 1/4″ &amp; 4 mm, vélo, homelab rj45, radio lora sma, plieuse smd, étui crochetage — plus les 24 nouvelles cartes pack 3 (p9–p14) : nfc ntag215, bouchons usb-c/rj45, porte-yubikey, airtag cb, règle pliante 15 cm, pied à coulisse 60 mm, spudgers zigbee, guide wago 221, stand phone pliable, pinces sachet, cale porte hôtel, ouvre-canette, niveau à bulle, cachette billets, fiche ice médicale, blindage rfid, clés techniques edf/grdf, jauge pneus 1,6/3/4 mm, porte-clé secours, fusibles auto, jauge piles zigbee, peigne reset, gabarit perçage ø 5–10 mm et support lampe aimanté.">
+      <article class="card" data-cat="Maison, Bureau &amp; EDC" data-mat="PLA" data-q="13 collection ultime : 56 cartes edc portefeuille format cb (iso id-1) + étui 6 cartes + 14 plateaux maison, bureau &amp; edc pla collection complète ultime de 56 cartes outils fonctionnelles au format exact carte bancaire iso id-1 (85,6 × 54,0 mm), 1 étui rigide coulissant 6 cartes et 14 ">
         <a class="thumb" href="13_cartes_edc_portefeuille_collection/CATALOGUE.html"><img src="13_cartes_edc_portefeuille_collection/images/preview_01.jpg" alt="Collection Ultime : 56 Cartes EDC Portefeuille Format CB (ISO ID-1) + Étui 6 Cartes + 14 Plateaux" loading="lazy"/><span class="num">#13</span><span class="rec-pill">🟦 PLA</span></a>
         <div class="body">
           <div class="meta">Maison, Bureau &amp; EDC · 71 STL</div>
@@ -177,7 +174,7 @@
           <div class="m3f-bar"><a href="13_cartes_edc_portefeuille_collection/3mf/13_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="13_cartes_edc_portefeuille_collection/3mf/13_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="13_cartes_edc_portefeuille_collection/3mf/13_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
       </article>
-      <article class="card" data-cat="Maison, Bureau &amp; EDC" data-mat="PETG" data-q="14 atelier soudure de poche — boîtier coulissant pinecil v2 &amp; miniware ts101 maison, bureau &amp; edc petg boîtier de transport coulissant ultra-compact à verrou à friction pour fer à souder usb-c pd (pinecil v2 ou miniware ts101), avec rangement dédié pour 3 pannes de rechange, bobine de fil d&#x27;étain et mini-repose-fer d&#x27;atelier.">
+      <article class="card" data-cat="Maison, Bureau &amp; EDC" data-mat="PETG" data-q="14 atelier soudure de poche — boîtier coulissant pinecil v2 &amp; miniware ts101 maison, bureau &amp; edc petg boîtier de transport coulissant ultra-compact à verrou à friction pour fer à souder usb-c pd (pinecil v2 ou miniware ts101), avec rangement dédié pour 3 pannes ">
         <a class="thumb" href="14_atelier_soudure_poche_pinecil_v2_ts101/CATALOGUE.html"><img src="14_atelier_soudure_poche_pinecil_v2_ts101/images/preview_01.jpg" alt="Atelier Soudure de Poche — Boîtier Coulissant Pinecil V2 &amp; Miniware TS101" loading="lazy"/><span class="num">#14</span><span class="rec-pill">🟧 PETG</span></a>
         <div class="body">
           <div class="meta">Maison, Bureau &amp; EDC · 4 STL</div>
@@ -186,7 +183,7 @@
           <div class="m3f-bar"><a href="14_atelier_soudure_poche_pinecil_v2_ts101/3mf/14_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="14_atelier_soudure_poche_pinecil_v2_ts101/3mf/14_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="14_atelier_soudure_poche_pinecil_v2_ts101/3mf/14_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
       </article>
-      <article class="card" data-cat="Maison, Bureau &amp; EDC" data-mat="PETG" data-q="15 caddy / étui rigide edc-xs (knipex cobra xs + rovyvon a8 + fisher + prybar) maison, bureau &amp; edc petg organiseur rigide de poche imprimé sur-mesure pour le quatuor edc ultra-compact : pince multiprise knipex cobra xs (87 00 100), lampe porte-clés rovyvon aurora a8, stylo pressurisé fisher space pen bullet et mini-levier prybar titane.">
+      <article class="card" data-cat="Maison, Bureau &amp; EDC" data-mat="PETG" data-q="15 caddy / étui rigide edc-xs (knipex cobra xs + rovyvon a8 + fisher + prybar) maison, bureau &amp; edc petg organiseur rigide de poche imprimé sur-mesure pour le quatuor edc ultra-compact : pince multiprise knipex cobra xs (87 00 100), lampe porte-clés rovyvon aurora ">
         <a class="thumb" href="15_caddy_edc_xs_knipex_rovyvon_fisher/CATALOGUE.html"><img src="15_caddy_edc_xs_knipex_rovyvon_fisher/images/preview_01.jpg" alt="Caddy / Étui Rigide EDC-XS (Knipex Cobra XS + RovyVon A8 + Fisher + Prybar)" loading="lazy"/><span class="num">#15</span><span class="rec-pill">🟧 PETG</span></a>
         <div class="body">
           <div class="meta">Maison, Bureau &amp; EDC · 3 STL</div>
@@ -195,7 +192,7 @@
           <div class="m3f-bar"><a href="15_caddy_edc_xs_knipex_rovyvon_fisher/3mf/15_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="15_caddy_edc_xs_knipex_rovyvon_fisher/3mf/15_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="15_caddy_edc_xs_knipex_rovyvon_fisher/3mf/15_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
       </article>
-      <article class="card" data-cat="Maison, Bureau &amp; EDC" data-mat="PETG" data-q="16 coffre &amp; capsule étanche survie numérique (2× yubikey + ventoy + otg + microsd) maison, bureau &amp; edc petg capsule cylindrique vissée étanche à gorge de joint torique et insert interne antichoc sur-mesure pour sécuriser hors-ligne 2 clés 2fa yubikey 5, 1 clé usb ventoy chiffrée, un adaptateur otg usb-c et des cartes microsd de secours.">
+      <article class="card" data-cat="Maison, Bureau &amp; EDC" data-mat="PETG" data-q="16 coffre &amp; capsule étanche survie numérique (2× yubikey + ventoy + otg + microsd) maison, bureau &amp; edc petg capsule cylindrique vissée étanche à gorge de joint torique et insert interne antichoc sur-mesure pour sécuriser hors-ligne 2 clés 2fa yubikey 5, 1 clé usb vent">
         <a class="thumb" href="16_coffre_etanche_survie_numerique_yubikey/CATALOGUE.html"><img src="16_coffre_etanche_survie_numerique_yubikey/images/preview_01.jpg" alt="Coffre &amp; Capsule Étanche Survie Numérique (2× YubiKey + Ventoy + OTG + MicroSD)" loading="lazy"/><span class="num">#16</span><span class="rec-pill">🟧 PETG</span></a>
         <div class="body">
           <div class="meta">Maison, Bureau &amp; EDC · 4 STL</div>
@@ -204,16 +201,16 @@
           <div class="m3f-bar"><a href="16_coffre_etanche_survie_numerique_yubikey/3mf/16_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="16_coffre_etanche_survie_numerique_yubikey/3mf/16_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="16_coffre_etanche_survie_numerique_yubikey/3mf/16_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
       </article>
-      <article class="card" data-cat="Maison, Bureau &amp; EDC" data-mat="PETG" data-q="17 kit sécurité &amp; diagnostic voiture (resqme pare-soleil / console + dock obd2 elm327) maison, bureau &amp; edc petg kit de sécurité et diagnostic automobile : clip pare-soleil et socle console à extraction rapide d&#x27;une main pour brise-vitre/coupe-ceinture resqme, accompagné d&#x27;un dock de rangement fixe pour scanner obd2 elm327 bluetooth/wi-fi.">
-        <a class="thumb" href="17_kit_securite_voiture_resqme_obd2/CATALOGUE.html"><img src="17_kit_securite_voiture_resqme_obd2/images/preview_01.jpg" alt="Kit Sécurité &amp; Diagnostic Voiture (ResQMe Pare-Soleil / Console + Dock OBD2 ELM327)" loading="lazy"/><span class="num">#17</span><span class="rec-pill">🟧 PETG</span></a>
+      <article class="card" data-cat="Maison, Bureau &amp; EDC" data-mat="PETG" data-q="17 kit fixation crash-proof resqme (3-en-1) + dock obd2 elm327 — v2 maison, bureau &amp; edc petg trois fixations habitacle accessibles en cas de tonneau (hors zones airbags) pour le resqme original (75 × 32 × 16,5 mm, 17 g) et clones 2-en-1, plus un dock ob">
+        <a class="thumb" href="17_kit_securite_voiture_resqme_obd2/CATALOGUE.html"><img src="17_kit_securite_voiture_resqme_obd2/images/preview_01.jpg" alt="Kit Fixation Crash-Proof ResQMe (3-en-1) + Dock OBD2 ELM327 — V2" loading="lazy"/><span class="num">#17</span><span class="rec-pill">🟧 PETG</span></a>
         <div class="body">
-          <div class="meta">Maison, Bureau &amp; EDC · 4 STL</div>
-          <h3><a href="17_kit_securite_voiture_resqme_obd2/CATALOGUE.html">Kit Sécurité &amp; Diagnostic Voiture (ResQMe Pare-Soleil / Console + Dock OBD2 ELM327)</a></h3>
-          <p>Kit de sécurité et diagnostic automobile : clip pare-soleil et socle console à extraction rapide d&#x27;une main pour brise-vitre/coupe</p>
+          <div class="meta">Maison, Bureau &amp; EDC · 5 STL</div>
+          <h3><a href="17_kit_securite_voiture_resqme_obd2/CATALOGUE.html">Kit Fixation Crash-Proof ResQMe (3-en-1) + Dock OBD2 ELM327 — V2</a></h3>
+          <p>Trois fixations habitacle accessibles en cas de tonneau (hors zones airbags) pour le ResQMe Original (75 × 32 × 16,5 mm, 17 g) et </p>
           <div class="m3f-bar"><a href="17_kit_securite_voiture_resqme_obd2/3mf/17_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="17_kit_securite_voiture_resqme_obd2/3mf/17_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="17_kit_securite_voiture_resqme_obd2/3mf/17_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
       </article>
-      <article class="card" data-cat="Homelab, Réseau &amp; Élec" data-mat="PETG" data-q="18 pack radio &amp; cyber-edc (quansheng uv-k5/k6 + bjorn e-ink + meshtastic heltec v3) homelab, réseau &amp; élec petg pack complet de supports et boîtiers sur-mesure pour la radio et l&#x27;audit réseau portable : dock de bureau stable pour talkie-walkie quansheng uv-k5/k6 (firmware f4hwn), boîtier ventilé pour scanner autonome bjorn sur raspberry pi zero + écran e-ink waveshare 2,13″, et coque robuste pour nœud lora meshtastic heltec v3.">
+      <article class="card" data-cat="Homelab, Réseau &amp; Élec" data-mat="PETG" data-q="18 pack radio &amp; cyber-edc (quansheng uv-k5/k6 + bjorn e-ink + meshtastic heltec v3) homelab, réseau &amp; élec petg pack complet de supports et boîtiers sur-mesure pour la radio et l&#x27;audit réseau portable : dock de bureau stable pour talkie-walkie quansheng uv-k5/k6 (firmware">
         <a class="thumb" href="18_pack_radio_cyber_quansheng_bjorn_meshtastic/CATALOGUE.html"><img src="18_pack_radio_cyber_quansheng_bjorn_meshtastic/images/preview_01.jpg" alt="Pack Radio &amp; Cyber-EDC (Quansheng UV-K5/K6 + Bjorn e-Ink + Meshtastic Heltec V3)" loading="lazy"/><span class="num">#18</span><span class="rec-pill">🟧 PETG</span></a>
         <div class="body">
           <div class="meta">Homelab, Réseau &amp; Élec · 5 STL</div>
@@ -222,7 +219,7 @@
           <div class="m3f-bar"><a href="18_pack_radio_cyber_quansheng_bjorn_meshtastic/3mf/18_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="18_pack_radio_cyber_quansheng_bjorn_meshtastic/3mf/18_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="18_pack_radio_cyber_quansheng_bjorn_meshtastic/3mf/18_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
       </article>
-      <article class="card" data-cat="Homelab, Réseau &amp; Élec" data-mat="PETG" data-q="19 pack homelab &amp; domotique (slzb-mr4u/06 + tiroirs rpi 4/5 empilables + boîtier gazpar) homelab, réseau &amp; élec petg quatuor d&#x27;accessoires indispensables pour homelab home assistant : support mural/baie pour coordinateur zigbee/thread poe smlight slzb-mr4u / slzb-06, tiroirs empilables ventilés pour cluster raspberry pi 4 &amp; 5, et boîtier protecteur pour capteur d&#x27;impulsions compteur gazpar (reed/esphome).">
+      <article class="card" data-cat="Homelab, Réseau &amp; Élec" data-mat="PETG" data-q="19 pack homelab &amp; domotique (slzb-mr4u/06 + tiroirs rpi 4/5 empilables + boîtier gazpar) homelab, réseau &amp; élec petg quatuor d&#x27;accessoires indispensables pour homelab home assistant : support mural/baie pour coordinateur zigbee/thread poe smlight slzb-mr4u / slzb-06, tiroirs e">
         <a class="thumb" href="19_homelab_slzb_mr4u_tiroir_rpi_gazpar/CATALOGUE.html"><img src="19_homelab_slzb_mr4u_tiroir_rpi_gazpar/images/preview_01.jpg" alt="Pack Homelab &amp; Domotique (SLZB-MR4U/06 + Tiroirs RPi 4/5 Empilables + Boîtier Gazpar)" loading="lazy"/><span class="num">#19</span><span class="rec-pill">🟧 PETG</span></a>
         <div class="body">
           <div class="meta">Homelab, Réseau &amp; Élec · 4 STL</div>
@@ -231,7 +228,7 @@
           <div class="m3f-bar"><a href="19_homelab_slzb_mr4u_tiroir_rpi_gazpar/3mf/19_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="19_homelab_slzb_mr4u_tiroir_rpi_gazpar/3mf/19_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="19_homelab_slzb_mr4u_tiroir_rpi_gazpar/3mf/19_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
       </article>
-      <article class="card" data-cat="Maison, Bureau &amp; EDC" data-mat="PETG" data-q="20 gestion de câbles sous-bureau — système modulaire tech-hex ventilé (losanges 45°) maison, bureau &amp; edc petg système modulaire élégant de rangement de câbles sous bureau : goulottes ventilées à motif losanges 45° (dissipation thermique des blocs d&#x27;alimentation pc/usb-c), connecteurs modulaires, berceau multiprise, peigne de guidage de cordons et clips passe-câbles invisibles.">
+      <article class="card" data-cat="Maison, Bureau &amp; EDC" data-mat="PETG" data-q="20 gestion de câbles sous-bureau — système modulaire tech-hex ventilé (losanges 45°) maison, bureau &amp; edc petg système modulaire élégant de rangement de câbles sous bureau : goulottes ventilées à motif losanges 45° (dissipation thermique des blocs d&#x27;alimentation pc/usb-c">
         <a class="thumb" href="20_gestion_cables_sous_bureau_tech_hex/CATALOGUE.html"><img src="20_gestion_cables_sous_bureau_tech_hex/images/preview_01.jpg" alt="Gestion de Câbles Sous-Bureau — Système Modulaire Tech-Hex Ventilé (Losanges 45°)" loading="lazy"/><span class="num">#20</span><span class="rec-pill">🟧 PETG</span></a>
         <div class="body">
           <div class="meta">Maison, Bureau &amp; EDC · 7 STL</div>
@@ -240,7 +237,7 @@
           <div class="m3f-bar"><a href="20_gestion_cables_sous_bureau_tech_hex/3mf/20_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="20_gestion_cables_sous_bureau_tech_hex/3mf/20_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="20_gestion_cables_sous_bureau_tech_hex/3mf/20_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
       </article>
-      <article class="card" data-cat="Maison, Bureau &amp; EDC" data-mat="PETG" data-q="21 gouttière sous-bureau minimaliste style flexispot cmp051l (80 × 12 × 10 cm) maison, bureau &amp; edc petg alternative open-source imprimable en 3d sur plateau standard (250×250 mm) au panier sous-bureau flexispot cmp051l : 4 modules de 200 mm s&#x27;assemblant en une gouttière rigide continue de 80 × 12 × 10 cm via équerres glissières à queue d&#x27;aronde, fentes de passage de câbles et embouts de finition propres.">
+      <article class="card" data-cat="Maison, Bureau &amp; EDC" data-mat="PETG" data-q="21 gouttière sous-bureau minimaliste style flexispot cmp051l (80 × 12 × 10 cm) maison, bureau &amp; edc petg alternative open-source imprimable en 3d sur plateau standard (250×250 mm) au panier sous-bureau flexispot cmp051l : 4 modules de 200 mm s&#x27;assemblant en une gou">
         <a class="thumb" href="21_gouttiere_bureau_style_cmp051l_80cm/CATALOGUE.html"><img src="21_gouttiere_bureau_style_cmp051l_80cm/images/preview_01.jpg" alt="Gouttière Sous-Bureau Minimaliste Style FlexiSpot CMP051L (80 × 12 × 10 cm)" loading="lazy"/><span class="num">#21</span><span class="rec-pill">🟧 PETG</span></a>
         <div class="body">
           <div class="meta">Maison, Bureau &amp; EDC · 5 STL</div>
@@ -249,7 +246,7 @@
           <div class="m3f-bar"><a href="21_gouttiere_bureau_style_cmp051l_80cm/3mf/21_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="21_gouttiere_bureau_style_cmp051l_80cm/3mf/21_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="21_gouttiere_bureau_style_cmp051l_80cm/3mf/21_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
       </article>
-      <article class="card" data-cat="Maison, Bureau &amp; EDC" data-mat="PETG" data-q="22 dock de bureau modulaire usb-c gan + vide-poche edc + support smartphone 62° maison, bureau &amp; edc petg ensemble de bureau architecturé complétant les goulottes sous-bureau (projets 20 &amp; 21) : berceau ventilé pour chargeur usb-c gan 65w–140w avec 4 encoches frontales anti-chute de câbles, vide-poche edc accouplable par queue d&#x27;aronde (slot vertical pour 5–6 cartes cb edc du projet 13 + plateau knipex/rovyvon/stylo) et support smartphone 62° à arche usb-c sans support.">
+      <article class="card" data-cat="Maison, Bureau &amp; EDC" data-mat="PETG" data-q="22 dock de bureau modulaire usb-c gan + vide-poche edc + support smartphone 62° maison, bureau &amp; edc petg ensemble de bureau architecturé complétant les goulottes sous-bureau (projets 20 &amp; 21) : berceau ventilé pour chargeur usb-c gan 65w–140w avec 4 encoches fronta">
         <a class="thumb" href="22_station_charge_bureau_usb_c_gan_et_edc_dock/CATALOGUE.html"><img src="22_station_charge_bureau_usb_c_gan_et_edc_dock/images/preview_01.jpg" alt="Dock de Bureau Modulaire USB-C GaN + Vide-Poche EDC + Support Smartphone 62°" loading="lazy"/><span class="num">#22</span><span class="rec-pill">🟧 PETG</span></a>
         <div class="body">
           <div class="meta">Maison, Bureau &amp; EDC · 4 STL</div>
@@ -258,16 +255,16 @@
           <div class="m3f-bar"><a href="22_station_charge_bureau_usb_c_gan_et_edc_dock/3mf/22_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="22_station_charge_bureau_usb_c_gan_et_edc_dock/3mf/22_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="22_station_charge_bureau_usb_c_gan_et_edc_dock/3mf/22_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
       </article>
-      <article class="card" data-cat="Homelab, Réseau &amp; Élec" data-mat="PETG" data-q="23 kit établi électronique &amp; dépannage pcb (étau pcb + peigne dupont + coffret microsd + boîtier ft2232h) homelab, réseau &amp; élec petg kit d&#x27;établi pour la soudure et le dépannage de cartes électroniques : étau pcb 20-85 mm, peigne 12 fils dupont + 6 grips, coffret 8x microsd/sd/sim/otg et boîtier tigard ft2232h.">
+      <article class="card" data-cat="Homelab, Réseau &amp; Élec" data-mat="PETG" data-q="23 kit établi électronique &amp; dépannage pcb (étau pcb + peigne dupont + coffret microsd + boîtier ft2232h) homelab, réseau &amp; élec petg petit kit d&#x27;établi pour le bricolage, la soudure et le dépannage de cartes électroniques (esp32, raspberry pi, modules domotiques et circuits imprimés) :">
         <a class="thumb" href="23_kit_etabli_electronique_pcb_dupont_microsd/CATALOGUE.html"><img src="23_kit_etabli_electronique_pcb_dupont_microsd/images/preview_01.jpg" alt="Kit Établi Électronique &amp; Dépannage PCB (Étau PCB + Peigne Dupont + Coffret MicroSD + Boîtier FT2232H)" loading="lazy"/><span class="num">#23</span><span class="rec-pill">🟧 PETG</span></a>
         <div class="body">
           <div class="meta">Homelab, Réseau &amp; Élec · 5 STL</div>
           <h3><a href="23_kit_etabli_electronique_pcb_dupont_microsd/CATALOGUE.html">Kit Établi Électronique &amp; Dépannage PCB (Étau PCB + Peigne Dupont + Coffret MicroSD + Boîtier FT2232H)</a></h3>
-          <p>Kit d&#x27;établi pour la soudure et le dépannage de cartes électroniques : étau PCB 20-85 mm, peigne 12 fils Dupont + 6 grips, coffret</p>
+          <p>Petit kit d&#x27;établi pour le bricolage, la soudure et le dépannage de cartes électroniques (ESP32, Raspberry Pi, modules domotiques </p>
           <div class="m3f-bar"><a href="23_kit_etabli_electronique_pcb_dupont_microsd/3mf/23_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="23_kit_etabli_electronique_pcb_dupont_microsd/3mf/23_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="23_kit_etabli_electronique_pcb_dupont_microsd/3mf/23_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
       </article>
-      <article class="card" data-cat="Homelab, Réseau &amp; Élec" data-mat="PETG" data-q="24 atelier élec &amp; bricolage (distributeur wago 221 + rail din 35 mm + bloc 32 embouts + jauge m2–m10) homelab, réseau &amp; élec petg quatuor d&#x27;organisation pour l&#x27;établi électrique et le tableau domotique : distributeur vertical triple colonnes pour bornes wago 221 (2, 3 et 5 voies aux cotes datasheet exactes + jauge dénudage 11 mm), clip universel rail din 35 mm à languette ressort et double berceau wago 221, bloc atelier 2 gradins pour 32 embouts (20× 1/4″ + 12× 4 mm + bac vis) et jauge rapide vis/écrous m2–m10 avec goulotte 100 mm.">
+      <article class="card" data-cat="Homelab, Réseau &amp; Élec" data-mat="PETG" data-q="24 atelier élec &amp; bricolage (distributeur wago 221 + rail din 35 mm + bloc 32 embouts + jauge m2–m10) homelab, réseau &amp; élec petg quatuor d&#x27;organisation pour l&#x27;établi électrique et le tableau domotique : distributeur vertical triple colonnes pour bornes wago 221 (2, 3 et 5 voies aux cotes ">
         <a class="thumb" href="24_atelier_elec_wago_221_rail_din_embouts_jauge_vis/CATALOGUE.html"><img src="24_atelier_elec_wago_221_rail_din_embouts_jauge_vis/images/preview_01.jpg" alt="Atelier Élec &amp; Bricolage (Distributeur Wago 221 + Rail DIN 35 mm + Bloc 32 Embouts + Jauge M2–M10)" loading="lazy"/><span class="num">#24</span><span class="rec-pill">🟧 PETG</span></a>
         <div class="body">
           <div class="meta">Homelab, Réseau &amp; Élec · 5 STL</div>
@@ -276,7 +273,7 @@
           <div class="m3f-bar"><a href="24_atelier_elec_wago_221_rail_din_embouts_jauge_vis/3mf/24_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="24_atelier_elec_wago_221_rail_din_embouts_jauge_vis/3mf/24_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="24_atelier_elec_wago_221_rail_din_embouts_jauge_vis/3mf/24_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
       </article>
-      <article class="card" data-cat="Homelab, Réseau &amp; Élec" data-mat="PETG" data-q="25 pack cyber-field, sdr &amp; radio rf (mallette flipper/cardputer/tinysa + station hackrf 20° + râtelier rf + cage faraday) homelab, réseau &amp; élec petg écosystème complet pour l&#x27;audit rf, la radio sdr et le matériel cyber portable : mallette tactique alvéolée à glissière &amp; verrouillage magnétique (flipper zero + m5stack cardputer + tinysa + 4 antennes sma), station de bureau inclinée à 20° pour hackrf portapack h4m + tinysa ultra avec râtelier 6 antennes arrière, bumper antichoc terrain avec capot coulissant pour cardputer / t-embed, râtelier aimanté 10 antennes rf (sma/bnc/uhf) + 6 adaptateurs + charge 50 ω, et boîtier cage de faraday diy double paroi à chicane pour doublage ruban cuivre conducteur.">
+      <article class="card" data-cat="Homelab, Réseau &amp; Élec" data-mat="PETG" data-q="25 pack cyber-field, sdr &amp; radio rf (mallette flipper/cardputer/tinysa + station hackrf 20° + râtelier rf + cage faraday) homelab, réseau &amp; élec petg écosystème complet pour l&#x27;audit rf, la radio sdr et le matériel cyber portable : mallette tactique alvéolée à glissière &amp; verrouillage magnétique (flipper zero ">
         <a class="thumb" href="25_cyber_field_sdr_hackrf_tinysa_cardputer_faraday/CATALOGUE.html"><img src="25_cyber_field_sdr_hackrf_tinysa_cardputer_faraday/images/preview_01.jpg" alt="Pack Cyber-Field, SDR &amp; Radio RF (Mallette Flipper/Cardputer/TinySA + Station HackRF 20° + Râtelier RF + Cage Faraday)" loading="lazy"/><span class="num">#25</span><span class="rec-pill">🟧 PETG</span></a>
         <div class="body">
           <div class="meta">Homelab, Réseau &amp; Élec · 5 STL</div>
@@ -285,7 +282,7 @@
           <div class="m3f-bar"><a href="25_cyber_field_sdr_hackrf_tinysa_cardputer_faraday/3mf/25_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="25_cyber_field_sdr_hackrf_tinysa_cardputer_faraday/3mf/25_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="25_cyber_field_sdr_hackrf_tinysa_cardputer_faraday/3mf/25_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
       </article>
-      <article class="card" data-cat="Maison, Bureau &amp; EDC" data-mat="PETG" data-q="26 pack survie &amp; edc 72h (capsule mini-bic + piles fifo + boîte ifak + kit sawyer + tournevis 6 embouts + paracorde) maison, bureau &amp; edc petg six outils indispensables pour sac d&#x27;évacuation 72h, randonnée et voiture : capsule étanche vissée m30 avec collerette anti-appui pour mini-bic j5 + réserve amadou/silex, distributeur de piles gravité fifo 4 colonnes (cr2032 / aaa / aa / 18650), boîte secours ifak plate format passeport avec croix bicolore, kit adaptateur universel filtre sawyer / bouteille pet 28 mm + préfiltre + bouchon backflush imperdable, manche tournevis compact à magasin interne 6 embouts 1/4″ fileté m24, et enrouleur rapide anti-nœud pour 15 m de paracorde 550 avec gorge coupe-fil lame 9 mm.">
+      <article class="card" data-cat="Maison, Bureau &amp; EDC" data-mat="PETG" data-q="26 pack survie &amp; edc 72h (capsule mini-bic + piles fifo + boîte ifak + kit sawyer + tournevis 6 embouts + paracorde) maison, bureau &amp; edc petg six outils indispensables pour sac d&#x27;évacuation 72h, randonnée et voiture : capsule étanche vissée m30 avec collerette anti-appui pour mini-bic j5 + réserve ama">
         <a class="thumb" href="26_survie_edc_72h_bic_ifak_sawyer_paracorde/CATALOGUE.html"><img src="26_survie_edc_72h_bic_ifak_sawyer_paracorde/images/preview_01.jpg" alt="Pack Survie &amp; EDC 72h (Capsule Mini-Bic + Piles FIFO + Boîte IFAK + Kit Sawyer + Tournevis 6 Embouts + Paracorde)" loading="lazy"/><span class="num">#26</span><span class="rec-pill">🟧 PETG</span></a>
         <div class="body">
           <div class="meta">Maison, Bureau &amp; EDC · 6 STL</div>
@@ -294,7 +291,7 @@
           <div class="m3f-bar"><a href="26_survie_edc_72h_bic_ifak_sawyer_paracorde/3mf/26_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="26_survie_edc_72h_bic_ifak_sawyer_paracorde/3mf/26_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="26_survie_edc_72h_bic_ifak_sawyer_paracorde/3mf/26_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
       </article>
-      <article class="card" data-cat="Homelab, Réseau &amp; Élec" data-mat="PETG" data-q="27 pack homelab 19″ &amp; domotique extérieure (étagère 1u nuc/switch + peigne 24 rj45 + dock fnirsi fnb58 + mini-stevenson zigbee) homelab, réseau &amp; élec petg quatre pièces d&#x27;ingénierie pour structurer une baie 19″ et une station domotique extérieure : étagère 1u modulaire en 2 demi-tronçons à queue d&#x27;aronde (imprimable sur 250×250 mm, ventilation nid d&#x27;abeille &amp; passages rilsans pour mini-pc nuc/switch/alim), peigne de brassage 1u 24 ports rj45 avec porte-étiquettes coulissantes, dock mural diagnostic it pour testeur usb-c fnirsi fnb58 + 3 clés ventoy, et abri mini-stevenson monobloc 5 coupelles à 45° avec pince sans vis sur gouttière/rambarde pour sonde zigbee aqara / sonoff snzb-02d.">
+      <article class="card" data-cat="Homelab, Réseau &amp; Élec" data-mat="PETG" data-q="27 pack homelab 19″ &amp; domotique extérieure (étagère 1u nuc/switch + peigne 24 rj45 + dock fnirsi fnb58 + mini-stevenson zigbee) homelab, réseau &amp; élec petg quatre pièces d&#x27;ingénierie pour structurer une baie 19″ et une station domotique extérieure : étagère 1u modulaire en 2 demi-tronçons à queue d&#x27;aronde (imprimab">
         <a class="thumb" href="27_homelab_baie_19p_etagere_1u_peigne_fnirsi_stevenson/CATALOGUE.html"><img src="27_homelab_baie_19p_etagere_1u_peigne_fnirsi_stevenson/images/preview_01.jpg" alt="Pack Homelab 19″ &amp; Domotique Extérieure (Étagère 1U NUC/Switch + Peigne 24 RJ45 + Dock FNIRSI FNB58 + Mini-Stevenson Zigbee)" loading="lazy"/><span class="num">#27</span><span class="rec-pill">🟧 PETG</span></a>
         <div class="body">
           <div class="meta">Homelab, Réseau &amp; Élec · 4 STL</div>
@@ -303,7 +300,7 @@
           <div class="m3f-bar"><a href="27_homelab_baie_19p_etagere_1u_peigne_fnirsi_stevenson/3mf/27_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="27_homelab_baie_19p_etagere_1u_peigne_fnirsi_stevenson/3mf/27_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="27_homelab_baie_19p_etagere_1u_peigne_fnirsi_stevenson/3mf/27_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
       </article>
-      <article class="card" data-cat="Poteries &amp; Argile" data-mat="PLA" data-q="28 pack atelier poterie précision (8 estèques + râtelier + guide pose d&#x27;anses 360° + réglettes 3–8 mm) poteries &amp; argile pla trio complet d&#x27;outillage céramique pour le travail à la plaque et le tournage : set de 8 estèques ergonomiques (rein, droite/biseau 45°, dentelée barbotine, courbe s + 4 mini-estèques de précision) avec râtelier d&#x27;égouttage ajouré 8 fentes, rapporteur/guide de centrage 360° gradué tous les 15° (repères 180°/120°/90° et cercles concentriques ø 50–130 mm) pour poser anses et becs verseurs symétriquement, et jeu de 6 réglettes d&#x27;épaisseur emboîtables à queue d&#x27;aronde (3 / 4 / 5 / 6 / 7 / 8 mm, rallongeables à 400 mm).">
+      <article class="card" data-cat="Poteries &amp; Argile" data-mat="PLA" data-q="28 pack atelier poterie précision (8 estèques + râtelier + guide pose d&#x27;anses 360° + réglettes 3–8 mm) poteries &amp; argile pla trio complet d&#x27;outillage céramique pour le travail à la plaque et le tournage : set de 8 estèques ergonomiques (rein, droite/biseau 45°, dentelée barbotine, cou">
         <a class="thumb" href="28_poterie_esteques_guide_anses_reglettes_epaisseur/CATALOGUE.html"><img src="28_poterie_esteques_guide_anses_reglettes_epaisseur/images/preview_01.jpg" alt="Pack Atelier Poterie Précision (8 Estèques + Râtelier + Guide Pose d&#x27;Anses 360° + Réglettes 3–8 mm)" loading="lazy"/><span class="num">#28</span><span class="rec-pill">🟦 PLA</span></a>
         <div class="body">
           <div class="meta">Poteries &amp; Argile · 3 STL</div>
@@ -312,7 +309,7 @@
           <div class="m3f-bar"><a href="28_poterie_esteques_guide_anses_reglettes_epaisseur/3mf/28_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="28_poterie_esteques_guide_anses_reglettes_epaisseur/3mf/28_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="28_poterie_esteques_guide_anses_reglettes_epaisseur/3mf/28_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
       </article>
-      <article class="card" data-cat="Jeux, Enfants &amp; Escape" data-mat="PLA_SILK" data-q="29 cryptex mécanique 5 anneaux à code personnalisable (escape game / opération omega — 0 % support) jeux, enfants &amp; escape pla_silk cryptex mécanique fonctionnel à 5 anneaux rotatifs (100 000 combinaisons 00000–99999) inspiré de l&#x27;univers escape game / opération omega : la chambre interne creuse (ø 28 × 82 mm) cache un parchemin, une clé usb ou un indice, et le code secret se change en 10 secondes sans outil en réorientant simplement les 5 bagues internes crantées avant fermeture de l&#x27;embout baïonnette !">
+      <article class="card" data-cat="Jeux, Enfants &amp; Escape" data-mat="PLA_SILK" data-q="29 cryptex mécanique 5 anneaux à code personnalisable (escape game / opération omega — 0 % support) jeux, enfants &amp; escape pla_silk cryptex mécanique fonctionnel à 5 anneaux rotatifs (100 000 combinaisons 00000–99999) inspiré de l&#x27;univers escape game / opération omega : la chambre interne cr">
         <a class="thumb" href="29_cryptex_mecanique_5_anneaux_escape_game_omega/CATALOGUE.html"><img src="29_cryptex_mecanique_5_anneaux_escape_game_omega/images/preview_01.jpg" alt="Cryptex Mécanique 5 Anneaux à Code Personnalisable (Escape Game / Opération Omega — 0 % Support)" loading="lazy"/><span class="num">#29</span><span class="rec-pill">✨ PLA Silk</span></a>
         <div class="body">
           <div class="meta">Jeux, Enfants &amp; Escape · 3 STL</div>
@@ -321,7 +318,7 @@
           <div class="m3f-bar"><a href="29_cryptex_mecanique_5_anneaux_escape_game_omega/3mf/29_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="29_cryptex_mecanique_5_anneaux_escape_game_omega/3mf/29_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="29_cryptex_mecanique_5_anneaux_escape_game_omega/3mf/29_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
       </article>
-      <article class="card" data-cat="Homelab, Réseau &amp; Élec" data-mat="PETG" data-q="30 système gridfinity « atelier soudure &amp; électronique » (grille 4×3 + bacs wago 221, visserie m2–m3 &amp; pinecil v2/ts101) homelab, réseau &amp; élec petg ensemble modulaire 100 % compatible avec le standard ouvert gridfinity (pas exact 42,0 mm, aimants ø 6×2 mm) conçu pour organiser un poste de soudure et prototypage : grille magnétique 4×3 (168 × 126 mm), bac 2×1 4 compartiments pour wago 221 et gaines thermorétractables, bac 2×1 6 alvéoles pour visserie m2/m2.5/m3 et résistances, et bac 3×1 sur-mesure accueillant un fer pinecil v2 / ts101, 4 pannes et une mini-bobine d&#x27;étain.">
+      <article class="card" data-cat="Homelab, Réseau &amp; Élec" data-mat="PETG" data-q="30 système gridfinity « atelier soudure &amp; électronique » (grille 4×3 + bacs wago 221, visserie m2–m3 &amp; pinecil v2/ts101) homelab, réseau &amp; élec petg ensemble modulaire 100 % compatible avec le standard ouvert gridfinity (pas exact 42,0 mm, aimants ø 6×2 mm) conçu pour organiser un poste de soudure et prototy">
         <a class="thumb" href="30_gridfinity_atelier_soudure_electronique_wago_pinecil/CATALOGUE.html"><img src="30_gridfinity_atelier_soudure_electronique_wago_pinecil/images/preview_01.jpg" alt="Système Gridfinity « Atelier Soudure &amp; Électronique » (Grille 4×3 + Bacs Wago 221, Visserie M2–M3 &amp; Pinecil V2/TS101)" loading="lazy"/><span class="num">#30</span><span class="rec-pill">🟧 PETG</span></a>
         <div class="body">
           <div class="meta">Homelab, Réseau &amp; Élec · 4 STL</div>
@@ -330,7 +327,7 @@
           <div class="m3f-bar"><a href="30_gridfinity_atelier_soudure_electronique_wago_pinecil/3mf/30_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="30_gridfinity_atelier_soudure_electronique_wago_pinecil/3mf/30_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="30_gridfinity_atelier_soudure_electronique_wago_pinecil/3mf/30_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
       </article>
-      <article class="card" data-cat="Maison, Bureau &amp; EDC" data-mat="PETG" data-q="31 kit atelier locksport 100 % fiable (pinning tray cb + support cylindre européen + 3 plug followers + 4 manches crochets) maison, bureau &amp; edc petg kit complet d&#x27;entraînement locksport à domicile (sur ses propres cadenas et cylindres) combinant impression 3d fiable et vrais outils en acier ressort : plateau de démontage pinning tray format cb à 6 rainures numérotées, support d&#x27;établi calibré pour cylindre européen din 18252 (ø 17 mm / 33 mm), set de 3 plug followers calibrés (ø 12,0 / 12,7 / 13,9 mm) et 4 manches ergonomiques à glisser sur des crochets acier plats 0,5–0,6 mm.">
+      <article class="card" data-cat="Maison, Bureau &amp; EDC" data-mat="PETG" data-q="31 kit atelier locksport 100 % fiable (pinning tray cb + support cylindre européen + 3 plug followers + 4 manches crochets) maison, bureau &amp; edc petg kit complet d&#x27;entraînement locksport à domicile (sur ses propres cadenas et cylindres) combinant impression 3d fiable et vrais outils en acier ressort : plateau">
         <a class="thumb" href="31_atelier_locksport_pinning_tray_etau_cylindre_manches/CATALOGUE.html"><img src="31_atelier_locksport_pinning_tray_etau_cylindre_manches/images/preview_01.jpg" alt="Kit Atelier Locksport 100 % Fiable (Pinning Tray CB + Support Cylindre Européen + 3 Plug Followers + 4 Manches Crochets)" loading="lazy"/><span class="num">#31</span><span class="rec-pill">🟧 PETG</span></a>
         <div class="body">
           <div class="meta">Maison, Bureau &amp; EDC · 3 STL</div>
@@ -384,12 +381,12 @@
           <div class="m3f-bar"><a href="36_console_radar_alien_giga_r1_display/3mf/36_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="36_console_radar_alien_giga_r1_display/3mf/36_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="36_console_radar_alien_giga_r1_display/3mf/36_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
       </article>
-      <article class="card" data-cat="Jeux, Enfants &amp; Escape" data-mat="PETG" data-q="37 scanner balise opération omega (escape game enfants · esp32) jeux, enfants &amp; escape petg boîtier de terrain robuste pour enfants avec poignée ergonomique et fenêtre écran/leds, conçu pour la chasse aux balises ble/wi-fi de l&#x27;escape game opération omega.">
-        <a class="thumb" href="37_scanner_balise_omega_escape_game_enfants/CATALOGUE.html"><img src="37_scanner_balise_omega_escape_game_enfants/images/preview_01.jpg" alt="Scanner Balise Opération Omega (Escape Game Enfants · ESP32)" loading="lazy"/><span class="num">#37</span><span class="rec-pill">🟧 PETG</span></a>
+      <article class="card" data-cat="Jeux, Enfants &amp; Escape" data-mat="PETG" data-q="37 scanner balise opération ωmega mk-ii (prop cinéma sci-fi · escape game enfants · esp32) jeux, enfants &amp; escape petg boîtier prop cinéma sci-fi bi-couleur sans ams (0 % support), 100 % rétro-compatible avec le matériel d&#x27;origine (seeed xiao esp32-s3/c3, stick rigide 8× ws2812b">
+        <a class="thumb" href="37_scanner_balise_omega_escape_game_enfants/CATALOGUE.html"><img src="37_scanner_balise_omega_escape_game_enfants/images/preview_01.jpg" alt="Scanner Balise Opération ΩMEGA MK-II (Prop Cinéma Sci-Fi · Escape Game Enfants · ESP32)" loading="lazy"/><span class="num">#37</span><span class="rec-pill">🟧 PETG</span></a>
         <div class="body">
           <div class="meta">Jeux, Enfants &amp; Escape · 6 STL</div>
-          <h3><a href="37_scanner_balise_omega_escape_game_enfants/CATALOGUE.html">Scanner Balise Opération Omega (Escape Game Enfants · ESP32)</a></h3>
-          <p>Boîtier de terrain robuste pour enfants avec poignée ergonomique et fenêtre écran/LEDs, conçu pour la chasse aux balises BLE/Wi-Fi</p>
+          <h3><a href="37_scanner_balise_omega_escape_game_enfants/CATALOGUE.html">Scanner Balise Opération ΩMEGA MK-II (Prop Cinéma Sci-Fi · Escape Game Enfants · ESP32)</a></h3>
+          <p>Boîtier prop cinéma sci-fi bi-couleur SANS AMS (0 % support), 100 % rétro-compatible avec le matériel d&#x27;origine (Seeed XIAO ESP32-</p>
           <div class="m3f-bar"><a href="37_scanner_balise_omega_escape_game_enfants/3mf/37_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="37_scanner_balise_omega_escape_game_enfants/3mf/37_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="37_scanner_balise_omega_escape_game_enfants/3mf/37_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
       </article>
@@ -402,7 +399,7 @@
           <div class="m3f-bar"><a href="38_station_lidar_lds02rr_3_formats/3mf/38_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="38_station_lidar_lds02rr_3_formats/3mf/38_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="38_station_lidar_lds02rr_3_formats/3mf/38_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
       </article>
-      <article class="card" data-cat="Homelab, Réseau &amp; Élec" data-mat="PETG" data-q="39 lampe torche modulaire vissable m42 (oled, 18650/lipo, kcd11 &amp; 15+ embouts) homelab, réseau &amp; élec petg système complet de lampe torche modulaire à filetage m42 imprimable sans support : corps 2×18650/tp4056, module oled xiao, tiroirs extractibles, poignée latérale, lanterne 360°, rail picatinny, trépied 1/4″ et module sirène.">
+      <article class="card" data-cat="Homelab, Réseau &amp; Élec" data-mat="PETG" data-q="39 lampe torche modulaire vissable m42 (oled, 18650/lipo, kcd11 &amp; 15+ embouts) homelab, réseau &amp; élec petg système complet de lampe torche modulaire à filetage m42 imprimable sans support : corps 2×18650/tp4056, module oled xiao, tiroirs extractibles, poignée latéral">
         <a class="thumb" href="39_lampe_torche_modulaire_oled_lipo_kcd11/CATALOGUE.html"><img src="39_lampe_torche_modulaire_oled_lipo_kcd11/images/preview_01.jpg" alt="Lampe Torche Modulaire Vissable M42 (OLED, 18650/LiPo, KCD11 &amp; 15+ Embouts)" loading="lazy"/><span class="num">#39</span><span class="rec-pill">🟧 PETG</span></a>
         <div class="body">
           <div class="meta">Homelab, Réseau &amp; Élec · 41 STL</div>
@@ -411,16 +408,16 @@
           <div class="m3f-bar"><a href="39_lampe_torche_modulaire_oled_lipo_kcd11/3mf/39_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="39_lampe_torche_modulaire_oled_lipo_kcd11/3mf/39_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="39_lampe_torche_modulaire_oled_lipo_kcd11/3mf/39_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
       </article>
-      <article class="card" data-cat="Homelab, Réseau &amp; Élec" data-mat="PETG" data-q="40 station plante timelapse photo (esp32-s3-cam + support articulé) homelab, réseau &amp; élec petg support orientable et boîtier ventilé pour esp32-s3-cam dédié au suivi de croissance végétale et timelapse automatique home assistant.">
-        <a class="thumb" href="40_station_plante_timelapse_esp32_s3_cam/CATALOGUE.html"><img src="40_station_plante_timelapse_esp32_s3_cam/images/preview_01.jpg" alt="Station Plante Timelapse Photo (ESP32-S3-CAM + Support Articulé)" loading="lazy"/><span class="num">#40</span><span class="rec-pill">🟧 PETG</span></a>
+      <article class="card" data-cat="Homelab, Réseau &amp; Élec" data-mat="PETG" data-q="40 station plante timelapse moderne v4 « flora-studio » (esp32-s3 cam) homelab, réseau &amp; élec petg boîtier botanique minimaliste (88 × 118 × 39 mm, grands arrondis r14 mm, chanfrein 45°, toit doux 8°, imprimable bicolore sans ams par pièces séparées) :">
+        <a class="thumb" href="40_station_plante_timelapse_esp32_s3_cam/CATALOGUE.html"><img src="40_station_plante_timelapse_esp32_s3_cam/images/preview_01.jpg" alt="Station Plante Timelapse Moderne V4 « Flora-Studio » (ESP32-S3 CAM)" loading="lazy"/><span class="num">#40</span><span class="rec-pill">🟧 PETG</span></a>
         <div class="body">
           <div class="meta">Homelab, Réseau &amp; Élec · 6 STL</div>
-          <h3><a href="40_station_plante_timelapse_esp32_s3_cam/CATALOGUE.html">Station Plante Timelapse Photo (ESP32-S3-CAM + Support Articulé)</a></h3>
-          <p>Support orientable et boîtier ventilé pour ESP32-S3-CAM dédié au suivi de croissance végétale et timelapse automatique Home Assist</p>
+          <h3><a href="40_station_plante_timelapse_esp32_s3_cam/CATALOGUE.html">Station Plante Timelapse Moderne V4 « Flora-Studio » (ESP32-S3 CAM)</a></h3>
+          <p>Boîtier botanique minimaliste (88 × 118 × 39 mm, grands arrondis R14 mm, chanfrein 45°, toit doux 8°, imprimable bicolore sans AMS</p>
           <div class="m3f-bar"><a href="40_station_plante_timelapse_esp32_s3_cam/3mf/40_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="40_station_plante_timelapse_esp32_s3_cam/3mf/40_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="40_station_plante_timelapse_esp32_s3_cam/3mf/40_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
       </article>
-      <article class="card" data-cat="Maison, Bureau &amp; EDC" data-mat="PETG" data-q="41 coffre secret modulaire — 3 camouflages (sous-meuble, placo, prise legrand &amp; verrou aimant) maison, bureau &amp; edc petg écosystème complet de coffres dissimulés imprimables sans support : versions s/l sous-meuble à verrou magnétique invisible, version murale placo ba13, façade fausse prise double legrand et plinthe basculante.">
+      <article class="card" data-cat="Maison, Bureau &amp; EDC" data-mat="PETG" data-q="41 coffre secret modulaire — 3 camouflages (sous-meuble, placo, prise legrand &amp; verrou aimant) maison, bureau &amp; edc petg écosystème complet de coffres dissimulés imprimables sans support : versions s/l sous-meuble à verrou magnétique invisible, version murale placo ba13, façade fa">
         <a class="thumb" href="41_coffre_secret_modulaire_3_camouflages/CATALOGUE.html"><img src="41_coffre_secret_modulaire_3_camouflages/images/preview_01.jpg" alt="Coffre Secret Modulaire — 3 Camouflages (Sous-Meuble, Placo, Prise Legrand &amp; Verrou Aimant)" loading="lazy"/><span class="num">#41</span><span class="rec-pill">🟧 PETG</span></a>
         <div class="body">
           <div class="meta">Maison, Bureau &amp; EDC · 36 STL</div>
@@ -429,7 +426,7 @@
           <div class="m3f-bar"><a href="41_coffre_secret_modulaire_3_camouflages/3mf/41_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="41_coffre_secret_modulaire_3_camouflages/3mf/41_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="41_coffre_secret_modulaire_3_camouflages/3mf/41_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
       </article>
-      <article class="card" data-cat="Jeux, Enfants &amp; Escape" data-mat="PLA" data-q="42 atelier pâte à modeler enfants (12 emporte-pièces, 4 tampons, 3 rouleaux &amp; boîte à volet roulant) jeux, enfants &amp; escape pla kit créatif complet kid-safe bords arrondis (0 % support) : 12 emporte-pièces, 4 tampons, 3 rouleaux texturés, spatules et boîte de rangement avec couvercle à volet roulant articulé print-in-place pla/petg.">
+      <article class="card" data-cat="Jeux, Enfants &amp; Escape" data-mat="PLA" data-q="42 atelier pâte à modeler enfants (12 emporte-pièces, 4 tampons, 3 rouleaux &amp; boîte à volet roulant) jeux, enfants &amp; escape pla kit créatif complet kid-safe bords arrondis (0 % support) : 12 emporte-pièces, 4 tampons, 3 rouleaux texturés, spatules et boîte de rangement avec couvercle à v">
         <a class="thumb" href="42_atelier_pate_a_modeler_enfants_boite_volet/CATALOGUE.html"><img src="42_atelier_pate_a_modeler_enfants_boite_volet/images/preview_01.jpg" alt="Atelier Pâte à Modeler Enfants (12 Emporte-Pièces, 4 Tampons, 3 Rouleaux &amp; Boîte à Volet Roulant)" loading="lazy"/><span class="num">#42</span><span class="rec-pill">🟦 PLA</span><span class="vid-pill">🎬 Vidéo</span></a>
         <div class="body">
           <div class="meta">Jeux, Enfants &amp; Escape · 37 STL</div>
@@ -438,7 +435,7 @@
           <div class="m3f-bar"><a href="42_atelier_pate_a_modeler_enfants_boite_volet/3mf/42_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="42_atelier_pate_a_modeler_enfants_boite_volet/3mf/42_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="42_atelier_pate_a_modeler_enfants_boite_volet/3mf/42_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
       </article>
-      <article class="card" data-cat="Jeux, Enfants &amp; Escape" data-mat="PLA" data-q="43 console de désactivation réacteur — valisette tactique mk-ii (opération omega) jeux, enfants &amp; escape pla valisette tactique complète avec 8 interrupteurs kcd11, écran oled 24°, portail maître du jeu esp32 et serrures à cadenas (0 % support, multi-couleurs sans ams).">
+      <article class="card" data-cat="Jeux, Enfants &amp; Escape" data-mat="PLA" data-q="43 console de désactivation réacteur — valisette tactique mk-ii (opération omega) jeux, enfants &amp; escape pla valisette tactique complète avec 8 interrupteurs kcd11, écran oled 24°, portail maître du jeu esp32 et serrures à cadenas (0 % support, multi-couleurs sans ams)">
         <a class="thumb" href="43_console_desactivation_reacteur_omega_escape_game/CATALOGUE.html"><img src="43_console_desactivation_reacteur_omega_escape_game/images/preview_01.jpg" alt="Console de Désactivation Réacteur — Valisette Tactique MK-II (Opération Omega)" loading="lazy"/><span class="num">#43</span><span class="rec-pill">🟦 PLA</span></a>
         <div class="body">
           <div class="meta">Jeux, Enfants &amp; Escape · 7 STL</div>
@@ -474,7 +471,7 @@
           <div class="m3f-bar"><a href="46_cercles_poterie_anneaux_de_pied_xs_a_xl/3mf/46_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="46_cercles_poterie_anneaux_de_pied_xs_a_xl/3mf/46_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="46_cercles_poterie_anneaux_de_pied_xs_a_xl/3mf/46_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
       </article>
-      <article class="card" data-cat="Jeux, Enfants &amp; Escape" data-mat="PLA_SILK" data-q="47 bloqueurs d&#x27;aiguilles à tricoter « chouette &amp; hibou » à serrage mandrin jeux, enfants &amp; escape pla_silk protège-pointes d&#x27;aiguilles à tricoter sculptés en forme de chouettes/hiboux avec mécanisme de serrage à mandrin conique multi-diamètres (toutes les pièces individuelles, 0 % support).">
+      <article class="card" data-cat="Jeux, Enfants &amp; Escape" data-mat="PLA_SILK" data-q="47 bloqueurs d&#x27;aiguilles à tricoter « chouette &amp; hibou » à serrage mandrin jeux, enfants &amp; escape pla_silk protège-pointes d&#x27;aiguilles à tricoter sculptés en forme de chouettes/hiboux avec mécanisme de serrage à mandrin conique multi-diamètres (toutes les pièces indi">
         <a class="thumb" href="47_bloqueurs_aiguilles_tricot_chouette_mandrin/CATALOGUE.html"><img src="47_bloqueurs_aiguilles_tricot_chouette_mandrin/images/preview_01.jpg" alt="Bloqueurs d&#x27;Aiguilles à Tricoter « Chouette &amp; Hibou » à Serrage Mandrin" loading="lazy"/><span class="num">#47</span><span class="rec-pill">✨ PLA Silk</span></a>
         <div class="body">
           <div class="meta">Jeux, Enfants &amp; Escape · 11 STL</div>
@@ -519,7 +516,7 @@
           <div class="m3f-bar"><a href="53_sabre_neopixel_cristal_kyber_hyperion_18650/3mf/53_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="53_sabre_neopixel_cristal_kyber_hyperion_18650/3mf/53_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="53_sabre_neopixel_cristal_kyber_hyperion_18650/3mf/53_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
       </article>
-      <article class="card" data-cat="Jeux, Enfants &amp; Escape" data-mat="PLA_SILK" data-q="55 pack final opération omega v3 (gantelet g1-pro squelette/boucliers, grenade r4 ananas, scanner s1 &amp; carte) jeux, enfants &amp; escape pla_silk édition finale complète de l&#x27;écosystème opération omega : gantelet g1-pro v3 (chassis + boucliers or/anthracite), grenade r4 à corolle lumineuse, scanner s1, écusson et carte bicolore.">
+      <article class="card" data-cat="Jeux, Enfants &amp; Escape" data-mat="PLA_SILK" data-q="55 pack final opération omega v3 (gantelet g1-pro squelette/boucliers, grenade r4 ananas, scanner s1 &amp; carte) jeux, enfants &amp; escape pla_silk édition finale complète de l&#x27;écosystème opération omega : gantelet g1-pro v3 (chassis + boucliers or/anthracite), grenade r4 à corolle lumineuse, scanner s1, éc">
         <a class="thumb" href="55_projet_omega_final_gantelet_g1_pro_grenade_r4/CATALOGUE.html"><img src="55_projet_omega_final_gantelet_g1_pro_grenade_r4/images/preview_01.jpg" alt="Pack Final Opération Omega V3 (Gantelet G1-PRO Squelette/Boucliers, Grenade R4 Ananas, Scanner S1 &amp; Carte)" loading="lazy"/><span class="num">#55</span><span class="rec-pill">✨ PLA Silk</span></a>
         <div class="body">
           <div class="meta">Jeux, Enfants &amp; Escape · 46 STL</div>
@@ -537,7 +534,7 @@
           <div class="m3f-bar"><a href="56_kit_poterie_coupelle_florale_botanique/3mf/56_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="56_kit_poterie_coupelle_florale_botanique/3mf/56_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="56_kit_poterie_coupelle_florale_botanique/3mf/56_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
       </article>
-      <article class="card" data-cat="Homelab, Réseau &amp; Élec" data-mat="PETG" data-q="57 pod domotique carrefour d&#x27;étage (esp32-c6 + radar ld2450 + double tof vl53l1x) homelab, réseau &amp; élec petg boîtier mural design multi-capteurs (radar mmwave hlk-ld2450 + double capteur de temps de vol optique + façade lisse ou pir am312) pour suivi de présence d&#x27;étage dans home assistant.">
+      <article class="card" data-cat="Homelab, Réseau &amp; Élec" data-mat="PETG" data-q="57 pod domotique carrefour d&#x27;étage (esp32-c6 + radar ld2450 + double tof vl53l1x) homelab, réseau &amp; élec petg boîtier mural design multi-capteurs (radar mmwave hlk-ld2450 + double capteur de temps de vol optique + façade lisse ou pir am312) pour suivi de présence d&#x27;étag">
         <a class="thumb" href="57_pod_carrefour_etage_esp32c6_ld2450_tof/CATALOGUE.html"><img src="57_pod_carrefour_etage_esp32c6_ld2450_tof/images/preview_01.jpg" alt="Pod Domotique Carrefour d&#x27;Étage (ESP32-C6 + Radar LD2450 + Double ToF VL53L1X)" loading="lazy"/><span class="num">#57</span><span class="rec-pill">🟧 PETG</span></a>
         <div class="body">
           <div class="meta">Homelab, Réseau &amp; Élec · 8 STL</div>
@@ -546,7 +543,7 @@
           <div class="m3f-bar"><a href="57_pod_carrefour_etage_esp32c6_ld2450_tof/3mf/57_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="57_pod_carrefour_etage_esp32c6_ld2450_tof/3mf/57_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="57_pod_carrefour_etage_esp32c6_ld2450_tof/3mf/57_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
       </article>
-      <article class="card" data-cat="Homelab, Réseau &amp; Élec" data-mat="PETG" data-q="58 générateur sans pile v2 solaire &amp; v3 expédition (dynamo bldc + supercondensateurs + lora) homelab, réseau &amp; élec petg deux châssis complets de générateur autonome à manivelle sans batterie lithium classique : v2 solaire banc 6s + usb-c et v3 expédition hybride lic/na-ion avec manivelle renforcée planétaire.">
+      <article class="card" data-cat="Homelab, Réseau &amp; Élec" data-mat="PETG" data-q="58 générateur sans pile v2 solaire &amp; v3 expédition (dynamo bldc + supercondensateurs + lora) homelab, réseau &amp; élec petg deux châssis complets de générateur autonome à manivelle sans batterie lithium classique : v2 solaire banc 6s + usb-c et v3 expédition hybride lic/na-ion avec m">
         <a class="thumb" href="58_generateur_sans_pile_v2_v3_solaire_lora/CATALOGUE.html"><img src="58_generateur_sans_pile_v2_v3_solaire_lora/images/preview_01.jpg" alt="Générateur Sans Pile V2 Solaire &amp; V3 Expédition (Dynamo BLDC + Supercondensateurs + LoRa)" loading="lazy"/><span class="num">#58</span><span class="rec-pill">🟧 PETG</span></a>
         <div class="body">
           <div class="meta">Homelab, Réseau &amp; Élec · 7 STL</div>
@@ -573,7 +570,7 @@
           <div class="m3f-bar"><a href="60_socle_universel_lidar_lds02rr_esp32_mosfet/3mf/60_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="60_socle_universel_lidar_lds02rr_esp32_mosfet/3mf/60_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="60_socle_universel_lidar_lds02rr_esp32_mosfet/3mf/60_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
       </article>
-      <article class="card" data-cat="Homelab, Réseau &amp; Élec" data-mat="PETG" data-q="61 boîtier flipper zero diy (esp32-s3 + cc1101 + ir 5 mm + 18650 — firmware bruce) homelab, réseau &amp; élec petg boîtier de poche 3 pièces (coque basse 18650, couvercle oled/d-pad/grille hp et platine interne boutons 6×6) avec alésage led ir ø 5,4 mm calibré pour kit chanzon et firmware bruce.">
+      <article class="card" data-cat="Homelab, Réseau &amp; Élec" data-mat="PETG" data-q="61 boîtier flipper zero diy (esp32-s3 + cc1101 + ir 5 mm + 18650 — firmware bruce) homelab, réseau &amp; élec petg boîtier de poche 3 pièces (coque basse 18650, couvercle oled/d-pad/grille hp et platine interne boutons 6×6) avec alésage led ir ø 5,4 mm calibré pour kit chanz">
         <a class="thumb" href="61_flipper_zero_diy_esp32_s3_bruce/CATALOGUE.html"><img src="61_flipper_zero_diy_esp32_s3_bruce/images/preview_01.jpg" alt="Boîtier Flipper Zero DIY (ESP32-S3 + CC1101 + IR 5 mm + 18650 — Firmware Bruce)" loading="lazy"/><span class="num">#61</span><span class="rec-pill">🟧 PETG</span></a>
         <div class="body">
           <div class="meta">Homelab, Réseau &amp; Élec · 4 STL</div>
@@ -582,7 +579,7 @@
           <div class="m3f-bar"><a href="61_flipper_zero_diy_esp32_s3_bruce/3mf/61_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="61_flipper_zero_diy_esp32_s3_bruce/3mf/61_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="61_flipper_zero_diy_esp32_s3_bruce/3mf/61_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
       </article>
-      <article class="card" data-cat="Homelab, Réseau &amp; Élec" data-mat="PETG" data-q="62 passerelle pac mitsubishi ecodan cn105 aimantée (esp32 + esphome) homelab, réseau &amp; élec petg boîtier ventilé à fixation magnétique directe sur la carrosserie métallique d&#x27;une pompe à chaleur mitsubishi ecodan (connecteur cn105, passage câble propre, 0 % support).">
+      <article class="card" data-cat="Homelab, Réseau &amp; Élec" data-mat="PETG" data-q="62 passerelle pac mitsubishi ecodan cn105 aimantée (esp32 + esphome) homelab, réseau &amp; élec petg boîtier ventilé à fixation magnétique directe sur la carrosserie métallique d&#x27;une pompe à chaleur mitsubishi ecodan (connecteur cn105, passage câble propre, 0 %">
         <a class="thumb" href="62_passerelle_pac_ecodan_cn105_aimantee/CATALOGUE.html"><img src="62_passerelle_pac_ecodan_cn105_aimantee/images/preview_01.jpg" alt="Passerelle PAC Mitsubishi Ecodan CN105 Aimantée (ESP32 + ESPHome)" loading="lazy"/><span class="num">#62</span><span class="rec-pill">🟧 PETG</span></a>
         <div class="body">
           <div class="meta">Homelab, Réseau &amp; Élec · 3 STL</div>
@@ -591,7 +588,7 @@
           <div class="m3f-bar"><a href="62_passerelle_pac_ecodan_cn105_aimantee/3mf/62_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="62_passerelle_pac_ecodan_cn105_aimantee/3mf/62_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="62_passerelle_pac_ecodan_cn105_aimantee/3mf/62_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
       </article>
-      <article class="card" data-cat="Homelab, Réseau &amp; Élec" data-mat="PETG" data-q="63 cloche optique compteur d&#x27;eau ø 88 mm (esp32-cam + ai-on-the-edge + antenne sma) homelab, réseau &amp; élec petg cloche anti-reflets à focale fixe pour lire automatiquement un compteur d&#x27;eau mécanique via esp32-cam et ai-on-the-edge-device (passage antenne wi-fi externe sma).">
+      <article class="card" data-cat="Homelab, Réseau &amp; Élec" data-mat="PETG" data-q="63 cloche optique compteur d&#x27;eau ø 88 mm (esp32-cam + ai-on-the-edge + antenne sma) homelab, réseau &amp; élec petg cloche anti-reflets à focale fixe pour lire automatiquement un compteur d&#x27;eau mécanique via esp32-cam et ai-on-the-edge-device (passage antenne wi-fi externe sm">
         <a class="thumb" href="63_compteur_eau_optique_esp32_cam_ai_edge/CATALOGUE.html"><img src="63_compteur_eau_optique_esp32_cam_ai_edge/images/preview_01.jpg" alt="Cloche Optique Compteur d&#x27;Eau Ø 88 mm (ESP32-CAM + AI-on-the-Edge + Antenne SMA)" loading="lazy"/><span class="num">#63</span><span class="rec-pill">🟧 PETG</span></a>
         <div class="body">
           <div class="meta">Homelab, Réseau &amp; Élec · 3 STL</div>
@@ -609,16 +606,16 @@
           <div class="m3f-bar"><a href="64_passerelle_subghz_cc1101_oled_433_868/3mf/64_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="64_passerelle_subghz_cc1101_oled_433_868/3mf/64_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="64_passerelle_subghz_cc1101_oled_433_868/3mf/64_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
       </article>
-      <article class="card" data-cat="Homelab, Réseau &amp; Élec" data-mat="PETG" data-q="65 boîtier clé fido2 / passkey diy (waveshare rp2350-one usb-a + touches flex) homelab, réseau &amp; élec petg coque porte-clés ultra-compacte à boutons flexibles intégrés (boot/reset) pour transformer une carte waveshare rp2350-one en clé matérielle fido2 / pico-fido2 (plateau paire inclus).">
-        <a class="thumb" href="65_cle_fido2_passkey_waveshare_rp2350_usba/CATALOGUE.html"><img src="65_cle_fido2_passkey_waveshare_rp2350_usba/images/preview_01.jpg" alt="Boîtier Clé FIDO2 / Passkey DIY (Waveshare RP2350-One USB-A + Touches Flex)" loading="lazy"/><span class="num">#65</span><span class="rec-pill">🟧 PETG</span></a>
+      <article class="card" data-cat="Homelab, Réseau &amp; Élec" data-mat="PETG" data-q="65 clé fido2 / passkey waveshare rp2350-usb-a (v4 — 3 styles : blindé, furtif capuchon, tactique secops) homelab, réseau &amp; élec petg trois concepts de coques 0 % support (csg = 0,000 mm³) calibrés sur la vraie carte waveshare rp2350-usb-a (31,0 × 18,0 mm, usb-c femelle -x + usb-a femelle pio-">
+        <a class="thumb" href="65_cle_fido2_passkey_waveshare_rp2350_usba/CATALOGUE.html"><img src="65_cle_fido2_passkey_waveshare_rp2350_usba/images/preview_01.jpg" alt="Clé FIDO2 / Passkey Waveshare RP2350-USB-A (V4 — 3 Styles : Blindé, Furtif Capuchon, Tactique SecOps)" loading="lazy"/><span class="num">#65</span><span class="rec-pill">🟧 PETG</span></a>
         <div class="body">
-          <div class="meta">Homelab, Réseau &amp; Élec · 3 STL</div>
-          <h3><a href="65_cle_fido2_passkey_waveshare_rp2350_usba/CATALOGUE.html">Boîtier Clé FIDO2 / Passkey DIY (Waveshare RP2350-One USB-A + Touches Flex)</a></h3>
-          <p>Coque porte-clés ultra-compacte à boutons flexibles intégrés (BOOT/RESET) pour transformer une carte Waveshare RP2350-One en clé m</p>
+          <div class="meta">Homelab, Réseau &amp; Élec · 5 STL</div>
+          <h3><a href="65_cle_fido2_passkey_waveshare_rp2350_usba/CATALOGUE.html">Clé FIDO2 / Passkey Waveshare RP2350-USB-A (V4 — 3 Styles : Blindé, Furtif Capuchon, Tactique SecOps)</a></h3>
+          <p>Trois concepts de coques 0 % support (CSG = 0,000 mm³) calibrés sur la vraie carte Waveshare RP2350-USB-A (31,0 × 18,0 mm, USB-C f</p>
           <div class="m3f-bar"><a href="65_cle_fido2_passkey_waveshare_rp2350_usba/3mf/65_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="65_cle_fido2_passkey_waveshare_rp2350_usba/3mf/65_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="65_cle_fido2_passkey_waveshare_rp2350_usba/3mf/65_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
       </article>
-      <article class="card" data-cat="Homelab, Réseau &amp; Élec" data-mat="PETG" data-q="66 boîtier banc de test pwm 4-en-1 (xy-lpwm + mosfet aod4184 + mini360) homelab, réseau &amp; élec petg boîtier d&#x27;établi 0 % support regroupant un générateur pwm lcd xy-lpwm, un étage de puissance mosfet aod4184 et un abaisseur mini360 pour tester ventilateurs, leds et moteurs dc.">
+      <article class="card" data-cat="Homelab, Réseau &amp; Élec" data-mat="PETG" data-q="66 boîtier banc de test pwm 4-en-1 (xy-lpwm + mosfet aod4184 + mini360) homelab, réseau &amp; élec petg boîtier d&#x27;établi 0 % support regroupant un générateur pwm lcd xy-lpwm, un étage de puissance mosfet aod4184 et un abaisseur mini360 pour tester ventilateurs, le">
         <a class="thumb" href="66_boitier_banc_test_pwm_xylpwm_aod4184/CATALOGUE.html"><img src="66_boitier_banc_test_pwm_xylpwm_aod4184/images/preview_01.jpg" alt="Boîtier Banc de Test PWM 4-en-1 (XY-LPWM + MOSFET AOD4184 + Mini360)" loading="lazy"/><span class="num">#66</span><span class="rec-pill">🟧 PETG</span></a>
         <div class="body">
           <div class="meta">Homelab, Réseau &amp; Élec · 3 STL</div>
@@ -627,7 +624,7 @@
           <div class="m3f-bar"><a href="66_boitier_banc_test_pwm_xylpwm_aod4184/3mf/66_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="66_boitier_banc_test_pwm_xylpwm_aod4184/3mf/66_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="66_boitier_banc_test_pwm_xylpwm_aod4184/3mf/66_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
       </article>
-      <article class="card" data-cat="Jeux, Enfants &amp; Escape" data-mat="PLA" data-q="67 jeu complet de dames chinoises (plateau étoile 121 trous 1 pièce + 60 pions ø 9,20 mm + .3mf) jeux, enfants &amp; escape pla jeu complet imprimable en 1 pièce sur plateau 250×250 mm : plateau étoile 6 branches (208×238 mm, 121 trous chanfreinés 45°, 6 camps en relief) + lot de 10 pions calibrés ø 9,20 mm (+ tolérances 9,05 / 9,20 / 9,30 mm pour plateaux bois) + .3mf ace pro.">
+      <article class="card" data-cat="Jeux, Enfants &amp; Escape" data-mat="PLA" data-q="67 jeu complet de dames chinoises (plateau étoile 121 trous 1 pièce + 60 pions ø 9,20 mm + .3mf) jeux, enfants &amp; escape pla jeu complet imprimable en 1 pièce sur plateau 250×250 mm : plateau étoile 6 branches (208×238 mm, 121 trous chanfreinés 45°, 6 camps en relief) + lot de 10 pion">
         <a class="thumb" href="67_jeu_complet_dames_chinoises_121_trous_et_pions/CATALOGUE.html"><img src="67_jeu_complet_dames_chinoises_121_trous_et_pions/images/preview_01.jpg" alt="Jeu Complet de Dames Chinoises (Plateau Étoile 121 Trous 1 Pièce + 60 Pions Ø 9,20 mm + .3mf)" loading="lazy"/><span class="num">#67</span><span class="rec-pill">🟦 PLA</span><span class="vid-pill">🎬 Vidéo</span></a>
         <div class="body">
           <div class="meta">Jeux, Enfants &amp; Escape · 9 STL</div>
@@ -636,168 +633,267 @@
           <div class="m3f-bar"><a href="67_jeu_complet_dames_chinoises_121_trous_et_pions/3mf/67_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="67_jeu_complet_dames_chinoises_121_trous_et_pions/3mf/67_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="67_jeu_complet_dames_chinoises_121_trous_et_pions/3mf/67_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
       </article>
-      <article class="card" data-cat="Jeux, Enfants &amp; Escape" data-mat="PLA" data-q="68 rangements tuiles magnétiques enfants — tour v4 empilable + poignée rétractable &amp; 5 concepts jeux, enfants &amp; escape pla 5 systèmes complets compatibles magna-tiles / connetix 75×75 mm (0 % support) : tour v3 monobloc avec poignée centrale diamant 45°, pictos 3d tactiles, modules latéraux chaînables (plaques 150, voiture, 2× carrés) + caddy montessori, pods, valise et plateau boîte à formes.">
-        <a class="thumb" href="68_rangement_tuiles_magnetiques_tour_voyage_et_concepts/CATALOGUE.html"><img src="68_rangement_tuiles_magnetiques_tour_voyage_et_concepts/images/preview_01.jpg" alt="Rangements Tuiles Magnétiques Enfants — Tour V4 Empilable + Poignée Rétractable &amp; 5 Concepts" loading="lazy"/><span class="num">#68</span><span class="rec-pill">🟦 PLA</span><span class="vid-pill">🎬 Vidéo</span></a>
+      <article class="card" data-cat="Jeux, Enfants &amp; Escape" data-mat="PLA" data-q="68 rangements tuiles magnétiques enfants — unibloc v14 sur-mesure lovchil 61 pcs (6 baies · 58 mm &amp; 89,5 mm) jeux, enfants &amp; escape pla rangements tuiles magnétiques enfants — unibloc v14 sur-mesure lovchil 61 pcs (6 baies · 58 mm &amp; 89,5 mm)">
+        <a class="thumb" href="68_rangement_tuiles_magnetiques_tour_voyage_et_concepts/CATALOGUE.html"><img src="68_rangement_tuiles_magnetiques_tour_voyage_et_concepts/images/preview_01.jpg" alt="Rangements Tuiles Magnétiques Enfants — Unibloc V14 Sur-Mesure Lovchil 61 pcs (6 Baies · 58 mm &amp; 89,5 mm)" loading="lazy"/><span class="num">#68</span><span class="rec-pill">🟦 PLA</span><span class="vid-pill">🎬 Vidéo</span></a>
         <div class="body">
-          <div class="meta">Jeux, Enfants &amp; Escape · 21 STL</div>
-          <h3><a href="68_rangement_tuiles_magnetiques_tour_voyage_et_concepts/CATALOGUE.html">Rangements Tuiles Magnétiques Enfants — Tour V4 Empilable + Poignée Rétractable &amp; 5 Concepts</a></h3>
-          <p>5 systèmes complets compatibles Magna-Tiles / Connetix 75×75 mm (0 % support) : Tour V3 monobloc avec poignée centrale diamant 45°</p>
+          <div class="meta">Jeux, Enfants &amp; Escape · 34 STL</div>
+          <h3><a href="68_rangement_tuiles_magnetiques_tour_voyage_et_concepts/CATALOGUE.html">Rangements Tuiles Magnétiques Enfants — Unibloc V14 Sur-Mesure Lovchil 61 pcs (6 Baies · 58 mm &amp; 89,5 mm)</a></h3>
+          <p>Rangements Tuiles Magnétiques Enfants — Unibloc V14 Sur-Mesure Lovchil 61 pcs (6 Baies · 58 mm &amp; 89,5 mm)</p>
           <div class="m3f-bar"><a href="68_rangement_tuiles_magnetiques_tour_voyage_et_concepts/3mf/68_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="68_rangement_tuiles_magnetiques_tour_voyage_et_concepts/3mf/68_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="68_rangement_tuiles_magnetiques_tour_voyage_et_concepts/3mf/68_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
       </article>
-      <article class="card" data-cat="Jeux, Enfants &amp; Escape" data-mat="PLA_SILK" data-q="69 projecteur orientable 0°–90° &amp; tunnel cathédrale « vitrail » pour tuiles magnétiques (+ .3mf) jeux, enfants &amp; escape pla_silk transforme les tuiles magnétiques transparentes en vitraux lumineux orientables (0° tunnel, 45° mur, 90° plafond) : socle 75×75 aimanté, tête sans éblouissement (bougie led ø 38 mm, esp32/ws2812b ou torche ø 26 mm), pivots sans vis et portiques tunnel 3 vitraux.">
-        <a class="thumb" href="69_projecteur_et_tunnel_vitrail_tuiles_magnetiques/CATALOGUE.html"><img src="69_projecteur_et_tunnel_vitrail_tuiles_magnetiques/images/preview_01.jpg" alt="Cathédrale Kaléidoscope 360° — Carrés + Triangles &amp; Optique Grand-Angle EN-71 (2 ans+)" loading="lazy"/><span class="num">#69</span><span class="rec-pill">✨ PLA Silk</span><span class="vid-pill">🎬 Vidéo</span></a>
+      <article class="card" data-cat="Jeux, Enfants &amp; Escape" data-mat="PLA" data-q="69 #69 — cathédrale kaléidoscope 360° — carrés + triangles &amp; optique grand-angle (en-71 · 2 ans+) jeux, enfants &amp; escape pla !cathédrale kaléidoscope 360° v3 en-71">
+        <a class="thumb" href="69_projecteur_et_tunnel_vitrail_tuiles_magnetiques/CATALOGUE.html"><img src="69_projecteur_et_tunnel_vitrail_tuiles_magnetiques/images/preview_01.jpg" alt="#69 — Cathédrale Kaléidoscope 360° — Carrés + Triangles &amp; Optique Grand-Angle (EN-71 · 2 ans+)" loading="lazy"/><span class="num">#69</span><span class="rec-pill">🟦 PLA</span><span class="vid-pill">🎬 Vidéo</span></a>
         <div class="body">
           <div class="meta">Jeux, Enfants &amp; Escape · 4 STL</div>
-          <h3><a href="69_projecteur_et_tunnel_vitrail_tuiles_magnetiques/CATALOGUE.html">Cathédrale Kaléidoscope 360° — Carrés + Triangles &amp; Optique Grand-Angle EN-71 (2 ans+)</a></h3>
-          <p>Transforme les tuiles magnétiques transparentes en vitraux lumineux orientables (0° tunnel, 45° mur, 90° plafond) : socle 75×75 ai</p>
+          <h3><a href="69_projecteur_et_tunnel_vitrail_tuiles_magnetiques/CATALOGUE.html">#69 — Cathédrale Kaléidoscope 360° — Carrés + Triangles &amp; Optique Grand-Angle (EN-71 · 2 ans+)</a></h3>
+          <p>!Cathédrale Kaléidoscope 360° V3 EN-71</p>
           <div class="m3f-bar"><a href="69_projecteur_et_tunnel_vitrail_tuiles_magnetiques/3mf/69_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="69_projecteur_et_tunnel_vitrail_tuiles_magnetiques/3mf/69_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="69_projecteur_et_tunnel_vitrail_tuiles_magnetiques/3mf/69_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
       </article>
-      <article class="card" data-cat="Homelab, Réseau &amp; Élec" data-mat="PLA" data-q="70 organiseur électronique gridfinity 4×3 pro v2 (symboles gravés + onglets 45° + nfc) homelab, réseau &amp; élec pla baseplate gridfinity 4×3 et 3 bacs dédiés labo électronique (6 cases courbées passifs/leds, 4 baies pcb esp32/cc1101/oled, 3 cases wago 221 &amp; inserts m2/m3) avec poches frontales affleurantes pour pastilles nfc ntag215 ø 25 mm + .3mf ace pro.">
-        <a class="thumb" href="70_organiseur_electronique_gridfinity_4x3_nfc/CATALOGUE.html"><img src="70_organiseur_electronique_gridfinity_4x3_nfc/images/preview_01.jpg" alt="Organiseur Électronique Gridfinity 4×3 PRO V2 (Symboles Gravés + Onglets 45° + NFC)" loading="lazy"/><span class="num">#70</span><span class="rec-pill">🟦 PLA</span></a>
+      <article class="card" data-cat="Homelab, Réseau &amp; Élec" data-mat="PLA" data-q="70 organiseur électronique gridfinity 4×3 pro — symboles gravés + poches nfc ntag215 (+ .3mf pla) homelab, réseau &amp; élec pla baseplate gridfinity 4×3 et 3 bacs labo électronique entièrement gravés (0 % support) :">
+        <a class="thumb" href="70_organiseur_electronique_gridfinity_4x3_nfc/CATALOGUE.html"><img src="70_organiseur_electronique_gridfinity_4x3_nfc/images/preview_01.jpg" alt="Organiseur Électronique Gridfinity 4×3 PRO — Symboles Gravés + Poches NFC NTAG215 (+ .3mf PLA)" loading="lazy"/><span class="num">#70</span><span class="rec-pill">🟦 PLA</span></a>
         <div class="body">
           <div class="meta">Homelab, Réseau &amp; Élec · 4 STL</div>
-          <h3><a href="70_organiseur_electronique_gridfinity_4x3_nfc/CATALOGUE.html">Organiseur Électronique Gridfinity 4×3 PRO V2 (Symboles Gravés + Onglets 45° + NFC)</a></h3>
-          <p>Baseplate Gridfinity 4×3 et 3 bacs dédiés labo électronique (6 cases courbées passifs/LEDs, 4 baies PCB ESP32/CC1101/OLED, 3 cases</p>
+          <h3><a href="70_organiseur_electronique_gridfinity_4x3_nfc/CATALOGUE.html">Organiseur Électronique Gridfinity 4×3 PRO — Symboles Gravés + Poches NFC NTAG215 (+ .3mf PLA)</a></h3>
+          <p>Baseplate Gridfinity 4×3 et 3 bacs labo électronique entièrement gravés (0 % support) :</p>
           <div class="m3f-bar"><a href="70_organiseur_electronique_gridfinity_4x3_nfc/3mf/70_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="70_organiseur_electronique_gridfinity_4x3_nfc/3mf/70_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="70_organiseur_electronique_gridfinity_4x3_nfc/3mf/70_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
       </article>
-      <article class="card" data-cat="Homelab, Réseau &amp; Élec" data-mat="PLA" data-q="71 tour à tiroirs labo électronique v3 pro-labo gridfinity 5x4 plateau atelier clips étiquettes 2 couleurs homelab, réseau &amp; élec pla refonte v3 pro-labo 0,00 mm² surplomb butée anti-chute clic fermeture verrou rails borgne avant gridfinity 5x4 plateau 71h clips 71i">
-        <a class="thumb" href="71_tour_tiroirs_labo_electronique_etiquettes_2c/CATALOGUE.html"><img src="71_tour_tiroirs_labo_electronique_etiquettes_2c/images/preview_01.jpg" alt="Tour à Tiroirs Labo Électronique V3 « Pro-Labo Gridfinity 5×4 » + Étiquettes 2 Couleurs" loading="lazy"/><span class="num">#71</span><span class="rec-pill">🟦 PLA</span><span class="vid-pill">🎬 Vidéo</span></a>
+      <article class="card" data-cat="Homelab, Réseau &amp; Élec" data-mat="PLA" data-q="71 #71 — tour à tiroirs labo électronique v3 « pro-labo gridfinity 5×4 » + plateau atelier + étiquettes 2c homelab, réseau &amp; élec pla !photo studio #71 v3 pro-labo">
+        <a class="thumb" href="71_tour_tiroirs_labo_electronique_etiquettes_2c/CATALOGUE.html"><img src="71_tour_tiroirs_labo_electronique_etiquettes_2c/images/preview_01.jpg" alt="#71 — Tour à Tiroirs Labo Électronique V3 « Pro-Labo Gridfinity 5×4 » + Plateau Atelier + Étiquettes 2C" loading="lazy"/><span class="num">#71</span><span class="rec-pill">🟦 PLA</span><span class="vid-pill">🎬 Vidéo</span></a>
         <div class="body">
           <div class="meta">Homelab, Réseau &amp; Élec · 16 STL</div>
-          <h3><a href="71_tour_tiroirs_labo_electronique_etiquettes_2c/CATALOGUE.html">Tour à Tiroirs Labo Électronique V3 « Pro-Labo Gridfinity 5×4 » + Étiquettes 2 Couleurs</a></h3>
-          <p>Refonte V3 Pro-Labo (0,00 mm² surplomb) : butée anti-chute 78 %, clic fermeture, verrou rails borgne avant, Gridfinity 5×4, plateau 71H et clips 71I.</p>
+          <h3><a href="71_tour_tiroirs_labo_electronique_etiquettes_2c/CATALOGUE.html">#71 — Tour à Tiroirs Labo Électronique V3 « Pro-Labo Gridfinity 5×4 » + Plateau Atelier + Étiquettes 2C</a></h3>
+          <p>!Photo Studio #71 V3 Pro-Labo</p>
           <div class="m3f-bar"><a href="71_tour_tiroirs_labo_electronique_etiquettes_2c/3mf/71_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="71_tour_tiroirs_labo_electronique_etiquettes_2c/3mf/71_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="71_tour_tiroirs_labo_electronique_etiquettes_2c/3mf/71_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
       </article>
-      <article class="card" data-cat="Homelab, Réseau &amp; Élec" data-mat="PETG" data-q="72 clavier d&#x27;alarme zero-trust (esp32-s3 + nfc pn532 + pin + biométrie + home assistant alarmo) homelab, réseau &amp; élec petg clavier d&#x27;alarme mural zero-knowledge pour home assistant / alarmo : aucun code pin ni uid de badge n&#x27;est stocké dans l&#x27;esp32-s3 (communication chiffrée noise curve25519 + chacha20-poly1305 via esphome, réveil capacitif ">
-        <a class="thumb" href="72_clavier_alarme_zero_trust_nfc_pin_ha/CATALOGUE.html"><img src="72_clavier_alarme_zero_trust_nfc_pin_ha/images/preview_01.jpg" alt="Clavier d&#x27;Alarme Zero-Trust (ESP32-S3 + NFC PN532 + PIN + Biométrie + Home Assistant Alarmo)" loading="lazy"/><span class="num">#72</span><span class="rec-pill">🟧 PETG</span></a>
+      <article class="card" data-cat="Homelab, Réseau &amp; Élec" data-mat="PETG" data-q="72 #72 — clavier d&#x27;alarme zero-trust (esp32-s3 + nfc pn532 + pin + biométrie + alarmo ha) homelab, réseau &amp; élec petg !clavier d&#x27;alarme zero-trust">
+        <a class="thumb" href="72_clavier_alarme_zero_trust_nfc_pin_ha/CATALOGUE.html"><img src="72_clavier_alarme_zero_trust_nfc_pin_ha/images/preview_01.jpg" alt="#72 — Clavier d&#x27;Alarme Zero-Trust (ESP32-S3 + NFC PN532 + PIN + Biométrie + Alarmo HA)" loading="lazy"/><span class="num">#72</span><span class="rec-pill">🟧 PETG</span></a>
         <div class="body">
           <div class="meta">Homelab, Réseau &amp; Élec · 0 STL</div>
-          <h3><a href="72_clavier_alarme_zero_trust_nfc_pin_ha/CATALOGUE.html">Clavier d&#x27;Alarme Zero-Trust (ESP32-S3 + NFC PN532 + PIN + Biométrie + Home Assistant Alarmo)</a></h3>
-          <p>Clavier d&#x27;alarme mural Zero-Knowledge pour Home Assistant / Alarmo : aucun code PIN ni UID de badge n&#x27;est stocké dans l&#x27;ESP32-S3 (</p>
+          <h3><a href="72_clavier_alarme_zero_trust_nfc_pin_ha/CATALOGUE.html">#72 — Clavier d&#x27;Alarme Zero-Trust (ESP32-S3 + NFC PN532 + PIN + Biométrie + Alarmo HA)</a></h3>
+          <p>!Clavier d&#x27;Alarme Zero-Trust</p>
           
         </div>
       </article>
-      <article class="card" data-cat="Jeux, Enfants &amp; Escape" data-mat="PLA" data-q="73 atelier coloriage anti-bascule &amp; pochoirs géants (2–3 ans) jeux, enfants &amp; escape pla kit complet de coloriage pensé pour la motricité des 2–3 ans (en-71, 0 % support) : porte-feutres pyramidal impossible à renverser (6 puits jumbo ø 18 + 6 classiques + bac à bouchons), 4 pochoirs rigides 4,4 mm (soleil, ">
-        <a class="thumb" href="73_atelier_coloriage_2_3_ans_pochoirs_porte_feutres/CATALOGUE.html"><img src="73_atelier_coloriage_2_3_ans_pochoirs_porte_feutres/images/preview_01.jpg" alt="Atelier Coloriage Anti-Bascule &amp; Pochoirs Géants (2–3 ans)" loading="lazy"/><span class="num">#73</span><span class="rec-pill">🟦 PLA</span><span class="vid-pill">🎬 Vidéo</span></a>
+      <article class="card" data-cat="Jeux, Enfants &amp; Escape" data-mat="PLA" data-q="73 #73 — atelier coloriage anti-bascule &amp; pochoirs géants (2–3 ans) jeux, enfants &amp; escape pla !photo studio #73">
+        <a class="thumb" href="73_atelier_coloriage_2_3_ans_pochoirs_porte_feutres/CATALOGUE.html"><img src="73_atelier_coloriage_2_3_ans_pochoirs_porte_feutres/images/preview_01.jpg" alt="#73 — Atelier Coloriage Anti-Bascule &amp; Pochoirs Géants (2–3 ans)" loading="lazy"/><span class="num">#73</span><span class="rec-pill">🟦 PLA</span><span class="vid-pill">🎬 Vidéo</span></a>
         <div class="body">
           <div class="meta">Jeux, Enfants &amp; Escape · 3 STL</div>
-          <h3><a href="73_atelier_coloriage_2_3_ans_pochoirs_porte_feutres/CATALOGUE.html">Atelier Coloriage Anti-Bascule &amp; Pochoirs Géants (2–3 ans)</a></h3>
-          <p>Kit complet de coloriage pensé pour la motricité des 2–3 ans (EN-71, 0 % support) : porte-feutres pyramidal impossible à renverser</p>
+          <h3><a href="73_atelier_coloriage_2_3_ans_pochoirs_porte_feutres/CATALOGUE.html">#73 — Atelier Coloriage Anti-Bascule &amp; Pochoirs Géants (2–3 ans)</a></h3>
+          <p>!Photo Studio #73</p>
           <div class="m3f-bar"><a href="73_atelier_coloriage_2_3_ans_pochoirs_porte_feutres/3mf/73_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="73_atelier_coloriage_2_3_ans_pochoirs_porte_feutres/3mf/73_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="73_atelier_coloriage_2_3_ans_pochoirs_porte_feutres/3mf/73_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
       </article>
-      <article class="card" data-cat="Jeux, Enfants &amp; Escape" data-mat="PLA" data-q="74 poignées gros-poing, plaques frottage magique &amp; gros tampons (2–3 ans) jeux, enfants &amp; escape pla 3 outils créatifs ultra-costauds dès 2 ans (en-71, 0 % support) : 3 poignées boules ergonomiques fendues (ø 7,5 / 9,5 / 12 mm) pour transformer n&#x27;importe quel crayon/feutre en grosse prise de poing, 4 plaques de frottage">
-        <a class="thumb" href="74_poignees_crayons_frottage_tampons_2_3_ans/CATALOGUE.html"><img src="74_poignees_crayons_frottage_tampons_2_3_ans/images/preview_01.jpg" alt="Poignées Gros-Poing, Plaques Frottage Magique &amp; Gros Tampons (2–3 ans)" loading="lazy"/><span class="num">#74</span><span class="rec-pill">🟦 PLA</span><span class="vid-pill">🎬 Vidéo</span></a>
+      <article class="card" data-cat="Jeux, Enfants &amp; Escape" data-mat="PLA" data-q="74 #74 — poignées gros-poing, plaques frottage magique &amp; gros tampons (2–3 ans) jeux, enfants &amp; escape pla !photo studio #74">
+        <a class="thumb" href="74_poignees_crayons_frottage_tampons_2_3_ans/CATALOGUE.html"><img src="74_poignees_crayons_frottage_tampons_2_3_ans/images/preview_01.jpg" alt="#74 — Poignées Gros-Poing, Plaques Frottage Magique &amp; Gros Tampons (2–3 ans)" loading="lazy"/><span class="num">#74</span><span class="rec-pill">🟦 PLA</span><span class="vid-pill">🎬 Vidéo</span></a>
         <div class="body">
           <div class="meta">Jeux, Enfants &amp; Escape · 3 STL</div>
-          <h3><a href="74_poignees_crayons_frottage_tampons_2_3_ans/CATALOGUE.html">Poignées Gros-Poing, Plaques Frottage Magique &amp; Gros Tampons (2–3 ans)</a></h3>
-          <p>3 outils créatifs ultra-costauds dès 2 ans (EN-71, 0 % support) : 3 poignées boules ergonomiques fendues (Ø 7,5 / 9,5 / 12 mm) pou</p>
+          <h3><a href="74_poignees_crayons_frottage_tampons_2_3_ans/CATALOGUE.html">#74 — Poignées Gros-Poing, Plaques Frottage Magique &amp; Gros Tampons (2–3 ans)</a></h3>
+          <p>!Photo Studio #74</p>
           <div class="m3f-bar"><a href="74_poignees_crayons_frottage_tampons_2_3_ans/3mf/74_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="74_poignees_crayons_frottage_tampons_2_3_ans/3mf/74_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="74_poignees_crayons_frottage_tampons_2_3_ans/3mf/74_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
       </article>
-      <article class="card" data-cat="Jeux, Enfants &amp; Escape" data-mat="PLA" data-q="75 atelier peinture anti-renversement — palette fleur, gobelet entonnoir &amp; rouleaux (2–3 ans) jeux, enfants &amp; escape pla tout pour peindre dès 2 ans sans catastrophe sur la table (csg 0,000000 mm³, 0 % support) : palette fleur 6 godets + mélange central, gobelet pyramidal anti-bascule avec couvercle entonnoir anti-éclaboussures, et 2 gros ">
-        <a class="thumb" href="75_palette_peinture_gobelet_anti_renversement_2_3_ans/CATALOGUE.html"><img src="75_palette_peinture_gobelet_anti_renversement_2_3_ans/images/preview_01.jpg" alt="Atelier Peinture Anti-Renversement — Palette Fleur, Gobelet Entonnoir &amp; Rouleaux (2–3 ans)" loading="lazy"/><span class="num">#75</span><span class="rec-pill">🟦 PLA</span><span class="vid-pill">🎬 Vidéo</span></a>
+      <article class="card" data-cat="Jeux, Enfants &amp; Escape" data-mat="PLA" data-q="75 #75 — atelier peinture anti-renversement — palette fleur, gobelet entonnoir &amp; rouleaux (2–3 ans) jeux, enfants &amp; escape pla !photo studio #75">
+        <a class="thumb" href="75_palette_peinture_gobelet_anti_renversement_2_3_ans/CATALOGUE.html"><img src="75_palette_peinture_gobelet_anti_renversement_2_3_ans/images/preview_01.jpg" alt="#75 — Atelier Peinture Anti-Renversement — Palette Fleur, Gobelet Entonnoir &amp; Rouleaux (2–3 ans)" loading="lazy"/><span class="num">#75</span><span class="rec-pill">🟦 PLA</span><span class="vid-pill">🎬 Vidéo</span></a>
         <div class="body">
           <div class="meta">Jeux, Enfants &amp; Escape · 4 STL</div>
-          <h3><a href="75_palette_peinture_gobelet_anti_renversement_2_3_ans/CATALOGUE.html">Atelier Peinture Anti-Renversement — Palette Fleur, Gobelet Entonnoir &amp; Rouleaux (2–3 ans)</a></h3>
-          <p>Tout pour peindre dès 2 ans sans catastrophe sur la table (CSG 0,000000 mm³, 0 % support) : palette fleur 6 godets + mélange centr</p>
+          <h3><a href="75_palette_peinture_gobelet_anti_renversement_2_3_ans/CATALOGUE.html">#75 — Atelier Peinture Anti-Renversement — Palette Fleur, Gobelet Entonnoir &amp; Rouleaux (2–3 ans)</a></h3>
+          <p>!Photo Studio #75</p>
           <div class="m3f-bar"><a href="75_palette_peinture_gobelet_anti_renversement_2_3_ans/3mf/75_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="75_palette_peinture_gobelet_anti_renversement_2_3_ans/3mf/75_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="75_palette_peinture_gobelet_anti_renversement_2_3_ans/3mf/75_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
       </article>
-      <article class="card" data-cat="Jeux, Enfants &amp; Escape" data-mat="PLA" data-q="76 circuit de traçage montessori pré-écriture &amp; stylet jumbo (2–3 ans) jeux, enfants &amp; escape pla 4 planches sensorielles de pré-écriture montessori à profondes rainures biseautées (8,5 mm : lignes droites, vagues, montagnes zig-zag, spirale escargot) + stylet jumbo octogonal anti-roulage imprimé debout à 0 % support">
-        <a class="thumb" href="76_circuit_tracage_montessori_pre_ecriture_2_3_ans/CATALOGUE.html"><img src="76_circuit_tracage_montessori_pre_ecriture_2_3_ans/images/preview_01.jpg" alt="Circuit de Traçage Montessori Pré-Écriture &amp; Stylet Jumbo (2–3 ans)" loading="lazy"/><span class="num">#76</span><span class="rec-pill">🟦 PLA</span><span class="vid-pill">🎬 Vidéo</span></a>
+      <article class="card" data-cat="Jeux, Enfants &amp; Escape" data-mat="PLA" data-q="76 #76 — circuit de traçage montessori pré-écriture &amp; stylet jumbo (2–3 ans) jeux, enfants &amp; escape pla !photo studio #76">
+        <a class="thumb" href="76_circuit_tracage_montessori_pre_ecriture_2_3_ans/CATALOGUE.html"><img src="76_circuit_tracage_montessori_pre_ecriture_2_3_ans/images/preview_01.jpg" alt="#76 — Circuit de Traçage Montessori Pré-Écriture &amp; Stylet Jumbo (2–3 ans)" loading="lazy"/><span class="num">#76</span><span class="rec-pill">🟦 PLA</span><span class="vid-pill">🎬 Vidéo</span></a>
         <div class="body">
           <div class="meta">Jeux, Enfants &amp; Escape · 2 STL</div>
-          <h3><a href="76_circuit_tracage_montessori_pre_ecriture_2_3_ans/CATALOGUE.html">Circuit de Traçage Montessori Pré-Écriture &amp; Stylet Jumbo (2–3 ans)</a></h3>
-          <p>4 planches sensorielles de pré-écriture Montessori à profondes rainures biseautées (8,5 mm : Lignes droites, Vagues, Montagnes Zig</p>
+          <h3><a href="76_circuit_tracage_montessori_pre_ecriture_2_3_ans/CATALOGUE.html">#76 — Circuit de Traçage Montessori Pré-Écriture &amp; Stylet Jumbo (2–3 ans)</a></h3>
+          <p>!Photo Studio #76</p>
           <div class="m3f-bar"><a href="76_circuit_tracage_montessori_pre_ecriture_2_3_ans/3mf/76_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="76_circuit_tracage_montessori_pre_ecriture_2_3_ans/3mf/76_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="76_circuit_tracage_montessori_pre_ecriture_2_3_ans/3mf/76_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
       </article>
-      <article class="card" data-cat="Jeux, Enfants &amp; Escape" data-mat="PLA" data-q="77 tour d&#x27;encastrement montessori 4 formes géantes (2–3 ans) jeux, enfants &amp; escape pla tour d&#x27;encastrement géante en-71 (52–60 mm, jeu +1,1 mm ultra-fluide, csg 0,000000 mm³) : socle à 4 colonnes détrompeuses (rond, carré, triangle, croix +) + plateau de 4 gros blocs géométriques à imprimer 3× en couleurs ">
-        <a class="thumb" href="77_tour_encastrement_montessori_4_formes_2_3_ans/CATALOGUE.html"><img src="77_tour_encastrement_montessori_4_formes_2_3_ans/images/preview_01.jpg" alt="Tour d&#x27;Encastrement Montessori 4 Formes Géantes (2–3 ans)" loading="lazy"/><span class="num">#77</span><span class="rec-pill">🟦 PLA</span><span class="vid-pill">🎬 Vidéo</span></a>
+      <article class="card" data-cat="Jeux, Enfants &amp; Escape" data-mat="PLA" data-q="77 #77 — tour d&#x27;encastrement montessori 4 formes géantes (2–3 ans) jeux, enfants &amp; escape pla !photo studio #77">
+        <a class="thumb" href="77_tour_encastrement_montessori_4_formes_2_3_ans/CATALOGUE.html"><img src="77_tour_encastrement_montessori_4_formes_2_3_ans/images/preview_01.jpg" alt="#77 — Tour d&#x27;Encastrement Montessori 4 Formes Géantes (2–3 ans)" loading="lazy"/><span class="num">#77</span><span class="rec-pill">🟦 PLA</span><span class="vid-pill">🎬 Vidéo</span></a>
         <div class="body">
           <div class="meta">Jeux, Enfants &amp; Escape · 2 STL</div>
-          <h3><a href="77_tour_encastrement_montessori_4_formes_2_3_ans/CATALOGUE.html">Tour d&#x27;Encastrement Montessori 4 Formes Géantes (2–3 ans)</a></h3>
-          <p>Tour d&#x27;encastrement géante EN-71 (52–60 mm, jeu +1,1 mm ultra-fluide, CSG 0,000000 mm³) : socle à 4 colonnes détrompeuses (Rond, C</p>
+          <h3><a href="77_tour_encastrement_montessori_4_formes_2_3_ans/CATALOGUE.html">#77 — Tour d&#x27;Encastrement Montessori 4 Formes Géantes (2–3 ans)</a></h3>
+          <p>!Photo Studio #77</p>
           <div class="m3f-bar"><a href="77_tour_encastrement_montessori_4_formes_2_3_ans/3mf/77_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="77_tour_encastrement_montessori_4_formes_2_3_ans/3mf/77_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="77_tour_encastrement_montessori_4_formes_2_3_ans/3mf/77_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
       </article>
-      <article class="card" data-cat="Jeux, Enfants &amp; Escape" data-mat="PLA" data-q="78 mini-établi boulons &amp; écrous géants montessori + clé jouet (2–3 ans) jeux, enfants &amp; escape pla atelier motricité fine dès 2 ans (csg 0,000000 mm³, 0 % support) : 4 boulons &amp; écrous géants filetés m28 (pas 5 mm à 45°, jeu +0,85 mm, têtes &gt; 46 mm hexagone/carré/triangle/fleur) + mini-établi fileté 4 trous + clé plat">
-        <a class="thumb" href="78_etabli_boulons_ecrous_geants_montessori_2_3_ans/CATALOGUE.html"><img src="78_etabli_boulons_ecrous_geants_montessori_2_3_ans/images/preview_01.jpg" alt="Mini-Établi Boulons &amp; Écrous Géants Montessori + Clé Jouet (2–3 ans)" loading="lazy"/><span class="num">#78</span><span class="rec-pill">🟦 PLA</span><span class="vid-pill">🎬 Vidéo</span></a>
+      <article class="card" data-cat="Jeux, Enfants &amp; Escape" data-mat="PLA" data-q="78 #78 — mini-établi boulons &amp; écrous géants montessori + clé jouet (2–3 ans) jeux, enfants &amp; escape pla !photo studio #78">
+        <a class="thumb" href="78_etabli_boulons_ecrous_geants_montessori_2_3_ans/CATALOGUE.html"><img src="78_etabli_boulons_ecrous_geants_montessori_2_3_ans/images/preview_01.jpg" alt="#78 — Mini-Établi Boulons &amp; Écrous Géants Montessori + Clé Jouet (2–3 ans)" loading="lazy"/><span class="num">#78</span><span class="rec-pill">🟦 PLA</span><span class="vid-pill">🎬 Vidéo</span></a>
         <div class="body">
           <div class="meta">Jeux, Enfants &amp; Escape · 4 STL</div>
-          <h3><a href="78_etabli_boulons_ecrous_geants_montessori_2_3_ans/CATALOGUE.html">Mini-Établi Boulons &amp; Écrous Géants Montessori + Clé Jouet (2–3 ans)</a></h3>
-          <p>Atelier motricité fine dès 2 ans (CSG 0,000000 mm³, 0 % support) : 4 boulons &amp; écrous géants filetés M28 (pas 5 mm à 45°, jeu +0,8</p>
+          <h3><a href="78_etabli_boulons_ecrous_geants_montessori_2_3_ans/CATALOGUE.html">#78 — Mini-Établi Boulons &amp; Écrous Géants Montessori + Clé Jouet (2–3 ans)</a></h3>
+          <p>!Photo Studio #78</p>
           <div class="m3f-bar"><a href="78_etabli_boulons_ecrous_geants_montessori_2_3_ans/3mf/78_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="78_etabli_boulons_ecrous_geants_montessori_2_3_ans/3mf/78_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="78_etabli_boulons_ecrous_geants_montessori_2_3_ans/3mf/78_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
-      </article><      <article class="card" data-cat="Homelab, Réseau &amp; Élec" data-rec="PETG" data-search="79 boitier portail came zigbee thread esp32-c6 24v 2-7 ils goulottes">
-        <a class="thumb" href="79_boitier_portail_came_zigbee_thread_diy/CATALOGUE.html"><img src="79_boitier_portail_came_zigbee_thread_diy/images/preview_01.jpg" alt="Boîtier Extérieur Portail CAME Zigbee / Thread (ESP32-C6)" loading="lazy"/><span class="num">#79</span><span class="rec-pill">🟧 PETG</span></a>
-        <div class="card-body">
-          <div class="cat-tag">Homelab, Réseau &amp; Élec · 3 STL</div>
-          <h3><a href="79_boitier_portail_came_zigbee_thread_diy/CATALOGUE.html">Boîtier Extérieur Portail CAME Zigbee / Thread (ESP32-C6 · Goulottes fils)</a></h3>
-          <p>Berceaux moulés, goulottes double mini-mur, 21 gravures, 3× PG7, 0 % support.</p>
+      </article>
+      <article class="card" data-cat="Homelab, Réseau &amp; Élec" data-mat="PETG" data-q="79 boîtier 3d extérieur portail came zigbee / thread (esp32-c6 · 24 v~ · 2-7 · ils) homelab, réseau &amp; élec petg boîtier extérieur à feuillure anti-ruissellement (136 × 112 × 32 mm, pattes murales m4 affleurantes 158 mm) calibré pour la bom complète de l&#x27;article (zr24n, zb">
+        <a class="thumb" href="79_boitier_portail_came_zigbee_thread_diy/CATALOGUE.html"><img src="79_boitier_portail_came_zigbee_thread_diy/images/preview_01.jpg" alt="Boîtier 3D Extérieur Portail CAME Zigbee / Thread (ESP32-C6 · 24 V~ · 2-7 · ILS)" loading="lazy"/><span class="num">#79</span><span class="rec-pill">🟧 PETG</span></a>
+        <div class="body">
+          <div class="meta">Homelab, Réseau &amp; Élec · 3 STL</div>
+          <h3><a href="79_boitier_portail_came_zigbee_thread_diy/CATALOGUE.html">Boîtier 3D Extérieur Portail CAME Zigbee / Thread (ESP32-C6 · 24 V~ · 2-7 · ILS)</a></h3>
+          <p>Boîtier extérieur à feuillure anti-ruissellement (136 × 112 × 32 mm, pattes murales M4 affleurantes 158 mm) calibré pour la BOM co</p>
           <div class="m3f-bar"><a href="79_boitier_portail_came_zigbee_thread_diy/3mf/79_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="79_boitier_portail_came_zigbee_thread_diy/3mf/79_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="79_boitier_portail_came_zigbee_thread_diy/3mf/79_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
       </article>
-      <article class="card" data-cat="Homelab, Réseau &amp; Élec" data-rec="PETG" data-search="80 boitier controleur wled esp32 sn74ahct125n ws2812b sk6812 goulottes">
-        <a class="thumb" href="80_boitier_controleur_wled_esp32_sn74ahct125n/CATALOGUE.html"><img src="80_boitier_controleur_wled_esp32_sn74ahct125n/images/preview_01.jpg" alt="Boîtier Contrôleur WLED Pro ESP32 + SN74AHCT125N" loading="lazy"/><span class="num">#80</span><span class="rec-pill">🟧 PETG</span></a>
-        <div class="card-body">
-          <div class="cat-tag">Homelab, Réseau &amp; Élec · 3 STL</div>
-          <h3><a href="80_boitier_controleur_wled_esp32_sn74ahct125n/CATALOGUE.html">Boîtier Contrôleur WLED Pro (ESP32 + SN74AHCT125N + Goulottes)</a></h3>
-          <p>Logique/puissance séparées, 74AHCT125N DIP-14, R1 330 Ω, C1 1000 µF parallèle, Fuse 10 A.</p>
+      <article class="card" data-cat="Homelab, Réseau &amp; Élec" data-mat="PETG" data-q="80 boîtier contrôleur wled pro v2 (platine pcb 70×50 · esp32 · sn74ahct125n · 2× fusibles 10 a) homelab, réseau &amp; élec petg boîtier 168 × 108 × 32 mm conçu sur le schéma iec exact de l&#x27;article (mean well lrs-100-5 5 v / 20 a) :">
+        <a class="thumb" href="80_boitier_controleur_wled_esp32_sn74ahct125n/CATALOGUE.html"><img src="80_boitier_controleur_wled_esp32_sn74ahct125n/images/preview_01.jpg" alt="Boîtier Contrôleur WLED Pro V2 (Platine PCB 70×50 · ESP32 · SN74AHCT125N · 2× Fusibles 10 A)" loading="lazy"/><span class="num">#80</span><span class="rec-pill">🟧 PETG</span></a>
+        <div class="body">
+          <div class="meta">Homelab, Réseau &amp; Élec · 3 STL</div>
+          <h3><a href="80_boitier_controleur_wled_esp32_sn74ahct125n/CATALOGUE.html">Boîtier Contrôleur WLED Pro V2 (Platine PCB 70×50 · ESP32 · SN74AHCT125N · 2× Fusibles 10 A)</a></h3>
+          <p>Boîtier 168 × 108 × 32 mm conçu sur le schéma IEC exact de l&#x27;article (Mean Well LRS-100-5 5 V / 20 A) :</p>
           <div class="m3f-bar"><a href="80_boitier_controleur_wled_esp32_sn74ahct125n/3mf/80_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="80_boitier_controleur_wled_esp32_sn74ahct125n/3mf/80_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="80_boitier_controleur_wled_esp32_sn74ahct125n/3mf/80_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
       </article>
-      <article class="card" data-cat="Homelab, Réseau &amp; Élec" data-rec="PETG" data-search="81 boitier detecteur coupure edf 230v auto-healer relais pc817 esp32-c3 aqara galvanique goulottes">
-        <a class="thumb" href="81_boitier_detecteur_coupure_edf_230v_3_en_1/CATALOGUE.html"><img src="81_boitier_detecteur_coupure_edf_230v_3_en_1/images/preview_01.jpg" alt="Boîtier 3-en-1 Détecteur Coupure EDF 230 V" loading="lazy"/><span class="num">#81</span><span class="rec-pill">🟧 PETG</span></a>
-        <div class="card-body">
-          <div class="cat-tag">Homelab, Réseau &amp; Élec · 3 STL</div>
-          <h3><a href="81_boitier_detecteur_coupure_edf_230v_3_en_1/CATALOGUE.html">Boîtier 3-en-1 Détecteur Coupure EDF 230 V (Galvanique)</a></h3>
-          <p>Cloison galvanique centrale, Relais 5V / PC817, R_BL 1kΩ, ESP32-C3 (UPS) ou Aqara.</p>
+      <article class="card" data-cat="Homelab, Réseau &amp; Élec" data-mat="PETG" data-q="81 boîtier 3-en-1 détecteur coupure edf 230 v — v2 (platine pcb 50×40 · cloison galvanique · esp32-c3 / aqara) homelab, réseau &amp; élec petg boîtier 128 × 86 × 28 mm à séparation galvanique physique 2,6 mm (gnd_edf ≠ gnd_ups, zéro 230 v nu dans le boîtier) :">
+        <a class="thumb" href="81_boitier_detecteur_coupure_edf_230v_3_en_1/CATALOGUE.html"><img src="81_boitier_detecteur_coupure_edf_230v_3_en_1/images/preview_01.jpg" alt="Boîtier 3-en-1 Détecteur Coupure EDF 230 V — V2 (Platine PCB 50×40 · Cloison Galvanique · ESP32-C3 / Aqara)" loading="lazy"/><span class="num">#81</span><span class="rec-pill">🟧 PETG</span></a>
+        <div class="body">
+          <div class="meta">Homelab, Réseau &amp; Élec · 3 STL</div>
+          <h3><a href="81_boitier_detecteur_coupure_edf_230v_3_en_1/CATALOGUE.html">Boîtier 3-en-1 Détecteur Coupure EDF 230 V — V2 (Platine PCB 50×40 · Cloison Galvanique · ESP32-C3 / Aqara)</a></h3>
+          <p>Boîtier 128 × 86 × 28 mm à séparation galvanique physique 2,6 mm (GND_EDF ≠ GND_UPS, zéro 230 V nu dans le boîtier) :</p>
           <div class="m3f-bar"><a href="81_boitier_detecteur_coupure_edf_230v_3_en_1/3mf/81_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="81_boitier_detecteur_coupure_edf_230v_3_en_1/3mf/81_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="81_boitier_detecteur_coupure_edf_230v_3_en_1/3mf/81_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
       </article>
-      <article class="card" data-cat="Homelab, Réseau &amp; Élec" data-rec="PETG" data-search="82 boitier mini ups 18650 lx-2bups 15w hex-aero vitrine rack goulottes">
-        <a class="thumb" href="82_boitier_mini_ups_18650_lx2bups_15w_hex_aero/CATALOGUE.html"><img src="82_boitier_mini_ups_18650_lx2bups_15w_hex_aero/images/preview_01.jpg" alt="Boîtier Mini-UPS 18650 Hex-Aero Vitrine" loading="lazy"/><span class="num">#82</span><span class="rec-pill">🟧 PETG</span></a>
-        <div class="card-body">
-          <div class="cat-tag">Homelab, Réseau &amp; Élec · 3 STL</div>
-          <h3><a href="82_boitier_mini_ups_18650_lx2bups_15w_hex_aero/CATALOGUE.html">Boîtier Mini-UPS 18650 Ventilé « Hex-Aero Vitrine » (LX-2BUPS)</a></h3>
-          <p>30 alvéoles 47° sans support, fenêtre PCB ouverte, berceau 470 µF + goulottes.</p>
+      <article class="card" data-cat="Homelab, Réseau &amp; Élec" data-mat="PETG" data-q="82 boîtier mini-ups 18650 ventilé « hex-aero vitrine » v2 (lx-2bups 15 w · double sortie usb-c) homelab, réseau &amp; élec petg boîtier rack/mur ventilé 126 × 64 × 34 mm pour le module lx-2bups (89 × 41 × 22 mm, 2× 18650 1s2p côte à côte sous le pcb) :">
+        <a class="thumb" href="82_boitier_mini_ups_18650_lx2bups_15w_hex_aero/CATALOGUE.html"><img src="82_boitier_mini_ups_18650_lx2bups_15w_hex_aero/images/preview_01.jpg" alt="Boîtier Mini-UPS 18650 Ventilé « Hex-Aero Vitrine » V2 (LX-2BUPS 15 W · Double Sortie USB-C)" loading="lazy"/><span class="num">#82</span><span class="rec-pill">🟧 PETG</span></a>
+        <div class="body">
+          <div class="meta">Homelab, Réseau &amp; Élec · 3 STL</div>
+          <h3><a href="82_boitier_mini_ups_18650_lx2bups_15w_hex_aero/CATALOGUE.html">Boîtier Mini-UPS 18650 Ventilé « Hex-Aero Vitrine » V2 (LX-2BUPS 15 W · Double Sortie USB-C)</a></h3>
+          <p>Boîtier rack/mur ventilé 126 × 64 × 34 mm pour le module LX-2BUPS (89 × 41 × 22 mm, 2× 18650 1S2P côte à côte sous le PCB) :</p>
           <div class="m3f-bar"><a href="82_boitier_mini_ups_18650_lx2bups_15w_hex_aero/3mf/82_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="82_boitier_mini_ups_18650_lx2bups_15w_hex_aero/3mf/82_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="82_boitier_mini_ups_18650_lx2bups_15w_hex_aero/3mf/82_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
       </article>
-      <article class="card" data-cat="Jeux, Enfants &amp; Escape" data-mat="PLA" data-q="83 spirographe geant enfants coloriage feutres crayons roues dentées mandala fleurs 2-3 ans">
-        <a class="thumb" href="83_spirographe_geant_enfants_feutres_crayons/CATALOGUE.html"><img src="83_spirographe_geant_enfants_feutres_crayons/images/preview_01.jpg" alt="Spirographe Géant Enfants" loading="lazy"/><span class="num">#83</span><span class="rec-pill PLA">🟦 PLA</span><span class="vid-pill">🎬 Vidéo</span></a>
+      <article class="card" data-cat="Jeux, Enfants &amp; Escape" data-mat="PLA" data-q="83 #83 — spirographe géant enfants (feutres &amp; crayons de couleur, 2–3 ans+) jeux, enfants &amp; escape pla !photo studio #83">
+        <a class="thumb" href="83_spirographe_geant_enfants_feutres_crayons/CATALOGUE.html"><img src="83_spirographe_geant_enfants_feutres_crayons/images/preview_01.jpg" alt="#83 — Spirographe Géant Enfants (Feutres &amp; Crayons de Couleur, 2–3 ans+)" loading="lazy"/><span class="num">#83</span><span class="rec-pill">🟦 PLA</span><span class="vid-pill">🎬 Vidéo</span></a>
         <div class="body">
           <div class="meta">Jeux, Enfants &amp; Escape · 4 STL</div>
-          <h3><a href="83_spirographe_geant_enfants_feutres_crayons/CATALOGUE.html">Spirographe Géant Enfants — Feutres &amp; Crayons de Couleur (2–3 ans+)</a></h3>
-          <p>Cadre Z=48 à 2 poignées anti-glisse, 4 roues géantes EN-71 (Z=36/32/30/20), règle crémaillère &amp; socle 5 fentes.</p>
+          <h3><a href="83_spirographe_geant_enfants_feutres_crayons/CATALOGUE.html">#83 — Spirographe Géant Enfants (Feutres &amp; Crayons de Couleur, 2–3 ans+)</a></h3>
+          <p>!Photo Studio #83</p>
           <div class="m3f-bar"><a href="83_spirographe_geant_enfants_feutres_crayons/3mf/83_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="83_spirographe_geant_enfants_feutres_crayons/3mf/83_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="83_spirographe_geant_enfants_feutres_crayons/3mf/83_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
       </article>
-      <article class="card" data-cat="Jeux, Enfants &amp; Escape" data-mat="PLA" data-q="84 plaques frottage magique relief piece monnaie coloriage enfants dinosaures fusee robot papillon tortue chouette baleine train voilier chateau arc-en-ciel">
-        <a class="thumb" href="84_atelier_plaques_frottage_magique_12_motifs/CATALOGUE.html"><img src="84_atelier_plaques_frottage_magique_12_motifs/images/preview_01.jpg" alt="Atelier Plaques de Frottage Magique" loading="lazy"/><span class="num">#84</span><span class="rec-pill PLA">🟦 PLA</span><span class="vid-pill">🎬 Vidéo</span></a>
+      <article class="card" data-cat="Jeux, Enfants &amp; Escape" data-mat="PLA" data-q="84 #84 — atelier plaques de frottage magique (12 motifs double-relief &amp; cadre bloque-feuille) jeux, enfants &amp; escape pla !photo studio #84">
+        <a class="thumb" href="84_atelier_plaques_frottage_magique_12_motifs/CATALOGUE.html"><img src="84_atelier_plaques_frottage_magique_12_motifs/images/preview_01.jpg" alt="#84 — Atelier Plaques de Frottage Magique (12 Motifs Double-Relief &amp; Cadre Bloque-Feuille)" loading="lazy"/><span class="num">#84</span><span class="rec-pill">🟦 PLA</span><span class="vid-pill">🎬 Vidéo</span></a>
         <div class="body">
           <div class="meta">Jeux, Enfants &amp; Escape · 6 STL</div>
-          <h3><a href="84_atelier_plaques_frottage_magique_12_motifs/CATALOGUE.html">Atelier Plaques de Frottage Magique — 12 Motifs &amp; Cadre Bloque-Feuille</a></h3>
-          <p>Effet pièce sous la feuille : cadre anti-glisse + 12 plaques 116×116 mm double-relief (Dinos, Espace, Animaux, Contes) + boîte.</p>
+          <h3><a href="84_atelier_plaques_frottage_magique_12_motifs/CATALOGUE.html">#84 — Atelier Plaques de Frottage Magique (12 Motifs Double-Relief &amp; Cadre Bloque-Feuille)</a></h3>
+          <p>!Photo Studio #84</p>
           <div class="m3f-bar"><a href="84_atelier_plaques_frottage_magique_12_motifs/3mf/84_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="84_atelier_plaques_frottage_magique_12_motifs/3mf/84_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="84_atelier_plaques_frottage_magique_12_motifs/3mf/84_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
       </article>
-      <article class="card" data-cat="Jeux, Enfants &amp; Escape" data-mat="PLA" data-q="85 pots feutres crayons rangement montessori enfants 2-4 ans arc-en-ciel gradins incline fleur puzzle hexagone">
-        <a class="thumb" href="85_collection_pots_feutres_crayons_montessori_2_4_ans/CATALOGUE.html"><img src="85_collection_pots_feutres_crayons_montessori_2_4_ans/images/preview_01.jpg" alt="Collection Pots à Feutres &amp; Crayons Montessori" loading="lazy"/><span class="num">#85</span><span class="rec-pill PLA">🟦 PLA</span><span class="vid-pill">🎬 Vidéo</span></a>
+      <article class="card" data-cat="Jeux, Enfants &amp; Escape" data-mat="PLA" data-q="85 #85 — collection de pots à feutres &amp; crayons montessori (2–4 ans · 5 systèmes anti-bascule) jeux, enfants &amp; escape pla !photo studio #85">
+        <a class="thumb" href="85_collection_pots_feutres_crayons_montessori_2_4_ans/CATALOGUE.html"><img src="85_collection_pots_feutres_crayons_montessori_2_4_ans/images/preview_01.jpg" alt="#85 — Collection de Pots à Feutres &amp; Crayons Montessori (2–4 ans · 5 Systèmes Anti-Bascule)" loading="lazy"/><span class="num">#85</span><span class="rec-pill">🟦 PLA</span><span class="vid-pill">🎬 Vidéo</span></a>
         <div class="body">
           <div class="meta">Jeux, Enfants &amp; Escape · 6 STL</div>
-          <h3><a href="85_collection_pots_feutres_crayons_montessori_2_4_ans/CATALOGUE.html">Collection Pots à Feutres &amp; Crayons Montessori (2–4 ans · 5 Systèmes)</a></h3>
-          <p>Plateau Arc-en-Ciel 6 pots amovibles, Gradins 3 hauteurs, Pot Incliné 2 ans, Fleur 360° &amp; Pots Puzzle Hexagones.</p>
+          <h3><a href="85_collection_pots_feutres_crayons_montessori_2_4_ans/CATALOGUE.html">#85 — Collection de Pots à Feutres &amp; Crayons Montessori (2–4 ans · 5 Systèmes Anti-Bascule)</a></h3>
+          <p>!Photo Studio #85</p>
           <div class="m3f-bar"><a href="85_collection_pots_feutres_crayons_montessori_2_4_ans/3mf/85_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="85_collection_pots_feutres_crayons_montessori_2_4_ans/3mf/85_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="85_collection_pots_feutres_crayons_montessori_2_4_ans/3mf/85_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
         </div>
       </article>
-    </div>
+      <article class="card" data-cat="Jeux, Enfants &amp; Escape" data-mat="PLA" data-q="86 #86 — méga pack de 100 pochoirs enfants (2–4 ans · 10 thèmes × 10 motifs) + cadre bloque-feuille &amp; coffret classeur jeux, enfants &amp; escape pla !photo studio #86">
+        <a class="thumb" href="86_mega_pack_100_pochoirs_enfants_2_4_ans/CATALOGUE.html"><img src="86_mega_pack_100_pochoirs_enfants_2_4_ans/images/preview_01.jpg" alt="#86 — Méga Pack de 100 Pochoirs Enfants (2–4 ans · 10 Thèmes × 10 Motifs) + Cadre Bloque-Feuille &amp; Coffret Classeur" loading="lazy"/><span class="num">#86</span><span class="rec-pill">🟦 PLA</span><span class="vid-pill">🎬 Vidéo</span></a>
+        <div class="body">
+          <div class="meta">Jeux, Enfants &amp; Escape · 12 STL</div>
+          <h3><a href="86_mega_pack_100_pochoirs_enfants_2_4_ans/CATALOGUE.html">#86 — Méga Pack de 100 Pochoirs Enfants (2–4 ans · 10 Thèmes × 10 Motifs) + Cadre Bloque-Feuille &amp; Coffret Classeur</a></h3>
+          <p>!Photo Studio #86</p>
+          <div class="m3f-bar"><a href="86_mega_pack_100_pochoirs_enfants_2_4_ans/3mf/86_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="86_mega_pack_100_pochoirs_enfants_2_4_ans/3mf/86_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="86_mega_pack_100_pochoirs_enfants_2_4_ans/3mf/86_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
+        </div>
+      </article>
+      <article class="card" data-cat="Homelab, Réseau &amp; Élec" data-mat="PETG" data-q="87 boîtiers chameleon ultra (4 styles : slim edc, tactique, camouflage, dock 25°) + 3 jetons t5577 / ntag215 homelab, réseau &amp; élec petg pack complet de 4 concepts de boîtiers pour l&#x27;émulateur rfid/nfc chameleon ultra (125 khz + 13,56 mhz) et 3 porte-clés/jetons pour noyer les bobines cuivre t557">
+        <a class="thumb" href="87_boitiers_chameleon_ultra_4_styles_et_jetons_t5577/CATALOGUE.html"><img src="87_boitiers_chameleon_ultra_4_styles_et_jetons_t5577/images/preview_01.jpg" alt="Boîtiers Chameleon Ultra (4 Styles : Slim EDC, Tactique, Camouflage, Dock 25°) + 3 Jetons T5577 / NTAG215" loading="lazy"/><span class="num">#87</span><span class="rec-pill">🟧 PETG</span></a>
+        <div class="body">
+          <div class="meta">Homelab, Réseau &amp; Élec · 6 STL</div>
+          <h3><a href="87_boitiers_chameleon_ultra_4_styles_et_jetons_t5577/CATALOGUE.html">Boîtiers Chameleon Ultra (4 Styles : Slim EDC, Tactique, Camouflage, Dock 25°) + 3 Jetons T5577 / NTAG215</a></h3>
+          <p>Pack complet de 4 concepts de boîtiers pour l&#x27;émulateur RFID/NFC Chameleon Ultra (125 kHz + 13,56 MHz) et 3 porte-clés/jetons pour</p>
+          <div class="m3f-bar"><a href="87_boitiers_chameleon_ultra_4_styles_et_jetons_t5577/3mf/87_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="87_boitiers_chameleon_ultra_4_styles_et_jetons_t5577/3mf/87_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="87_boitiers_chameleon_ultra_4_styles_et_jetons_t5577/3mf/87_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
+        </div>
+      </article>
+      <article class="card" data-cat="Homelab, Réseau &amp; Élec" data-mat="PETG" data-q="88 boîtier aimanté + socle bureau 20° esp32-c5-n4 wi-fi 6 (5 ghz) &amp; antenne sma (goulottes internes) homelab, réseau &amp; élec petg boîtier technique pour carte esp32-c5-n4 bi-bande (2,4 + 5 ghz + ble 5 + thread/zigbee) avec 2 styles d&#x27;installation : boîtier aimanté mural/baie (2× aimants 10">
+        <a class="thumb" href="88_boitier_esp32_c5_wifi6_5ghz_proxy_ble/CATALOGUE.html"><img src="88_boitier_esp32_c5_wifi6_5ghz_proxy_ble/images/preview_01.jpg" alt="Boîtier Aimanté + Socle Bureau 20° ESP32-C5-N4 Wi-Fi 6 (5 GHz) &amp; Antenne SMA (Goulottes internes)" loading="lazy"/><span class="num">#88</span><span class="rec-pill">🟧 PETG</span></a>
+        <div class="body">
+          <div class="meta">Homelab, Réseau &amp; Élec · 4 STL</div>
+          <h3><a href="88_boitier_esp32_c5_wifi6_5ghz_proxy_ble/CATALOGUE.html">Boîtier Aimanté + Socle Bureau 20° ESP32-C5-N4 Wi-Fi 6 (5 GHz) &amp; Antenne SMA (Goulottes internes)</a></h3>
+          <p>Boîtier technique pour carte ESP32-C5-N4 bi-bande (2,4 + 5 GHz + BLE 5 + Thread/Zigbee) avec 2 styles d&#x27;installation : boîtier aim</p>
+          <div class="m3f-bar"><a href="88_boitier_esp32_c5_wifi6_5ghz_proxy_ble/3mf/88_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="88_boitier_esp32_c5_wifi6_5ghz_proxy_ble/3mf/88_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="88_boitier_esp32_c5_wifi6_5ghz_proxy_ble/3mf/88_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
+        </div>
+      </article>
+      <article class="card" data-cat="Homelab, Réseau &amp; Élec" data-mat="PETG" data-q="89 sonde climat bi-chambre isolée thermiquement (gy-sht41 + esp32-c3 oled 0,42″ · persiennes 45°) homelab, réseau &amp; élec petg boîtier mural aimanté ou bureau à double chambre thermique : l&#x27;esp32-c3 est placé en partie haute (évacuation d&#x27;air chaud vers le haut) et séparé du capteur sen">
+        <a class="thumb" href="89_sonde_climat_ventilee_sht41_esp32_c3_oled/CATALOGUE.html"><img src="89_sonde_climat_ventilee_sht41_esp32_c3_oled/images/preview_01.jpg" alt="Sonde Climat Bi-Chambre Isolée Thermiquement (GY-SHT41 + ESP32-C3 OLED 0,42″ · Persiennes 45°)" loading="lazy"/><span class="num">#89</span><span class="rec-pill">🟧 PETG</span></a>
+        <div class="body">
+          <div class="meta">Homelab, Réseau &amp; Élec · 3 STL</div>
+          <h3><a href="89_sonde_climat_ventilee_sht41_esp32_c3_oled/CATALOGUE.html">Sonde Climat Bi-Chambre Isolée Thermiquement (GY-SHT41 + ESP32-C3 OLED 0,42″ · Persiennes 45°)</a></h3>
+          <p>Boîtier mural aimanté ou bureau à double chambre thermique : l&#x27;ESP32-C3 est placé en partie haute (évacuation d&#x27;air chaud vers le </p>
+          <div class="m3f-bar"><a href="89_sonde_climat_ventilee_sht41_esp32_c3_oled/3mf/89_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="89_sonde_climat_ventilee_sht41_esp32_c3_oled/3mf/89_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="89_sonde_climat_ventilee_sht41_esp32_c3_oled/3mf/89_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
+        </div>
+      </article>
+      <article class="card" data-cat="Homelab, Réseau &amp; Élec" data-mat="PETG" data-q="90 boîtier protecteur anti-court-circuit shield batterie 4×18650 v8 (5 v 3 a / 3 v 1 a · goulotte) homelab, réseau &amp; élec petg coque isolante rigide protégeant intégralement le dessous du pcb shield v8 (évite tout court-circuit des pistes batterie 18650 sur l&#x27;établi) tout en gardant acc">
+        <a class="thumb" href="90_boitier_protecteur_shield_4x18650_v8_powerbank/CATALOGUE.html"><img src="90_boitier_protecteur_shield_4x18650_v8_powerbank/images/preview_01.jpg" alt="Boîtier Protecteur Anti-Court-Circuit Shield Batterie 4×18650 V8 (5 V 3 A / 3 V 1 A · Goulotte)" loading="lazy"/><span class="num">#90</span><span class="rec-pill">🟧 PETG</span></a>
+        <div class="body">
+          <div class="meta">Homelab, Réseau &amp; Élec · 3 STL</div>
+          <h3><a href="90_boitier_protecteur_shield_4x18650_v8_powerbank/CATALOGUE.html">Boîtier Protecteur Anti-Court-Circuit Shield Batterie 4×18650 V8 (5 V 3 A / 3 V 1 A · Goulotte)</a></h3>
+          <p>Coque isolante rigide protégeant intégralement le dessous du PCB Shield V8 (évite tout court-circuit des pistes batterie 18650 sur</p>
+          <div class="m3f-bar"><a href="90_boitier_protecteur_shield_4x18650_v8_powerbank/3mf/90_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="90_boitier_protecteur_shield_4x18650_v8_powerbank/3mf/90_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="90_boitier_protecteur_shield_4x18650_v8_powerbank/3mf/90_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
+        </div>
+      </article>
+      <article class="card" data-cat="Homelab, Réseau &amp; Élec" data-mat="PETG" data-q="91 pack 4 mini-boîtiers labo (déclencheur usb-c pd dip · uart ch340e · ebyte efr32 · esp32-h2) homelab, réseau &amp; élec petg quatre micro-boîtiers de protection esd et mécanique imprimables en une seule passe (0 % support · inserts m2 · csg = 0,000 mm³) :">
+        <a class="thumb" href="91_pack_mini_boitiers_labo_usbc_pd_dip_ch340e_efr32_h2/CATALOGUE.html"><img src="91_pack_mini_boitiers_labo_usbc_pd_dip_ch340e_efr32_h2/images/preview_01.jpg" alt="Pack 4 Mini-Boîtiers Labo (Déclencheur USB-C PD DIP · UART CH340E · EBYTE EFR32 · ESP32-H2)" loading="lazy"/><span class="num">#91</span><span class="rec-pill">🟧 PETG</span></a>
+        <div class="body">
+          <div class="meta">Homelab, Réseau &amp; Élec · 5 STL</div>
+          <h3><a href="91_pack_mini_boitiers_labo_usbc_pd_dip_ch340e_efr32_h2/CATALOGUE.html">Pack 4 Mini-Boîtiers Labo (Déclencheur USB-C PD DIP · UART CH340E · EBYTE EFR32 · ESP32-H2)</a></h3>
+          <p>Quatre micro-boîtiers de protection ESD et mécanique imprimables en une seule passe (0 % support · inserts M2 · CSG = 0,000 mm³) :</p>
+          <div class="m3f-bar"><a href="91_pack_mini_boitiers_labo_usbc_pd_dip_ch340e_efr32_h2/3mf/91_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="91_pack_mini_boitiers_labo_usbc_pd_dip_ch340e_efr32_h2/3mf/91_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="91_pack_mini_boitiers_labo_usbc_pd_dip_ch340e_efr32_h2/3mf/91_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
+        </div>
+      </article>
+      <article class="card" data-cat="Homelab, Réseau &amp; Élec" data-mat="PLA" data-q="92 pupitre bureau 22° écran usb ips 3,5″ (turing) + diffuseurs matrice 8×8 &amp; anneau 24 ws2812 homelab, réseau &amp; élec pla trois modules bureau imprimables sans support (0 % support, csg = 0,000 mm³) :">
+        <a class="thumb" href="92_pupitre_ecran_usb_ips_35_turing_et_diffuseurs_led/CATALOGUE.html"><img src="92_pupitre_ecran_usb_ips_35_turing_et_diffuseurs_led/images/preview_01.jpg" alt="Pupitre Bureau 22° Écran USB IPS 3,5″ (Turing) + Diffuseurs Matrice 8×8 &amp; Anneau 24 WS2812" loading="lazy"/><span class="num">#92</span><span class="rec-pill">🟦 PLA</span></a>
+        <div class="body">
+          <div class="meta">Homelab, Réseau &amp; Élec · 3 STL</div>
+          <h3><a href="92_pupitre_ecran_usb_ips_35_turing_et_diffuseurs_led/CATALOGUE.html">Pupitre Bureau 22° Écran USB IPS 3,5″ (Turing) + Diffuseurs Matrice 8×8 &amp; Anneau 24 WS2812</a></h3>
+          <p>Trois modules bureau imprimables sans support (0 % support, CSG = 0,000 mm³) :</p>
+          <div class="m3f-bar"><a href="92_pupitre_ecran_usb_ips_35_turing_et_diffuseurs_led/3mf/92_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="92_pupitre_ecran_usb_ips_35_turing_et_diffuseurs_led/3mf/92_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="92_pupitre_ecran_usb_ips_35_turing_et_diffuseurs_led/3mf/92_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
+        </div>
+      </article>
+      <article class="card" data-cat="Homelab, Réseau &amp; Élec" data-mat="PETG" data-q="93 bumper antichoc (fenêtre tube gm ouverte) &amp; dock bureau 20° compteur geiger fnirsi gc-01 homelab, réseau &amp; élec petg protection terrain et support de monitoring continu pour le compteur geiger fnirsi gc-01 (120 × 78 × 27 mm, 0 % support).">
+        <a class="thumb" href="93_bumper_et_dock_geiger_fnirsi_gc01/CATALOGUE.html"><img src="93_bumper_et_dock_geiger_fnirsi_gc01/images/preview_01.jpg" alt="Bumper Antichoc (Fenêtre Tube GM Ouverte) &amp; Dock Bureau 20° Compteur Geiger FNIRSI GC-01" loading="lazy"/><span class="num">#93</span><span class="rec-pill">🟧 PETG</span></a>
+        <div class="body">
+          <div class="meta">Homelab, Réseau &amp; Élec · 3 STL</div>
+          <h3><a href="93_bumper_et_dock_geiger_fnirsi_gc01/CATALOGUE.html">Bumper Antichoc (Fenêtre Tube GM Ouverte) &amp; Dock Bureau 20° Compteur Geiger FNIRSI GC-01</a></h3>
+          <p>Protection terrain et support de monitoring continu pour le compteur Geiger FNIRSI GC-01 (120 × 78 × 27 mm, 0 % support).</p>
+          <div class="m3f-bar"><a href="93_bumper_et_dock_geiger_fnirsi_gc01/3mf/93_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="93_bumper_et_dock_geiger_fnirsi_gc01/3mf/93_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="93_bumper_et_dock_geiger_fnirsi_gc01/3mf/93_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
+        </div>
+      </article>
+      <article class="card" data-cat="Homelab, Réseau &amp; Élec" data-mat="PETG" data-q="94 socle vertical anti-bascule d’établi &amp; capuchon protecteur objectif ir caméra noyafa nf-521 homelab, réseau &amp; élec petg accessoires dédiés à la caméra thermique noyafa nf-521 (210 × 120 × 60 mm, 0 % support) :">
+        <a class="thumb" href="94_etui_et_bumper_camera_thermique_noyafa_nf521/CATALOGUE.html"><img src="94_etui_et_bumper_camera_thermique_noyafa_nf521/images/preview_01.jpg" alt="Socle Vertical Anti-Bascule d’Établi &amp; Capuchon Protecteur Objectif IR Caméra NOYAFA NF-521" loading="lazy"/><span class="num">#94</span><span class="rec-pill">🟧 PETG</span></a>
+        <div class="body">
+          <div class="meta">Homelab, Réseau &amp; Élec · 3 STL</div>
+          <h3><a href="94_etui_et_bumper_camera_thermique_noyafa_nf521/CATALOGUE.html">Socle Vertical Anti-Bascule d’Établi &amp; Capuchon Protecteur Objectif IR Caméra NOYAFA NF-521</a></h3>
+          <p>Accessoires dédiés à la caméra thermique NOYAFA NF-521 (210 × 120 × 60 mm, 0 % support) :</p>
+          <div class="m3f-bar"><a href="94_etui_et_bumper_camera_thermique_noyafa_nf521/3mf/94_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="94_etui_et_bumper_camera_thermique_noyafa_nf521/3mf/94_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="94_etui_et_bumper_camera_thermique_noyafa_nf521/3mf/94_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
+        </div>
+      </article>
+      <article class="card" data-cat="Homelab, Réseau &amp; Élec" data-mat="PETG" data-q="95 coffret atelier glissière 45° + repose-fer &amp; godet laiton pour fer fanttik t1 max (pannes c210 &amp; inserts) homelab, réseau &amp; élec petg kit complet d&#x27;établi et de rangement pour le fer à souder usb-c fanttik t1 max (ø 24 × 180 mm, 0 % support, csg = 0,000 mm³) :">
+        <a class="thumb" href="95_coffret_atelier_fer_fanttik_t1_max_c210/CATALOGUE.html"><img src="95_coffret_atelier_fer_fanttik_t1_max_c210/images/preview_01.jpg" alt="Coffret Atelier Glissière 45° + Repose-Fer &amp; Godet Laiton pour Fer Fanttik T1 Max (Pannes C210 &amp; Inserts)" loading="lazy"/><span class="num">#95</span><span class="rec-pill">🟧 PETG</span></a>
+        <div class="body">
+          <div class="meta">Homelab, Réseau &amp; Élec · 4 STL</div>
+          <h3><a href="95_coffret_atelier_fer_fanttik_t1_max_c210/CATALOGUE.html">Coffret Atelier Glissière 45° + Repose-Fer &amp; Godet Laiton pour Fer Fanttik T1 Max (Pannes C210 &amp; Inserts)</a></h3>
+          <p>Kit complet d&#x27;établi et de rangement pour le fer à souder USB-C Fanttik T1 Max (Ø 24 × 180 mm, 0 % support, CSG = 0,000 mm³) :</p>
+          <div class="m3f-bar"><a href="95_coffret_atelier_fer_fanttik_t1_max_c210/3mf/95_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="95_coffret_atelier_fer_fanttik_t1_max_c210/3mf/95_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="95_coffret_atelier_fer_fanttik_t1_max_c210/3mf/95_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
+        </div>
+      </article>
+      <article class="card" data-cat="Homelab, Réseau &amp; Élec" data-mat="PETG" data-q="96 étui sécurité laser vlf 30 mw (+ fc-lc) &amp; dock bureau 30° multimètre aneng an8205c + 2× njty t02a homelab, réseau &amp; élec petg deux supports d&#x27;instrumentation diagnostic imprimables sans support (0 % support, csg = 0,000 mm³) :">
+        <a class="thumb" href="96_etui_testeur_fibre_vlf_30mw_et_dock_aneng_an8205c/CATALOGUE.html"><img src="96_etui_testeur_fibre_vlf_30mw_et_dock_aneng_an8205c/images/preview_01.jpg" alt="Étui Sécurité Laser VLF 30 mW (+ FC-LC) &amp; Dock Bureau 30° Multimètre ANENG AN8205C + 2× NJTY T02A" loading="lazy"/><span class="num">#96</span><span class="rec-pill">🟧 PETG</span></a>
+        <div class="body">
+          <div class="meta">Homelab, Réseau &amp; Élec · 3 STL</div>
+          <h3><a href="96_etui_testeur_fibre_vlf_30mw_et_dock_aneng_an8205c/CATALOGUE.html">Étui Sécurité Laser VLF 30 mW (+ FC-LC) &amp; Dock Bureau 30° Multimètre ANENG AN8205C + 2× NJTY T02A</a></h3>
+          <p>Deux supports d&#x27;instrumentation diagnostic imprimables sans support (0 % support, CSG = 0,000 mm³) :</p>
+          <div class="m3f-bar"><a href="96_etui_testeur_fibre_vlf_30mw_et_dock_aneng_an8205c/3mf/96_KOBRA_S1_PLA.3mf">🟦 PLA</a><a href="96_etui_testeur_fibre_vlf_30mw_et_dock_aneng_an8205c/3mf/96_KOBRA_S1_PETG.3mf">🟧 PETG</a><a href="96_etui_testeur_fibre_vlf_30mw_et_dock_aneng_an8205c/3mf/96_KOBRA_S1_PLA_SILK.3mf">✨ Silk</a></div>
+        </div>
+      </article></div>
   </div>
   <script>
     let curCat='ALL', curMat='ALL';

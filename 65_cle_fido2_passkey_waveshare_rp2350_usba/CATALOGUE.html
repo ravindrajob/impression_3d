@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Projet #65 — Boîtier EDC pour Clé FIDO2 / Passkey (`Waveshare RP2350-USB-A` · `pico-fido`)</title>
+  <title>Projet #65 — Clé FIDO2 / Passkey Waveshare RP2350-USB-A (V4 — 3 Styles : Blindé, Furtif Capuchon, Tactique SecOps)</title>
   <style>
     :root { --bg:#0b0e14; --surface:#121722; --card:#181f2e; --border:#273145; --accent:#f59e0b; --cyan:#38bdf8; --text:#f1f5f9; --muted:#94a3b8; --ok:#4ade80; }
     * { box-sizing:border-box; margin:0; padding:0; }
@@ -14,43 +14,37 @@
     h1 { font-size:clamp(1.45rem,2.8vw,2.15rem); font-weight:800; }
     .subtitle { color:var(--muted); max-width:780px; margin-top:8px; font-size:.95rem; }
     .badges { display:flex; flex-wrap:wrap; gap:8px; }
-    .badge { background:var(--card); border:1px solid var(--border); color:var(--text); padding:7px 13px; border-radius:999px; font-size:.8rem; font-weight:600; transition:.15s; }
-    .badge:hover { border-color:var(--cyan); color:var(--cyan); }
+    .badge { background:var(--card); border:1px solid var(--border); color:var(--text); padding:7px 13px; border-radius:999px; font-size:.8rem; font-weight:600; text-decoration:none; }
     .badge.ok { border-color:rgba(74,222,128,.45); color:var(--ok); }
-    .hero { background:var(--card); border:1px solid var(--border); border-radius:18px; overflow:hidden; margin-bottom:24px; cursor:zoom-in; box-shadow:0 16px 40px rgba(0,0,0,.35); }
+    .hero { background:var(--card); border:1px solid var(--border); border-radius:18px; overflow:hidden; margin-bottom:24px; cursor:zoom-in; }
     .hero img { width:100%; max-height:540px; object-fit:contain; background:#0d1117; display:block; }
     .hero-cap { padding:12px 18px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; font-size:.85rem; color:var(--muted); }
     .hero-cap strong { color:var(--text); }
     h2 { font-size:1.22rem; margin:30px 0 12px; display:flex; align-items:center; gap:10px; }
     h2 .dot { width:10px; height:10px; border-radius:50%; background:var(--accent); display:inline-block; }
     .section-note { color:var(--muted); font-size:.9rem; margin-bottom:14px; }
-    .section-note strong { color:var(--text); }
-    .mat-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:14px; margin-bottom:10px; }
-    .mat-card { display:flex; flex-direction:column; gap:8px; background:var(--card); border:1px solid var(--border); border-radius:14px; padding:16px 18px; text-decoration:none; color:var(--text); transition:.18s; }
-    .mat-card:hover { transform:translateY(-2px); border-color:var(--cyan); box-shadow:0 10px 26px rgba(0,0,0,.3); }
+    .mat-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:14px; }
+    .mat-card { display:flex; flex-direction:column; gap:8px; background:var(--card); border:1px solid var(--border); border-radius:14px; padding:16px 18px; text-decoration:none; color:var(--text); }
     .mat-card.rec { border-color:rgba(245,158,11,.7); background:linear-gradient(180deg,rgba(245,158,11,.10),var(--card) 55%); }
     .mat-top { display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap; }
     .mat-title { font-weight:800; font-size:1.05rem; }
-    .rec-badge { font-size:.7rem; font-weight:800; padding:3px 8px; border-radius:999px; background:rgba(245,158,11,.2); color:var(--accent); border:1px solid rgba(245,158,11,.45); }
+    .rec-badge { font-size:.7rem; font-weight:800; padding:3px 8px; border-radius:999px; background:rgba(245,158,11,.2); color:var(--accent); }
     .alt-badge { font-size:.7rem; font-weight:600; padding:3px 8px; border-radius:999px; background:rgba(148,163,184,.12); color:var(--muted); }
     .mat-preset { font-family:ui-monospace,Consolas,monospace; font-size:.78rem; color:var(--cyan); }
-    .mat-specs { display:flex; flex-wrap:wrap; gap:10px; font-size:.8rem; color:var(--muted); }
+    .mat-specs { display:flex; gap:10px; font-size:.8rem; color:var(--muted); }
     .mat-desc { font-size:.84rem; color:#cbd5e1; flex:1; }
-    .mat-cta { margin-top:4px; font-size:.82rem; font-weight:700; color:var(--ok); font-family:ui-monospace,Consolas,monospace; }
+    .mat-cta { font-size:.82rem; font-weight:700; color:var(--ok); font-family:ui-monospace,Consolas,monospace; }
     .table-wrap { background:var(--surface); border:1px solid var(--border); border-radius:14px; overflow-x:auto; }
     table { width:100%; border-collapse:collapse; font-size:.88rem; }
     th,td { padding:10px 14px; text-align:left; border-bottom:1px solid var(--border); }
     th { background:var(--card); color:var(--muted); font-size:.75rem; text-transform:uppercase; }
-    tr:last-child td { border-bottom:none; }
     a.stl { color:var(--cyan); text-decoration:none; font-family:ui-monospace,Consolas,monospace; font-weight:600; font-size:.83rem; }
-    a.stl:hover { text-decoration:underline; }
     .pill { display:inline-block; padding:2px 8px; border-radius:6px; font-size:.73rem; font-weight:700; background:rgba(74,222,128,.12); color:var(--ok); }
     .pill.opt { background:rgba(245,158,11,.18); color:var(--accent); }
-    .gal-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:14px; }
-    .gal-item { background:var(--card); border:1px solid var(--border); border-radius:12px; overflow:hidden; cursor:zoom-in; transition:.15s; }
-    .gal-item:hover { border-color:var(--cyan); }
-    .gal-item img { width:100%; height:200px; object-fit:cover; background:#0d1117; display:block; }
-    .gal-cap { padding:8px 12px; font-size:.78rem; color:var(--muted); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+    .gal-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); gap:14px; }
+    .gal-item { background:var(--card); border:1px solid var(--border); border-radius:12px; overflow:hidden; cursor:zoom-in; }
+    .gal-item img { width:100%; max-height:380px; object-fit:contain; background:#0d1117; display:block; }
+    .gal-cap { padding:8px 12px; font-size:.78rem; color:var(--muted); }
     footer { margin-top:40px; padding-top:16px; border-top:1px solid var(--border); display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; font-size:.82rem; color:var(--muted); }
     footer a { color:var(--cyan); text-decoration:none; }
     #lightbox { display:none; position:fixed; inset:0; background:rgba(5,7,10,.94); z-index:999; align-items:center; justify-content:center; padding:24px; cursor:zoom-out; }
@@ -63,37 +57,35 @@
     <header>
       <div>
         <div class="eyebrow">Homelab, Réseau &amp; Élec · Projet #65</div>
-        <h1>Boîtier EDC pour Clé FIDO2 / Passkey (`Waveshare RP2350-USB-A` · `pico-fido`)</h1>
-        <p class="subtitle">Boîtier V2 compact (37,8 × 32,0 × 13,6 mm) calibré sur les cotes officielles de la Waveshare RP2350-USB-A (33,0 × 17,5 mm) :</p>
+        <h1>Clé FIDO2 / Passkey Waveshare RP2350-USB-A (V4 — 3 Styles : Blindé, Furtif Capuchon, Tactique SecOps)</h1>
+        <p class="subtitle">Trois concepts de coques 0 % support (CSG = 0,000 mm³) calibrés sur la vraie carte Waveshare RP2350-USB-A (31,0 × 18,0 mm, USB-C femelle -X + USB-A femelle PIO-USB +X + BOOT/RESET + LED WS2812) :</p>
       </div>
       <div class="badges">
-        <a class="badge" style="text-decoration:none" href="../CATALOGUE_3D.html">⬅ Catalogue 3D Global</a>
-        <a class="badge" style="text-decoration:none" href="README.md">📖 GUIDE.md</a>
-        <span class="badge ok">3 STL · 3 .3MF · 0 % Support</span>
+        <a class="badge" href="../CATALOGUE_3D.html">⬅ Catalogue 3D Global</a>
+        <a class="badge" href="README.md">📖 README.md</a>
+        <span class="badge ok">5 STL · 9 .3MF · 0 % Support</span>
       </div>
     </header>
-    
     <div class="hero" onclick="openLb('images/preview_01.jpg')">
-      <img src="images/preview_01.jpg" alt="Boîtier EDC pour Clé FIDO2 / Passkey (`Waveshare RP2350-USB-A` · `pico-fido`)" />
+      <img src="images/preview_01.jpg" alt="Clé FIDO2 / Passkey Waveshare RP2350-USB-A (V4 — 3 Styles : Blindé, Furtif Capuchon, Tactique SecOps)" />
       <div class="hero-cap"><strong>Photo Studio — Projet #65</strong><span>Signature QR + blog.ravindra-job.fr · Cliquer pour agrandir</span></div>
     </div>
-    
     <h2><span class="dot"></span>Fichiers `.3MF` Kobra S1 Prêts à Trancher (3 Matériaux · 0 % Support · 0 Popup)</h2>
-    <p class="section-note">Plateau 1-clic <strong>83.8 × 79.8 × 9.8 mm</strong> (1 pièce(s), ~13 g) · <strong>Arachne</strong> · 1re couche 0,40 mm · Pied d'éléphant 0,18 mm · 3 parois · 15 % Gyroïde. <strong>Conseil :</strong> Résistance thermique (< 80 °C), mécanique et aux chocs idéale pour boîtiers électroniques, clips souples, rack ou extérieur.</p>
+    <p class="section-note"><strong>Conseil :</strong> Résistance thermique (< 80 °C), mécanique et aux chocs idéale pour boîtiers électroniques, clips souples, rack ou extérieur.</p>
     <div class="mat-grid">
       
         <a class="mat-card" href="3mf/65_KOBRA_S1_PLA.3mf">
           <div class="mat-top"><span class="mat-title">🟦 Version PLA</span><span class="alt-badge">Profil Usine · 0 Popup</span></div>
           <div class="mat-preset">Anycubic PLA @Kobra S1 0.4</div>
-          <div class="mat-specs"><span>🌡 210°C / 55°C</span><span>⚡ 150/220 mm/s</span><span>📦 139 Ko</span></div>
-          <p class="mat-desc">Rapide, net, zéro warping — idéal bureau, rangements et jeux.</p>
+          <div class="mat-specs"><span>🌡 210°C / 55°C</span><span>⚡ 150/220 mm/s</span><span>📦 133 Ko</span></div>
+          <p class="mat-desc">Rapide, net, zéro warping — idéal bureau et essais.</p>
           <div class="mat-cta">⬇ Ouvrir 65_KOBRA_S1_PLA.3mf</div>
         </a>
       
         <a class="mat-card rec" href="3mf/65_KOBRA_S1_PETG.3mf">
           <div class="mat-top"><span class="mat-title">🟧 Version PETG</span><span class="rec-badge">⭐ RECOMMANDÉ POUR CE PROJET</span></div>
           <div class="mat-preset">Anycubic PETG @Kobra S1 0.4</div>
-          <div class="mat-specs"><span>🌡 230°C / 75°C</span><span>⚡ 100/160 mm/s</span><span>📦 138 Ko</span></div>
+          <div class="mat-specs"><span>🌡 230°C / 75°C</span><span>⚡ 100/160 mm/s</span><span>📦 133 Ko</span></div>
           <p class="mat-desc">Chocs, chaleur (<80 °C), clips souples et boîtiers électroniques.</p>
           <div class="mat-cta">⬇ Ouvrir 65_KOBRA_S1_PETG.3mf</div>
         </a>
@@ -101,19 +93,22 @@
         <a class="mat-card" href="3mf/65_KOBRA_S1_PLA_SILK.3mf">
           <div class="mat-top"><span class="mat-title">✨ Version PLA Silk</span><span class="alt-badge">Profil Usine · 0 Popup</span></div>
           <div class="mat-preset">Anycubic PLA Silk @Kobra S1 0.4</div>
-          <div class="mat-specs"><span>🌡 230°C / 55°C</span><span>⚡ 50 mm/s Miroir</span><span>📦 138 Ko</span></div>
-          <p class="mat-desc">Paroi externe ralentie constante pour un fini soyeux ultra-brillant.</p>
+          <div class="mat-specs"><span>🌡 230°C / 55°C</span><span>⚡ 50 mm/s Miroir</span><span>📦 133 Ko</span></div>
+          <p class="mat-desc">Paroi externe ralentie constante pour un fini soyeux uniforme.</p>
           <div class="mat-cta">⬇ Ouvrir 65_KOBRA_S1_PLA_SILK.3mf</div>
         </a>
     </div>
     
+    <h2><span class="dot"></span>Fichiers `.3MF` Individuels par Style (6 fichiers)</h2>
+    <div class="table-wrap"><table><thead><tr><th>Fichier `.3MF`</th><th>Profil</th><th>Taille</th></tr></thead><tbody><tr><td><a class="stl" href="3mf/65B_STYLE2_FURTIF_CAPOT_KOBRA_S1_PETG.3mf">65B_STYLE2_FURTIF_CAPOT_KOBRA_S1_PETG.3mf</a></td><td><span class="pill opt">⚡ Style individuel Kobra S1</span></td><td>19 Ko</td></tr><tr><td><a class="stl" href="3mf/65B_STYLE2_FURTIF_CAPOT_KOBRA_S1_PLA.3mf">65B_STYLE2_FURTIF_CAPOT_KOBRA_S1_PLA.3mf</a></td><td><span class="pill opt">⚡ Style individuel Kobra S1</span></td><td>19 Ko</td></tr><tr><td><a class="stl" href="3mf/65B_STYLE2_FURTIF_CAPOT_KOBRA_S1_PLA_SILK.3mf">65B_STYLE2_FURTIF_CAPOT_KOBRA_S1_PLA_SILK.3mf</a></td><td><span class="pill opt">⚡ Style individuel Kobra S1</span></td><td>19 Ko</td></tr><tr><td><a class="stl" href="3mf/65C_STYLE3_TACTIQUE_KOBRA_S1_PETG.3mf">65C_STYLE3_TACTIQUE_KOBRA_S1_PETG.3mf</a></td><td><span class="pill opt">⚡ Style individuel Kobra S1</span></td><td>77 Ko</td></tr><tr><td><a class="stl" href="3mf/65C_STYLE3_TACTIQUE_KOBRA_S1_PLA.3mf">65C_STYLE3_TACTIQUE_KOBRA_S1_PLA.3mf</a></td><td><span class="pill opt">⚡ Style individuel Kobra S1</span></td><td>77 Ko</td></tr><tr><td><a class="stl" href="3mf/65C_STYLE3_TACTIQUE_KOBRA_S1_PLA_SILK.3mf">65C_STYLE3_TACTIQUE_KOBRA_S1_PLA_SILK.3mf</a></td><td><span class="pill opt">⚡ Style individuel Kobra S1</span></td><td>76 Ko</td></tr></tbody></table></div>
+    <h2><span class="dot"></span>Tous les fichiers `.STL` individuels (5 pièces)</h2>
+    <div class="table-wrap"><table><thead><tr><th>Fichier STL</th><th>Dimensions (X × Y × Z)</th><th>Masse est.</th><th>Validation</th></tr></thead><tbody><tr><td><a class="stl" href="stl/00_PLATEAU_PAIRE_CLES_FIDO2_RP2350.stl">00_PLATEAU_PAIRE_CLES_FIDO2_RP2350.stl</a></td><td>137.6 × 89.6 × 44.0 mm</td><td>~22 g</td><td><span class="pill">STL Z=0 · 0 % Support</span></td></tr><tr><td><a class="stl" href="stl/01_COQUE_BASSE_RP2350_USBA_KEYRING.stl">01_COQUE_BASSE_RP2350_USBA_KEYRING.stl</a></td><td>46.0 × 39.5 × 8.6 mm</td><td>~4 g</td><td><span class="pill">STL Z=0 · 0 % Support</span></td></tr><tr><td><a class="stl" href="stl/02_CAPOT_TOUCHES_FLEX_BOOT_RESET.stl">02_CAPOT_TOUCHES_FLEX_BOOT_RESET.stl</a></td><td>46.0 × 30.0 × 4.2 mm</td><td>~2 g</td><td><span class="pill">STL Z=0 · 0 % Support</span></td></tr><tr><td><a class="stl" href="stl/03_STYLE2_CLE_FURTIVE_CAPOT_USB.stl">03_STYLE2_CLE_FURTIVE_CAPOT_USB.stl</a></td><td>31.6 × 28.2 × 44.0 mm</td><td>~7 g</td><td><span class="pill">STL Z=0 · 0 % Support</span></td></tr><tr><td><a class="stl" href="stl/04_STYLE3_CAPSULE_TACTIQUE_SECOPS.stl">04_STYLE3_CAPSULE_TACTIQUE_SECOPS.stl</a></td><td>111.0 × 43.1 × 9.6 mm</td><td>~9 g</td><td><span class="pill">STL Z=0 · 0 % Support</span></td></tr></tbody></table></div>
     
-    <h2><span class="dot"></span>Tous les fichiers `.STL` individuels (3 pièces)</h2>
-    <div class="table-wrap"><table><thead><tr><th>Fichier STL</th><th>Dimensions (X × Y × Z)</th><th>Masse est.</th><th>Validation</th></tr></thead><tbody><tr><td><a class="stl" href="stl/00_PLATEAU_PAIRE_CLES_FIDO2_RP2350.stl">00_PLATEAU_PAIRE_CLES_FIDO2_RP2350.stl</a></td><td>83.8 × 79.8 × 9.8 mm</td><td>~14 g</td><td><span class="pill">STL Z=0 · 0 % Support</span></td></tr><tr><td><a class="stl" href="stl/01_COQUE_BASSE_RP2350_USBA_KEYRING.stl">01_COQUE_BASSE_RP2350_USBA_KEYRING.stl</a></td><td>37.8 × 37.8 × 9.8 mm</td><td>~4 g</td><td><span class="pill">STL Z=0 · 0 % Support</span></td></tr><tr><td><a class="stl" href="stl/02_CAPOT_TOUCHES_FLEX_BOOT_RESET.stl">02_CAPOT_TOUCHES_FLEX_BOOT_RESET.stl</a></td><td>37.8 × 32.0 × 7.4 mm</td><td>~3 g</td><td><span class="pill">STL Z=0 · 0 % Support</span></td></tr></tbody></table></div>
-    <h2><span class="dot"></span>Galerie Studio &amp; Vues CAO 3D</h2><div class="gal-grid"><div class="gal-item" onclick="openLb('images/preview_02.jpg')"><img src="images/preview_02.jpg" alt="CAO_01_BOITIER_RP2350_V2" loading="lazy"/><div class="gal-cap">CAO_01_BOITIER_RP2350_V2.png</div></div></div>
+    <h2><span class="dot"></span>Vues CAO 3D</h2>
+    <div class="gal-grid"><div class="gal-item" onclick="openLb('images/preview_02.jpg')"><img src="images/preview_02.jpg" alt="Vues CAO 3D" loading="lazy"/><div class="gal-cap">Vues CAO 3D (Iso Avant / Arrière / Dessus / Signature Z=0)</div></div></div>
     <footer>
       <span>Anycubic Kobra S1 · Profils Usine PLA / PETG / PLA Silk (0 Popup · 0 % Support)</span>
-      <span><a href="https://blog.ravindra-job.fr">blog.ravindra-job.fr</a> · <a href="../CATALOGUE_3D.html">Tous les 75 projets</a></span>
+      <span><a href="https://blog.ravindra-job.fr">blog.ravindra-job.fr</a> · <a href="../CATALOGUE_3D.html">Tous les 93 projets</a></span>
     </footer>
   </div>
   <div id="lightbox" onclick="this.classList.remove('open')"><img id="lbImg" src="" alt="" /></div>
