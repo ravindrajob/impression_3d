@@ -6,9 +6,9 @@
 
 <p align="center">
   <a href="https://blog.ravindra-job.fr"><img src="https://img.shields.io/badge/Blog-blog.ravindra--job.fr-1d4ed8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Blog"/></a>
-  <img src="https://img.shields.io/badge/Projets-93-0ea5e9?style=for-the-badge" alt="Projets"/>
-  <img src="https://img.shields.io/badge/STL-1030_Manifold-10b981?style=for-the-badge" alt="STL"/>
-  <img src="https://img.shields.io/badge/3MF-339_PLA%2FPETG%2FSilk-f59e0b?style=for-the-badge" alt="3MF"/>
+  <img src="https://img.shields.io/badge/Projets-94-0ea5e9?style=for-the-badge" alt="Projets"/>
+  <img src="https://img.shields.io/badge/STL-1042_Manifold-10b981?style=for-the-badge" alt="STL"/>
+  <img src="https://img.shields.io/badge/3MF-343_PLA%2FPETG%2FSilk-f59e0b?style=for-the-badge" alt="3MF"/>
   <img src="https://img.shields.io/badge/Supports-0%25-22c55e?style=for-the-badge" alt="0% Support"/>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/Licence-CC_BY--SA_4.0_%2B_MIT-6366f1?style=for-the-badge" alt="Licence"/></a>
 </p>
@@ -17,11 +17,11 @@
 
 > **Blog :** [blog.ravindra-job.fr](https://blog.ravindra-job.fr) · **Catalogue Visuel Interactif :** [`CATALOGUE_3D.html`](./CATALOGUE_3D.html) · **Compatibilité FDM :** toute imprimante 3D FDM (`≤ 250 × 250 mm`, buse `0,4 mm`, `0 % support`, maillages manifold `Z = 0,000 mm`) · **Bonus Kobra S1 :** chaque projet possède 3 fichiers `.3mf` usine sans popup (**PLA**, **PETG**, **PLA Silk** — Arachne, 1re couche `0,40 mm`, pied d'éléphant `0,18 mm`).
 
-Ce dépôt regroupe mes **93 projets** (**1030 fichiers `.stl`** + **339 fichiers `.3mf` pré-réglés**) prêts à imprimer partagés en accompagnement des articles sur **[blog.ravindra-job.fr](https://blog.ravindra-job.fr)** : boîtiers IoT/ESP32/RF/Homelab 19″, cartes EDC format CB, poterie, atelier électronique Gridfinity/tiroirs, jeux enfants 2–3 ans (coloriage & Montessori) et rangements malins.
+Ce dépôt regroupe mes **94 projets** (**1042 fichiers `.stl`** + **343 fichiers `.3mf` pré-réglés**) prêts à imprimer partagés en accompagnement des articles sur **[blog.ravindra-job.fr](https://blog.ravindra-job.fr)** : boîtiers IoT/ESP32/RF/Homelab 19″, cartes EDC format CB, poterie, atelier électronique Gridfinity/tiroirs, jeux enfants 2–3 ans (coloriage & Montessori) et rangements malins.
 
 ---
 
-## 📚 Catalogue complet des 93 projets
+## 📚 Catalogue complet des 94 projets
 
 | # | Aperçu | Projet | Catégorie | STL / 3MF | Article(s) sur le blog |
 | :---: | :---: | :--- | :--- | :---: | :--- |
@@ -118,6 +118,7 @@ Ce dépôt regroupe mes **93 projets** (**1030 fichiers `.stl`** + **339 fichier
 | **94** | <a href="./94_etui_et_bumper_camera_thermique_noyafa_nf521/README.md"><img src="./assets/thumbs/94.jpg" width="136" alt="Projet 94"/></a> | **[Socle Vertical Anti-Bascule d’Établi & Capuchon Protecteur Objectif IR Caméra NOYAFA NF-521](./94_etui_et_bumper_camera_thermique_noyafa_nf521/README.md)** | Atelier, Élec & Bricolage | `3` + `3 3MF` | [blog.ravindra-job.fr](https://blog.ravindra-job.fr) |
 | **95** | <a href="./95_coffret_atelier_fer_fanttik_t1_max_c210/README.md"><img src="./assets/thumbs/95.jpg" width="136" alt="Projet 95"/></a> | **[Coffret Atelier Glissière 45° + Repose-Fer & Godet Laiton pour Fer Fanttik T1 Max (Pannes C210 & Inserts)](./95_coffret_atelier_fer_fanttik_t1_max_c210/README.md)** | Atelier, Élec & Bricolage | `4` + `3 3MF` | [blog.ravindra-job.fr](https://blog.ravindra-job.fr) |
 | **96** | <a href="./96_etui_testeur_fibre_vlf_30mw_et_dock_aneng_an8205c/README.md"><img src="./assets/thumbs/96.jpg" width="136" alt="Projet 96"/></a> | **[Étui Sécurité Laser VLF 30 mW (+ FC-LC) & Dock Bureau 30° Multimètre ANENG AN8205C + 2× NJTY T02A](./96_etui_testeur_fibre_vlf_30mw_et_dock_aneng_an8205c/README.md)** | Atelier, Élec & Bricolage | `3` + `3 3MF` | [blog.ravindra-job.fr](https://blog.ravindra-job.fr) |
+| **97** | <a href="./97_boite_a_musique_comptines_nomade_usbc_mp3/README.md"><img src="./assets/thumbs/97.jpg" width="136" alt="Projet 97"/></a> | **[Boîte à Musique Comptines Nomade USB-C MP3 (96×118×32 mm · DY-SV8F 8 Mo · 6 Boutons Captifs · 6 MP3 Prêts)](./97_boite_a_musique_comptines_nomade_usbc_mp3/README.md)** | Jeux, Enfants & Transport | `11` + `3 3MF` + `6 MP3` | [blog.ravindra-job.fr](https://blog.ravindra-job.fr) |
 
 ---
 

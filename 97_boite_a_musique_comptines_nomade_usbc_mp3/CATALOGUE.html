@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projet #97 — Boîte à Musique Comptines Nomade USB-C MP3 (96×118×32 mm · 6 MP3 Prêts)</title>
+  <style>
+    :root { --bg:#0b0e14; --surface:#121722; --card:#181f2e; --border:#273145; --accent:#f59e0b; --cyan:#38bdf8; --text:#f1f5f9; --muted:#94a3b8; --ok:#4ade80; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:'Segoe UI',system-ui,sans-serif; background:radial-gradient(circle at top left,#182235 0%,var(--bg) 55%); color:var(--text); line-height:1.55; padding:28px 18px 64px; }
+    .wrap { max-width:1180px; margin:0 auto; }
+    header { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-end; gap:16px; border-bottom:1px solid var(--border); padding-bottom:20px; margin-bottom:24px; }
+    .eyebrow { color:var(--accent); font-size:.82rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; margin-bottom:6px; }
+    h1 { font-size:clamp(1.4rem,2.6vw,2.05rem); font-weight:800; }
+    .subtitle { color:var(--muted); max-width:860px; margin-top:8px; font-size:.94rem; }
+    .badges { display:flex; flex-wrap:wrap; gap:8px; }
+    .badge { background:var(--card); border:1px solid var(--border); color:var(--text); padding:7px 13px; border-radius:999px; font-size:.8rem; font-weight:600; text-decoration:none; }
+    .badge.ok { border-color:rgba(74,222,128,.45); color:var(--ok); }
+    .hero { background:var(--card); border:1px solid var(--border); border-radius:18px; overflow:hidden; margin-bottom:24px; cursor:zoom-in; }
+    .hero img { width:100%; max-height:560px; object-fit:contain; background:#0d1117; display:block; }
+    .hero-cap { padding:12px 18px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; font-size:.85rem; color:var(--muted); }
+    .hero-cap strong { color:var(--text); }
+    h2 { font-size:1.18rem; margin:28px 0 12px; display:flex; align-items:center; gap:10px; }
+    h2 .dot { width:10px; height:10px; border-radius:50%; background:var(--accent); display:inline-block; }
+    .mat-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(290px,1fr)); gap:14px; margin-bottom:10px; }
+    .mat-card { display:flex; flex-direction:column; gap:8px; background:var(--card); border:1px solid var(--border); border-radius:14px; padding:16px 18px; text-decoration:none; color:var(--text); }
+    .mat-card.rec { border-color:rgba(245,158,11,.7); background:linear-gradient(180deg,rgba(245,158,11,.10),var(--card) 55%); }
+    .mat-top { display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap; }
+    .mat-title { font-weight:800; font-size:1.02rem; }
+    .rec-badge { font-size:.7rem; font-weight:800; padding:3px 8px; border-radius:999px; background:rgba(245,158,11,.2); color:var(--accent); }
+    .alt-badge { font-size:.7rem; font-weight:600; padding:3px 8px; border-radius:999px; background:rgba(148,163,184,.12); color:var(--muted); }
+    .mat-preset { font-family:ui-monospace,Consolas,monospace; font-size:.78rem; color:var(--cyan); }
+    .mat-specs { display:flex; flex-wrap:wrap; gap:10px; font-size:.8rem; color:var(--muted); }
+    .mat-desc { font-size:.84rem; color:#cbd5e1; flex:1; }
+    .mat-cta { font-size:.82rem; font-weight:700; color:var(--ok); font-family:ui-monospace,Consolas,monospace; }
+    .note { background:rgba(56,189,248,.08); border:1px solid rgba(56,189,248,.3); border-radius:12px; padding:12px 16px; font-size:.85rem; color:#cbd5e1; margin-bottom:14px; }
+    .table-wrap { background:var(--surface); border:1px solid var(--border); border-radius:14px; overflow-x:auto; }
+    table { width:100%; border-collapse:collapse; font-size:.85rem; }
+    th,td { padding:9px 12px; text-align:left; border-bottom:1px solid var(--border); vertical-align:middle; }
+    th { background:var(--card); color:var(--muted); font-size:.74rem; text-transform:uppercase; }
+    a.stl { color:var(--cyan); text-decoration:none; font-family:ui-monospace,Consolas,monospace; font-weight:600; font-size:.81rem; }
+    .pill { display:inline-block; padding:2px 8px; border-radius:6px; font-size:.73rem; font-weight:700; background:rgba(74,222,128,.12); color:var(--ok); }
+    .gal-item { background:var(--card); border:1px solid var(--border); border-radius:12px; overflow:hidden; cursor:zoom-in; }
+    .gal-item img { width:100%; max-height:480px; object-fit:contain; background:#0d1117; display:block; }
+    .gal-cap { padding:8px 12px; font-size:.8rem; color:var(--muted); }
+    code { font-family:ui-monospace,Consolas,monospace; font-size:.82em; color:#e2e8f0; }
+    footer { margin-top:40px; padding-top:16px; border-top:1px solid var(--border); display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; font-size:.82rem; color:var(--muted); }
+    footer a { color:var(--cyan); text-decoration:none; }
+    #lightbox { display:none; position:fixed; inset:0; background:rgba(5,7,10,.94); z-index:999; align-items:center; justify-content:center; padding:24px; cursor:zoom-out; }
+    #lightbox.open { display:flex; }
+    #lightbox img { max-width:95vw; max-height:92vh; border-radius:12px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <div class="eyebrow">Jeux, Enfants &amp; Transport · Projet #97 · 1 Port USB-C · 0 Code · 0 Carte SD</div>
+        <h1>Boîte à Musique Comptines Nomade USB-C MP3</h1>
+        <p class="subtitle">Boîte à musique compacte antichoc (<strong>96 × 118 × 32 mm</strong>, <strong>0 vis en façade</strong>) pour trajets et poussette : <strong>1 seul port USB-C</strong> (charge <code>LiPo 103450</code> 2000 mAh + glisser-déposer MP3 sur <code>DY-SV8F 8 Mo</code>), grille haut-parleur <code>Ø 40 mm</code> anti-doigts, <strong>6 boutons captifs à icônes en relief</strong> (+0,8 mm), œillet dragonne intégré et <strong>6 pistes MP3 prêtes à copier</strong>.</p>
+      </div>
+      <div class="badges">
+        <a class="badge" href="../CATALOGUE_3D.html">⬅ Catalogue 3D Global</a>
+        <a class="badge" href="GUIDE.md">📖 Guide Câblage (~9 €)</a>
+        <a class="badge" href="README.md">📄 README</a>
+        <span class="badge ok">11 STL · 3 .3MF · 6 MP3 · CSG 0,000 mm³</span>
+      </div>
+    </header>
+
+    <div class="hero" onclick="openLb('images/preview_01.jpg')">
+      <img src="images/preview_01.jpg" alt="Projet #97 — Boîte à Musique Comptines Nomade USB-C MP3" />
+      <div class="hero-cap"><strong>Photo Studio 1:1 — Projet #97 Boîte à Musique Nomade USB-C</strong><span>Façade sans vis + vue interne ouverte (HP 40 mm · LiPo 103450 · DY-SV8F · TP4056 · KCD11)</span></div>
+    </div>
+
+    <h2><span class="dot"></span>Fichiers .3MF Multi-Plateaux Kobra S1 (2 Plateaux Nommés · 9 Objets · 0 % Support)</h2>
+    <div class="mat-grid">
+      <a class="mat-card rec" href="3mf/97_KOBRA_S1_PETG.3mf">
+        <div class="mat-top"><span class="mat-title">🟧 PETG Antichoc (Recommandé)</span><span class="rec-badge">⭐ RECOMMANDÉ (ENFANTS / CHUTES)</span></div>
+        <div class="mat-preset">Anycubic PETG @Kobra S1 0.4 · 4 Parois · 2 Plateaux</div>
+        <div class="mat-specs"><span>🌡 245°C / 80°C</span><span>⚡ 80/120 mm/s · Fan 15-35%</span><span>📦 237 Ko</span></div>
+        <p class="mat-desc">Fusion inter-couches renforcée (245 °C, faible ventilation) pour encaisser les chutes en voiture ou poussette sans casser.</p>
+        <div class="mat-cta">⬇ Ouvrir 97_KOBRA_S1_PETG.3mf</div>
+      </a>
+      <a class="mat-card" href="3mf/97_KOBRA_S1_PLA.3mf">
+        <div class="mat-top"><span class="mat-title">🟦 PLA Standard</span><span class="alt-badge">ALTERNATIVE</span></div>
+        <div class="mat-preset">Anycubic PLA @Kobra S1 0.4 · 4 Parois · 2 Plateaux</div>
+        <div class="mat-specs"><span>🌡 205°C / 55°C</span><span>⚡ 150/220 mm/s</span><span>📦 237 Ko</span></div>
+        <p class="mat-desc">Finition mate très nette, pratique pour imprimer le Plateau 02 (les 6 boutons colorés) en plusieurs couleurs.</p>
+        <div class="mat-cta">⬇ Ouvrir 97_KOBRA_S1_PLA.3mf</div>
+      </a>
+      <a class="mat-card" href="3mf/97_KOBRA_S1_PLA_SILK.3mf">
+        <div class="mat-top"><span class="mat-title">✨ PLA Silk Satiné</span><span class="alt-badge">BOUTONS ICÔNES</span></div>
+        <div class="mat-preset">Anycubic PLA Silk @Kobra S1 0.4 · Flux 0,98</div>
+        <div class="mat-specs"><span>🌡 220°C / 60°C</span><span>⚡ 50 mm/s · Flow 0,98</span><span>📦 237 Ko</span></div>
+        <p class="mat-desc">Rendu brillant haute lisibilité sur les 6 icônes en relief (+0,8 mm) du Plateau 02.</p>
+        <div class="mat-cta">⬇ Ouvrir 97_KOBRA_S1_PLA_SILK.3mf</div>
+      </a>
+    </div>
+
+    <h2><span class="dot"></span>Les 6 Pistes MP3 Prêtes à Glisser-Déposer en USB-C (2.77 Mo / 8,00 Mo)</h2>
+    <div class="note">
+      <strong>Mode d'emploi USB-C :</strong> bascule <code>KCD11</code> sur <strong>OFF</strong>, branche le câble USB-C au PC/Mac (disque <code>8 Mo</code>), puis copie les 6 fichiers <code>00001.mp3</code>..<code>00006.mp3</code> du dossier <code>mp3/A_COPIER_SUR_USB_DYSV8F/</code> à la racine. Les 5 comptines fournies sont des arrangements instrumentaux/percussions libres de droits ; tu peux remplacer n'importe quelle piste par tes propres fichiers MP3 (ex. version chantée personnelle ou <em>Marie Toupie</em>) en conservant le nom <code>00001.mp3</code>..<code>00005.mp3</code>.
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Bouton / Broche</th><th>Comptine</th><th>Durée / Taille</th><th>Écoute Rapide</th><th>Fichier USB</th></tr></thead>
+        <tbody><tr><td><strong>🟡 Escargot (Ø 22 mm)</strong><br><span style="color:var(--muted);font-size:.76rem">Broche <code>IO0</code></span></td><td><strong>Petit Escargot</strong><br><span style="color:var(--muted);font-size:.78rem">Boîte à musique douce (arrangement original libre de droits)</span></td><td>0:36 · 571 Ko</td><td><audio controls preload="none" src="mp3/A_COPIER_SUR_USB_DYSV8F/00001.mp3" style="height:32px;width:210px;max-width:100%"></audio></td><td><a class="stl" href="mp3/A_COPIER_SUR_USB_DYSV8F/00001.mp3" download>⬇ 00001.mp3</a></td></tr><tr><td><strong>🔵 Voilier (Ø 22 mm)</strong><br><span style="color:var(--muted);font-size:.76rem">Broche <code>IO1</code></span></td><td><strong>Bateau sur l&#x27;eau / Petit Bateau</strong><br><span style="color:var(--muted);font-size:.78rem">Valse berçante célesta + cordes douces (libre de droits)</span></td><td>0:33 · 524 Ko</td><td><audio controls preload="none" src="mp3/A_COPIER_SUR_USB_DYSV8F/00002.mp3" style="height:32px;width:210px;max-width:100%"></audio></td><td><a class="stl" href="mp3/A_COPIER_SUR_USB_DYSV8F/00002.mp3" download>⬇ 00002.mp3</a></td></tr><tr><td><strong>🟣 Lune &amp; Étoile (Ø 22 mm)</strong><br><span style="color:var(--muted);font-size:.76rem">Broche <code>IO2</code></span></td><td><strong>Ani Couni</strong><br><span style="color:var(--muted);font-size:.78rem">Berceuse pentatonique + tambourin doux (libre de droits)</span></td><td>0:43 · 674 Ko</td><td><audio controls preload="none" src="mp3/A_COPIER_SUR_USB_DYSV8F/00003.mp3" style="height:32px;width:210px;max-width:100%"></audio></td><td><a class="stl" href="mp3/A_COPIER_SUR_USB_DYSV8F/00003.mp3" download>⬇ 00003.mp3</a></td></tr><tr><td><strong>🩷 Mains qui tapent (Ø 22 mm)</strong><br><span style="color:var(--muted);font-size:.76rem">Broche <code>IO3</code></span></td><td><strong>Tape dans tes mains</strong><br><span style="color:var(--muted);font-size:.78rem">Mélodie joyeuse + vrais claps rythmés (libre de droits)</span></td><td>0:32 · 512 Ko</td><td><audio controls preload="none" src="mp3/A_COPIER_SUR_USB_DYSV8F/00004.mp3" style="height:32px;width:210px;max-width:100%"></audio></td><td><a class="stl" href="mp3/A_COPIER_SUR_USB_DYSV8F/00004.mp3" download>⬇ 00004.mp3</a></td></tr><tr><td><strong>🟠 Djembé (Ø 22 mm)</strong><br><span style="color:var(--muted);font-size:.76rem">Broche <code>IO4</code></span></td><td><strong>Comptine africaine — Tape des mains</strong><br><span style="color:var(--muted);font-size:.78rem">Marimba + djembé chaud + claps rythmés (libre de droits)</span></td><td>0:35 · 553 Ko</td><td><audio controls preload="none" src="mp3/A_COPIER_SUR_USB_DYSV8F/00005.mp3" style="height:32px;width:210px;max-width:100%"></audio></td><td><a class="stl" href="mp3/A_COPIER_SUR_USB_DYSV8F/00005.mp3" download>⬇ 00005.mp3</a></td></tr><tr><td><strong>🔴 Carré STOP (Ø 16 mm)</strong><br><span style="color:var(--muted);font-size:.76rem">Broche <code>IO5</code></span></td><td><strong>STOP (Arrêt immédiat)</strong><br><span style="color:var(--muted);font-size:.78rem">Silence court 0,15 s coupant instantanément la piste en cours</span></td><td>0.18 s · 3 Ko</td><td><audio controls preload="none" src="mp3/A_COPIER_SUR_USB_DYSV8F/00006.mp3" style="height:32px;width:210px;max-width:100%"></audio></td><td><a class="stl" href="mp3/A_COPIER_SUR_USB_DYSV8F/00006.mp3" download>⬇ 00006.mp3</a></td></tr></tbody>
+      </table>
+    </div>
+
+    <h2><span class="dot"></span>Électronique &amp; Câblage 1 Port USB-C (~9 € · 0 Ligne de Code)</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Composant</th><th>Référence / Dimensions</th><th>Rôle &amp; Branchement</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Module MP3 + Ampli</strong></td><td><code>DY-SV8F</code> (35 × 35 mm · DIP <code>0-1-0</code>)</td><td>Flash interne <code>8 Mo</code> USB + ampli <code>5 W</code> + potentiomètre volume max interne · <code>IO0..IO5</code> vers <code>GND</code></td></tr>
+          <tr><td><strong>Haut-parleur</strong></td><td><code>Ø 40 mm · 4 Ω 3 W</code> (aimant plat)</td><td>Logé dans le berceau acoustique avant → <code>DY-SV8F SPK+ / SPK−</code></td></tr>
+          <tr><td><strong>Batterie &amp; Charge</strong></td><td><code>LiPo 103450</code> (2000 mAh) + <code>TP4056 DW01A</code></td><td><code>~18–25 h</code> d'autonomie · <code>TP4056 OUT+</code> → <code>KCD11</code> → <code>DY-SV8F VCC</code></td></tr>
+          <tr><td><strong>Unique Port USB-C</strong></td><td>Embase USB-C 2.0 (<code>VBUS/GND/D+/D-</code> + <code>5,1 kΩ</code>) + diode <code>1N5819</code></td><td><code>VBUS</code> → <code>TP4056 IN+</code> &amp; (via <code>1N5819</code>) <code>DY-SV8F 5V</code> · <code>D+/D-</code> → data USB <code>DY-SV8F</code> (ou mini-pigtail Micro-USB)</td></tr>
+          <tr><td><strong>Commandes &amp; Fermeture</strong></td><td><code>6×</code> switchs <code>6×6×5 mm</code> + <code>KCD11</code> + <code>4×</code> inserts <code>M3</code> + <code>4× M3×10</code></td><td><code>KCD11</code> encastré au dos (anti-allumage sac) · <code>0</code> vis en façade</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2><span class="dot"></span>Audit CAO 4 Vues (11/11 Collisions CSG = 0,000000 mm³)</h2>
+    <div class="gal-item" onclick="openLb('images/preview_02.jpg')">
+      <img src="images/preview_02.jpg" alt="Audit CAO 4 vues Projet #97" />
+      <div class="gal-cap">Façade sans vis · Intérieur bi-coque (HP 40 mm, LiPo 103450, DY-SV8F, TP4056, goulottes) · 6 boutons captifs icônes · Dos scellé (4 vis M3, KCD11, QR)</div>
+    </div>
+
+    <h2><span class="dot"></span>Fichiers STL Individuels (11 Maillages Manifold · Z = 0,000 mm)</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Fichier STL &amp; Rôle</th><th>Dimensions</th><th>Masse PETG</th><th>Statut</th></tr></thead>
+        <tbody><tr><td><a class="stl" href="stl/00_PLATEAU_COMPLET_BOITIER_BOITE_MUSIQUE.stl">00_PLATEAU_COMPLET_BOITIER_BOITE_MUSIQUE.stl</a><br><span style="color:var(--muted);font-size:.76rem">Plateau 01 complet (Coque avant + Coque arrière + Platine switchs)</span></td><td>205.0 × 182.0 × 22.0 mm</td><td>~95 g</td><td><span class="pill">0 % Support · Z=0</span></td></tr><tr><td><a class="stl" href="stl/01_COQUE_AVANT_BOITE_MUSIQUE_HP40.stl">01_COQUE_AVANT_BOITE_MUSIQUE_HP40.stl</a><br><span style="color:var(--muted);font-size:.76rem">Coque avant — Grille HP 40 mm anti-doigts, œillet dragonne, 4 inserts M3</span></td><td>101.0 × 118.0 × 22.0 mm</td><td>~46 g</td><td><span class="pill">0 % Support · Z=0</span></td></tr><tr><td><a class="stl" href="stl/02_COQUE_ARRIERE_LIPO_DYSV8F_KCD11.stl">02_COQUE_ARRIERE_LIPO_DYSV8F_KCD11.stl</a><br><span style="color:var(--muted);font-size:.76rem">Coque arrière — Berceaux LiPo 103450, DY-SV8F, TP4056, KCD11, QR Code</span></td><td>96.0 × 118.0 × 12.0 mm</td><td>~38 g</td><td><span class="pill">0 % Support · Z=0</span></td></tr><tr><td><a class="stl" href="stl/03_PLATINE_INTERNE_6_SWITCHS_6X6.stl">03_PLATINE_INTERNE_6_SWITCHS_6X6.stl</a><br><span style="color:var(--muted);font-size:.76rem">Platine porte-switchs interne (6× micro-switchs 6×6×5 mm)</span></td><td>86.0 × 56.0 × 4.1 mm</td><td>~10 g</td><td><span class="pill">0 % Support · Z=0</span></td></tr><tr><td><a class="stl" href="stl/04_PLATEAU_6_BOUTONS_ICONES_CAPTIFS.stl">04_PLATEAU_6_BOUTONS_ICONES_CAPTIFS.stl</a><br><span style="color:var(--muted);font-size:.76rem">Plateau 02 complet — Les 6 boutons captifs à icônes en relief (+0,8 mm)</span></td><td>82.8 × 52.8 × 7.8 mm</td><td>~11 g</td><td><span class="pill">0 % Support · Z=0</span></td></tr><tr><td><a class="stl" href="stl/BOUTONS_ICONES_INDIVIDUELS/97_01_escargot.stl">97_01_escargot.stl</a><br><span style="color:var(--muted);font-size:.76rem">Bouton 1 (IO0) — Icône Escargot Ø 22 mm (Petit Escargot)</span></td><td>22.8 × 22.8 × 7.8 mm</td><td>~2.0 g</td><td><span class="pill">0 % Support · Z=0</span></td></tr><tr><td><a class="stl" href="stl/BOUTONS_ICONES_INDIVIDUELS/97_02_bateau.stl">97_02_bateau.stl</a><br><span style="color:var(--muted);font-size:.76rem">Bouton 2 (IO1) — Icône Voilier Ø 22 mm (Petit Bateau)</span></td><td>22.8 × 22.8 × 7.8 mm</td><td>~1.9 g</td><td><span class="pill">0 % Support · Z=0</span></td></tr><tr><td><a class="stl" href="stl/BOUTONS_ICONES_INDIVIDUELS/97_03_ani_couni.stl">97_03_ani_couni.stl</a><br><span style="color:var(--muted);font-size:.76rem">Bouton 3 (IO2) — Icône Lune &amp; Étoile Ø 22 mm (Ani Couni)</span></td><td>22.8 × 22.8 × 7.8 mm</td><td>~1.9 g</td><td><span class="pill">0 % Support · Z=0</span></td></tr><tr><td><a class="stl" href="stl/BOUTONS_ICONES_INDIVIDUELS/97_04_tape_mains.stl">97_04_tape_mains.stl</a><br><span style="color:var(--muted);font-size:.76rem">Bouton 4 (IO3) — Icône Mains Ø 22 mm (Tape dans tes mains)</span></td><td>22.8 × 22.8 × 7.8 mm</td><td>~1.9 g</td><td><span class="pill">0 % Support · Z=0</span></td></tr><tr><td><a class="stl" href="stl/BOUTONS_ICONES_INDIVIDUELS/97_05_afrique_mains.stl">97_05_afrique_mains.stl</a><br><span style="color:var(--muted);font-size:.76rem">Bouton 5 (IO4) — Icône Djembé Ø 22 mm (Comptine africaine)</span></td><td>22.8 × 22.8 × 7.8 mm</td><td>~2.0 g</td><td><span class="pill">0 % Support · Z=0</span></td></tr><tr><td><a class="stl" href="stl/BOUTONS_ICONES_INDIVIDUELS/97_06_stop.stl">97_06_stop.stl</a><br><span style="color:var(--muted);font-size:.76rem">Bouton 6 (IO5) — Icône Carré STOP Ø 16 mm (Arrêt immédiat)</span></td><td>17.8 × 17.8 × 7.8 mm</td><td>~1.1 g</td><td><span class="pill">0 % Support · Z=0</span></td></tr></tbody>
+      </table>
+    </div>
+
+    <footer>
+      <span>Anycubic Kobra S1 · 11 STL · 3 .3MF (2 Plateaux) · 6 MP3 · CSG = 0,000000 mm³ · 0 % Support</span>
+      <span><a href="https://blog.ravindra-job.fr">blog.ravindra-job.fr</a> · <a href="../CATALOGUE_3D.html">Tous les 94 projets</a></span>
+    </footer>
+  </div>
+  <div id="lightbox" onclick="this.classList.remove('open')"><img id="lbImg" src="" alt="" /></div>
+  <script>function openLb(s){document.getElementById('lbImg').src=s;document.getElementById('lightbox').classList.add('open');}</script>
+</body>
+</html>
